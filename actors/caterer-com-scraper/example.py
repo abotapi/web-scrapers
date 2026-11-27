@@ -1,4 +1,4 @@
-"""Caterer.com Scraper: minimal example. Docs: https://apify.com/abotapi/caterer-com-scraper
+"""Caterer UK Scraper: minimal example. Docs: https://apify.com/abotapi/caterer-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

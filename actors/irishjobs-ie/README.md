@@ -1,8 +1,8 @@
-# IrishJobs.ie Scraper
+# IrishJobs Scraper
 
-Scrape job listings from IrishJobs.ie by keyword, location, job type, salary, recency, or search URL. Extract titles, employers, GPS locations, parsed EUR salary ranges, employment type, full descriptions, and posting dates.
+Scrape IrishJobs.ie job listings by keyword, location, job type, salary, date or URL. Extract job titles, employers, GPS coordinates, parsed EUR salary ranges, employment types, full descriptions and posting dates. Supports advanced filters for job market research.
 
-**[Open IrishJobs.ie Scraper on Apify](https://apify.com/abotapi/irishjobs-ie?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open IrishJobs Scraper on Apify](https://apify.com/abotapi/irishjobs-ie?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

@@ -1,6 +1,6 @@
 # ASOS Scraper
 
-Scrape ASOS by keyword, category or URL. Every row carries the selling price and the original price, the discount, brand, colour and selling-fast flags. Sizes, per-size stock and reviews are one toggle away. Recurring change tracking is first-class.
+Scrape ASOS (asos.com) fashion products by keyword, category or URL. Extract selling prices, original prices, discounts, brands, colours and selling-fast flags. Optional enrichment adds sizes, per-size stock availability and customer reviews. Supports recurring price and stock change tracking.
 
 **[Open ASOS Scraper on Apify](https://apify.com/abotapi/asos-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -61,9 +61,9 @@ Full details on the [scraper page](https://apify.com/abotapi/asos-com-scraper?ut
 | `colourWayId` | string |
 | `price` | float |
 | `priceText` | string |
-| `originalPrice` | integer |
-| `onSale` | boolean |
-| `discountPercent` | float |
+| `originalPrice` | null |
+| `onSale` | null |
+| `discountPercent` | null |
 | `currency` | string |
 | `isNew` | boolean |
 | `isSellingFast` | boolean |

@@ -1,46 +1,47 @@
 [
   {
-    "id": "olggkqnjvq7xtnmzyf8y",
+    "id": "9o4iok1jfsncsdbtotgz",
     "title": "Example title",
     "price": "Example price",
     "price_numeric": 572083,
     "currency": "GBP",
     "bedrooms": 2,
     "bathrooms": 5,
-    "property_type": "Flat",
+    "property_type": "Terraced",
     "tags": [
       "Example tags",
-      "Example tags"
+      "Undo"
     ],
     "images": [
       "https://jitty-cdn.com/example/21091.jpg",
       "https://jitty-cdn.com/example/33715.jpg"
     ],
-    "image_count": 8,
+    "image_count": 89,
     "url": "https://jitty.com/example/66643",
     "address": "Example address",
-    "latitude": 45.23,
-    "longitude": 0.02,
+    "latitude": 45.4,
+    "longitude": -0.0,
     "location_source": "detail_page",
     "ownership": "Example ownership",
     "living_spaces": 8,
-    "property_type_detail": "Flat",
-    "estate_agent": "Example estate_agent",
-    "features": [
-      "Example features"
-    ]
+    "property_type_detail": "Terraced",
+    "epc_current_score": 68,
+    "epc_current_rating": "Example epc_current_rating",
+    "epc_potential_score": 18,
+    "epc_potential_rating": "Example epc_potential_rating",
+    "estate_agent": "Example estate_agent"
   },
   {
-    "id": "uupke9eafefwgma38aex",
+    "id": "tqxdxh7ixyqn0cfpht2b",
     "title": "Example title",
     "price": "Example price",
-    "price_numeric": 9584164,
+    "price_numeric": 584164,
     "currency": "GBP",
     "bedrooms": 6,
     "bathrooms": 8,
-    "property_type": "Detached",
+    "property_type": "Flat",
     "tags": [
-      "Garage",
+      "Contemporary",
       "Example tags"
     ],
     "images": [
@@ -50,12 +51,16 @@
     "image_count": 22,
     "url": "https://jitty.com/example/61158",
     "address": "Example address",
-    "latitude": 53.58,
-    "longitude": -0.34,
+    "latitude": 53.64,
+    "longitude": -0.01,
     "location_source": "detail_page",
     "ownership": "Example ownership",
     "living_spaces": 8,
-    "property_type_detail": "Detached",
+    "property_type_detail": "Flat",
+    "epc_current_score": 36,
+    "epc_current_rating": "Example epc_current_rating",
+    "epc_potential_score": 95,
+    "epc_potential_rating": "Example epc_potential_rating",
     "estate_agent": "Example estate_agent",
     "features": [
       "Example features",

@@ -65,11 +65,11 @@
         "type": "QUALITY",
         "tier": "DOWNLOAD",
         "group": "Example group",
-        "scope": "Example scope: mock text standing in for the real value. Same field and type, made-up content.",
-        "imageUrl": "https://cdn.thomasnet.com/example/29167.jpg",
-        "thumbnailUrl": "https://cdn.thomasnet.com/example/48972.jpg",
-        "url": "https://www.magnatrol.com/example/82092",
-        "date": "99/57/0438",
+        "scope": "6110935",
+        "imageUrl": "https://d27w0ioz006ti0.cloudfront.net/example/29167.jpg",
+        "thumbnailUrl": "https://d27w0ioz006ti0.cloudfront.net/example/48972.jpg",
+        "url": "https://d27w0ioz006ti0.cloudfront.net/example/82092",
+        "date": "65/79/5886",
         "isActive": true
       },
       {
@@ -115,7 +115,7 @@
     "isAffiliationPage": false,
     "isClaimed": true,
     "isMultiLocation": true,
-    "isTopResponder": false,
+    "isTopResponder": true,
     "locationTypes": [
       {
         "id": 961,
@@ -124,9 +124,9 @@
     ],
     "locations": [
       {
-        "tgramsId": "40656636",
+        "tgramsId": "262278",
         "name": "Example name",
-        "primaryPhone": null,
+        "primaryPhone": "+1 555 0100",
         "isMultiLocation": true,
         "mainLocationTgramsId": "259322",
         "type": "M",
@@ -136,16 +136,16 @@
           "city": "Hawthorne",
           "state": "NJ",
           "stateName": "Example state name",
-          "zip": "26257",
+          "zip": "11572",
           "country": "USA",
-          "latitude": 45.05,
+          "latitude": 45.04,
           "longitude": -88.99
         }
       },
       {
-        "tgramsId": "291961",
+        "tgramsId": "26148761",
         "name": "Example name",
-        "primaryPhone": "+1 555 0100",
+        "primaryPhone": null,
         "isMultiLocation": true,
         "mainLocationTgramsId": "023755",
         "type": "M",
@@ -155,9 +155,9 @@
           "city": "Hawthorne",
           "state": "NJ",
           "stateName": "Example state name",
-          "zip": "85180",
+          "zip": "84410",
           "country": "USA",
-          "latitude": 36.85,
+          "latitude": 36.86,
           "longitude": -91.21
         }
       }

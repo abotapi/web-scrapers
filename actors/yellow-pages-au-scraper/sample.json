@@ -1,6 +1,6 @@
 [
   {
-    "listingId": "202847734",
+    "listingId": "339232500",
     "name": "Example name",
     "address": "Example address",
     "phone": "+1 555 0100",
@@ -10,7 +10,7 @@
     "primaryCategoryName": "Example primary category name",
     "categoryText": "Example category text",
     "detailsPageUrl": "https://www.yellowpages.com.au/example/89027",
-    "logoUrl": "https://i3.ypcdn.com/example/3893.jpg",
+    "logoUrl": "https://i2.ypcdn.com/example/3893.jpg",
     "openingHoursToday": "Example opening hours today: mock text standing in for the real value. Same field and type, made-up content.",
     "openingHoursDetails": {
       "Mon - Fri": "Example mon -  fri",
@@ -20,12 +20,12 @@
       "Example opening hours structured",
       "Example opening hours structured"
     ],
-    "rating": "5.3",
-    "reviewCount": 20,
+    "rating": "Example rating",
+    "reviewCount": 0,
     "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
-    "slogan": "Example slogan: mock text standing in for the real value. Same field and type, made-up content.",
+    "slogan": "Example slogan",
     "isAd": true,
-    "hasPhotos": true,
+    "hasPhotos": false,
     "features": "Example features",
     "yearsInBusiness": "Example years in business",
     "yearsWithYellowPages": "Example years with yellow pages",
@@ -36,7 +36,7 @@
       "streetAddress": "Example street address",
       "locality": "Example locality",
       "region": "VIC",
-      "postalCode": "3175",
+      "postalCode": "1570",
       "country": "AU"
     },
     "latitude": -35.18,
@@ -53,7 +53,7 @@
     "primaryCategoryName": "Example primary category name",
     "categoryText": "Example category text",
     "detailsPageUrl": "https://www.yellowpages.com.au/example/26022",
-    "logoUrl": "https://i2.ypcdn.com/example/95415.jpg",
+    "logoUrl": "https://i3.ypcdn.com/example/95415.jpg",
     "openingHoursToday": "Example opening hours today: mock text standing in for the real value. Same field and type, made-up content.",
     "openingHoursDetails": {
       "Mon - Fri": "Example mon -  fri",
@@ -70,7 +70,7 @@
     "slogan": "Example slogan",
     "isAd": false,
     "hasPhotos": false,
-    "features": "phone",
+    "features": "Example features",
     "yearsInBusiness": "Example years in business",
     "yearsWithYellowPages": "Example years with yellow pages",
     "servingArea": "",

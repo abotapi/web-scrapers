@@ -1,23 +1,23 @@
 [
   {
-    "id": "98065059",
+    "id": "33124997",
     "url": "https://dubai.dubizzle.com/example/618",
     "title": "Example title",
-    "price": 14692374,
+    "price": 5692374,
     "currency": "AED",
     "section": "Example section",
-    "categorySlug": "villahouse",
+    "categorySlug": "apartment",
     "bedrooms": 9,
     "bathrooms": 6,
-    "area": 4204,
+    "area": 604,
     "areaUnit": "sqft",
     "city": "Dubai",
     "neighborhood": [
       "Example neighborhood",
       "Example neighborhood"
     ],
-    "latitude": 30.94,
-    "longitude": 57.96,
+    "latitude": 30.83,
+    "longitude": 57.97,
     "isVerified": true,
     "agentName": "Example agent name",
     "agencyName": null,
@@ -25,26 +25,32 @@
     "whatsapp": null,
     "addedOn": 5259380254,
     "furnished": false,
-    "completionStatus": "completed",
+    "completionStatus": "off_plan",
     "hasDldHistory": false,
     "propertyReference": "Example property reference",
     "shortUrl": "https://dubizzle.com/example/97587",
     "photosCount": 68,
     "isPremium": true,
     "coordinates": {
-      "lat": 30.94,
-      "lng": 41.4
+      "lat": 30.83,
+      "lng": 41.41
     },
     "tourUrl": null,
-    "videoUrl": "https://youtu.be/example/22647",
+    "videoUrl": null,
     "tour360": null,
     "featuredListing": false,
     "promoted": false,
     "highlightedAd": false,
-    "building": null,
+    "building": {
+      "id": 52846,
+      "name": {
+        "en": "Example en",
+        "ar": "Example ar"
+      }
+    },
     "neighborhoods": {
       "ids": [
-        26,
+        88226,
         51045
       ],
       "name": {

@@ -1,8 +1,8 @@
-# Willhaben.at Scraper
+# Takealot Scraper
 
-Scrape Willhaben.at listings into clean JSON with 40+ structured fields, including prices, GPS coordinates, photos, dates, seller details and category-specific attributes. Search with filters or paste any Willhaben URL.
+Scrape Takealot (takealot.com) South African marketplace products by keyword or URL. Extract prices, discounts, regional stock, ratings and customer reviews. Monitor Daily Deals and price drops with scheduled runs. Export structured data via JSON, CSV, Excel or API.
 
-**[Open Willhaben.at Scraper on Apify](https://apify.com/abotapi/takealot-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Takealot Scraper on Apify](https://apify.com/abotapi/takealot-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

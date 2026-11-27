@@ -1,50 +1,30 @@
 [
   {
-    "productId": "6504844",
+    "productId": "1658978",
     "ean": null,
     "url": "https://www.darty.com/example/55081",
     "image": "https://image.darty.com/example/65639.jpg",
     "name": "Example name",
-    "brand": "Jvc",
+    "brand": "Samsung",
     "category": "Example category",
-    "price": 194.39,
+    "price": 338.39,
     "currency": "EUR",
-    "originalPrice": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "isOnSpecial": false,
-    "promoLabel": null,
-    "rating": 4.27,
-    "reviewCount": 99,
+    "originalPrice": 749.99,
+    "discountAmount": 614,
+    "discountPercent": 40,
+    "isOnSpecial": true,
+    "promoLabel": "Example promo label",
+    "rating": null,
+    "reviewCount": 0,
     "inStock": true,
     "condition": "new",
     "seller": "Example seller",
     "reviews": {
-      "averageRating": 3.12,
-      "totalReviewCount": 80,
-      "recommendPercent": 82,
-      "criteria": [
-        {
-          "name": "Example name",
-          "score": 3.48
-        },
-        {
-          "name": "Example name",
-          "score": 3.51
-        }
-      ],
-      "items": [
-        {
-          "rating": 1,
-          "title": "Example title",
-          "body": "Example body",
-          "author": "Example author",
-          "level": "Example level",
-          "postedDate": "15/93/8103",
-          "purchaseDate": "69/56/3642",
-          "purchaseStore": null
-        }
-      ]
+      "averageRating": null,
+      "totalReviewCount": 0,
+      "recommendPercent": null,
+      "criteria": [],
+      "items": []
     }
   }
 ]

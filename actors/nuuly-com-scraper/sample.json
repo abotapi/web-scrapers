@@ -3,58 +3,64 @@
     "recordId": "Example record id",
     "url": "https://www.nuuly.com/example/63076",
     "productSlug": "Example product slug",
-    "styleNumber": "036601940",
+    "styleNumber": "9222920434414",
     "skuId": null,
     "title": "Example title",
-    "brand": "Example brand",
+    "brand": "Anthropologie",
     "vendorBrands": [
-      "Example vendor brands"
+      "Anthropologie"
     ],
-    "colorCode": "210",
+    "colorCode": "714",
     "colorName": "Example color name",
-    "retailPrice": 79,
-    "salePrice": 85,
-    "listPrice": 52,
+    "retailPrice": 169,
+    "salePrice": 985,
+    "listPrice": 142,
     "discountPercent": null,
     "availableToRent": true,
     "availabilityStatus": "IN_STOCK",
     "isVintage": false,
     "previouslyRented": null,
-    "ratingAverage": 9,
-    "ratingCount": 1,
+    "ratingAverage": 4.91,
+    "ratingCount": 190,
     "ratingHistogram": {
-      "1": 0,
-      "2": 2,
-      "3": 0,
-      "4": 0,
-      "5": 0
+      "1": 26,
+      "2": 47,
+      "3": 33,
+      "4": 753,
+      "5": 112
     },
-    "fitRatingAverage": 4,
+    "fitRatingAverage": 3.71,
     "sizeDisplayName": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "additionalDescription": "Example additional description: mock text standing in for the real value. Same field and type, made-up content.",
-    "fabricCare": "Example fabric care",
-    "modelNotes": "Example model notes",
+    "fabricCare": "Example fabric care: mock text standing in for the real value. Same field and type, made-up content.",
+    "modelNotes": "Example model notes: mock text standing in for the real value. Same field and type, made-up content.",
     "colors": [
       {
-        "code": "171",
+        "code": "408",
         "name": "Example name",
         "hex": "Example hex",
         "imageUrl": "https://s7d2.scene7.com/example/40329.jpg"
+      },
+      {
+        "code": "691",
+        "name": "Example name",
+        "hex": "Example hex",
+        "imageUrl": "https://s7d2.scene7.com/example/52619.jpg"
       }
     ],
     "sizes": [
       {
-        "size": "Example size",
+        "size": "XS",
         "group": "Example group",
         "available": true,
         "inventory": 0
       },
       {
-        "size": "Example size",
+        "size": "S",
         "group": "Example group",
         "available": true,
-        "inventory": 2
+        "inventory": 0
       }
     ],
     "attributes": [
@@ -75,20 +81,20 @@
     "reviews": [
       {
         "reviewId": "id67992766",
-        "reviewAuthor": "Example review author",
+        "reviewAuthor": "id54587723",
         "reviewRating": 6,
         "reviewFitRating": 1,
         "reviewTitle": "Example review title",
         "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewDate": "2187-91-77 68:21:01.837+41",
+        "reviewDate": "8693-39-80 56:08:48.235+78",
         "reviewType": null,
         "reviewPhotos": []
       }
     ],
-    "reviewsTotal": 3,
+    "reviewsTotal": 948,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "choiceId": "id20266934",
-    "merchandiseClass": "5463",
-    "brandSlug": "petal-pup"
+    "merchandiseClass": "6448",
+    "brandSlug": "anthropologie"
   }
 ]

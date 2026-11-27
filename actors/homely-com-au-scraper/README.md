@@ -88,7 +88,7 @@ Full details on the [scraper page](https://apify.com/abotapi/homely-com-au-scrap
 | `auction` | null |
 | `landFeatures` | null |
 | `slugs` | object |
-| `nextInspection` | string |
+| `nextInspection` | null |
 | `soldOn` | null |
 | `soldPrice` | string |
 | `soldPriceValue` | null |

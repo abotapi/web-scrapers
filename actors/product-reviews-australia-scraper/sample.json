@@ -9,13 +9,13 @@
       "id": "id87274198",
       "name": "Example name",
       "slug": "Example slug",
-      "url": "https://www.nickscali.com.au/example/31042",
+      "url": "https://www.loungelovers.com.au/example/31042",
       "isManaged": true
     },
     "contact": {
-      "email": null,
-      "website": "https://www.nickscali.com.au/example/52865",
-      "phone": null
+      "email": "user82@example.com",
+      "website": "https://www.loungelovers.com.au/example/52865",
+      "phone": "+1 555 0100"
     },
     "categories": [
       {
@@ -33,21 +33,21 @@
     ],
     "locations": [],
     "statistics": {
-      "rating": 4.46,
+      "rating": 4.75,
       "numberOfReviews": 85286,
-      "numberOfQuestions": 471,
+      "numberOfQuestions": 21,
       "ratingDistribution": [
-        2965,
-        252
+        265,
+        72
       ],
       "numberOfLeaves": 8,
-      "numberOfReviewsLastYear": 7781
+      "numberOfReviewsLastYear": 581
     },
     "isDiscontinued": false,
     "featuredReview": {
       "id": "id87274198",
       "title": null,
-      "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+      "body": "Example body",
       "rating": 4,
       "submittedAt": "2026-01-15T10:00:00Z",
       "authorName": "Example author name",
@@ -58,7 +58,8 @@
     "logoUrl": "https://cdn.productreview.com.au/example/365.jpg",
     "pictureUrl": "https://cdn.productreview.com.au/example/63716",
     "pictures": [
-      "https://cdn.productreview.com.au/example/40844"
+      "https://cdn.productreview.com.au/example/40844",
+      "https://cdn.productreview.com.au/example/10683"
     ],
     "createdAt": "2026-01-15T10:00:00Z",
     "fullName": "Example full name",
@@ -73,16 +74,13 @@
         "Example pros: mock text standing in for the real value. Same field and type, made-up content.",
         "Example pros: mock text standing in for the real value. Same field and type, made-up content."
       ],
-      "cons": [
-        "Example cons: mock text standing in for the real value. Same field and type, made-up content.",
-        "Example cons: mock text standing in for the real value. Same field and type, made-up content."
-      ],
+      "cons": [],
       "verdict": "Example verdict: mock text standing in for the real value. Same field and type, made-up content."
     },
     "marketAvailability": {
       "startDate": null,
       "endDate": null,
-      "isStartDateUnknown": false,
+      "isStartDateUnknown": true,
       "isEndDateUnknown": false
     },
     "tags": [
@@ -93,14 +91,16 @@
       3051,
       3448
     ],
-    "officialLink": "https://www.nickscali.com.au/example/56592",
+    "officialLink": "https://www.loungelovers.com.au/example/56592",
     "specificationValues": {
       "Type of Furniture Offered": [
-        "Living",
-        "Sofas"
+        "Sofas",
+        "Outdoor"
       ]
     },
-    "universalIds": [],
+    "universalIds": [
+      "19079465285"
+    ],
     "videos": [],
     "specHighlights": [],
     "capacityText": null,
@@ -111,7 +111,7 @@
       {
         "id": "id87274198",
         "title": null,
-        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "body": "Example body",
         "rating": 4,
         "submittedAt": "2026-01-15T10:00:00Z",
         "hasVerifiedPurchase": false,
@@ -120,20 +120,10 @@
         "author": {
           "id": "id87274198",
           "displayName": "Example display name",
-          "locationName": null,
+          "locationName": "Example location name",
           "avatarUrl": "https://cdn.productreview.com.au/example/16768.jpg"
         },
-        "comments": [
-          {
-            "id": "id87274198",
-            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-            "submittedAt": "2026-01-15T10:00:00Z",
-            "author": {
-              "displayName": "Example display name",
-              "isBrandManager": true
-            }
-          }
-        ],
+        "comments": [],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
         "isVerified": false,
@@ -156,7 +146,7 @@
       {
         "id": "id36078153",
         "title": null,
-        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "body": "Example body",
         "rating": 3,
         "submittedAt": "2026-01-15T10:00:00Z",
         "hasVerifiedPurchase": false,
@@ -165,7 +155,7 @@
         "author": {
           "id": "id36078153",
           "displayName": "Example display name",
-          "locationName": null,
+          "locationName": "Example location name",
           "avatarUrl": "https://cdn.productreview.com.au/example/70059.jpg"
         },
         "comments": [
@@ -206,18 +196,18 @@
     "recordType": "listing",
     "id": "id24683951",
     "name": "Example name",
-    "slug": "freedom",
+    "slug": "Example slug",
     "detailsUrl": "https://www.productreview.com.au/example/93119",
     "brand": {
       "id": "id24683951",
       "name": "Example name",
-      "slug": "freedom",
-      "url": "http://www.freedom.com.au/example/46485",
+      "slug": "Example slug",
+      "url": "http://www.fantasticfurniture.com.au/example/46485",
       "isManaged": true
     },
     "contact": {
-      "email": null,
-      "website": "http://www.freedom.com.au/example/91501",
+      "email": "user30@example.com",
+      "website": "http://www.fantasticfurniture.com.au/example/91501",
       "phone": null
     },
     "categories": [
@@ -236,25 +226,25 @@
     ],
     "locations": [],
     "statistics": {
-      "rating": 5.93,
+      "rating": 5.55,
       "numberOfReviews": 13061,
-      "numberOfQuestions": 58,
+      "numberOfQuestions": 598,
       "ratingDistribution": [
         9820,
         154
       ],
       "numberOfLeaves": 6,
-      "numberOfReviewsLastYear": 7291
+      "numberOfReviewsLastYear": 991
     },
     "isDiscontinued": false,
     "featuredReview": {
       "id": "id24683951",
       "title": null,
-      "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+      "body": "Example body",
       "rating": 9,
       "submittedAt": "2026-01-15T10:00:00Z",
       "authorName": "Example author name",
-      "authorLocation": null,
+      "authorLocation": "Example author location",
       "hasVerifiedPurchase": false
     },
     "highlightedReviews": [],
@@ -276,7 +266,10 @@
         "Example pros: mock text standing in for the real value. Same field and type, made-up content.",
         "Example pros: mock text standing in for the real value. Same field and type, made-up content."
       ],
-      "cons": [],
+      "cons": [
+        "Example cons: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example cons: mock text standing in for the real value. Same field and type, made-up content."
+      ],
       "verdict": "Example verdict: mock text standing in for the real value. Same field and type, made-up content."
     },
     "marketAvailability": {
@@ -287,25 +280,23 @@
     },
     "tags": [
       "id52253923",
-      "Example tags"
+      "id45106635"
     ],
     "awardYears": [
-      6858
+      6858,
+      7882
     ],
-    "officialLink": "https://www.freedom.com.au/example/25065",
+    "officialLink": "https://www.fantasticfurniture.com.au/example/25065",
     "specificationValues": {
       "7818699f-ff9f-4383-b434-005b0d511f46": false,
-      "Buy Now, Pay Later Options": [
-        "Example buy  now,  pay  later  options",
-        "Example buy  now,  pay  later  options"
-      ],
       "Type of Furniture Offered": [
-        "Living",
-        "Dining"
-      ]
+        "Bedroom",
+        "Mattresses"
+      ],
+      "After Sales Service": "Example after  sales  service"
     },
     "universalIds": [
-      "030485062"
+      "35669613483"
     ],
     "videos": [],
     "specHighlights": [],
@@ -326,20 +317,10 @@
         "author": {
           "id": "id24683951",
           "displayName": "Example display name",
-          "locationName": null,
+          "locationName": "Example location name",
           "avatarUrl": "https://cdn.productreview.com.au/example/30796.jpg"
         },
-        "comments": [
-          {
-            "id": "id24683951",
-            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-            "submittedAt": "2026-01-15T10:00:00Z",
-            "author": {
-              "displayName": "Example display name",
-              "isBrandManager": true
-            }
-          }
-        ],
+        "comments": [],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
         "isVerified": false,
@@ -356,13 +337,13 @@
         "subject": {
           "subjectId": "id85867516",
           "name": "Example name",
-          "slug": "freedom"
+          "slug": "Example slug"
         }
       },
       {
         "id": "id62995661",
         "title": null,
-        "body": "Example body",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
         "rating": 2,
         "submittedAt": "2026-01-15T10:00:00Z",
         "hasVerifiedPurchase": false,
@@ -401,7 +382,7 @@
         "subject": {
           "subjectId": "id75422873",
           "name": "Example name",
-          "slug": "freedom"
+          "slug": "Example slug"
         }
       }
     ],

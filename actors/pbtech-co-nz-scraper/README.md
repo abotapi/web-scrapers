@@ -53,7 +53,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pbtech-co-nz-scrape
 | `code` | string |
 | `name` | string |
 | `url` | string |
-| `price` | integer |
+| `price` | float |
 | `originalPrice` | null |
 | `currency` | string |
 | `reviewCount` | integer |
@@ -66,10 +66,11 @@ Full details on the [scraper page](https://apify.com/abotapi/pbtech-co-nz-scrape
 | `specialsCategory` | null |
 | `source` | string |
 | `sku` | string |
+| `gtin` | string |
 | `brand` | string |
 | `description` | string |
 | `images` | list |
-| `basePrice` | integer |
+| `basePrice` | float |
 | `availability` | string |
 | `condition` | string |
 | `priceValidUntil` | string |

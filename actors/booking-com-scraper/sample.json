@@ -1,6 +1,6 @@
 [
   {
-    "propertyId": "690108",
+    "propertyId": "4024722",
     "propertyName": "Example property name",
     "propertyUrl": "https://www.booking.com/example/77053",
     "pageName": "Example page name",
@@ -16,7 +16,7 @@
     "order": 3,
     "summary": null,
     "starRating": 5,
-    "starRatingSymbol": "NONE",
+    "starRatingSymbol": "STARS",
     "reviewScore": 9.4,
     "reviewScoreLabel": "Example review score label",
     "reviewCount": 4177,
@@ -26,7 +26,7 @@
     "address": "Example address",
     "city": "Sydney",
     "countryCode": "au",
-    "latitude": -34.88,
+    "latitude": -34.9,
     "longitude": 151.21,
     "displayLocation": "Example display location",
     "distanceFromSearchCentre": "Example distance from search centre",
@@ -38,29 +38,34 @@
     "thumbnailPhoto": "https://cf.bstatic.com/example/89235.jpg",
     "price": {
       "currency": "USD",
-      "perStay": 432.56,
+      "perStay": 429.91,
       "perStayFormatted": "Example per stay formatted",
-      "perNight": 161.15,
-      "beforeDiscount": 0,
+      "perNight": 160.16,
+      "beforeDiscount": 505.78,
       "label": "Example label",
-      "chargesInfo": null,
+      "chargesInfo": "Example charges info",
       "propertyCurrency": "AUD",
-      "perStayInPropertyCurrency": 585.36,
-      "badges": []
+      "perStayInPropertyCurrency": 596.99,
+      "badges": [
+        {
+          "name": "Example name",
+          "identifier": "Example identifier"
+        }
+      ]
     },
     "rooms": [
       {
-        "roomId": "56349876",
+        "roomId": "871591128",
         "occupancy": 2,
-        "mealPlanId": 9,
+        "mealPlanId": 0,
         "mealPlan": null,
-        "price": 479.21,
+        "price": 476.28,
         "currency": "USD",
-        "propertyCurrencyPrice": 585.36,
+        "propertyCurrencyPrice": 596.99,
         "propertyCurrency": "AUD",
         "freeCancellationUntil": "2026-01-15T10:00:00Z",
         "hasCrib": false,
-        "urgencyMessage": "Example urgency message",
+        "urgencyMessage": null,
         "isThirdPartyInventory": false
       }
     ],
@@ -78,91 +83,6 @@
         {
           "count": 2,
           "typeId": 8
-        }
-      ],
-      "area": null
-    },
-    "mealPlanIncluded": null
-  },
-  {
-    "propertyId": "32370730",
-    "propertyName": "Example property name",
-    "propertyUrl": "https://www.booking.com/example/43247",
-    "pageName": "Example page name",
-    "accommodationTypeId": 211,
-    "destinationId": -7885786,
-    "isClosed": false,
-    "isNewlyOpened": false,
-    "isSoldOut": false,
-    "isAvailableForDates": true,
-    "isSponsored": false,
-    "hostType": "PROFESSIONAL",
-    "wishlistCount": 0,
-    "order": 8,
-    "summary": null,
-    "starRating": 1,
-    "starRatingSymbol": "NONE",
-    "reviewScore": 11.22,
-    "reviewScoreLabel": "Example review score label",
-    "reviewCount": 1883,
-    "secondaryReviewScore": 7.05,
-    "externalReviewScore": null,
-    "externalReviewCount": null,
-    "address": "Example address",
-    "city": "Sydney",
-    "countryCode": "au",
-    "latitude": -24.73,
-    "longitude": 125.5,
-    "displayLocation": "Example display location",
-    "distanceFromSearchCentre": "Example distance from search centre",
-    "distanceMetres": null,
-    "isCentrallyLocated": true,
-    "publicTransportDistance": null,
-    "beachDistance": null,
-    "mainPhoto": "https://cf.bstatic.com/example/77199.jpg",
-    "thumbnailPhoto": "https://cf.bstatic.com/example/78189.jpg",
-    "price": {
-      "currency": "USD",
-      "perStay": 504.76,
-      "perStayFormatted": "Example per stay formatted",
-      "perNight": 284.79,
-      "beforeDiscount": 0,
-      "label": "Example label",
-      "chargesInfo": null,
-      "propertyCurrency": "AUD",
-      "perStayInPropertyCurrency": 859,
-      "badges": []
-    },
-    "rooms": [
-      {
-        "roomId": "3556061500",
-        "occupancy": 8,
-        "mealPlanId": 7,
-        "mealPlan": null,
-        "price": 514.02,
-        "currency": "USD",
-        "propertyCurrencyPrice": 868,
-        "propertyCurrency": "AUD",
-        "freeCancellationUntil": "2026-01-15T10:00:00Z",
-        "hasCrib": false,
-        "urgencyMessage": "Example urgency message",
-        "isThirdPartyInventory": false
-      }
-    ],
-    "matchedUnit": {
-      "name": null,
-      "unitId": "6",
-      "unitTypes": [],
-      "bedrooms": 0,
-      "bathrooms": 0,
-      "kitchens": 0,
-      "livingRooms": 0,
-      "beds": 3,
-      "units": 2,
-      "bedBreakdown": [
-        {
-          "count": 5,
-          "typeId": 5
         }
       ],
       "area": null

@@ -56,7 +56,7 @@ Full details on the [scraper page](https://apify.com/abotapi/careerbuilder-scrap
 | `provider` | null |
 | `industry` | null |
 | `company` | string |
-| `companyLogo` | string |
+| `companyLogo` | null |
 | `companyWebsite` | null |
 | `companyDescription` | string |
 | `companySize` | null |
@@ -72,9 +72,9 @@ Full details on the [scraper page](https://apify.com/abotapi/careerbuilder-scrap
 | `isRemote` | boolean |
 | `jobLocationType` | string |
 | `employmentType` | string |
-| `salary` | null |
-| `salaryMin` | null |
-| `salaryMax` | null |
+| `salary` | string |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
 | `salaryCurrency` | string |
 | `salaryUnit` | string |
 | `isSalaryExtracted` | null |

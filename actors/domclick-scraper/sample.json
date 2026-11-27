@@ -1,6 +1,6 @@
 [
   {
-    "id": "6303146176",
+    "id": "6145909369",
     "url": "https://domclick.ru/example/67312",
     "offerType": "flat",
     "dealType": "sale",
@@ -10,16 +10,16 @@
     "squarePrice": 147254,
     "monthlyPayment": 660126,
     "currency": "RUB",
-    "area": 57.12,
+    "area": 49,
     "rooms": 1,
     "roomsOffered": 0,
-    "floor": 35,
+    "floor": 8,
     "totalFloors": 74,
     "buildYear": 2393,
-    "isApartment": null,
+    "isApartment": false,
     "address": "Example address",
-    "latitude": 61.84,
-    "longitude": 29.62,
+    "latitude": 61.71,
+    "longitude": 29.39,
     "nearestSubway": "Example nearest subway",
     "subwayWalkMinutes": 27,
     "subways": [
@@ -44,18 +44,18 @@
       "https://img.dmclk.ru/example/77914.jpg"
     ],
     "hasVideo": false,
-    "complexId": 682447,
-    "complexName": "Example complex name",
-    "complexSlug": "id79037736",
+    "complexId": null,
+    "complexName": null,
+    "complexSlug": null,
     "buildingReleased": null,
     "buildingEndYear": null,
     "buildingEndQuarter": null,
     "sellerName": "Example seller name",
-    "sellerCasId": 79938872,
-    "sellerExperience": 888,
+    "sellerCasId": null,
+    "sellerExperience": null,
     "sellerPhotoUrl": null,
-    "isAgent": true,
-    "isAgency": true,
-    "isSbolVerified": false
+    "isAgent": false,
+    "isAgency": false,
+    "isSbolVerified": true
   }
 ]

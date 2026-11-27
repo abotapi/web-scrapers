@@ -75,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/joinswitch-rental-s
 | `authenticity` | string |
 | `categoryId` | string |
 | `occasionId` | string |
-| `shopId` | null |
+| `shopId` | string |
 | `sku` | string |
 | `dateAdded` | string |
 | `updatedAt` | string |
@@ -88,7 +88,7 @@ Full details on the [scraper page](https://apify.com/abotapi/joinswitch-rental-s
 | `recordId` | string |
 | `category` | string |
 | `occasion` | string |
-| `shop` | null |
+| `shop` | string |
 | `scrapedAt` | string |
 | `metaTitle` | string |
 

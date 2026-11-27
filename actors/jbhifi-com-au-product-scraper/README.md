@@ -1,6 +1,6 @@
 # JB Hi-Fi AU Scraper
 
-Scrape JB Hi-Fi Australia (jbhifi.com.au) products from the public storefront. Extract product listings, categories, prices, stock availability and customer reviews. Supports product search and category browsing.
+Scrape JB Hi-Fi Australia (jbhifi.com.au) products by keyword search or category browsing. Extract product names, categories, prices, stock availability and customer reviews. Ideal for price monitoring, competitor analysis and retail market research.
 
 **[Open JB Hi-Fi AU Scraper on Apify](https://apify.com/abotapi/jbhifi-com-au-product-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

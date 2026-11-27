@@ -47,6 +47,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~flightpoints-award-scrape
 | `maxItems` | integer | Max itineraries |
 | `fetchDetails` | boolean | Add flight detail (billed per enriched |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -77,10 +83,10 @@ Full details on the [scraper page](https://apify.com/abotapi/flightpoints-award-
 | `business` | object |
 | `first` | null |
 | `stops` | integer |
-| `originName` | string |
-| `destinationName` | string |
-| `coordinates` | object |
-| `searchId` | string |
+| `originName` | null |
+| `destinationName` | null |
+| `coordinates` | null |
+| `searchId` | null |
 | `flightId` | string |
 | `connections` | list |
 | `airlines` | list |

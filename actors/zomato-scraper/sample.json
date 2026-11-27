@@ -19,13 +19,13 @@
       "aggregate": 3.84,
       "text": "4.4",
       "subtitle": "Example subtitle",
-      "votes": 5,
+      "votes": 41,
       "color": "1acd44"
     },
     "ratingsByVertical": {
       "DINING": {
         "rating": 3.14,
-        "reviewCount": 3,
+        "reviewCount": 48,
         "subtitle": "DINING"
       },
       "DELIVERY": {

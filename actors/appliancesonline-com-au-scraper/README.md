@@ -1,8 +1,8 @@
-# Appliances Online Scraper
+# Appliances Online AU Scraper
 
-Scrape appliancesonline.com.au by category, keyword, or URL. Extract title, brand, AUD price, was-price, stock, key specs, images, ratings, badges, care plans, manuals, delivery details, questions, and customer reviews.
+Scrape Appliances Online (appliancesonline.com.au) products by category, keyword or URL. Extract titles, brands, AUD prices, discounts, stock, specifications, images, ratings, badges, care plans, manuals, delivery details, customer questions and reviews.
 
-**[Open Appliances Online Scraper on Apify](https://apify.com/abotapi/appliancesonline-com-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Appliances Online AU Scraper on Apify](https://apify.com/abotapi/appliancesonline-com-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

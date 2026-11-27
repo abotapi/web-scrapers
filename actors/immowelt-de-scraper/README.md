@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/immowelt-de-scraper
 | `rooms` | integer |
 | `livingSpace` | integer |
 | `plotArea` | null |
-| `floor` | null |
+| `floor` | string |
 | `constructionYear` | null |
 | `energyClass` | string |
 | `energyValue` | null |
@@ -79,7 +79,7 @@ Full details on the [scraper page](https://apify.com/abotapi/immowelt-de-scraper
 | `city` | string |
 | `district` | string |
 | `postcode` | string |
-| `street` | null |
+| `street` | string |
 | `latitude` | null |
 | `longitude` | null |
 | `addressPublished` | boolean |

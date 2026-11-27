@@ -38,6 +38,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~gumtree-uk-scraper/run-sy
 | `maxItems` | integer | Max listings |
 | `maxPages` | integer | Max result pages per search |
 | `proxy` | object | Proxy configuration |
+| `recheckUnchangedAds` | boolean | Re-read unchanged listings (incrementa |
 
 `*` required
 
@@ -81,8 +82,8 @@ Full details on the [scraper page](https://apify.com/abotapi/gumtree-uk-scraper?
 | `proAccount` | boolean |
 | `attributes` | list |
 | `description` | string |
-| `latitude` | integer |
-| `longitude` | integer |
+| `latitude` | float |
+| `longitude` | float |
 | `postcode` | string |
 | `area` | string |
 | `subArea` | string |

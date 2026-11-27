@@ -58,9 +58,9 @@ Full details on the [scraper page](https://apify.com/abotapi/druni-es-scraper?ut
 | `url` | string |
 | `price` | float |
 | `currency` | string |
-| `originalPrice` | null |
-| `discountAmount` | null |
-| `discountPercent` | null |
+| `originalPrice` | integer |
+| `discountAmount` | float |
+| `discountPercent` | float |
 | `isOnSpecial` | boolean |
 | `promoLabel` | null |
 | `packSizes` | null |

@@ -54,6 +54,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~zapimoveis-scraper/run-sy
 | `fetchSellerRatings` | boolean | Fetch Seller Ratings |
 | `maximizeCoverage` | boolean | Maximize Coverage (past 1,200 results) |
 | `proxy` | object | Proxy Configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -97,7 +103,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zapimoveis-scraper?
 | `whatsapp` | string |
 | `lqs` | null |
 | `created_at` | string |
-| `updated_at` | string |
+| `updated_at` | null |
 | `identity` | object |
 | `source_context` | object |
 | `timestamps` | object |

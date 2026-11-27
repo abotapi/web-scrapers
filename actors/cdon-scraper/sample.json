@@ -1,0 +1,300 @@
+[
+  {
+    "kind": "product",
+    "articleId": "id99439045",
+    "shopArticleId": "id59517542",
+    "productId": "id63175720",
+    "legacyArticleId": "031662040",
+    "sku": "1654932726345",
+    "gtin": "0627670626154",
+    "title": "Example title",
+    "brand": "Apple",
+    "brandSlug": "apple",
+    "slug": "id11147606",
+    "url": "https://cdon.se/example/57543",
+    "category": "3578",
+    "categoryIds": [
+      "323",
+      "476"
+    ],
+    "categoryPath": [
+      "Mobiltelefoni",
+      "Mobiltelefoner"
+    ],
+    "breadcrumbs": [
+      {
+        "title": "Example title",
+        "url": "Example url"
+      },
+      {
+        "title": "Example title",
+        "url": "Example url"
+      }
+    ],
+    "price": 11613,
+    "originalPrice": 90336,
+    "discountPercentage": 1.56,
+    "currency": "SEK",
+    "priceFormatted": "Example price formatted",
+    "originalPriceFormatted": "Example original price formatted",
+    "inStock": true,
+    "stock": 12,
+    "status": "Example status",
+    "publishState": "published",
+    "image": "https://cdn.cdon.com/example/84258.jpg",
+    "images": [
+      "https://cdn.cdon.com/example/69018.jpg",
+      "https://cdn.cdon.com/example/73959.jpg"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "properties": [
+      {
+        "name": "Example name",
+        "value": "Example value"
+      },
+      {
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ],
+    "specifications": {
+      "Display": {
+        "Skärm diagonal": "Example skärm diagonal",
+        "Skärmform": "Example skärmform",
+        "Bildskärmsteknikens marknadsföringsnamn": "Example bildskärmsteknikens marknadsföringsnamn",
+        "Paneltyp": "OLED",
+        "Bildskärmens glastyp": "Example bildskärmens glastyp",
+        "Upplösning": "Example upplösning",
+        "Kontrastförhållande (medel)": "2844385:2",
+        "Max uppdateringsfrekvens": "Example max uppdateringsfrekvens",
+        "Ljusstyrka": "Example ljusstyrka",
+        "Skärmens maximala ljusstyrka (HDR)": "Example skärmens maximala ljusstyrka ( h d r)",
+        "Skärmens maximala ljusstyrka (Utomhus)": "Example skärmens maximala ljusstyrka ( utomhus)",
+        "Skärmens ljusstyrka (min)": "Example skärmens ljusstyrka (min)",
+        "HDR-stöd": "Example h d r-stöd",
+        "HDR-teknik (High Dynamic Range)": "Example h d r-teknik ( high  dynamic  range): mock text standing in for the real value. Same field and type, made-up content.",
+        "Pixeltäthet": "Example pixeltäthet",
+        "Oleofob beläggning": "Example oleofob beläggning",
+        "Varumärkesspecifika teknologier": "Example varumärkesspecifika teknologier",
+        "Skyddar mot fingeravtryck": "Example skyddar mot fingeravtryck",
+        "Rundade skärmhörn": "Example rundade skärmhörn"
+      },
+      "Processor": {
+        "Processorfamilj": "Example processorfamilj",
+        "Processor": "A19",
+        "Processorkärnor": "4",
+        "Prestandakärnor": "9",
+        "Effektiva kärnor": "1",
+        "NPU (Neural Processor Unit)": "Example n p u ( neural  processor  unit)",
+        "Neural processor-enhet (NPU) kärnor": "48"
+      },
+      "Lagringsmedia": {
+        "Intern lagringskapacitet": "Example intern lagringskapacitet",
+        "Typ av minneskort": "Example typ av minneskort"
+      },
+      "Kamera": {
+        "Upplösning (numerisk), bakre kamera": "Example upplösning (numerisk), bakre kamera",
+        "Upplösning för sekundär, bakre kamera (numerisk)": "Example upplösning för sekundär, bakre kamera (numerisk)",
+        "Slutartal för bakre kamera": "4,7",
+        "Bländartal för sekundär, bakre kamera": "8,3",
+        "Andra bakre kamerans synfältsvinkel (FOV)": "Example andra bakre kamerans synfältsvinkel ( f o v)",
+        "Bakre kamerans brännvidd": "Example bakre kamerans brännvidd",
+        "Andra bakre kamerans brännvidd": "Example andra bakre kamerans brännvidd",
+        "Linsskyddets material": "Example linsskyddets material",
+        "Linskorrigering": "Example linskorrigering",
+        "Optisk zoom": "Example optisk zoom",
+        "Optisk inzoomning": "Example optisk inzoomning",
+        "Optisk utzoomning": "Example optisk utzoomning",
+        "Digital zoom": "Example digital zoom",
+        "Typ av främre kamera": "Example typ av främre kamera",
+        "Upplösning (numerisk), främre kamera": "Example upplösning (numerisk), främre kamera",
+        "Bakre kamera, blixt": "Example bakre kamera, blixt",
+        "Främre kamera, blixt": "Example främre kamera, blixt",
+        "Bildupplösning vid videoinspelning (max)": "Example bildupplösning vid videoinspelning (max)",
+        "Maximal bildfrekvens": "Example maximal bildfrekvens",
+        "Upplösning vid filmning": "Example upplösning vid filmning: mock text standing in for the real value. Same field and type, made-up content.",
+        "Video-inspelningslägen": "Example video-inspelningslägen",
+        "Typ av bakre kamera": "Example typ av bakre kamera",
+        "Automatisk fokus": "Example automatisk fokus",
+        "Bakre kamerans 3D-djup": "Example bakre kamerans 3 d-djup",
+        "Främre kamera med 3D-djup": "Example främre kamera med 3 d-djup",
+        "Ansiktsigenkänning": "Example ansiktsigenkänning",
+        "HDR-läge (High Dynamic Range) för kamera": "Example h d r-läge ( high  dynamic  range) för kamera",
+        "Time lapse-läge": "Example time lapse-läge",
+        "Video stabilisator": "Example video stabilisator",
+        "Bildstabiliserare": "Example bildstabiliserare",
+        "Bildstabilisatortyp": "Example bildstabilisatortyp",
+        "Geotaggning": "Ja",
+        "Nattläge": "Example nattläge",
+        "Fotonisk motor": "Example fotonisk motor",
+        "Deep Fusion": "Example deep  fusion",
+        "Porträttbelysning": "Example porträttbelysning",
+        "QuickTake-video": "Example quick take-video",
+        "Stereoinspelning": "Example stereoinspelning",
+        "Kamerareglage": "Example kamerareglage",
+        "Panorama": "Example panorama"
+      },
+      "Nätverk": {
+        "SIM-kortskapacitet": "Example s i m-kortskapacitet",
+        "Mobilt nätverksgeneration": "Example mobilt nätverksgeneration",
+        "SIM-korttyp": "Example s i m-korttyp",
+        "2G-standarder": "Example 2 g-standarder",
+        "3G-standarder": "Example 3 g-standarder",
+        "4G-standarder": "Example 4 g-standarder",
+        "5G-standard": "Example 5 g-standard",
+        "VoLTE (Voice over LTE) stöds": "Example vo l t e ( voice over  l t e) stöds",
+        "Wi-Fi-standard": "Example wi- fi-standard",
+        "Wi-Fi": "Example wi- fi",
+        "Wi-Fi-standarder": "Example wi- fi-standarder",
+        "Bluetooth": "Example bluetooth",
+        "Bluetooth-version": "2.0",
+        "2G-band (primary SIM-kort)": "Example 2 g-band (primary  s i m-kort)",
+        "Frekvensband": "Example frekvensband",
+        "3G-band som stöds": "Example 3 g-band som stöds",
+        "4G dataöverföringshastighet (max)": "Example 4 g dataöverföringshastighet (max)",
+        "AirPlay": "Example air play",
+        "iBeacon": "Example i beacon",
+        "MIMO": "Example m i m o",
+        "Närfältskommunikation (NFC)": "Example närfältskommunikation ( n f c)"
+      },
+      "Prenumeration": {
+        "Prenumerationstyp": "Example prenumerationstyp"
+      },
+      "Anslutningar": {
+        "USB-port": "Example u s b-port",
+        "USB-anslutning": "Example u s b-anslutning",
+        "USB-version": "7.0"
+      },
+      "Navigation": {
+        "GPS": "Example g p s",
+        "NavIC": "Example nav i c",
+        "GLONASS": "Example g l o n a s s",
+        "BeiDou": "Example bei dou",
+        "Galileo": "Example galileo",
+        "Quasi-Zenith Satellite System (QZSS)": "+1 555 0100",
+        "Elektronisk kompass": "Example elektronisk kompass",
+        "Wi-Fi-positionering": "Example wi- fi-positionering"
+      },
+      "Design": {
+        "Formfaktor": "Example formfaktor",
+        "Produktens färg": "Example produktens färg",
+        "Skyddsfunktioner": "Example skyddsfunktioner",
+        "Vattentät upp till": "Example vattentät upp till",
+        "Material, hölje": "Example material, hölje"
+      },
+      "Prestanda": {
+        "Videosamtal": "Example videosamtal",
+        "Snabb laddning": "Example snabb laddning",
+        "Trådlös laddning": "Example trådlös laddning",
+        "Trådlös laddningskraft": "Example trådlös laddningskraft",
+        "Grafikkort, kärnor": "6",
+        "Kontroll för artificiell intelligens": "+1 555 0100",
+        "Nöd-SOS (satellit)": "+1 555 0100",
+        "Falldetektering": "Example falldetektering",
+        "Fingeravtrycksläsare": "Example fingeravtrycksläsare",
+        "Ansiktsigenkänning": "Example ansiktsigenkänning",
+        "Tillgänglighetsfunktioner": "Example tillgänglighetsfunktioner: mock text standing in for the real value. Same field and type, made-up content.",
+        "Högtalartelefon": "+1 555 0100",
+        "Röstkommandon": "Example röstkommandon",
+        "Kompatibel med hörapparater": "Example kompatibel med hörapparater",
+        "Action-knapp": "Example action-knapp",
+        "Action-knappens egenskaper": "Example action-knappens egenskaper: mock text standing in for the real value. Same field and type, made-up content.",
+        "Kameraknapp": "Example kameraknapp",
+        "Skärmdelning": "Example skärmdelning",
+        "Spatialt ljud": "Example spatialt ljud",
+        "Röstisolering": "Example röstisolering",
+        "Wide Spectrum": "Example wide  spectrum",
+        "Vägassistans": "Example vägassistans",
+        "Vibrationsalarm": "Example vibrationsalarm"
+      },
+      "Multimedia": {
+        "Högtalare": "Example högtalare",
+        "Ljudformat som stöds": "Example ljudformat som stöds",
+        "Videoformat som stöds": "Example videoformat som stöds"
+      },
+      "Programvara": {
+        "Plattform": "Example plattform",
+        "Installerat operativsystem": "Example installerat operativsystem",
+        "Appdistributionsplattform": "Example appdistributionsplattform",
+        "Virtuell assistent": "Example virtuell assistent",
+        "Apple Intelligence": "+1 555 0100",
+        "Windows-operativsystem som stöds": "Example windows-operativsystem som stöds: mock text standing in for the real value. Same field and type, made-up content.",
+        "Mac-operativsystem som stöds": "Example mac-operativsystem som stöds: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      "Batteri": {
+        "Batteriteknik": "Example batteriteknik",
+        "Batteriets laddningsgräns": "Example batteriets laddningsgräns",
+        "Batteritålighet i cykler": "0828",
+        "Oavbruten videouppspelning (max)": "Example oavbruten videouppspelning (max)",
+        "Kontinuerlig videouppspelningstid (streamad) (max)": "Example kontinuerlig videouppspelningstid (streamad) (max)"
+      },
+      "Sensorer": {
+        "Närhetssensor": "Example närhetssensor",
+        "Accelerometer": "Example accelerometer",
+        "Ljussensor": "Example ljussensor",
+        "Gyroskop": "Example gyroskop",
+        "Barometer": "Example barometer",
+        "Magnetisk sensor": "Example magnetisk sensor"
+      },
+      "Strömtillförsel": {
+        "Laddningsport USB Typ-C": "Ja",
+        "USB-strömleverans": "Example u s b-strömleverans",
+        "Laddningseffekt som krävs (min)": "Example laddningseffekt som krävs (min)"
+      },
+      "Varaktighet": {
+        "Energiklass": "Example energiklass",
+        "Energieffektivitetsskalning": "Example energieffektivitetsskalning",
+        "Batteritid per cykel": "Example batteritid per cykel",
+        "Tillförlitlighetsklass för upprepad falltest": "Example tillförlitlighetsklass för upprepad falltest",
+        "Reparerbarhetsklass": "Example reparerbarhetsklass",
+        "Internationellt skydd (IP) kod": "IP68"
+      },
+      "Vikt & dimension": {
+        "Bredd": "Example bredd",
+        "Djup": "Example djup",
+        "Höjd": "Example höjd",
+        "Vikt": "Example vikt"
+      },
+      "Förpackning": {
+        "Förpackningens bredd": "Example förpackningens bredd",
+        "Låddjup": "Example låddjup",
+        "Förpackningens höjd": "Example förpackningens höjd",
+        "Vikt inkl. förpackning": "Example vikt inkl. förpackning"
+      },
+      "Förpackningens innehåll": {
+        "AC-adapter inkluderad": "Example a c-adapter inkluderad",
+        "Snabbstartsguide": "Example snabbstartsguide",
+        "Kabel inkluderad": "Example kabel inkluderad"
+      },
+      "Miljökrav": {
+        "Temperatur vid drift": "Example temperatur vid drift",
+        "Temperaturintervall (förvaring)": "Example temperaturintervall (förvaring)",
+        "Intervall för relativ operativ luftfuktighet": "Example intervall för relativ operativ luftfuktighet",
+        "Altitud vid drift": "Example altitud vid drift"
+      },
+      "Övrigt": {
+        "Ringsignaltyp": "MP3"
+      },
+      "Tekniska detaljer": {
+        "Förinstallerade program": "Example förinstallerade program: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    },
+    "rating": 3.63,
+    "reviewsCount": 12,
+    "reviews": [],
+    "ratingDistribution": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "variants": [],
+    "variationalProperties": [],
+    "badges": [
+      "Example badges"
+    ],
+    "classifications": [],
+    "shippingMinDays": 2
+  }
+]

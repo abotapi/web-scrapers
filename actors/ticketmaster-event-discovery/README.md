@@ -1,6 +1,6 @@
 # Ticketmaster Scraper
 
-Discover and scrape Ticketmaster events across the US, UK, Australia and Canada. Search by keyword, artist or venue, filter by city and date, or paste URLs directly. Includes incremental monitoring and resume support for ongoing event tracking.
+Scrape Ticketmaster events across the US, UK, Australia and Canada. Search concerts, sports and events by keyword, artist, venue, city, date or URL. Extract event listings, dates, locations and venue details. Supports incremental monitoring and resume for ongoing event tracking.
 
 **[Open Ticketmaster Scraper on Apify](https://apify.com/abotapi/ticketmaster-event-discovery?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

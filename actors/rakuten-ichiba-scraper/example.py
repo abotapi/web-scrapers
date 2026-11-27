@@ -1,4 +1,4 @@
-"""Rakuten Scraper: minimal example. Docs: https://apify.com/abotapi/rakuten-ichiba-scraper
+"""Rakuten Ichiba Scraper: minimal example. Docs: https://apify.com/abotapi/rakuten-ichiba-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

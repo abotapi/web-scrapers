@@ -19,7 +19,7 @@
     "flags": [
       {
         "kind": "CAMPAIGN",
-        "label": "SINGLESDAY"
+        "label": "Example label"
       },
       {
         "kind": "DEAL",
@@ -43,7 +43,7 @@
     "image": "https://img01.ztat.net/example/71618.jpg",
     "images": [
       "https://img01.ztat.net/example/32976.jpg",
-      "https://img01.ztat.net/example/83109.jpg"
+      "https://video01.ztat.net/example/83109.jpg"
     ],
     "rating": null,
     "available": true,
@@ -98,23 +98,19 @@
         {
           "gallerySmall": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           },
           "galleryMedium": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           },
           "galleryLarge": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           },
           "galleryExtraLarge": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           }
         }
       ],
@@ -172,7 +168,7 @@
       },
       "displayPrice": {
         "trackingCurrentAmount": 87,
-        "trackingDiscountAmount": 15.25,
+        "trackingDiscountAmount": 7.62,
         "promotional": {
           "amount": 6414
         },
@@ -243,7 +239,7 @@
       "productFlags": [
         {
           "kind": "CAMPAIGN",
-          "formatted": "SINGLESDAY"
+          "formatted": "BlackFriday"
         },
         {
           "kind": "DEAL",

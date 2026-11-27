@@ -1,8 +1,8 @@
 [
   {
     "kind": "product",
-    "itemId": "08189786980",
-    "productId": "1v52qusdtigb",
+    "itemId": "50082651013",
+    "productId": "3rt0ybpavum6",
     "url": "https://www.walmart.com/example/80861",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": null,
@@ -22,11 +22,11 @@
     "inStock": true,
     "fulfillmentText": "Example fulfillment text",
     "badges": [
-      "Example badges"
+      "Rollback"
     ],
     "sponsored": true,
     "variantCount": 0,
-    "offerId": "55b37444503a9049aa801f13da92aa2f",
+    "offerId": "93370047417a46d580a940f269d312f6",
     "categoryPath": "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
     "categoryPathId": "8:5229:9460431:6677:4540125:7341654:5872808",
     "itemType": "VARIANT",
@@ -36,7 +36,7 @@
     "sourceUrl": "https://www.walmart.com/example/55533",
     "resultPage": 6,
     "resultPosition": 3,
-    "usItemId": "54260770686",
+    "usItemId": "82790572351",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "availability": "IN_STOCK",
     "averageRating": 4.47,

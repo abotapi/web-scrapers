@@ -1,6 +1,6 @@
 [
   {
-    "id": "22459494",
+    "id": "70471493",
     "url": "https://www.seek.com.au/example/2155",
     "jobLink": "https://www.seek.com.au/example/10066",
     "applyLink": "https://www.seek.com.au/example/90096",
@@ -8,17 +8,20 @@
     "teaser": "Example teaser: mock text standing in for the real value. Same field and type, made-up content.",
     "jobHook": "Example job hook: mock text standing in for the real value. Same field and type, made-up content.",
     "abstract": "Example abstract: mock text standing in for the real value. Same field and type, made-up content.",
-    "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
-    "contentText": "Example content text: mock text standing in for the real value. Same field and type, made-up content.",
+    "content": "user76@example.com",
+    "contentText": "user76@example.com",
     "contentSections": [
       "Example content sections",
       "Example content sections: mock text standing in for the real value. Same field and type, made-up content."
     ],
-    "bulletPoints": [],
+    "bulletPoints": [
+      "Example bullet points",
+      "Example bullet points"
+    ],
     "companyName": "Example company name",
-    "companyId": "631045886665570",
-    "companyUrl": "https://au.seek.com/example/89226",
-    "companyNameSlug": "id2464305",
+    "companyId": null,
+    "companyUrl": null,
+    "companyNameSlug": null,
     "companyProfileId": 617384,
     "companyOverview": null,
     "companyIndustry": null,
@@ -26,14 +29,14 @@
     "companyWebsite": null,
     "companySpecialities": [],
     "companyPrimaryLocation": null,
-    "companyLogo": null,
+    "companyLogo": "https://image-service-cdn.seek.com.au/example/68877.jpg",
     "companyCoverImage": null,
     "companyRating": null,
     "companyReviewCount": null,
     "companySalaryRating": null,
     "companyPerks": [],
     "companyAwards": [],
-    "advertiserId": "02841239",
+    "advertiserId": "82724059",
     "advertiserName": "Example advertiser name",
     "locationLabel": "Example location label",
     "locationSeoHierarchy": [
@@ -43,17 +46,17 @@
     "countryCode": "AU",
     "classifications": [
       {
-        "id": "4914",
+        "id": "4908",
         "label": "Example label",
-        "subId": "7338",
+        "subId": "0166",
         "subLabel": "Example sub label"
       }
     ],
     "classificationInfo": {
       "classification": "Example classification",
       "subClassification": "Example sub classification",
-      "classificationId": "9231",
-      "subClassificationId": "7782"
+      "classificationId": "6110",
+      "subClassificationId": "3037"
     },
     "workTypes": [
       "Example work types"

@@ -1,17 +1,17 @@
 [
   {
-    "sku": "hpfc4583au",
+    "sku": "hpd77s8pa",
     "name": "Example name",
     "title": "Example title",
     "brand": "HP",
     "url": "https://www.officeworks.com.au/example/56788",
-    "seoPath": "Example seo path: mock text standing in for the real value. Same field and type, made-up content.",
+    "seoPath": "Example seo path",
     "price": 638,
     "currency": "AUD",
-    "gtin": "927229178240",
-    "manufacturerPartNumber": "d10grpa",
+    "gtin": "818243624060",
+    "manufacturerPartNumber": "d25s1pa",
     "productType": "STANDARD",
-    "colour": "Black",
+    "colour": "Silver",
     "multipackSize": null,
     "unitsPerPack": 7,
     "category": "Example category",
@@ -29,60 +29,52 @@
     "wasPrice": null,
     "savingsAmount": null,
     "savingsPercent": null,
-    "rating": 2.95,
+    "rating": 2.67,
     "reviewCount": 55,
     "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/68553.jpg",
     "images": [
-      "https://s3-ap-southeast-2.amazonaws.com/example/79160.jpg"
+      "https://s3-ap-southeast-2.amazonaws.com/example/79160.jpg",
+      "https://s3-ap-southeast-2.amazonaws.com/example/13616.jpg"
     ],
-    "searchMode": "url",
+    "searchMode": "search",
     "source": "Example source",
     "country": "AU",
     "rangedOnline": true,
     "rangedRetail": true,
-    "published": true
-  },
-  {
-    "sku": "hpfd2987tu",
-    "name": "Example name",
-    "title": "Example title",
-    "brand": "HP",
-    "url": "https://www.officeworks.com.au/example/10584",
-    "seoPath": "Example seo path: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 7998,
-    "currency": "AUD",
-    "gtin": "048077980326",
-    "manufacturerPartNumber": "bw3l1pa",
-    "productType": "STANDARD",
-    "colour": "Silver",
-    "multipackSize": null,
-    "unitsPerPack": 2,
-    "category": "Example category",
-    "categoryPath": "Example category path",
-    "availableStates": [
-      "NSW",
-      "QLD"
+    "published": true,
+    "variants": [
+      {
+        "sku": "hpd5fe4pa",
+        "url": "https://www.officeworks.com.au/example/56788",
+        "attributes": {
+          "Variation": "38-core"
+        },
+        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/68553.jpg"
+      },
+      {
+        "sku": "hpd44s8pa",
+        "url": "https://www.officeworks.com.au/example/83672",
+        "attributes": {
+          "Variation": "Example variation"
+        },
+        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/52104.jpg"
+      }
     ],
-    "isAvailableInStore": true,
-    "availableOnline": true,
-    "isClearance": false,
-    "isOnSpecial": false,
-    "isNew": false,
-    "promoLabel": null,
-    "wasPrice": null,
-    "savingsAmount": null,
-    "savingsPercent": null,
-    "rating": 4.87,
-    "reviewCount": 43,
-    "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/25631.jpg",
-    "images": [
-      "https://s3-ap-southeast-2.amazonaws.com/example/65615.jpg"
-    ],
-    "searchMode": "url",
-    "source": "Example source",
-    "country": "AU",
-    "rangedOnline": true,
-    "rangedRetail": true,
-    "published": true
+    "variantAxes": {
+      "Variation": [
+        "38-core",
+        "Example variation"
+      ]
+    },
+    "variantCount": 4,
+    "categoryHierarchy": [
+      [
+        "Technology",
+        "Example category hierarchy"
+      ],
+      [
+        "Example category hierarchy"
+      ]
+    ]
   }
 ]

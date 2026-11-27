@@ -74,13 +74,13 @@ Full details on the [scraper page](https://apify.com/abotapi/apartments-com-scra
 | `yearBuilt` | integer |
 | `unitsInBuilding` | integer |
 | `stories` | integer |
-| `leaseOptions` | string |
+| `leaseOptions` | null |
 | `neighborhood` | string |
 | `managementCompany` | string |
-| `rentSpecial` | null |
+| `rentSpecial` | string |
 | `verified` | boolean |
 | `petsAllowed` | boolean |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
 | `amenities` | list |
 | `floorplans` | list |

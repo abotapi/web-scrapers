@@ -59,10 +59,10 @@ Full details on the [scraper page](https://apify.com/abotapi/etsy-marketplace-sc
 | `shopName` | string |
 | `shopUrl` | string |
 | `categoryPath` | list |
-| `price` | integer |
+| `price` | float |
 | `currency` | string |
-| `originalPrice` | null |
-| `discountPercentage` | null |
+| `originalPrice` | integer |
+| `discountPercentage` | integer |
 | `onSale` | boolean |
 | `availability` | string |
 | `quantityAvailable` | integer |
@@ -70,8 +70,8 @@ Full details on the [scraper page](https://apify.com/abotapi/etsy-marketplace-sc
 | `videoUrl` | null |
 | `description` | string |
 | `descriptionHTML` | string |
-| `listedOn` | null |
-| `favorites` | null |
+| `listedOn` | string |
+| `favorites` | integer |
 | `highlights` | list |
 | `materials` | list |
 | `shippingOrigin` | object |

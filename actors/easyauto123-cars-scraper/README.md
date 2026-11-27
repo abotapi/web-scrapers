@@ -1,6 +1,6 @@
 # EasyAuto123 Scraper
 
-Scrape EasyAuto123 vehicle listings into clean structured data. Extract prices, VINs, odometer readings, make, model, year, trim, specs, images, dealer names, locations, contact details, listing URLs, and optional extra fields for market research, lead generation, and inventory tracking.
+Scrape EasyAuto123 vehicle listings with prices, VINs, mileage, make, model, year, trim, specifications, images, dealer names, locations, contact details and listing URLs. Supports optional data enrichment for car market research, lead generation and inventory tracking.
 
 **[Open EasyAuto123 Scraper on Apify](https://apify.com/abotapi/easyauto123-cars-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -86,6 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/easyauto123-cars-sc
 | `banner` | string |
 | `status` | string |
 | `updatedAt` | string |
+| `primaryImage` | string |
 | `imageUrls` | list |
 | `imageCount` | integer |
 | `contractPrice` | list |
@@ -99,7 +100,6 @@ Full details on the [scraper page](https://apify.com/abotapi/easyauto123-cars-sc
 | `productCategory` | string |
 | `availableSince` | string |
 | `ancapRating` | string |
-| `co2Emission` | string |
 
 ---
 

@@ -10,14 +10,14 @@
     "rating": 3.53,
     "ratingCount": 73349,
     "reviewTextCount": 2063,
-    "lengthMeters": 7547.8,
-    "lengthMiles": 8.58,
-    "elevationGainMeters": 742.23,
+    "lengthMeters": 7660.46,
+    "lengthMiles": 8.7,
+    "elevationGainMeters": 712.96,
     "durationMinutes": 484,
     "routeType": "Loop",
     "activities": [
       "hiking",
-      "running"
+      "Example activities"
     ],
     "features": [
       "forest",
@@ -58,9 +58,9 @@
     "rating": 6.14,
     "ratingCount": 91196,
     "reviewTextCount": 6027,
-    "lengthMeters": 10998.23,
-    "lengthMiles": 5.03,
-    "elevationGainMeters": 769.82,
+    "lengthMeters": 11654.84,
+    "lengthMiles": 5.32,
+    "elevationGainMeters": 753.41,
     "durationMinutes": 200,
     "routeType": "Example route type",
     "activities": [

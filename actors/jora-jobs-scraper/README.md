@@ -64,9 +64,9 @@ Full details on the [scraper page](https://apify.com/abotapi/jora-jobs-scraper?u
 | `countryCode` | string |
 | `url` | string |
 | `sourceUrl` | string |
-| `salary` | string |
-| `salaryMin` | integer |
-| `salaryMax` | integer |
+| `salary` | null |
+| `salaryMin` | null |
+| `salaryMax` | null |
 | `workType` | string |
 | `workArrangement` | null |
 | `postedAtText` | string |
@@ -80,9 +80,9 @@ Full details on the [scraper page](https://apify.com/abotapi/jora-jobs-scraper?u
 | `descriptionText` | string |
 | `applyUrl` | string |
 | `sourceName` | string |
-| `searchKeywords` | null |
-| `searchLocation` | null |
-| `searchTotalCount` | null |
+| `searchKeywords` | string |
+| `searchLocation` | string |
+| `searchTotalCount` | integer |
 | `detailFetched` | boolean |
 | `scrapedAt` | string |
 | `job_id` | string |
@@ -93,8 +93,8 @@ Full details on the [scraper page](https://apify.com/abotapi/jora-jobs-scraper?u
 | `source` | string |
 | `sponsored` | boolean |
 | `country` | string |
-| `search_keyword` | null |
-| `search_location` | null |
+| `search_keyword` | string |
+| `search_location` | string |
 | `search_page` | integer |
 
 ---

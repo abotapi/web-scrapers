@@ -79,7 +79,7 @@ Full details on the [scraper page](https://apify.com/abotapi/sportsbook-odds-scr
 | `status` | string |
 | `score` | null |
 | `venue` | string |
-| `tournamentStage` | null |
+| `tournamentStage` | string |
 | `homeLogo` | string |
 | `awayLogo` | string |
 | `odds` | object |

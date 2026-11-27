@@ -1,6 +1,6 @@
 # DR Horton Scraper
 
-Extract new-home data from drhorton.com, America’s largest homebuilder. Pull communities and quick move-in homes by state with prices, payment estimates, floor plans, square footage, amenities, and map coordinates.
+Scrape D.R. Horton (drhorton.com) new-home communities and quick move-in homes across the US by state. Extract home prices, estimated monthly payments, floor plans, square footage, amenities, GPS coordinates and community details for real estate research and market analysis.
 
 **[Open DR Horton Scraper on Apify](https://apify.com/abotapi/drhorton-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

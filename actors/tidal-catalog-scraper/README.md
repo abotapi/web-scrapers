@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~tidal-catalog-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["Daft Punk"], "searchType": "tracks", "countryCode": "US", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "url", "queries": ["Daft Punk"], "urls": ["https://tidal.com/album/1550545", "https://tidal.com/artist/8847", "https://tidal.com/track/1550546", "https://tidal.com/playlist/36ea71a8-445e-41a4-82ab-6628c581535d", "https://tidal.com/browse/artist/3566", "https://listen.tidal.com/album/77646169"], "searchType": "tracks", "countryCode": "US", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -52,26 +52,26 @@ Full details on the [scraper page](https://apify.com/abotapi/tidal-catalog-scrap
 | `url` | string |
 | `countryCode` | string |
 | `artists` | list |
-| `album` | object |
+| `album` | null |
 | `duration` | integer |
-| `releaseDate` | null |
+| `releaseDate` | string |
 | `explicit` | boolean |
 | `popularity` | integer |
-| `numberOfTracks` | null |
+| `numberOfTracks` | integer |
 | `audioQuality` | string |
 | `audioModes` | list |
-| `isrc` | string |
-| `upc` | null |
+| `isrc` | null |
+| `upc` | string |
 | `copyright` | string |
 | `description` | null |
-| `imageUrl` | null |
+| `imageUrl` | string |
 | `creator` | null |
-| `mixes` | object |
+| `mixes` | null |
 | `mixType` | null |
-| `trackNumber` | integer |
-| `volumeNumber` | integer |
-| `sourceUrl` | null |
-| `query` | string |
+| `trackNumber` | null |
+| `volumeNumber` | null |
+| `sourceUrl` | string |
+| `query` | null |
 | `sourceSection` | null |
 | `tracks` | list |
 | `tracksTotal` | null |

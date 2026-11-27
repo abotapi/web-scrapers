@@ -1,0 +1,119 @@
+[
+  {
+    "recordId": "Example record id",
+    "kind": "offer",
+    "offerId": "Example offer id",
+    "searchId": "avl_mo4fypnoy6",
+    "originCode": "JFK",
+    "originName": "Example origin name",
+    "destinationCode": "LHR",
+    "destinationName": "Example destination name",
+    "departureDate": "2026-01-15",
+    "cabin": "economy",
+    "passengers": 7,
+    "departsAt": "2026-01-15T10:00:00Z",
+    "arrivesAt": "2026-01-15T10:00:00Z",
+    "totalDurationMin": 234,
+    "totalStops": 8,
+    "flightNumbers": "Example flight numbers",
+    "airlines": "Example airlines",
+    "points": 98649,
+    "bestPricePoints": 55037,
+    "pointsPerPerson": 37982,
+    "taxesUsd": "763.8",
+    "taxesCurrency": "USD",
+    "seatsRemaining": 8,
+    "sourceUpdatedAt": "2026-01-15T10:00:00Z",
+    "sourceCreatedAt": "2026-01-15T10:00:00Z",
+    "loyaltyProgram": "Example loyalty program",
+    "programIdentifier": "flyingblue",
+    "bookUrl": "https://wwws.airfrance.us/example/63411",
+    "transferInstructions": [
+      {
+        "earnProgramId": "Example earn program id",
+        "earnProgramName": "Example earn program name",
+        "transferRatio": "8",
+        "totalTransferRatio": "4",
+        "bonusTransferRatio": null,
+        "bonusDateEnd": null,
+        "transferTime": "instant"
+      },
+      {
+        "earnProgramId": "pep_okaeoffkq5",
+        "earnProgramName": "Example earn program name",
+        "transferRatio": "7.158",
+        "totalTransferRatio": "0.189",
+        "bonusTransferRatio": null,
+        "bonusDateEnd": null,
+        "transferTime": "id78307998"
+      }
+    ],
+    "segments": [
+      {
+        "order": 0,
+        "flightNumber": "KL642",
+        "airlineCode": "KL",
+        "airlineName": "Example airline name",
+        "aircraftName": "Example aircraft name",
+        "cabin": "economy",
+        "departsAt": "2026-01-15T10:00:00Z",
+        "arrivesAt": "2026-01-15T10:00:00Z",
+        "durationMin": null,
+        "origin": {
+          "iataCode": "JFK",
+          "name": "Example name",
+          "city": "Example city",
+          "timezone": "Example timezone",
+          "regionName": null,
+          "availabilityName": "Example availability name"
+        },
+        "originCode": "JFK",
+        "destination": {
+          "iataCode": "AMS",
+          "name": "Example name",
+          "city": "Amsterdam",
+          "timezone": "Example timezone",
+          "regionName": null,
+          "availabilityName": "Example availability name"
+        },
+        "destinationCode": "AMS"
+      },
+      {
+        "order": 8,
+        "flightNumber": "kl5442",
+        "airlineCode": "KL",
+        "airlineName": "Example airline name",
+        "aircraftName": "Example aircraft name",
+        "cabin": "economy",
+        "departsAt": "2026-01-15T10:00:00Z",
+        "arrivesAt": "2026-01-15T10:00:00Z",
+        "durationMin": null,
+        "origin": {
+          "iataCode": "AMS",
+          "name": "Example name",
+          "city": "Amsterdam",
+          "timezone": "Example timezone",
+          "regionName": null,
+          "availabilityName": "Example availability name"
+        },
+        "originCode": "AMS",
+        "destination": {
+          "iataCode": "LHR",
+          "name": "Example name",
+          "city": "London",
+          "timezone": "Example timezone",
+          "regionName": null,
+          "availabilityName": "Example availability name"
+        },
+        "destinationCode": "LHR"
+      }
+    ],
+    "offerUrl": "https://www.pointhound.com/example/20506",
+    "searchUrl": "https://www.pointhound.com/example/26505",
+    "changeType": "NEW",
+    "changedFields": [],
+    "firstSeenAt": "2026-01-15T10:00:00Z",
+    "lastSeenAt": "2026-01-15T10:00:00Z",
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  }
+]

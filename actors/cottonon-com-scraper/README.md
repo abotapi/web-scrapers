@@ -1,8 +1,8 @@
-# Cotton On Scraper
+# Cotton On Group Scraper
 
-Scrape the Cotton On Group storefronts: Cotton On, Body, Kids, Typo, Factorie and Supre. Category, sale and gift listings with prices and colors, full product details, sizes and member reviews. Search and URL modes with sorting and scheduled change tracking.
+Scrapes Cotton On Group(cottonon.com) brands, including Cotton On, Body, Kids, Typo, Factorie and Supre. Extract product names, prices, colours, sizes, sale and gift listings, descriptions and customer reviews. Supports keyword search, URLs, sorting and scheduled change tracking.
 
-**[Open Cotton On Scraper on Apify](https://apify.com/abotapi/cottonon-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Cotton On Group Scraper on Apify](https://apify.com/abotapi/cottonon-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

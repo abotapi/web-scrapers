@@ -1,4 +1,4 @@
-"""IrishJobs.ie Scraper: minimal example. Docs: https://apify.com/abotapi/irishjobs-ie
+"""IrishJobs Scraper: minimal example. Docs: https://apify.com/abotapi/irishjobs-ie
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

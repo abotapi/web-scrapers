@@ -1,8 +1,8 @@
-# Rakuten Scraper
+# Rakuten Ichiba Scraper
 
-Scrape Rakuten Ichiba (rakuten.co.jp): name, JPY price, reference price and discount, Rakuten points, shipping, stock, shop, genre, tags, images, size/colour variants with per-variant price, specs, and customer reviews with star breakdown and shop replies. Search or paste URLs; incremental mode.
+Scrape Rakuten Ichiba (rakuten.co.jp) by keyword or URL. Extract JPY prices, discounts, Rakuten points, shipping, stock, shops, categories, images, size/colour variants, specifications and customer reviews with star breakdowns and shop replies. Supports incremental tracking.
 
-**[Open Rakuten Scraper on Apify](https://apify.com/abotapi/rakuten-ichiba-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Rakuten Ichiba Scraper on Apify](https://apify.com/abotapi/rakuten-ichiba-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -39,6 +39,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rakuten-ichiba-scraper/ru
 | `maxItems` | integer | Max products (total) |
 | `maxPages` | integer | Max result pages per search |
 | `fetchDetails` | boolean | Fetch product details |
+| `shippingPrefecture` | string | Ship-to prefecture |
 | `fetchReviews` | boolean | Fetch reviews |
 | `maxReviewsPerItem` | integer | Max reviews per product |
 | `proxy` | object | Proxy configuration |
@@ -72,8 +73,8 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-ichiba-scra
 | `shopIs39` | boolean |
 | `price` | integer |
 | `currency` | string |
-| `priceMin` | null |
-| `priceMax` | null |
+| `priceMin` | integer |
+| `priceMax` | integer |
 | `hasPriceRange` | boolean |
 | `unitPriceDisplay` | string |
 | `unitCount` | integer |
@@ -84,8 +85,8 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-ichiba-scra
 | `discountPercent` | null |
 | `pointCount` | integer |
 | `pointBaseMultiplier` | integer |
-| `pointItemMultiplier` | null |
-| `pointShopMultiplier` | null |
+| `pointItemMultiplier` | integer |
+| `pointShopMultiplier` | integer |
 | `pointDealMultiplier` | null |
 | `isSuperDeal` | boolean |
 | `isSponsored` | boolean |

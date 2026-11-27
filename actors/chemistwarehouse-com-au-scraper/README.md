@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/chemistwarehouse-co
 | `wasPrice` | float |
 | `savingsAmount` | integer |
 | `savingsPercent` | float |
-| `discountPercent` | float |
+| `discountPercent` | integer |
 | `isOnSpecial` | boolean |
 | `promoLabel` | string |
 | `currency` | string |

@@ -69,6 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/repvue-scraper?utm_
 | `funding_source` | string |
 | `has_active_jobs` | boolean |
 | `has_reviews` | boolean |
+| `inactive` | boolean |
 | `indexable` | boolean |
 | `indexable_company_salaries` | boolean |
 | `industry` | string |
@@ -92,7 +93,6 @@ Full details on the [scraper page](https://apify.com/abotapi/repvue-scraper?utm_
 | `website` | string |
 | `url` | string |
 | `repvueScore` | null |
-| `averageRating` | float |
 
 ---
 

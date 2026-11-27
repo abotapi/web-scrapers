@@ -1,6 +1,6 @@
 # Hostelworld Scraper
 
-Scrape Hostelworld hostels, hotels, guesthouses, B&Bs, apartments and campsites by city, property URL or ID. Extract prices, ratings, rooms, facilities, full reviews, Linkups events and attendee details.
+Scrape Hostelworld hostels, hotels, guesthouses, B&Bs, apartments and campsites by city, property URL or ID. Extract prices, ratings, room details, facilities, full guest reviews, Linkups events and attendee information for travel research and accommodation analysis.
 
 **[Open Hostelworld Scraper on Apify](https://apify.com/abotapi/hostelworld-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

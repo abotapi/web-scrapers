@@ -1,8 +1,8 @@
-# Caterer.com Scraper
+# Caterer UK Scraper
 
-Scrape UK hospitality jobs from Caterer.com, including chef, hotel, restaurant, bar, and events roles. Search by keyword, location, filters, or URLs. Returns salary, employer, logo, location, skills, and 35+ fields, with optional full description, GPS, and company profile.
+Scrape Caterer.com UK hospitality jobs, including chef, hotel, restaurant, bar and events roles. Search by keyword, location, filters or URL. Extract 35+ fields, including salaries, employers, logos, skills and locations. Optional details include full descriptions, GPS and company profiles.
 
-**[Open Caterer.com Scraper on Apify](https://apify.com/abotapi/caterer-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Caterer UK Scraper on Apify](https://apify.com/abotapi/caterer-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

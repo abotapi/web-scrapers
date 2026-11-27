@@ -12,11 +12,11 @@
       "openGraph": {},
       "jsonLd": [],
       "headers": {
-        "age": "90743",
+        "age": "83047",
         "allow": "Example allow",
         "alt-svc": "Example alt-svc",
         "cf-cache-status": "HIT",
-        "cf-ray": "a316c4f9a5cb23e4-mia",
+        "cf-ray": "a9371f899c49e07b-iad",
         "content-encoding": "br",
         "content-type": "Example content-type",
         "date": "Example date",

@@ -41,6 +41,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~instacart-grocery-price-s
 | `fetchDetails` | boolean | Fetch product details |
 | `maxItems` | integer | Max products |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -59,14 +65,11 @@ Full details on the [scraper page](https://apify.com/abotapi/instacart-grocery-p
 | `size` | string |
 | `priceString` | string |
 | `price` | float |
-| `pricingUnit` | string |
 | `onSale` | boolean |
 | `available` | boolean |
 | `stockLevel` | string |
-| `stockLevelLabel` | string |
 | `image` | string |
 | `dietaryAttributes` | string |
-| `tags` | list |
 | `retailerName` | string |
 | `retailerSlug` | string |
 | `retailerId` | string |

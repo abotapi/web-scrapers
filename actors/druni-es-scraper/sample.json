@@ -1,32 +1,29 @@
 [
   {
-    "productId": "923544",
-    "sku": "5001097",
+    "productId": "11585",
+    "sku": "5059733",
     "name": "Example name",
-    "brand": "Example brand",
+    "brand": "LOEWE",
     "category": "Example category",
     "url": "https://www.druni.es/example/40775",
-    "price": 41.96,
+    "price": 68.75,
     "currency": "EUR",
-    "originalPrice": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "isOnSpecial": false,
+    "originalPrice": 682,
+    "discountAmount": 64.37,
+    "discountPercent": 56.17,
+    "isOnSpecial": true,
     "promoLabel": null,
     "packSizes": null,
     "onlineAvailable": true,
     "image": "https://www.druni.es/example/44639.jpg",
-    "features": [
-      "Example features",
-      "Example features"
-    ],
+    "features": [],
     "reviews": {
-      "averageRating": 6.06,
-      "totalReviewCount": 5,
+      "averageRating": 5.68,
+      "totalReviewCount": 77,
       "items": [
         {
           "rating": 1,
-          "body": null,
+          "body": "Example body",
           "author": "Example author",
           "date": "2026-01-15"
         }
@@ -37,7 +34,7 @@
     ],
     "outOfStock": false,
     "productUrl": "https://www.druni.es/example/89706",
-    "lowestPrice": 50.45,
+    "lowestPrice": 82.67,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

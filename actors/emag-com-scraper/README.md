@@ -64,9 +64,9 @@ Full details on the [scraper page](https://apify.com/abotapi/emag-com-scraper?ut
 | `price` | float |
 | `priceText` | string |
 | `currency` | string |
-| `originalPrice` | null |
+| `originalPrice` | integer |
 | `onSale` | boolean |
-| `discountPercent` | null |
+| `discountPercent` | float |
 | `brand` | null |
 | `imageUrl` | string |
 | `hasGenius` | boolean |

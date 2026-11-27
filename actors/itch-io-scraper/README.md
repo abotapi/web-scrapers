@@ -66,9 +66,9 @@ Full details on the [scraper page](https://apify.com/abotapi/itch-io-scraper?utm
 | `developerUrl` | string |
 | `developerSlug` | string |
 | `developerId` | integer |
-| `shortText` | string |
+| `shortText` | null |
 | `coverImageUrl` | string |
-| `genre` | string |
+| `genre` | null |
 | `platforms` | list |
 | `rating` | null |
 | `ratingCount` | null |

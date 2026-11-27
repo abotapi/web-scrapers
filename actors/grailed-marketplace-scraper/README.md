@@ -1,6 +1,6 @@
 # Grailed Scraper
 
-Scrape Grailed by keyword, category, designer, condition, size or URL. Extract prices and price history, descriptions, measurements, shipping, seller profiles and reviews. Includes change tracking to monitor new, updated and removed listings.
+Scrape Grailed designer fashion and streetwear by keyword, category, designer, condition, size or URL. Extract prices, price history, descriptions, measurements, shipping details, seller profiles and reviews. Track new, updated and removed listings with incremental monitoring.
 
 **[Open Grailed Scraper on Apify](https://apify.com/abotapi/grailed-marketplace-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/grailed-marketplace
 | `designer` | string |
 | `designers` | list |
 | `price` | integer |
-| `originalPrice` | null |
+| `originalPrice` | integer |
 | `askHistory` | list |
 | `sold` | boolean |
 | `soldAt` | null |
@@ -96,7 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/grailed-marketplace
 | `sellerId` | integer |
 | `sellerUsername` | string |
 | `sellerUrl` | string |
-| `sellerRating` | null |
+| `sellerRating` | float |
 
 ---
 

@@ -57,6 +57,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~stockx-market-data-scrape
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -105,7 +111,7 @@ Full details on the [scraper page](https://apify.com/abotapi/stockx-market-data-
 | `salesLast12Months` | integer |
 | `averagePriceLast12Months` | integer |
 | `priceVolatility` | float |
-| `pricePremium` | float |
+| `pricePremium` | integer |
 | `annualRangeHigh` | integer |
 | `annualRangeLow` | integer |
 

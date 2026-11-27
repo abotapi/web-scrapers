@@ -12,8 +12,9 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 
 run = client.actor("abotapi/tidal-catalog-scraper").call(
     run_input={
-        "mode": "search",
+        "mode": "url",
         "queries": ["Daft Punk"],
+        "urls": ["https://tidal.com/album/1550545", "https://tidal.com/artist/8847", "https://tidal.com/track/1550546", "https://tidal.com/playlist/36ea71a8-445e-41a4-82ab-6628c581535d", "https://tidal.com/browse/artist/3566", "https://listen.tidal.com/album/77646169"],
         "searchType": "tracks",
         "countryCode": "US",
         "maxItems": 10,

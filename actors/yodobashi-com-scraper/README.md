@@ -67,9 +67,9 @@ Full details on the [scraper page](https://apify.com/abotapi/yodobashi-com-scrap
 | `inStock` | boolean |
 | `deliveryMessage` | string |
 | `deliveryBadge` | string |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
-| `storeStockCount` | null |
+| `storeStockCount` | integer |
 | `categoryBreadcrumb` | list |
 | `categoryUrl` | string |
 | `releaseDate` | string |

@@ -1,4 +1,4 @@
-"""Yellow Pages NZ Scraper: minimal example. Docs: https://apify.com/abotapi/yellow-nz-scraper
+"""Yellow NZ Scraper: minimal example. Docs: https://apify.com/abotapi/yellow-nz-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

@@ -1,46 +1,51 @@
 [
   {
-    "articleId": "056711135857038839",
+    "articleId": "786279512141164127",
     "hairToolType": "",
     "size": [],
     "toothPasteAttribute": "Example tooth paste attribute",
-    "bogoCode": "SALE",
-    "pluCode": "3265",
-    "familyCodeValue": "6.2",
-    "familyCodeQuantity": 2,
-    "familyCodeRule": "BOGOLEP",
     "storeInv": "instock",
     "fulfillerType": "SFS",
     "webExclusive": "5",
-    "wic": "833479",
+    "wic": "985224",
     "skuInvAvailMap": {
-      "400655440": "0953"
+      "400618541": "3694"
     },
-    "prodId": "229671759",
-    "skuId": "215778905",
+    "prodId": "374242270",
+    "skuId": "030677657",
     "imageUrl": "https://pics.walgreens.com/example/59314.jpg",
-    "upc": "43215310813",
+    "upc": "8000809524",
+    "couponCode": "Example coupon code",
     "productURL": "Example product u r l: mock text standing in for the real value. Same field and type, made-up content.",
-    "reviewCount": "14",
+    "reviewCount": "329",
     "productSize": "Example product size",
     "newItem": "Example new item",
-    "familyCodePrice": "0.1",
-    "wBrandInd": "0",
+    "couponAvailable": true,
     "autoReorder": "8",
-    "unitPrice": "5.9",
+    "unitPrice": "5.90",
     "unitPriceSize": "oz",
     "loyaltyEligible": "2",
     "reviewURL": "Example review u r l",
-    "ingredientName": "Example ingredient name: mock text standing in for the real value. Same field and type, made-up content.",
+    "ingredientName": "Example ingredient name",
     "inactiveIngredients": "Example inactive ingredients: mock text standing in for the real value. Same field and type, made-up content.",
-    "pln": "50539275874",
+    "pln": "91079446083",
     "imageUrl220": "Example image url220",
     "imageUrl450": "Example image url450",
-    "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
+    "productName": "Example product name",
     "imageUrl50": "Example image url50",
     "productType": "Toothpaste",
+    "couponId": "id43510970",
     "isAgeRestricted": false,
     "excludeLocalDelivery": false,
-    "sameDayPurchaseLimit": 50
+    "sameDayPurchaseLimit": 50,
+    "storeUPC": "03917114657",
+    "temperatureCode": [
+      {
+        "key": "Example key",
+        "value": "Example value"
+      }
+    ],
+    "gtin": "96847481168",
+    "shipToStoreInd": "5"
   }
 ]

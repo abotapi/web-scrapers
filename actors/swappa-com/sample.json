@@ -13,11 +13,11 @@
       {
         "soldDateLabel": "+1 555 0100",
         "soldDate": "2026-01-15",
-        "condition": "Good",
+        "condition": "Mint",
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 722,
-        "listingId": "lzjs53597",
+        "listingId": "lykb92020",
         "listingUrl": "https://swappa.com/example/75805"
       },
       {
@@ -27,7 +27,7 @@
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 400,
-        "listingId": "lyap59368",
+        "listingId": "lygc08322",
         "listingUrl": "https://swappa.com/example/79425"
       }
     ],
@@ -36,7 +36,7 @@
     "salesHistoryTo": "2026-01-15",
     "soldPriceMin": 984,
     "soldPriceMax": 188,
-    "soldPriceAvg": 423.52,
+    "soldPriceAvg": 395.2,
     "priceTrend": [
       {
         "storage": "Example storage",
@@ -85,7 +85,7 @@
         "rank": 3,
         "carrier": "Example carrier",
         "storage": "Example storage",
-        "listingCount": 44,
+        "listingCount": 314,
         "avgPrice": 870,
         "tradeInValue": 202
       },
@@ -93,7 +93,7 @@
         "rank": 1,
         "carrier": "Example carrier",
         "storage": "Example storage",
-        "listingCount": 96,
+        "listingCount": 726,
         "avgPrice": 987,
         "tradeInValue": 415
       }

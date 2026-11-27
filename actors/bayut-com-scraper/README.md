@@ -99,7 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bayut-com-scraper?u
 | `country` | string |
 | `city` | string |
 | `neighbourhood` | string |
-| `building` | string |
+| `building` | null |
 | `latitude` | float |
 | `longitude` | float |
 | `geoExact` | null |

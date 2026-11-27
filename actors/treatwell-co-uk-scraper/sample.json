@@ -1,0 +1,209 @@
+[
+  {
+    "venueId": 967072,
+    "basicInfo": {
+      "id": 770555,
+      "name": "Example name",
+      "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+      "venueUrl": "https://www.treatwell.co.uk/example/88436"
+    },
+    "name": "Example name",
+    "businessName": "Example business name",
+    "url": "https://www.treatwell.co.uk/example/29330",
+    "placeUrl": "https://www.treatwell.co.uk/example/15739",
+    "businessType": "Example business type",
+    "category": "Hair",
+    "subCategory": "Example sub category",
+    "tags": [
+      "Example tags",
+      "Example tags"
+    ],
+    "address": "Example address",
+    "street": "Example street",
+    "city": "London",
+    "region": "London",
+    "country": "Example country",
+    "countryCode": "GB",
+    "postalCode": "Example postal code",
+    "latitude": 42.2,
+    "longitude": -0.12,
+    "coordinates": {
+      "lat": 57.13,
+      "lon": -0.15
+    },
+    "location": {
+      "address": "Example address",
+      "coordinates": {
+        "lat": 57.13,
+        "lon": -0.15
+      },
+      "postalCode": "Example postal code",
+      "area": "Example area"
+    },
+    "rating": {
+      "average": 3.33,
+      "count": 8861,
+      "dimensions": [
+        {
+          "name": "Example name",
+          "average": 3.27,
+          "count": 8861
+        },
+        {
+          "name": "Example name",
+          "average": 5.07,
+          "count": 3762
+        }
+      ]
+    },
+    "ratingValue": 3.47,
+    "reviewCount": 4825,
+    "ratingDimensions": [
+      {
+        "name": "Example name",
+        "average": 3.27,
+        "count": 8861
+      },
+      {
+        "name": "Example name",
+        "average": 5.07,
+        "count": 3762
+      }
+    ],
+    "imageUrl": "https://cdn1.treatwell.net/example/37298.jpg",
+    "images": [
+      "https://cdn1.treatwell.net/example/12244.jpg",
+      "https://cdn1.treatwell.net/example/27985.jpg"
+    ],
+    "openingHours": [
+      {
+        "day": "monday",
+        "open": true,
+        "from": "03:45",
+        "to": "60:92"
+      },
+      {
+        "day": "tuesday",
+        "open": true,
+        "from": "95:93",
+        "to": "83:43"
+      }
+    ],
+    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionMarkdown": "Example description markdown: mock text standing in for the real value. Same field and type, made-up content.",
+    "treatmentGroup": "Example treatment group",
+    "source": "treatwell.co.uk",
+    "services": [
+      {
+        "id": 1670555,
+        "type": "treatment",
+        "name": "Example name",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "priceFrom": 24,
+        "priceTo": 70,
+        "fullPriceFrom": 56,
+        "fullPriceTo": 82,
+        "maxDiscountPercentage": 91,
+        "discountTypes": [
+          "jit",
+          "offpeak"
+        ],
+        "durationMinutesFrom": 57,
+        "durationMinutesTo": 84,
+        "durationText": "Example duration text",
+        "displayPrice": "Example display price",
+        "discountText": "Example discount text",
+        "categoryIds": [
+          363,
+          375
+        ]
+      },
+      {
+        "id": 2772926,
+        "type": "treatment",
+        "name": "Example name",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "priceFrom": 94,
+        "priceTo": 537,
+        "fullPriceFrom": 17,
+        "fullPriceTo": 790,
+        "maxDiscountPercentage": 15,
+        "discountTypes": [
+          "jit",
+          "offpeak"
+        ],
+        "durationMinutesFrom": 64,
+        "durationMinutesTo": 87,
+        "durationText": "Example duration text",
+        "displayPrice": "Example display price",
+        "discountText": "Example discount text",
+        "categoryIds": [
+          375,
+          367
+        ]
+      }
+    ],
+    "allServices": [
+      {
+        "id": 1670555,
+        "type": "treatment",
+        "name": "Example name",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "priceFrom": 24,
+        "priceTo": 70,
+        "fullPriceFrom": 56,
+        "fullPriceTo": 82,
+        "maxDiscountPercentage": 91,
+        "discountTypes": [
+          "jit",
+          "offpeak"
+        ],
+        "durationMinutesFrom": 57,
+        "durationMinutesTo": 84,
+        "durationText": "Example duration text",
+        "displayPrice": "Example display price",
+        "discountText": "Example discount text",
+        "categoryIds": [
+          363,
+          375
+        ]
+      },
+      {
+        "id": 2772926,
+        "type": "treatment",
+        "name": "Example name",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "priceFrom": 94,
+        "priceTo": 537,
+        "fullPriceFrom": 17,
+        "fullPriceTo": 790,
+        "maxDiscountPercentage": 15,
+        "discountTypes": [
+          "jit",
+          "offpeak"
+        ],
+        "durationMinutesFrom": 64,
+        "durationMinutesTo": 87,
+        "durationText": "Example duration text",
+        "displayPrice": "Example display price",
+        "discountText": "Example discount text",
+        "categoryIds": [
+          375,
+          367
+        ]
+      }
+    ],
+    "treatments": [
+      "Example treatments",
+      "Example treatments"
+    ],
+    "topTreatments": [
+      "Example top treatments",
+      "Example top treatments"
+    ],
+    "priceFrom": 24,
+    "priceTo": 340,
+    "priceRange": "Example price range"
+  }
+]

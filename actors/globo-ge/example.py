@@ -1,4 +1,4 @@
-"""Globo Esporte Scraper: minimal example. Docs: https://apify.com/abotapi/globo-ge
+"""GE Globo Scraper: minimal example. Docs: https://apify.com/abotapi/globo-ge
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

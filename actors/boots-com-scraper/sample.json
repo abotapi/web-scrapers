@@ -1,0 +1,158 @@
+[
+  {
+    "kind": "product",
+    "objectId": "1439334",
+    "partNumber": "Example part number",
+    "manufacturerModel": "8724987",
+    "articleNumber": "60595014",
+    "parentId": "9665443",
+    "title": "Example title",
+    "brand": "OLAPLEX",
+    "url": "https://www.boots.com/example/21299",
+    "currency": "GBP",
+    "price_current": 81,
+    "price_regular": 53,
+    "price_saving": 5,
+    "price_per_unit": "Example price_per_unit",
+    "size": "Example size",
+    "rating_average": null,
+    "rating_count": null,
+    "in_stock": true,
+    "can_add_to_basket": true,
+    "stock_message": "Example stock_message",
+    "stock_message_text": "Example stock_message_text",
+    "express_delivery": false,
+    "promotions": [
+      "Example promotions: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example promotions"
+    ],
+    "promotionsByChannel": {
+      "-1": [
+        "Example -1: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example -1"
+      ],
+      "-6": [
+        "Example -6: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example -6"
+      ]
+    },
+    "has_other_promotion": true,
+    "advantage_card_points": 73,
+    "opticians": false,
+    "image": "https://boots.scene7.com/example/51196.jpg",
+    "images": [
+      "https://boots.scene7.com/example/94392.jpg",
+      "https://boots.scene7.com/example/37901.jpg"
+    ],
+    "variants": [],
+    "has_size_variants": false,
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "attributes": {
+      "StockOverrideMessage": "Example stock override message",
+      "gender": [
+        "unisex",
+        "mens"
+      ],
+      "format": "liquid",
+      "Reporting_Category": "hair",
+      "hair_concern": "Example hair_concern",
+      "hiddenExcludeFromRecs": "Example hidden exclude from recs",
+      "hair_type": "Example hair_type",
+      "product_type": "shampoo",
+      "pharmacy_medicine": "no",
+      "heroChild": "Example hero child",
+      "hasPriceAdvantageDeal": false,
+      "free_from": [
+        "Example free_from",
+        "Example free_from"
+      ],
+      "ProductReviewFlag": "4"
+    },
+    "position": 3,
+    "page": 2,
+    "query": "shampoo",
+    "sourceUrl": null,
+    "totalResults": 5161,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "kind": "product",
+    "objectId": "2636389",
+    "partNumber": "Example part number",
+    "manufacturerModel": "2836014",
+    "articleNumber": "67144072",
+    "parentId": "1160214",
+    "title": "Example title",
+    "brand": "Boots",
+    "url": "https://www.boots.com/example/81206",
+    "currency": "GBP",
+    "price_current": 7.41,
+    "price_regular": 10.46,
+    "price_saving": 1.39,
+    "price_per_unit": "Example price_per_unit",
+    "size": "Example size",
+    "rating_average": 3.5,
+    "rating_count": 87,
+    "in_stock": true,
+    "can_add_to_basket": true,
+    "stock_message": "Example stock_message",
+    "stock_message_text": "Example stock_message_text",
+    "express_delivery": false,
+    "promotions": [
+      "Example promotions: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example promotions"
+    ],
+    "promotionsByChannel": {
+      "-1": [
+        "Example -1: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example -1"
+      ],
+      "-6": [
+        "Example -6: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example -6"
+      ]
+    },
+    "has_other_promotion": true,
+    "advantage_card_points": 93,
+    "opticians": false,
+    "image": "https://boots.scene7.com/example/28524.jpg",
+    "images": [
+      "https://boots.scene7.com/example/70301.jpg",
+      "https://boots.scene7.com/example/25367.jpg"
+    ],
+    "variants": [],
+    "has_size_variants": false,
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "attributes": {
+      "suitable_for": [
+        "teens",
+        "adults"
+      ],
+      "StockOverrideMessage": "Example stock override message",
+      "batchFlag": "2",
+      "Reporting_Category": "gsl",
+      "hiddenExcludeFromRecs": "Example hidden exclude from recs",
+      "condition": "dandruff",
+      "size": "43-633",
+      "bootsBrand": "2",
+      "pharmacy_medicine": "no",
+      "heroChild": "Example hero child",
+      "hasPriceAdvantageDeal": false,
+      "regulatedType": "5",
+      "ProductReviewFlag": "2",
+      "active_ingredient": "ketoconazole"
+    },
+    "position": 5,
+    "page": 9,
+    "query": "shampoo",
+    "sourceUrl": null,
+    "totalResults": 4447,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  }
+]

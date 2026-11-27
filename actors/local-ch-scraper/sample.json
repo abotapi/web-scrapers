@@ -1,6 +1,6 @@
 [
   {
-    "id": "yavfe8qykrxhfkspygpqyg",
+    "id": "ojimejxnew2cmggf0fegva",
     "name": "Example name",
     "subtitle": null,
     "language": "de",
@@ -11,21 +11,21 @@
     "professionalTitle": null,
     "address": "Example address",
     "street": "Example street",
-    "zipCode": "2100",
+    "zipCode": "8867",
     "city": "Example city",
     "canton": "ZH",
     "country": "CH",
     "latitude": 53.53,
-    "longitude": 10.76,
+    "longitude": 10.72,
     "phone": "+1 555 0100",
     "phoneAlt": null,
     "mobile": null,
-    "fax": null,
+    "fax": "+53265802256",
     "email": "user15@example.com",
-    "emailAlt": null,
-    "website": "https://www.oldfashionbar.ch/example/56312",
+    "emailAlt": "user36@example.com",
+    "website": "http://www.ilbasilico.ch/example/56312",
     "whatsapp": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/example/64446",
     "instagram": "https://www.instagram.com/example/95196",
     "linkedin": null,
     "twitter": null,
@@ -38,12 +38,14 @@
       "+1 555 0100"
     ],
     "emails": [
-      "user34@example.com"
+      "user34@example.com",
+      "user63@example.com"
     ],
     "socialMediaUrls": [
-      "https://www.instagram.com/example/56370"
+      "https://www.facebook.com/example/56370",
+      "https://www.instagram.com/example/31411"
     ],
-    "refusesAdvertising": false,
+    "refusesAdvertising": true,
     "poBoxZipCode": null,
     "poBoxCity": null
   }

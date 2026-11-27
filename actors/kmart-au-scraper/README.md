@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kmart-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["towel"], "sortBy": "relevance", "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "queries": ["headphones"], "store": "au", "sortBy": "relevance", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "AU"}}'
 ```
 
 ## Inputs
@@ -25,34 +25,20 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kmart-au-scraper/run-sync
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` * | string | Mode |
-| `searchTerms` | array | Search terms |
-| `specialsCategory` | string | Specials / offers collection |
-| `urls` | array | URLs |
-| `basketItems` | array | Basket lines |
-| `sortBy` | string | Sort by |
+| `queries` | array | Search keywords |
+| `store` | string | Store region |
 | `brand` | string | Brand |
-| `colour` | string | Colour |
-| `category` | string | Category |
-| `includeMarketplace` | boolean | Include marketplace products |
-| `sellers` | array | Sellers |
-| `minPrice` | integer | Min price (AUD) |
-| `maxPrice` | integer | Max price (AUD) |
-| `fetchReviews` | boolean | Fetch reviews |
-| `maxReviews` | integer | Max reviews per product |
+| `sortBy` | string | Sort by |
+| `specialsCategory` | string | Specials category |
+| `urls` | array | Kogan URLs |
+| `minPrice` | integer | Minimum price |
+| `maxPrice` | integer | Maximum price |
+| `fetchDetails` | boolean | Fetch product details |
+| `fetchReviews` | boolean | Fetch customer reviews |
+| `maxReviewsPerProduct` | integer | Max reviews per product |
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per search |
-| `storePostcodes` | array | Store postcodes |
-| `storeNames` | array | Store names |
-| `includeClickAndCollect` | boolean | Include Click & Collect and exact unit |
-| `trackStates` | array | Tracked states |
-| `verifyOnlineDelivery` | boolean | Check online delivery live (Tracked st |
-| `deliveryPostcode` | string | Delivery postcode (optional, one Track |
-| `returnDeliveryAnswers` | boolean | Return verified delivery answers once  |
-| `proxy` | object | Proxy |
-| `baselineDatasetId` | string | Start from an existing dataset (option |
-| `changeScope` | string | What counts as a change (incremental m |
-| `compactUpdates` | boolean | Compact update rows (incremental mode  |
-| `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
+| `proxy` | object | Proxy configuration |
 
 `*` required
 
@@ -64,46 +50,32 @@ Full details on the [scraper page](https://apify.com/abotapi/kmart-au-scraper?ut
 
 | Field | Type |
 | --- | --- |
-| `kind` | string |
-| `id` | string |
-| `productId` | string |
-| `name` | string |
-| `title` | string |
+| `store` | string |
 | `url` | string |
+| `title` | string |
 | `brand` | string |
-| `apn` | integer |
-| `description` | string |
-| `descriptionText` | string |
-| `descriptionSummary` | string |
-| `features` | null |
-| `specifications` | object |
-| `careInstructions` | list |
-| `additionalInfo` | list |
-| `warnings` | null |
-| `manuals` | null |
-| `detailSections` | list |
-| `price` | float |
-| `currentPrice` | float |
-| `listPrice` | float |
-| `promoPrice` | float |
-| `wasPrice` | null |
-| `savingsAmount` | null |
-| `savingsPercent` | null |
+| `sku` | string |
+| `gtin` | string |
+| `price` | integer |
+| `priceMax` | null |
+| `originalPrice` | null |
+| `originalPriceLabel` | null |
+| `discountAmount` | null |
+| `discountPercent` | null |
 | `isOnSpecial` | boolean |
-| `promoLabel` | null |
-| `variantBadges` | null |
+| `specialsCategory` | null |
 | `currency` | string |
-| `onSale` | boolean |
-| `clearance` | boolean |
+| `availability` | string |
+| `category` | string |
+| `condition` | string |
+| `description` | string |
+| `image` | string |
+| `images` | list |
 | `averageRating` | float |
-| `reviewCount` | integer |
-| `colour` | string |
-| `secondaryColour` | string |
-| `size` | string |
-| `seller` | string |
-| `isMarketplace` | boolean |
-| `merchDepartment` | integer |
-| `merchClass` | string |
+| `ratingCount` | integer |
+| `productId` | null |
+| `position` | integer |
+| `searchMode` | string |
 
 ---
 

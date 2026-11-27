@@ -1,4 +1,4 @@
-"""Willhaben.at Scraper: minimal example. Docs: https://apify.com/abotapi/takealot-com-scraper
+"""Takealot Scraper: minimal example. Docs: https://apify.com/abotapi/takealot-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

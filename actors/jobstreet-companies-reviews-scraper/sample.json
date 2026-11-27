@@ -37,14 +37,14 @@
     },
     "categoryRatings": [
       {
+        "description": "Example description",
         "rating": 4.11,
-        "count": 829,
-        "description": "Example description"
+        "count": 829
       },
       {
+        "description": "Example description",
         "rating": 2.59,
-        "count": 792,
-        "description": "Example description"
+        "count": 792
       }
     ],
     "topReviews": [

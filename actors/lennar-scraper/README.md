@@ -1,6 +1,6 @@
 # Lennar Scraper
 
-Scrape Lennar (lennar.com) new-home communities, move-in-ready homes and floor plans by state or URL. Extract 50+ fields including prices, monthly payments, price drops, beds, baths, square footage, GPS coordinates, amenities and virtual tours.
+Scrape Lennar (lennar.com) new-home communities, move-in-ready homes and floor plans by state or URL. Extract 50+ fields, including home prices, monthly payment estimates, price drops, bedrooms, bathrooms, square footage, GPS coordinates, amenities and virtual tours.
 
 **[Open Lennar Scraper on Apify](https://apify.com/abotapi/lennar-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

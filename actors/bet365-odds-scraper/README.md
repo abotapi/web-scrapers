@@ -54,7 +54,8 @@ Full details on the [scraper page](https://apify.com/abotapi/bet365-odds-scraper
 | `oddsTimestamp` | string |
 | `competition` | string |
 | `inPlay` | boolean |
-| `resultOdds` | null |
+| `resultOdds` | object |
+| `score` | string |
 
 ---
 

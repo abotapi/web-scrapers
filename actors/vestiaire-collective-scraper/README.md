@@ -1,6 +1,6 @@
 # Vestiaire Collective Scraper
 
-Scrape Vestiaire Collective, the luxury resale marketplace: listings with prices in 7 markets, full product details with seller statistics, sold-item comparables, sale campaigns and the journal news feed. Search, URL and journal modes with sorting, filters and scheduled change tracking.
+Scrape Vestiaire Collective luxury resale listings across 7 markets. Extract prices, product details, seller statistics, sold-item comparables, sale campaigns and journal articles. Supports keyword search, URLs, filters, sorting and scheduled change tracking.
 
 **[Open Vestiaire Collective Scraper on Apify](https://apify.com/abotapi/vestiaire-collective-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -61,8 +61,8 @@ Full details on the [scraper page](https://apify.com/abotapi/vestiaire-collectiv
 | `currency` | string |
 | `price` | integer |
 | `priceCents` | integer |
-| `wasPrice` | integer |
-| `discountPercent` | integer |
+| `wasPrice` | null |
+| `discountPercent` | null |
 | `colorName` | string |
 | `colorNames` | list |
 | `colors` | list |

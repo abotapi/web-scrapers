@@ -77,8 +77,9 @@ Full details on the [scraper page](https://apify.com/abotapi/drom-auto-listings-
 | `sold` | boolean |
 | `marks` | list |
 | `info` | null |
-| `dealerName` | string |
+| `dealerName` | null |
 | `hasDealerName` | boolean |
+| `subtitle` | string |
 | `attributes` | list |
 | `promotionStatus` | integer |
 | `date` | string |
@@ -92,7 +93,6 @@ Full details on the [scraper page](https://apify.com/abotapi/drom-auto-listings-
 | `photoCount` | integer |
 | `imageUrl` | string |
 | `recordType` | string |
-| `mode` | string |
 
 ---
 

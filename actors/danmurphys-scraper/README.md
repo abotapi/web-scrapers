@@ -79,7 +79,6 @@ Full details on the [scraper page](https://apify.com/abotapi/danmurphys-scraper?
 | `style` | string |
 | `closure` | string |
 | `size` | string |
-| `award` | string |
 | `rating` | integer |
 | `reviewCount` | integer |
 | `isNew` | boolean |

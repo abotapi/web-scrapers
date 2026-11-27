@@ -1,75 +1,67 @@
 [
   {
     "id": "id15516072",
-    "board_token": "playrix",
+    "board_token": "Example board_token",
     "source": "adhoc",
-    "source_and_board_token": "adhoc_playrix",
-    "apply_url": "https://playrix.com/example/60602",
+    "source_and_board_token": "Example source_and_board_token",
+    "apply_url": "https://heritageserves.org/example/60602",
     "objectID": "id36395824",
     "requisition_id": "id50241345",
     "job_url": "https://hiringcafe.com/example/86267",
     "is_expired": false,
     "job_information": {
-      "savedFromUsers": [],
-      "num_views": 6,
       "job_title_raw": "Example job_title_raw",
-      "viewedByUsers": [
-        "toyywtn6gnfuzxpecwmg7adpnf82",
-        "wcg0x3pj5scoe30ua6m6blgkk2z7"
-      ],
-      "num_applies": 3,
-      "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-      "num_saves": 4,
-      "title": "Example title",
-      "appliedFromUsers": [
-        "toyywtn7gnfuzxpecwmg0adpnf14"
-      ],
-      "hiddenFromUsers": [
-        "jqopsjf9wkc6cc09dddg7r12fxu2"
-      ]
+      "description": "user84@example.com",
+      "title": "Example title"
     },
     "v5_processed_job_data": {
       "security_clearance": "Example security_clearance",
       "masters_degree_requirement": "Example masters_degree_requirement",
       "bi-weekly_min_compensation": null,
-      "oral_communication_level": "Medium",
+      "oral_communication_level": "High",
       "workplace_physical_environment": "Example workplace_physical_environment",
       "hourly_max_compensation": null,
       "overnight_work": "Example overnight_work",
       "is_driver_license_required": false,
       "boundless_workplace_states": [],
-      "number_of_workplace_states": 0,
-      "retirement_plan": false,
+      "number_of_workplace_states": 1,
+      "retirement_plan": true,
       "workplace_continents": [
         "Example workplace_continents"
       ],
       "is_workplace_worldwide_ok": false,
-      "is_min_management_and_leadership_yoe_not_mentioned": true,
+      "is_min_management_and_leadership_yoe_not_mentioned": false,
       "monthly_min_compensation": null,
       "military_veterans": false,
       "is_compensation_transparent": false,
       "land_travel_requirement": "Example land_travel_requirement",
-      "is_high_school_required": false,
+      "is_high_school_required": true,
       "number_of_workplace_continents": 1,
       "company_name": "Example company_name",
-      "workplace_cities": [],
-      "401k_matching": false,
+      "workplace_cities": [
+        "Example workplace_cities"
+      ],
+      "401k_matching": true,
       "cognitive_demand": "Example cognitive_demand",
       "estimated_publish_date_millis": 4126487622697,
       "fair_chance": false,
       "associates_degree_requirement": "Example associates_degree_requirement",
-      "number_of_workplace_counties": 0,
+      "number_of_workplace_counties": 2,
       "core_job_title": "Example core_job_title",
       "weekend_availability_required": false,
       "monthly_max_compensation": null,
       "doctorate_degree_requirement": "Example doctorate_degree_requirement",
       "company_website": "Example company_website",
-      "licenses_or_certifications": [],
-      "number_of_workplace_countries": 0,
+      "licenses_or_certifications": [
+        "cpa"
+      ],
+      "number_of_workplace_countries": 9,
       "evening_shift_work": "Example evening_shift_work",
       "visa_sponsorship": false,
       "daily_max_compensation": null,
-      "workplace_countries": [],
+      "workplace_countries": [
+        "US"
+      ],
       "role_activities": [
         "Example role_activities",
         "Example role_activities"
@@ -83,13 +75,13 @@
       "latest_funding_type": null,
       "stock_exchange": null,
       "stock_symbol": null,
-      "nb_employees": 5897,
+      "nb_employees": 47,
       "year_founded": 5364,
-      "external_id": "ocjt4fa",
+      "external_id": "9ayjrkn",
       "org_classification": "direct_employer",
       "board_classification": "direct_employer",
       "org_entity_id": "id27961776",
-      "hq_country": "IE",
+      "hq_country": "US",
       "enriched_at": "2026-01-15T10:00:00Z",
       "activities": [
         "Example activities",
@@ -102,13 +94,19 @@
       "latest_funding_amount": null,
       "name": "Example name",
       "tagline": "Example tagline: mock text standing in for the real value. Same field and type, made-up content.",
-      "organization_type": "Private",
+      "organization_type": "Non-Profit",
       "subsidiaries": [
         "Example subsidiaries",
         "Example subsidiaries"
       ],
       "status": "VALID_COMPANY"
     },
+    "_geoloc": [
+      {
+        "lon": -72.67,
+        "lat": 41.61
+      }
+    ],
     "job_title": "Example job_title",
     "employment_types": [
       "Example employment_types"
@@ -116,20 +114,35 @@
     "role_type": "Example role_type",
     "job_category": "Example job_category",
     "seniority": "Example seniority",
-    "workplace_type": "Remote",
+    "workplace_type": "Onsite",
     "location": "Example location",
     "employer_type": "Example employer_type",
-    "salary_currency": "EUR",
+    "salary_currency": "USD",
     "posted_at": "2026-01-15T10:00:00Z",
     "company_name": "Example company_name",
     "company_website": "Example company_website",
     "company_tagline": "Example company_tagline: mock text standing in for the real value. Same field and type, made-up content.",
     "company_industry": "Example company_industry",
+    "min_years_experience": 1,
+    "education_required": [
+      "bachelors",
+      "Example education_required"
+    ],
+    "certifications": [
+      "cpa"
+    ],
+    "technical_tools": [
+      "Example technical_tools",
+      "Example technical_tools"
+    ],
     "languages": [
-      "English",
-      "Russian"
+      "English"
     ],
     "security_clearance": "Example security_clearance",
+    "benefits": [
+      "id99459600",
+      "Example benefits"
+    ],
     "physical_requirements": {
       "labor_intensity": "Example labor_intensity",
       "position": "Example position",
@@ -140,27 +153,14 @@
       "air_travel": "Example air_travel",
       "land_travel": "Example land_travel"
     },
-    "company_employees": 5397,
+    "company_employees": 87,
     "company_founded": 3979,
-    "company_hq_country": "IE",
-    "views_on_site": 5,
-    "applies_on_site": 2,
-    "workplace_continents": [
-      "Example workplace_continents"
+    "company_hq_country": "US",
+    "workplace_cities": [
+      "Example workplace_cities"
     ],
-    "core_job_title": "Example core_job_title",
-    "role_activities": [
-      "Example role_activities",
-      "Example role_activities"
-    ],
-    "requirements_summary": "Example requirements_summary: mock text standing in for the real value. Same field and type, made-up content.",
-    "industries": [
-      "Example industries",
-      "Example industries"
-    ],
-    "subsidiaries": [
-      "Example subsidiaries",
-      "Example subsidiaries"
+    "workplace_states": [
+      "Example workplace_states"
     ]
   }
 ]

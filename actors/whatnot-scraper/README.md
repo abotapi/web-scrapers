@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/whatnot-scraper?utm
 | `buyerMaxShippingCost` | null |
 | `currency` | null |
 | `thumbnailUrl` | string |
-| `trailerUrl` | null |
+| `trailerUrl` | string |
 | `searchMode` | string |
 | `searchQuery` | string |
 | `scrapedAt` | string |
@@ -92,10 +92,10 @@ Full details on the [scraper page](https://apify.com/abotapi/whatnot-scraper?utm
 | `sellerUrl` | string |
 | `sellerIsLive` | boolean |
 | `sellerIsVerified` | boolean |
-| `sellerIsPremierShop` | boolean |
+| `sellerIsPremierShop` | null |
 | `sellerFollowerCount` | integer |
 | `sellerSoldCount` | integer |
-| `sellerRating` | float |
+| `sellerRating` | integer |
 | `sellerReviewCount` | integer |
 | `sellerProfileImageUrl` | string |
 

@@ -1,6 +1,6 @@
 [
   {
-    "id": "8434119",
+    "id": "8141054",
     "type": "for-sale",
     "title": "Example title",
     "address": "Example address",
@@ -8,7 +8,6 @@
     "url": "https://reiwa.com.au/example/14545",
     "sourceUrl": "https://reiwa.com.au/example/5901",
     "price": "Example price",
-    "priceValue": 8316739,
     "bedrooms": 3,
     "bathrooms": 6,
     "parkingSpaces": 2,
@@ -18,9 +17,7 @@
     "agentNames": [
       "Example agent names"
     ],
-    "agentUrls": [
-      "https://reiwa.com.au/example/11529"
-    ],
+    "agentUrls": [],
     "phoneNumbers": [
       "+1 555 0100"
     ],

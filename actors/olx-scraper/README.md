@@ -44,6 +44,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~olx-scraper/run-sync-get-
 | `maxListings` | integer | Maximum listings |
 | `maxPages` | integer | Maximum pages per search |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -65,10 +71,10 @@ Full details on the [scraper page](https://apify.com/abotapi/olx-scraper?utm_sou
 | `lastRefreshTime` | string |
 | `validToTime` | string |
 | `displayDate` | null |
-| `price` | null |
-| `priceCurrency` | null |
-| `priceDisplay` | null |
-| `priceNegotiable` | null |
+| `price` | integer |
+| `priceCurrency` | string |
+| `priceDisplay` | string |
+| `priceNegotiable` | boolean |
 | `offerType` | string |
 | `categoryId` | string |
 | `categoryName` | string |
@@ -92,7 +98,7 @@ Full details on the [scraper page](https://apify.com/abotapi/olx-scraper?utm_sou
 | `sellerOtherAdsEnabled` | boolean |
 | `kycVerified` | null |
 | `businessFlag` | boolean |
-| `partnerCode` | null |
+| `partnerCode` | string |
 | `shopId` | null |
 | `hasPhone` | boolean |
 

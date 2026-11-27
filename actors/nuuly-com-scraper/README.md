@@ -1,6 +1,6 @@
 # Nuuly Scraper
 
-Scrape Nuuly clothing rental products by category, brand or URL. Extract product names, brands, retail prices, rental availability, sizes, colors, fabric details, product images and member reviews.
+Scrape Nuuly clothing rental products by category, brand or URL. Extract product names, brands, retail prices, rental availability, sizes, colors, fabric details, product images and member reviews. Ideal for rental fashion research, price comparison and market analysis.
 
 **[Open Nuuly Scraper on Apify](https://apify.com/abotapi/nuuly-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -69,10 +69,10 @@ Full details on the [scraper page](https://apify.com/abotapi/nuuly-com-scraper?u
 | `availabilityStatus` | string |
 | `isVintage` | boolean |
 | `previouslyRented` | null |
-| `ratingAverage` | integer |
+| `ratingAverage` | float |
 | `ratingCount` | integer |
 | `ratingHistogram` | object |
-| `fitRatingAverage` | integer |
+| `fitRatingAverage` | float |
 | `sizeDisplayName` | null |
 | `description` | string |
 | `additionalDescription` | string |

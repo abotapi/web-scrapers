@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cars-com-scraper?ut
 | `priceText` | string |
 | `msrp` | null |
 | `monthlyPayment` | string |
-| `price_drop` | null |
+| `price_drop` | string |
 | `deal_rating` | string |
 | `deal_badge_text` | string |
 | `price_vs_market` | string |

@@ -2,21 +2,20 @@
   {
     "id": "id10570263",
     "type": "catalog_listing",
-    "name": "Example name",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "slug": "id23763237",
     "url": "https://klekt.com/example/99354",
     "size": "Example size",
     "boxCondition": "good",
     "condition": "Example condition",
-    "priceAmount": 585,
+    "seller": "Example seller",
     "priceCurrency": "EUR",
     "imageUrl": "https://d18c7ngui3z54j.cloudfront.net/example/43001.jpg",
     "likesCount": 81,
-    "brand": "Nike",
-    "sku": "hq8224-872",
-    "description": "Example description",
+    "brand": "Example brand",
+    "sku": "dz8020-959",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "availability": "Example availability",
-    "seller": "Example seller",
     "images": [
       "https://d18c7ngui3z54j.cloudfront.net/example/91929.jpg",
       "https://d18c7ngui3z54j.cloudfront.net/example/62789.jpg"
@@ -24,6 +23,7 @@
     "model": "Example model",
     "colorway": "Example colorway",
     "releaseDate": "2026-01-15",
+    "priceAmount": 77.84,
     "detailScraped": true,
     "reviews": []
   }

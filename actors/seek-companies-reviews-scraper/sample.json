@@ -44,14 +44,14 @@
     },
     "categoryRatings": [
       {
+        "description": "Example description",
         "rating": 4.82,
-        "count": 5,
-        "description": "Example description"
+        "count": 5
       },
       {
+        "description": "Example description",
         "rating": 4.28,
-        "count": 8,
-        "description": "Example description"
+        "count": 8
       }
     ],
     "topReviews": [

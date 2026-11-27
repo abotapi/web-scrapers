@@ -76,11 +76,11 @@ Full details on the [scraper page](https://apify.com/abotapi/mistore-jp-scraper?
 | `digitalProduct` | null |
 | `brandCode` | string |
 | `brandUrl` | string |
-| `sku` | null |
+| `sku` | string |
 | `description` | string |
 | `originalPrice` | null |
 | `discountPercent` | null |
-| `availability` | null |
+| `availability` | string |
 | `stockNote` | null |
 | `images` | list |
 | `thumbnails` | list |

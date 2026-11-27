@@ -2,7 +2,7 @@
   {
     "kind": "movie",
     "recordId": "Example record id",
-    "eventCode": "et01661625",
+    "eventCode": "et53000140",
     "title": "Example title",
     "url": "https://in.bookmyshow.com/example/75192",
     "posterUrl": "https://assets-in.bmscdn.com/example/29035.jpg",
@@ -11,7 +11,7 @@
     ],
     "genres": [
       "action",
-      "adventure"
+      "romantic"
     ],
     "category": null,
     "regionCode": "MUMBAI",
@@ -19,15 +19,14 @@
     "venueCode": null,
     "listingSection": null,
     "tags": [
-      "U",
-      "Example tags"
+      "A",
+      "Hindi"
     ],
     "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
-    "duration": "pt5h81m",
+    "duration": "pt7h29m",
     "censor": "Example censor",
     "releaseDate": "2026-01-15",
     "formats": [
-      "Example formats",
       "Example formats"
     ],
     "cast": [
@@ -38,8 +37,6 @@
     "priceDisplay": null,
     "availability": null,
     "dateText": null,
-    "timeText": null,
-    "rating": 10.88,
-    "ratingText": "3.9/03"
+    "timeText": null
   }
 ]

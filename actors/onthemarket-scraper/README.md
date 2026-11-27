@@ -1,6 +1,6 @@
 # OnTheMarket Scraper
 
-Scrape onthemarket.com for-sale, to-rent and new-homes listings with 85+ fields: price, address & geo, bedrooms/bathrooms, full description, key info, nearest stations & schools, area stats, floorplans, virtual tours and complete agent contacts. Search by location + filters or paste URLs.
+Scrape onthemarket.com for for-sale, to-rent and new-home listings with 85+ fields: price, address & geo, bedrooms/bathrooms, full description, key info, nearest stations & schools, area stats, floor plans, virtual tours and complete agent contacts. Search by location + filters or paste URLs.
 
 **[Open OnTheMarket Scraper on Apify](https://apify.com/abotapi/onthemarket-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -71,13 +71,13 @@ Full details on the [scraper page](https://apify.com/abotapi/onthemarket-scraper
 | `daysSinceAddedReduced` | string |
 | `feesLabel` | null |
 | `feesDescription` | null |
-| `reduced` | boolean |
+| `reduced` | null |
 | `spotlight` | boolean |
 | `matterportVirtualTour` | boolean |
 | `features` | list |
 | `images` | list |
 | `coverImage` | string |
-| `dataLabelId` | string |
+| `dataLabelId` | null |
 | `agentId` | integer |
 | `agentName` | string |
 | `agentLogo` | string |

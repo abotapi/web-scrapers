@@ -1,6 +1,6 @@
 # Vivrelle Scraper
 
-Scrape Vivrelle luxury handbag and jewelry rentals by keyword, filter or URL. Extract product names, brands, membership tiers, retail values, monthly rental prices by tier, availability and full image galleries.
+Scrape Vivrelle luxury handbag and jewelry rentals by keyword, filters or URL. Extract product names, designer brands, membership tiers, retail values, monthly rental prices by tier, availability and full image galleries. Ideal for luxury rental market research and price comparison.
 
 **[Open Vivrelle Scraper on Apify](https://apify.com/abotapi/vivrelle-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

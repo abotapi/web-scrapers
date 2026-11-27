@@ -1,8 +1,8 @@
-# JobStreet Scraper
+# JobStreet Company Scraper
 
-Pull JobStreet company profiles and employee reviews across Malaysia, Singapore, Indonesia, and the Philippines. Search by company, industry, or URL. Returns rich company records with embedded reviews or flat review datasets, with optional open job listings included.
+Scrape JobStreet company profiles and employee reviews across Malaysia, Singapore, Indonesia and the Philippines. Search by company, industry or URL. Extract company details, employee ratings, reviews and optional job listings. Supports nested reviews or flat datasets.
 
-**[Open JobStreet Scraper on Apify](https://apify.com/abotapi/jobstreet-companies-reviews-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open JobStreet Company Scraper on Apify](https://apify.com/abotapi/jobstreet-companies-reviews-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

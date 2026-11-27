@@ -67,7 +67,6 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `longitude` | float |
 | `agent_phone` | string |
 | `title` | string |
-| `floor` | integer |
 | `land_area_sqm` | integer |
 | `facilities` | list |
 | `images` | list |
@@ -89,9 +88,9 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `region` | string |
 | `city` | string |
 | `area` | string |
-| `floors` | integer |
 | `agent_location` | string |
 | `location_source` | string |
+| `scraped_at` | string |
 
 ---
 

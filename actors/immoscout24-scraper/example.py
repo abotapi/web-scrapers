@@ -17,6 +17,7 @@ run = client.actor("abotapi/immoscout24-scraper").call(
         "listingType": "buy",
         "propertyType": "apartment",
         "sortBy": "default",
+        "priceHistoryDirection": "cuts",
         "maxPages": 1,
         "maxListings": 10,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "DE"},

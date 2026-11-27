@@ -1,4 +1,4 @@
-"""JobStreet Scraper: minimal example. Docs: https://apify.com/abotapi/jobstreet-companies-reviews-scraper
+"""JobStreet Company Scraper: minimal example. Docs: https://apify.com/abotapi/jobstreet-companies-reviews-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

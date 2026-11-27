@@ -2,8 +2,8 @@
   {
     "kind": "event",
     "recordId": "Example record id",
-    "eventId": "8d15499f001d933a",
-    "discoveryId": "vvg5vzbwhe7k-q",
+    "eventId": "4e78359a025722fd",
+    "discoveryId": "g6vzz_fnd52hw",
     "market": "us",
     "url": "https://www.ticketmaster.com/example/57573",
     "title": "Example title",
@@ -13,22 +13,22 @@
     "timeZone": "Example time zone",
     "cancelled": false,
     "postponed": false,
-    "rescheduled": true,
+    "rescheduled": false,
     "soldOut": false,
     "limitedAvailability": false,
     "ticketingStatus": "UNKNOWN",
     "virtual": false,
     "venueName": "Example venue name",
-    "venueCity": "Estero",
-    "venueState": "FL",
+    "venueCity": "Example venue city",
+    "venueState": "CO",
     "venueCountry": "US",
     "venueCountryCode": "US",
     "venueAddress": "Example venue address",
-    "venuePostalCode": "31353",
-    "venueLatitude": 20.89,
-    "venueLongitude": -76.05,
+    "venuePostalCode": "49045",
+    "venueLatitude": 30.86,
+    "venueLongitude": -100.96,
     "venueUrl": "https://www.ticketmaster.com/example/17697",
-    "venueImageUrl": "https://s1.ticketm.net/example/45570.jpg",
+    "venueImageUrl": "https://statics.tmconst.com/example/45570.jpg",
     "artists": [
       {
         "name": "Example name",
@@ -39,72 +39,50 @@
     "artistNames": [
       "Example artist names"
     ],
-    "presales": [
-      {
-        "name": "Example name",
-        "startDateTime": "2026-01-15T10:00:00Z",
-        "endDateTime": "2026-01-15T10:00:00Z"
-      },
-      {
-        "name": "Example name",
-        "startDateTime": "2026-01-15T10:00:00Z",
-        "endDateTime": "2026-01-15T10:00:00Z"
-      }
-    ],
+    "presales": [],
     "seatmapImageUrl": "https://mapsapi.tmol.io/example/78.jpg",
     "categoryId": "kzfzniwnsyzfz5v9nj",
     "raw": {
       "title": "Example title",
-      "id": "1d07650f834d239a",
-      "discoveryId": "vvg5vzbwhe7k-q",
+      "id": "8e90306a970207fd",
+      "discoveryId": "g6vzz_fnd52hw",
       "dates": {
         "dateDisplay": "Example date display",
         "startDate": "2026-01-15T10:00:00Z",
+        "endDate": "2026-01-15T10:00:00Z",
         "onsaleDate": "2026-01-15T10:00:00Z",
         "spanMultipleDays": false
       },
-      "presaleDates": [
-        {
-          "name": "Example name",
-          "startDateTime": "2026-01-15T10:00:00Z",
-          "endDateTime": "2026-01-15T10:00:00Z"
-        },
-        {
-          "name": "Example name",
-          "startDateTime": "2026-01-15T10:00:00Z",
-          "endDateTime": "2026-01-15T10:00:00Z"
-        }
-      ],
       "url": "https://www.ticketmaster.com/example/57573",
       "seatmapUrl": "https://mapsapi.tmol.io/example/72975.jpg",
       "partnerEvent": false,
       "isPartner": false,
       "showTmButton": true,
       "venue": {
-        "city": "Estero",
+        "city": "Example city",
         "name": "Example name",
         "country": "US",
         "countryCode": "US",
         "countryName": "Example country name",
-        "state": "FL",
+        "state": "CO",
         "url": "https://www.ticketmaster.com/example/57573",
-        "imageUrl": "https://s1.ticketm.net/example/507.jpg",
-        "latitude": 20.09,
-        "longitude": -70.33,
+        "imageUrl": "https://statics.tmconst.com/example/507.jpg",
+        "latitude": 29.69,
+        "longitude": -93.36,
         "addressLineOne": "Example address line one",
-        "code": "25564"
+        "code": "29775"
       },
       "timeZone": "Example time zone",
       "cancelled": false,
       "postponed": false,
-      "rescheduled": true,
+      "rescheduled": false,
       "tba": false,
       "local": true,
       "sameRegion": false,
       "soldOut": false,
       "limitedAvailability": false,
       "ticketingStatus": "UNKNOWN",
-      "eventChangeStatus": "eventRescheduled",
+      "eventChangeStatus": "none",
       "virtual": false,
       "artists": [
         {

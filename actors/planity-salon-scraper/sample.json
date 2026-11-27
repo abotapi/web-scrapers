@@ -1,0 +1,64 @@
+[
+  {
+    "recordId": "Example record id",
+    "kind": "salon",
+    "salonId": "Example salon id",
+    "slug": "id74073026",
+    "name": "Example name",
+    "url": "https://www.planity.com/example/8905",
+    "market": "fr",
+    "country": "France",
+    "currency": "EUR",
+    "categories": [
+      "Example categories"
+    ],
+    "categoryTags": [
+      "inclassable",
+      "qp6k"
+    ],
+    "address": "Example address",
+    "city": "Paris",
+    "postalCode": "66131",
+    "latitude": 48.88,
+    "longitude": 2.93,
+    "phoneNumber": "+1 555 0100",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "rating": 4.19,
+    "ratingAverage": 3.99,
+    "reviewsCount": 2186,
+    "ratingGlobal": 7,
+    "openingHoursText": "Example opening hours text: mock text standing in for the real value. Same field and type, made-up content.",
+    "hasAvailabilities": true,
+    "acceptsGiftVoucher": false,
+    "hasPos": true,
+    "hasOnlinePurchasableServices": false,
+    "hideServicePrices": false,
+    "hideServiceDurations": false,
+    "mainType": "hair_care",
+    "types": [
+      "hair_care"
+    ],
+    "statsAll": 707,
+    "statsWeb": 63,
+    "placeId": "pco",
+    "parentPlaceId": "Example parent place id",
+    "imageUrl": "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/95856.jpg",
+    "imageUrls": [
+      "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/44271.jpg",
+      "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/10268.jpg"
+    ],
+    "photosCount": 68,
+    "reviews": [
+      {
+        "reviewId": "-ooju0jkprtc5pvt-7yv",
+        "reviewAuthor": null,
+        "reviewDate": null,
+        "reviewRating": 5.84,
+        "reviewServiceName": "Example review service name",
+        "reviewText": "Example review text",
+        "reviewSource": "card"
+      }
+    ],
+    "reviewsDelivered": 4
+  }
+]

@@ -1,32 +1,35 @@
 [
   {
-    "id": "q-yezwezya93ab9jdzj8i6h1a6u18dkufm3bnjhlxmbb3ephlecsdq",
+    "id": "iyyt9rp3o8qsn6lvuykfcslipjo3so9ujeetzf3ud_ly_urhb1cyjq",
     "url": "https://www.simplyhired.com/example/1985",
     "title": "Example title",
     "displayTitle": "Example display title",
-    "normalizedTitle": "nurse",
+    "normalizedTitle": "Example normalized title",
     "company": "Example company",
-    "companyRating": 3.96,
+    "companyRating": 4.51,
     "companyPageUrl": null,
     "employerLogoUrl": "https://d2q79iu7y748jz.cloudfront.net/example/77690.jpg",
     "employerHomepage": null,
     "location": "Example location",
     "formattedLocation": "Example formatted location",
-    "city": "Example city",
-    "state": "MO",
-    "latitude": 37.78,
-    "longitude": -98.64,
+    "city": "Casper",
+    "state": "WY",
+    "latitude": 40.72,
+    "longitude": -110.57,
     "country": "us",
     "jobTypes": [
+      "Part-time",
       "Full-time"
     ],
     "workSettings": [],
-    "remoteAttributes": [],
-    "salary": null,
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryPeriod": null,
+    "remoteAttributes": [
+      "Example remote attributes"
+    ],
+    "salary": "Example salary",
+    "salaryMin": 42,
+    "salaryMax": 633,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "hour",
     "compensation": null,
     "snippet": "Example snippet: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
@@ -36,9 +39,12 @@
       "Example requirements"
     ],
     "qualifications": [
+      "Example qualifications",
       "Example qualifications"
     ],
-    "benefits": [],
+    "benefits": [
+      "Example benefits"
+    ],
     "skillsAll": [
       "Example skills all",
       "Example skills all"
@@ -48,61 +54,6 @@
     "dateOnIndeed": 1298711750719,
     "applyUrl": "https://www.simplyhired.com/example/53111",
     "mobileApplyUrl": "https://www.simplyhired.com/example/25721",
-    "indeedApply": false,
-    "sponsored": true
-  },
-  {
-    "id": "u5nzxxvd1twtdv4neabcucrkjcj1mg809xjbx6wnuskiuaw7nas_qw",
-    "url": "https://www.simplyhired.com/example/26063",
-    "title": "Example title",
-    "displayTitle": "Example display title",
-    "normalizedTitle": "Example normalized title",
-    "company": "Example company",
-    "companyRating": 3.16,
-    "companyPageUrl": null,
-    "employerLogoUrl": "https://d2q79iu7y748jz.cloudfront.net/example/72644.jpg",
-    "employerHomepage": null,
-    "location": "Example location",
-    "formattedLocation": "Example formatted location",
-    "city": "Weston",
-    "state": "WI",
-    "latitude": 38.61,
-    "longitude": -107.49,
-    "country": "us",
-    "jobTypes": [
-      "Full-time"
-    ],
-    "workSettings": [],
-    "remoteAttributes": [],
-    "salary": "Example salary",
-    "salaryMin": 37,
-    "salaryMax": 62,
-    "salaryCurrency": "USD",
-    "salaryPeriod": "hour",
-    "compensation": null,
-    "snippet": "Example snippet: mock text standing in for the real value. Same field and type, made-up content.",
-    "descriptionHtml": "user89@example.com",
-    "descriptionText": "user94@example.com",
-    "requirements": [
-      "Example requirements",
-      "Example requirements"
-    ],
-    "qualifications": [
-      "Example qualifications"
-    ],
-    "benefits": [
-      "Example benefits",
-      "Example benefits"
-    ],
-    "skillsAll": [
-      "Example skills all",
-      "Example skills all"
-    ],
-    "datePosted": "2026-01-15T10:00:00Z",
-    "datePostedEpochMs": 7482936122923,
-    "dateOnIndeed": 7844295045664,
-    "applyUrl": "https://www.simplyhired.com/example/67908",
-    "mobileApplyUrl": "https://www.simplyhired.com/example/3120",
     "indeedApply": true,
     "sponsored": true
   }

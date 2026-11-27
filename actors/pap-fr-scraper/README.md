@@ -72,9 +72,9 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `rooms` | integer |
 | `livingSpace` | integer |
 | `bedrooms` | integer |
-| `floor` | integer |
-| `hoaChargesYearly` | null |
-| `propertyTaxYearly` | null |
+| `floor` | null |
+| `hoaChargesYearly` | integer |
+| `propertyTaxYearly` | integer |
 | `heatingType` | null |
 | `description` | string |
 | `streetAddress` | string |

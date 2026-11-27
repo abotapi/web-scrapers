@@ -1,6 +1,6 @@
 # TaskRabbit Scraper
 
-Scrape TaskRabbit taskers by US city and service. Extract hourly rates, ratings, reviews, completed tasks, elite status, and availability. Track NEW, UPDATED, REAPPEARED, and EXPIRED taskers with incremental runs, resume, and MCP export.
+Scrape TaskRabbit tasker profiles by US city and service. Extract hourly rates, ratings, reviews, completed tasks, Elite status and availability. Supports incremental tracking of NEW, UPDATED, REAPPEARED and EXPIRED taskers, resume and MCP export.
 
 **[Open TaskRabbit Scraper on Apify](https://apify.com/abotapi/taskrabbit-tasker-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -69,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/taskrabbit-tasker-s
 | `slug` | string |
 | `url` | string |
 | `metroName` | string |
-| `hoursWorked` | float |
+| `hoursWorked` | integer |
 | `positiveRating` | string |
 | `onDuty` | boolean |
 | `taskCountProfile` | integer |

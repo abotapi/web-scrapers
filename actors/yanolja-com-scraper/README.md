@@ -1,8 +1,8 @@
-# Yanolja Scraper
+# Yanolja (NOL) Scraper
 
 Scrape Yanolja (NOL), Korea's largest accommodations marketplace, by region or URL. Every row carries name, address, coordinates, phone, star class, room types with per-night rates, review score and review text, amenities, policies and photos from one stay page read.
 
-**[Open Yanolja Scraper on Apify](https://apify.com/abotapi/yanolja-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Yanolja (NOL) Scraper on Apify](https://apify.com/abotapi/yanolja-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -63,7 +63,7 @@ Full details on the [scraper page](https://apify.com/abotapi/yanolja-com-scraper
 | `stayGroup` | string |
 | `hotelStar` | null |
 | `badges` | list |
-| `locationDescription` | string |
+| `locationDescription` | null |
 | `address` | string |
 | `latitude` | float |
 | `longitude` | float |
@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/yanolja-com-scraper
 | `ratingCountFromFd` | integer |
 | `priceRange` | string |
 | `lowestPriceKrw` | integer |
-| `overnightPriceKrw` | integer |
+| `overnightPriceKrw` | null |
 | `dayUsePriceKrw` | integer |
 | `overnightSoldOut` | boolean |
 | `dayUseSoldOut` | boolean |
@@ -85,8 +85,8 @@ Full details on the [scraper page](https://apify.com/abotapi/yanolja-com-scraper
 | `checkOutDate` | string |
 | `checkInTime` | null |
 | `checkOutTime` | null |
-| `description` | null |
-| `descriptionText` | null |
+| `description` | string |
+| `descriptionText` | string |
 | `facilities` | list |
 | `mainImageUrl` | string |
 | `photoUrls` | list |

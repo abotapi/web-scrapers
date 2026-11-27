@@ -69,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `manufacturerPartNumber` | string |
 | `productType` | string |
 | `colour` | string |
-| `multipackSize` | integer |
+| `multipackSize` | null |
 | `unitsPerPack` | integer |
 | `category` | string |
 | `categoryPath` | string |
@@ -79,7 +79,7 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `isClearance` | boolean |
 | `isOnSpecial` | boolean |
 | `isNew` | boolean |
-| `promoLabel` | null |
+| `promoLabel` | string |
 | `wasPrice` | null |
 | `savingsAmount` | null |
 | `savingsPercent` | null |
@@ -91,12 +91,12 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `source` | string |
 | `country` | string |
 | `rangedOnline` | boolean |
-| `rangedRetail` | null |
+| `rangedRetail` | boolean |
 | `published` | boolean |
-| `changeType` | string |
-| `changedFields` | list |
-| `firstSeenAt` | string |
-| `lastSeenAt` | string |
+| `variants` | list |
+| `variantAxes` | object |
+| `variantCount` | integer |
+| `categoryHierarchy` | list |
 
 ---
 

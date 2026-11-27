@@ -1,48 +1,51 @@
 [
   {
-    "itemId": "40650044",
-    "sku": "her004549",
-    "variantId": "634459486",
+    "itemId": "40762018",
+    "sku": "pra1646001",
+    "variantId": "870300509",
     "name": "Example name",
     "url": "https://www.therealreal.com/example/56356",
     "designer": "Example designer",
-    "designerId": "764",
+    "designerId": "8155",
     "artist": null,
     "itemClass": [
       "Example item class",
       "Example item class"
     ],
     "category": "Example category",
-    "condition": "Excellent",
+    "condition": "Good",
     "conditionNote": null,
-    "color": "Brown",
+    "color": "Neutrals",
     "gender": "Women",
     "primaryMaterial": "Example primary material",
     "attributes": {
       "Color": [
-        "Brown"
+        "Neutrals"
       ],
       "Condition": [
-        "Excellent"
+        "Good"
       ],
       "Gender": [
         "Women"
+      ],
+      "Handbag Style": [
+        "Example handbag  style"
       ],
       "Primary Material": [
         "Example primary  material"
       ]
     },
-    "retailPrice": 2648,
-    "listPrice": 3681,
-    "originalPrice": 8752,
+    "retailPrice": null,
+    "listPrice": 981,
+    "originalPrice": 652,
     "currency": "USD",
     "discountPct": 0,
-    "vsRetailPct": 50.2,
+    "vsRetailPct": null,
     "isOnSale": false,
-    "availability": "AVAILABLE",
-    "isSold": false,
+    "availability": "HOLD",
+    "isSold": true,
     "quantity": "0",
-    "obsessionCount": 1,
+    "obsessionCount": 19,
     "isEditorsPick": null,
     "badge": null,
     "images": [

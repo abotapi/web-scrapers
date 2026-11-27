@@ -1,64 +1,43 @@
 [
   {
-    "productId": "4367004",
-    "supermodelId": "342571",
+    "productId": "id79758121",
+    "supermodelId": "id70225112",
     "sku": "id96287451",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "name": "Example name",
     "brand": "ADIDAS",
     "url": "https://www.decathlon.es/example/26444",
     "image": "https://contents.mediadecathlon.com/example/58193.jpg",
     "images": [
       "https://contents.mediadecathlon.com/example/47894.jpg"
     ],
-    "price": 150.56,
+    "price": 66,
     "currency": "EUR",
-    "originalPrice": null,
-    "discountPercent": null,
-    "isOnSpecial": false,
+    "originalPrice": 37,
+    "discountPercent": 10,
+    "isOnSpecial": true,
     "saleEndsAt": null,
     "availableSizes": [
-      "08",
-      "27 7/4"
+      "Example available sizes"
     ],
     "onlineAvailable": true,
     "inStock": true,
     "seller": {
       "name": "Example name",
-      "type": "FIRST_PARTY"
+      "type": "THIRD_PARTY"
     },
     "sports": [
-      "Example sports"
+      "sportswear"
     ],
     "nature": "Example nature",
-    "rating": 4.41,
-    "reviewCount": 214,
+    "rating": 4.34,
+    "reviewCount": 7,
     "reviews": {
-      "averageRating": 5.97,
-      "totalReviewCount": 759,
-      "recommendedCount": 818,
-      "percentageSatisfied": 85.48,
-      "ratingDistribution": {
-        "1": 5,
-        "2": 6,
-        "3": 3,
-        "4": 35,
-        "5": 403
-      },
-      "items": [
-        {
-          "rating": 3,
-          "title": "Example title",
-          "body": "Example body",
-          "author": "Example author",
-          "date": "2026-01-15T10:00:00Z",
-          "recommended": true,
-          "verifiedBuyer": true,
-          "reviewId": "id4534332",
-          "replies": [],
-          "usedSince": "Example used since",
-          "incentivized": true
-        }
-      ]
+      "averageRating": 0,
+      "totalReviewCount": 0,
+      "recommendedCount": 0,
+      "percentageSatisfied": 0,
+      "ratingDistribution": {},
+      "items": []
     },
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

@@ -1,6 +1,6 @@
 [
   {
-    "id": "1177608621",
+    "id": "5732236072",
     "nodeId": "id63713463",
     "url": "https://www.daangn.com/example/92124",
     "title": "Example title",
@@ -8,7 +8,7 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "status": "Ongoing",
     "listingType": "Example listing type",
-    "price": 5758457,
+    "price": 358457,
     "priceText": "Example price text",
     "isFree": false,
     "currency": "KRW",
@@ -28,7 +28,7 @@
     "regionSlug": null,
     "searchQuery": "Example search query",
     "region": {
-      "id": "8814",
+      "id": "3103",
       "name": "Example name",
       "countryCode": "KR"
     },
@@ -50,11 +50,11 @@
     },
     "sellerName": null,
     "condition": "used",
-    "chatRoomsCount": 3,
-    "watchesCount": 3,
+    "chatRoomsCount": 0,
+    "watchesCount": 0,
     "readsCount": 5,
-    "favoriteCount": 5,
-    "chatCount": 9,
+    "favoriteCount": 0,
+    "chatCount": 0,
     "viewCount": 7,
     "sellerScore": null,
     "sellerReviewCount": null,

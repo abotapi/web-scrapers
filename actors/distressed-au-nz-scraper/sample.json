@@ -6,12 +6,12 @@
     "title": "Example title",
     "distressType": "mortgagee-sale",
     "url": "https://www.realestate.co.nz/example/24635",
-    "portalId": "8975418",
+    "portalId": "3734650",
     "publishedAt": "2026-01-15T10:00:00Z",
     "location": {
       "address": "Example address",
-      "city": "Roseneath",
-      "region": "Wellington",
+      "city": "Papakura",
+      "region": "Auckland",
       "country": "NZ"
     },
     "valueText": "Example value text",
@@ -19,13 +19,12 @@
     "parties": [
       {
         "role": "agent",
-        "name": "Example name",
-        "url": "https://www.bayleys.co.nz/example/24635"
+        "name": "Example name"
       },
       {
-        "role": "agent",
+        "role": "agency",
         "name": "Example name",
-        "url": "https://www.bayleys.co.nz/example/61361"
+        "phone": "+1 555 0100"
       }
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -51,7 +50,7 @@
       "isMortgageeSale": true,
       "openHomeCount": 5,
       "schoolCount": 55,
-      "geopoint": "-80.7811168,075.0596155",
+      "geopoint": "-51.5866928,672.3979344",
       "detailPath": "Example detail path"
     },
     "raw": {
@@ -110,28 +109,28 @@
       "child-cares": [
         {
           "in-zone": false,
-          "school-id": 6272,
+          "school-id": 872,
           "has-zone": false,
-          "short-id": "Example short-id",
+          "short-id": "bbbbbbnw",
           "geo-radius": "Example geo-radius",
           "slug": "Example slug",
           "organization-name": "Example organization-name",
           "geo-point": [
-            221.97,
-            -40.45
+            222.21,
+            -36.31
           ]
         },
         {
           "in-zone": false,
-          "school-id": 9001,
+          "school-id": 901,
           "has-zone": false,
           "short-id": "Example short-id",
           "geo-radius": "Example geo-radius",
           "slug": "Example slug",
           "organization-name": "Example organization-name",
           "geo-point": [
-            171.26,
-            -37.98
+            171.45,
+            -34.1
           ]
         }
       ],
@@ -153,30 +152,30 @@
           "in-zone": true,
           "school-id": 6272,
           "has-zone": true,
-          "short-id": "7hkn0jqstdc",
+          "short-id": "vlpj7t6jm1",
           "geo-radius": "Example geo-radius",
           "slug": "Example slug",
           "organization-name": "Example organization-name",
           "geo-point": [
-            222.0,
-            -40.47
+            222.2,
+            -36.31
           ]
         },
         {
           "in-zone": true,
-          "school-id": 901,
+          "school-id": 9001,
           "has-zone": true,
-          "short-id": "gwlm2tqssh",
+          "short-id": "nqfrzlwjc3",
           "geo-radius": "Example geo-radius",
           "slug": "Example slug",
           "organization-name": "Example organization-name",
           "geo-point": [
-            171.29,
-            -38.0
+            171.46,
+            -34.1
           ]
         }
       ],
-      "property-short-id": "id2046313",
+      "property-short-id": "9jxgwdhyk",
       "call-to-action-links": [],
       "parking-covered-count": 0,
       "header": "Example header",
@@ -191,7 +190,7 @@
       "bedroom-count": 6,
       "deferred-share-url": "https://realestateconz.smart.link/example/77770",
       "listing-sub-type": "House",
-      "listing-no": "3012636"
+      "listing-no": "7942054"
     }
   }
 ]

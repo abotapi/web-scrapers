@@ -61,11 +61,11 @@ Full details on the [scraper page](https://apify.com/abotapi/mango-com-scraper?u
 | `reviews` | object |
 | `price` | float |
 | `currency` | string |
-| `originalPrice` | null |
-| `discountAmount` | null |
-| `discountPercent` | null |
+| `originalPrice` | float |
+| `discountAmount` | integer |
+| `discountPercent` | integer |
 | `isOnSpecial` | boolean |
-| `promoLabel` | null |
+| `promoLabel` | string |
 | `image` | string |
 | `site` | string |
 | `isSale` | boolean |

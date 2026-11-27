@@ -85,12 +85,12 @@ Full details on the [scraper page](https://apify.com/abotapi/avito-real-estate-l
 | `sellerRating` | null |
 | `sellerReviewsCount` | null |
 | `sellerSince` | string |
-| `viewsCount` | integer |
-| `todayViews` | integer |
+| `viewsCount` | null |
+| `todayViews` | null |
 | `postedDateFull` | string |
 | `attributes` | object |
-| `lat` | float |
-| `lng` | float |
+| `lat` | null |
+| `lng` | null |
 
 ---
 

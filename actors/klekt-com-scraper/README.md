@@ -1,8 +1,8 @@
-# KLEKT Sneaker & Apparel Resale Scraper
+# KLEKT Scraper
 
-Scrape sneaker and streetwear listings from KLEKT (klekt.com). Browse the catalog with filters and extract product details, prices, and availability for resale market research and price monitoring.
+Scrape KLEKT (klekt.com) sneaker and streetwear resale listings. Browse products using catalogue filters and extract product names, brands, prices, availability and listing details. Ideal for resale price monitoring, competitor analysis and sneaker market research.
 
-**[Open KLEKT Sneaker & Apparel Resale Scraper on Apify](https://apify.com/abotapi/klekt-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open KLEKT Scraper on Apify](https://apify.com/abotapi/klekt-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `size` | string |
 | `boxCondition` | string |
 | `condition` | string |
-| `priceAmount` | integer |
+| `seller` | string |
 | `priceCurrency` | string |
 | `imageUrl` | string |
 | `likesCount` | integer |
@@ -73,11 +73,11 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `sku` | string |
 | `description` | string |
 | `availability` | string |
-| `seller` | string |
 | `images` | list |
 | `model` | string |
 | `colorway` | string |
 | `releaseDate` | string |
+| `priceAmount` | float |
 | `detailScraped` | boolean |
 | `reviews` | list |
 

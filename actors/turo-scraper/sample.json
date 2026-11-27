@@ -1,20 +1,20 @@
 [
   {
-    "id": "9810630",
+    "id": "1754400",
     "url": "https://turo.com/example/21710",
     "title": "Example title",
-    "make": "Ford",
-    "model": "Escape",
+    "make": "Toyota",
+    "model": "Example model",
     "year": 6998,
-    "vehicleType": "SUV",
+    "vehicleType": "CAR",
     "rating": 3,
-    "completedTrips": 7,
+    "completedTrips": 61,
     "hostId": 28554431,
     "city": "Example city",
     "state": "CA",
     "country": "US",
-    "latitude": 32.03,
-    "longitude": -95.78,
+    "latitude": 32.11,
+    "longitude": -95.89,
     "location": {
       "address": "Example address",
       "addressLines": [
@@ -22,10 +22,10 @@
       ],
       "city": "Example city",
       "country": "US",
-      "id": 77002630,
-      "latitude": 32.03,
+      "id": 502630,
+      "latitude": 32.11,
       "locationSource": "GOOGLE",
-      "longitude": -95.78,
+      "longitude": -95.89,
       "precision": {
         "accuracy": 0.08,
         "level": "APPROXIMATE"
@@ -41,12 +41,12 @@
       }
     ],
     "averageDailyPrice": {
-      "amount": 44.21,
+      "amount": 40.38,
       "currency": "USD"
     },
-    "tripTotal": 252.25,
+    "tripTotal": 306.41,
     "currency": "USD",
-    "quotedDailyPrice": 64.53,
+    "quotedDailyPrice": 78.39,
     "quote": {
       "discountSavingsText": null,
       "includedLineItems": [
@@ -58,7 +58,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": 260.8,
+            "amount": 301.08,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -73,7 +73,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": -12.31,
+            "amount": -3.13,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -93,19 +93,19 @@
       ],
       "priceDisplayType": "TOTAL",
       "totalTripPrice": {
-        "amount": 244.42,
+        "amount": 296.91,
         "currencyCode": "USD"
       },
       "totalTripPriceBeforeDiscount": {
-        "amount": 260.8,
+        "amount": 301.08,
         "currencyCode": "USD"
       },
       "vehicleDailyPrice": {
-        "amount": 86.94,
+        "amount": 100.36,
         "currencyCode": "USD"
       },
       "vehicleDailyPriceAfterDiscount": {
-        "amount": 81.48,
+        "amount": 98.98,
         "currencyCode": "USD"
       },
       "pricingDisplay": {
@@ -160,11 +160,18 @@
     "searchVehicle": {
       "availability": null,
       "avgDailyPrice": {
-        "amount": 44.21,
+        "amount": 40.38,
         "currency": "USD"
       },
-      "badges": [],
-      "completedTrips": 7,
+      "badges": [
+        {
+          "label": "Example label",
+          "type": "GREAT_DEAL",
+          "variant": "SUBTLE",
+          "variantRole": "SUCCESS"
+        }
+      ],
+      "completedTrips": 61,
       "estimatedQuote": null,
       "hostId": 28554431,
       "id": 5002630,
@@ -177,16 +184,17 @@
       "isAllStarHost": true,
       "isFavoritedBySearcher": false,
       "isNewListing": false,
+      "largeLuggageCapacity": 1,
       "location": {
         "city": "Example city",
         "country": "US",
         "distance": {
           "unit": "MILES",
-          "value": 1.73
+          "value": 12.15
         },
         "homeLocation": {
-          "lat": 35.1,
-          "lng": -128.89
+          "lat": 35.19,
+          "lng": -129.03
         },
         "isDelivery": false,
         "locationId": null,
@@ -203,64 +211,22 @@
         "reservationDeliveryType": null,
         "state": "CA"
       },
-      "make": "Ford",
-      "model": "Escape",
+      "make": "Toyota",
+      "model": "Example model",
+      "numberOfSeats": 3,
       "rating": 3,
-      "seoCategory": "SUV",
+      "seoCategory": "CAR",
       "tags": [
         {
           "label": "Example label",
           "type": "Example type"
         }
       ],
-      "type": "SUV",
+      "type": "CAR",
       "year": 6998
     },
     "detail": {
-      "airportLocations": [
-        {
-          "address": "Example address",
-          "code": "LAX",
-          "country": "US",
-          "latitude": 31.91,
-          "longitude": -95.91,
-          "name": "Example name",
-          "pickupAndReturn": {
-            "customLocationDescription": null,
-            "deliveryInstructions": null,
-            "pickupAndReturnDetails": "Example pickup and return details",
-            "rideNeeded": null,
-            "rideNeededDetails": null,
-            "title": "",
-            "value": "REMOTE_UNLOCK"
-          },
-          "region": "CA",
-          "searchPath": "Example search path",
-          "timeZone": "Example time zone",
-          "vehicleCount": ""
-        },
-        {
-          "address": "Example address",
-          "code": "BUR",
-          "country": "US",
-          "latitude": 43.43,
-          "longitude": -99.42,
-          "name": "Example name",
-          "pickupAndReturn": {
-            "customLocationDescription": null,
-            "deliveryInstructions": null,
-            "pickupAndReturnDetails": "Example pickup and return details",
-            "rideNeeded": null,
-            "rideNeededDetails": null,
-            "title": "",
-            "value": "REMOTE_UNLOCK"
-          },
-          "region": "CA",
-          "searchPath": "Example search path",
-          "timeZone": "Example time zone",
-          "vehicleCount": ""
-        }
-      ],
+      "airportLocations": [],
       "badges": [
         {
           "id": 70,
@@ -276,7 +242,7 @@
       "basicCarDetails": {
         "automaticTransmission": true,
         "avActiveLabel": null,
-        "averageFuelEconomy": 32.02,
+        "averageFuelEconomy": 49.87,
         "averageFuelEconomyWithLabel": "Example average fuel economy with label",
         "batteryRange": null,
         "batteryRangeLabel": null,
@@ -287,14 +253,14 @@
         },
         "fuelType": {
           "label": "Example label",
-          "value": "GASOLINE"
+          "value": "HYBRID"
         },
         "fuelTypeAndGradeLabel": "Example fuel type and grade label",
         "fuelUnit": "MILES_PER_GALLON",
         "fuelUnitLabel": "MPG",
         "highwayFuelEconomy": 44,
         "largeLuggageCapacity": 1,
-        "largeLuggageCapacityLabel": null,
+        "largeLuggageCapacityLabel": "Example large luggage capacity label",
         "luggageCapacity": 9,
         "luggageCapacityLabel": null,
         "numberOfDoors": 1,
@@ -304,13 +270,13 @@
         "smallLuggageCapacity": 3,
         "transmissionLabel": "Automatic"
       },
-      "color": null,
+      "color": "WHITE",
       "currentVehicleProtection": {
         "companyInfo": null,
-        "deliveryOwnerFraction": 0.65,
+        "deliveryOwnerFraction": 0.58,
         "displayName": "Example display name",
-        "hostDeliveryTakeRate": 1.09,
-        "hostTakeRate": 1.12,
+        "hostDeliveryTakeRate": 0.97,
+        "hostTakeRate": 0.99,
         "insurance": null,
         "insuranceLicenseNumber": null,
         "insuranceProviderCaption": null,
@@ -319,15 +285,15 @@
         "insuranceProviderTitle": "Example insurance provider title",
         "label": "Example label",
         "location": null,
-        "vehicleProtectionLevel": "ninetyplan_us_5939",
+        "vehicleProtectionLevel": "eightyplan_us_4200",
         "website": null
       },
       "dateRangeRate": {
         "appliedDiscountUnit": "DAILY",
         "days": 8,
-        "defaultAverageDailyPrice": 48.04,
+        "defaultAverageDailyPrice": 50,
         "defaultAverageDailyPriceWithCurrency": {
-          "amount": 54.59,
+          "amount": 95,
           "currencyCode": "USD"
         },
         "interval": {
@@ -342,80 +308,27 @@
             "localTime": "15:10"
           }
         },
-        "rentalPrice": 114.36,
+        "rentalPrice": 104.44,
         "rentalPriceBeforeDiscount": 171,
         "rentalPriceBeforeDiscountWithCurrency": {
           "amount": 275,
           "currencyCode": "USD"
         },
-        "rentalPriceDiscountPercentage": 30,
+        "rentalPriceDiscountPercentage": 3,
         "rentalPriceWithCurrency": {
-          "amount": 147.38,
+          "amount": 134.59,
           "currencyCode": "USD"
         }
       },
       "description": null,
       "extras": {
-        "extras": [
-          {
-            "description": "Example description",
-            "enabled": true,
-            "extraId": 3457144,
-            "extraPricingType": "PER_DAY",
-            "extraType": {
-              "category": {
-                "label": "Example label",
-                "value": "CONVENIENCE"
-              },
-              "label": "Example label",
-              "maxQuantity": 5,
-              "priceRecommendationSummary": null,
-              "suggestedDescription": null,
-              "value": "UNLIMITED_MILES"
-            },
-            "priceWithCurrency": {
-              "amount": 95,
-              "currencyCode": "USD"
-            },
-            "quantity": 5,
-            "vehicleId": 5113764
-          },
-          {
-            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-            "enabled": true,
-            "extraId": 4843725,
-            "extraPricingType": "PER_TRIP",
-            "extraType": {
-              "category": {
-                "label": "Example label",
-                "value": "CONVENIENCE"
-              },
-              "label": "Example label",
-              "maxQuantity": 1,
-              "priceRecommendationSummary": null,
-              "suggestedDescription": null,
-              "value": "PREPAID_REFUEL"
-            },
-            "priceWithCurrency": {
-              "amount": 34,
-              "currencyCode": "USD"
-            },
-            "quantity": 1,
-            "vehicleId": 8865923
-          }
-        ],
+        "extras": [],
         "hostShareDescription": "Example host share description: mock text standing in for the real value. Same field and type, made-up content.",
         "hostTakeRateDisplay": "Example host take rate display"
       },
       "freeDeliveryPeriodDescription": null,
       "frequentlyBooked": false,
-      "guestDeliveryZones": [
-        {
-          "h3Indexes": [
-            "id71766599"
-          ]
-        }
-      ],
+      "guestDeliveryZones": [],
       "guestProtectionDisclaimer": "user50@example.com",
       "guestProtectionTooltipContents": null,
       "guidelines": null,
@@ -493,10 +406,10 @@
       },
       "inspectionDetails": null,
       "instantBookLocationPreferences": {
-        "airportLocationEnabled": true,
+        "airportLocationEnabled": false,
         "customLocationEnabled": false,
         "homeLocationEnabled": true,
-        "poiLocationEnabled": true
+        "poiLocationEnabled": false
       },
       "listingDeleted": false,
       "listingEnabled": true,
@@ -507,10 +420,10 @@
         ],
         "city": "Example city",
         "country": "US",
-        "id": 77002630,
-        "latitude": 32.03,
+        "id": 502630,
+        "latitude": 32.11,
         "locationSource": "GOOGLE",
-        "longitude": -95.78,
+        "longitude": -95.89,
         "precision": {
           "accuracy": 0.08,
           "level": "APPROXIMATE"
@@ -519,11 +432,11 @@
         "state": "CA",
         "timeZone": "Example time zone"
       },
-      "minimumAgeInYearsToRent": null,
+      "minimumAgeInYearsToRent": 11,
       "numberOfFaqs": 0,
-      "numberOfFavorites": 218,
-      "numberOfRentals": 7,
-      "numberOfReviews": 4,
+      "numberOfFavorites": 38,
+      "numberOfRentals": 97,
+      "numberOfReviews": 94,
       "owner": {
         "allStarHost": true,
         "firstName": "Example first name",
@@ -550,99 +463,16 @@
       "parkingDetails": null,
       "rate": {
         "airportDeliveryFee": null,
-        "airportDeliveryLocationsAndFees": [
-          {
-            "currentPickupAndReturn": null,
-            "customLocationDescription": null,
-            "deliveryInstructions": null,
-            "enabled": true,
-            "fee": 481,
-            "feeWithCurrency": {
-              "amount": 275,
-              "currencyCode": "USD"
-            },
-            "location": {
-              "address": "Example address",
-              "code": "BUR",
-              "country": "US",
-              "latitude": 32.15,
-              "longitude": -95.87,
-              "name": "Example name",
-              "pickupAndReturn": {
-                "customLocationDescription": null,
-                "deliveryInstructions": null,
-                "pickupAndReturnDetails": "Example pickup and return details",
-                "rideNeeded": null,
-                "rideNeededDetails": null,
-                "title": "",
-                "value": "REMOTE_UNLOCK"
-              },
-              "region": "CA",
-              "searchPath": "Example search path",
-              "timeZone": "Example time zone",
-              "vehicleCount": ""
-            },
-            "migrated": true,
-            "pickupAndReturnOptions": null,
-            "placeId": null,
-            "promotionalFee": null,
-            "promotionalFeeWithCurrency": null,
-            "rideNeeded": null,
-            "valetAvailable": false,
-            "validNonValetCheckInMethods": null,
-            "validValetCheckInMethods": null
-          },
-          {
-            "currentPickupAndReturn": null,
-            "customLocationDescription": null,
-            "deliveryInstructions": null,
-            "enabled": true,
-            "fee": 212,
-            "feeWithCurrency": {
-              "amount": 124,
-              "currencyCode": "USD"
-            },
-            "location": {
-              "address": "Example address",
-              "code": "LAX",
-              "country": "US",
-              "latitude": 43.11,
-              "longitude": -99.46,
-              "name": "Example name",
-              "pickupAndReturn": {
-                "customLocationDescription": null,
-                "deliveryInstructions": null,
-                "pickupAndReturnDetails": "Example pickup and return details",
-                "rideNeeded": null,
-                "rideNeededDetails": null,
-                "title": "",
-                "value": "REMOTE_UNLOCK"
-              },
-              "region": "CA",
-              "searchPath": "Example search path",
-              "timeZone": "Example time zone",
-              "vehicleCount": ""
-            },
-            "migrated": true,
-            "pickupAndReturnOptions": null,
-            "placeId": null,
-            "promotionalFee": null,
-            "promotionalFeeWithCurrency": null,
-            "rideNeeded": null,
-            "valetAvailable": false,
-            "validNonValetCheckInMethods": null,
-            "validValetCheckInMethods": null
-          }
-        ],
-        "averageDailyPrice": 31.44,
+        "airportDeliveryLocationsAndFees": [],
+        "averageDailyPrice": 28.71,
         "averageDailyPriceWithCurrency": {
-          "amount": 49.12,
+          "amount": 44.86,
           "currencyCode": "USD"
         },
         "customDeliveryDistance": null,
         "customDeliveryDistanceWithUnit": null,
         "customDeliveryFee": null,
-        "daily": 31.05,
+        "daily": 28.35,
         "dailyDistance": {
           "scalar": null,
           "unit": "MI",
@@ -686,14 +516,14 @@
               "label": "Example label"
             }
           ],
-          "ratingsCount": 9
+          "ratingsCount": 63
         },
         "ownerOverall": 2,
         "ratingToHundredth": 7,
         "vehicleId": 5113764
       },
       "tieredOwnerProtectionEnabled": true,
-      "tripCount": 1,
+      "tripCount": 37,
       "turoGo": false,
       "turoGoExplanation": null,
       "vehicle": {
@@ -717,10 +547,10 @@
           "verified": false
         },
         "listingCreatedTime": 8884800416517,
-        "make": "Ford",
+        "make": "Toyota",
         "marketAreaId": null,
         "marketCountry": "US",
-        "model": "Escape",
+        "model": "Example model",
         "name": "Example name",
         "registration": {
           "insuranceCardUrl": "https://help.turo.com/example/75232",
@@ -728,8 +558,8 @@
           "regionRequired": true,
           "state": "CA"
         },
-        "trim": "Example trim",
-        "type": "SUV",
+        "trim": "SE",
+        "type": "CAR",
         "url": "https://turo.com/example/21710",
         "vin": null,
         "year": 6998,
@@ -740,136 +570,7 @@
           "symbol": "Example symbol"
         }
       },
-      "vehicleDeliveryLocations": [
-        {
-          "checkInMethod": {
-            "checkInMethod": "REMOTE_UNLOCK",
-            "description": "Example description",
-            "title": ""
-          },
-          "defaultParkingRecords": null,
-          "deliveryLocation": {
-            "alert": null,
-            "banner": null,
-            "deliveryFeeBadge": null,
-            "deliveryFeeSliderProperties": {
-              "increment": 1,
-              "maximum": {
-                "amount": 275,
-                "currencyCode": "USD"
-              },
-              "minimum": {
-                "amount": 0,
-                "currencyCode": "USD"
-              }
-            },
-            "deliveryLocationRestriction": null,
-            "formattedAddress": "Example formatted address",
-            "isParkingCreditSupported": true,
-            "isPermitted": true,
-            "latitude": 31.91,
-            "longitude": -95.91,
-            "name": "Example name",
-            "operational": true,
-            "parkingLocations": null,
-            "parkingLocationsSummary": null,
-            "placeId": "chijtu-ye0kwwoar1a9lavd3qhc",
-            "promotionOptions": null,
-            "type": "AIRPORT",
-            "valetAvailable": false,
-            "validNonValetCheckInMethods": [
-              {
-                "checkInMethod": "MEET_THE_GUEST",
-                "description": "Example description",
-                "title": ""
-              },
-              {
-                "checkInMethod": "LOCKBOX",
-                "description": "Example description",
-                "title": ""
-              }
-            ],
-            "validValetCheckInMethods": []
-          },
-          "enabled": true,
-          "fee": {
-            "amount": 275,
-            "currencyCode": "USD"
-          },
-          "instructions": null,
-          "locationId": 5138136,
-          "promotion": null,
-          "promotionalFee": null,
-          "reservationDeliveryType": null,
-          "valet": false,
-          "vehicleDeliveryLocationId": 6069918,
-          "vehicleId": 5113764
-        },
-        {
-          "checkInMethod": {
-            "checkInMethod": "REMOTE_UNLOCK",
-            "description": "Example description",
-            "title": ""
-          },
-          "defaultParkingRecords": null,
-          "deliveryLocation": {
-            "alert": null,
-            "banner": null,
-            "deliveryFeeBadge": null,
-            "deliveryFeeSliderProperties": {
-              "increment": 8,
-              "maximum": {
-                "amount": 124,
-                "currencyCode": "USD"
-              },
-              "minimum": {
-                "amount": 0,
-                "currencyCode": "USD"
-              }
-            },
-            "deliveryLocationRestriction": null,
-            "formattedAddress": "Example formatted address",
-            "isParkingCreditSupported": true,
-            "isPermitted": true,
-            "latitude": 43.43,
-            "longitude": -99.42,
-            "name": "Example name",
-            "operational": true,
-            "parkingLocations": null,
-            "parkingLocationsSummary": null,
-            "placeId": "chijeuppou6uwoar8qxy7rsy9w7",
-            "promotionOptions": null,
-            "type": "AIRPORT",
-            "valetAvailable": false,
-            "validNonValetCheckInMethods": [
-              {
-                "checkInMethod": "MEET_THE_GUEST",
-                "description": "Example description",
-                "title": ""
-              },
-              {
-                "checkInMethod": "LOCKBOX",
-                "description": "Example description",
-                "title": ""
-              }
-            ],
-            "validValetCheckInMethods": []
-          },
-          "enabled": true,
-          "fee": {
-            "amount": 124,
-            "currencyCode": "USD"
-          },
-          "instructions": null,
-          "locationId": 8857126,
-          "promotion": null,
-          "promotionalFee": null,
-          "reservationDeliveryType": null,
-          "valet": false,
-          "vehicleDeliveryLocationId": 9835556,
-          "vehicleId": 8865923
-        }
-      ],
+      "vehicleDeliveryLocations": [],
       "vehicleStatus": "ACTIVE",
       "vehicleValueType": {
         "explanation": {
@@ -883,10 +584,10 @@
       }
     },
     "host": {
-      "approvedToDrive": true,
+      "approvedToDrive": false,
       "bio": {
         "employment": "",
-        "home": "Example home",
+        "home": "",
         "languages": "",
         "openEndedText": "",
         "school": ""
@@ -923,10 +624,10 @@
           ],
           "city": "Example city",
           "country": "US",
-          "id": 5002630,
-          "latitude": 32.03,
+          "id": 502630,
+          "latitude": 32.11,
           "locationSource": "GOOGLE",
-          "longitude": -95.78,
+          "longitude": -95.89,
           "precision": {
             "accuracy": 0.08,
             "level": "APPROXIMATE"
@@ -941,9 +642,9 @@
         "year": 6998
       },
       "numberOfRatingsFromCarOwners": 0,
-      "numberOfRatingsFromRenters": 97,
-      "numberOfRentalsFromCarOwners": 3,
-      "numberOfRentalsFromRenters": 87,
+      "numberOfRatingsFromRenters": 457,
+      "numberOfRentalsFromCarOwners": 0,
+      "numberOfRentalsFromRenters": 537,
       "ratingsFromCarOwners": {
         "overall": null,
         "overallRatingToHundredth": null
@@ -975,9 +676,9 @@
     "reviews": [
       {
         "rating": 3,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "text": "Example text",
         "date": "2026-01-15",
-        "time": "83:48",
+        "time": "56:87",
         "dateEpochMillis": 1082320090509,
         "autoPosted": false,
         "reviewer": {
@@ -992,13 +693,13 @@
     "reviewsStatus": "complete",
     "availability": null,
     "avgDailyPrice": {
-      "amount": 44.21,
+      "amount": 40.38,
       "currency": "USD"
     },
     "imageUrl": "https://images.turo.com/example/26496.jpg",
     "isAllStarHost": true,
     "isFavoritedBySearcher": false,
     "isNewListing": false,
-    "seoCategory": "SUV"
+    "seoCategory": "CAR"
   }
 ]

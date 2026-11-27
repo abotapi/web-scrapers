@@ -1,55 +1,42 @@
 [
   {
-    "productId": "158785",
-    "ean": "3306055965600",
-    "sku": "3352425666489",
+    "productId": "892766",
+    "ean": "6399872177943",
+    "sku": "9355740845835",
     "name": "Example name",
     "brand": "NIVEA",
     "url": "https://www.rossmann.de/example/30416",
-    "price": 2.04,
-    "currency": "EUR",
+    "price": null,
+    "currency": null,
     "originalPrice": null,
     "originalPriceCurrency": null,
     "discountAmount": null,
     "discountPercent": null,
     "promotionLabel": null,
     "isOnSpecial": false,
-    "badges": [
-      "Example badges"
-    ],
-    "disruptors": [
-      {
-        "type": "ADVERTISING",
-        "text": "Example text"
-      }
-    ],
-    "unitPrice": 8.59,
-    "unitPriceCurrency": "EUR",
-    "unitPriceUnit": "L",
-    "unitPriceBasisSize": 4,
-    "packagingAmount": 252,
-    "packagingUnit": "ml",
-    "rating": 4.82,
+    "badges": [],
+    "disruptors": [],
+    "unitPrice": null,
+    "unitPriceCurrency": null,
+    "unitPriceUnit": null,
+    "unitPriceBasisSize": null,
+    "packagingAmount": null,
+    "packagingUnit": null,
+    "rating": 4.98,
     "reviewCount": 621,
     "isRateable": true,
     "image": "https://www.rossmann.de/example/18638.jpg",
     "imageAlt": "Example image alt",
-    "stockLevelStatus": "IN_STOCK",
-    "salesChannel": "BOTH",
-    "hasPriceHidden": false,
+    "stockLevelStatus": null,
+    "salesChannel": null,
+    "hasPriceHidden": null,
     "minOrderAmount": 7,
-    "maxOrderAmount": 8366090338,
-    "orderIncrement": 9,
+    "maxOrderAmount": null,
+    "orderIncrement": null,
     "variants": [],
-    "legalNotes": [
-      {
-        "type": "WARNING_NOTES",
-        "name": "Example name",
-        "popupText": "Example popup text: mock text standing in for the real value. Same field and type, made-up content."
-      }
-    ],
+    "legalNotes": [],
     "reviews": {
-      "averageRating": 4.86,
+      "averageRating": 5.03,
       "totalReviewCount": 905,
       "ratingDistribution": [
         {
@@ -66,14 +53,14 @@
           "rating": 2,
           "title": "Example title",
           "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-          "author": "Example author",
+          "author": "id74271722",
           "date": "2026-01-15T10:00:00Z",
           "isRecommended": null
         }
       ]
     },
     "productName": "Example product name",
-    "inStock": true,
+    "inStock": null,
     "imageUrl": "https://www.rossmann.de/example/98472.jpg",
     "category": null
   }

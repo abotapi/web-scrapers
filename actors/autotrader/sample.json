@@ -1,6 +1,6 @@
 [
   {
-    "advertId": "352457614933145",
+    "advertId": "617844507516524",
     "url": "https://www.autotrader.co.uk/example/14184",
     "channel": "cars",
     "title": "Example title",
@@ -34,7 +34,7 @@
     "preReg": false,
     "hasDigitalRetailing": false,
     "vehicleLocation": "Example vehicle location",
-    "distanceMiles": 8,
+    "distanceMiles": 44,
     "latitude": null,
     "longitude": null,
     "images": [
@@ -44,11 +44,11 @@
     "numberOfImages": 10,
     "badges": [
       {
-        "type": "MILEAGE",
+        "type": "Example type",
         "text": "Example text"
       },
       {
-        "type": "REGISTERED_YEAR",
+        "type": "MILEAGE",
         "text": "Example text"
       }
     ]

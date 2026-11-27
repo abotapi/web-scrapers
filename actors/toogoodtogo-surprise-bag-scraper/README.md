@@ -17,14 +17,14 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~toogoodtogo-surprise-bag-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": ["Berlin"], "itemInputs": ["https://www.toogoodtogo.com/en-us/item/76768600385172800", "46934"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "locations": ["Berlin"], "itemInputs": ["https://www.toogoodtogo.com/en-us/item/237661721160457184", "1082474"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | Mode |
+| `mode` | string | Mode |
 | `locations` | array | Locations |
 | `radiusKm` | integer | Radius (km) |
 | `dietCategories` | array | Diet categories |

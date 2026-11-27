@@ -1,12 +1,12 @@
 [
   {
     "url": "https://www.thewarehouse.co.nz/example/3629",
-    "productId": "r1569660",
-    "sku": "r7379180",
-    "gtin": "1111557954928",
-    "mpn": "ta1625-sa",
+    "productId": "r3242130",
+    "sku": "r8972555",
+    "gtin": "1321549203267",
+    "mpn": "ta9809-sa",
     "title": "Example title",
-    "brand": "Example brand",
+    "brand": "Kensington",
     "description": "Example description",
     "category": "Example category: mock text standing in for the real value. Same field and type, made-up content.",
     "breadcrumbs": [
@@ -24,7 +24,7 @@
       "https://www.thewarehouse.co.nz/example/22250.jpg"
     ],
     "imageCount": 2,
-    "ratingValue": 3.19,
+    "ratingValue": 5,
     "ratingCount": null,
     "reviewCount": null,
     "categoryPath": [
@@ -46,12 +46,12 @@
       "@id": "https://www.thewarehouse.co.nz/example/85286",
       "name": "Example name",
       "description": "Example description",
-      "sku": "r7379180",
+      "sku": "r8972555",
       "brand": {
         "@type": "Brand",
         "name": "Example name"
       },
-      "mpn": "ta1625-sa",
+      "mpn": "ta9809-sa",
       "image": [
         "https://www.thewarehouse.co.nz/example/47559.jpg"
       ],
@@ -63,7 +63,7 @@
         "price": "47.90"
       },
       "gtin13": [
-        "8727680068732"
+        "1089646593916"
       ]
     },
     "isOnSpecial": false,
@@ -79,7 +79,7 @@
       "Example promotion flags: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "isClearance": false,
-    "inStock": false,
+    "inStock": true,
     "sourceUrl": "https://www.thewarehouse.co.nz/example/65338",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

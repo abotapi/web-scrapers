@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~gupy-io-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerm": "developer", "sortBy": "newest", "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": []}, "maxResults": 10}'
+  -d '{"mode": "search", "searchTerm": "developer", "state": "São Paulo", "sortBy": "newest", "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": []}, "maxResults": 10}'
 ```
 
 ## Inputs
@@ -65,11 +65,11 @@ Full details on the [scraper page](https://apify.com/abotapi/gupy-io-scraper?utm
 | `addressLine` | null |
 | `addressComplements` | null |
 | `addressDistrict` | null |
-| `city` | null |
-| `state` | null |
-| `stateCode` | null |
-| `country` | null |
-| `countryCode` | null |
+| `city` | string |
+| `state` | string |
+| `stateCode` | string |
+| `country` | string |
+| `countryCode` | string |
 | `jobType` | string |
 | `workplaceType` | string |
 | `isRemoteWork` | boolean |

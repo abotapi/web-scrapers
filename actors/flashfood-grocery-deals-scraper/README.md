@@ -63,8 +63,8 @@ Full details on the [scraper page](https://apify.com/abotapi/flashfood-grocery-d
 | `name` | string |
 | `gtin` | string |
 | `price` | float |
-| `originalPrice` | integer |
-| `discountPercent` | integer |
+| `originalPrice` | float |
+| `discountPercent` | float |
 | `savings` | float |
 | `daysToExpiry` | integer |
 | `currency` | string |

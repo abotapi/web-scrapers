@@ -1,7 +1,7 @@
 [
   {
     "record_type": "property_listing",
-    "record_id": "73016830",
+    "record_id": "68244475",
     "source_context": {
       "source_domain": "Example source_domain",
       "source_url": "https://www.fundainbusiness.nl/example/96186",
@@ -14,8 +14,8 @@
       "language": "nl",
       "country": "NL",
       "external_ids": {
-        "listing_id": "77395513",
-        "global_id": "3495994"
+        "listing_id": "70360046",
+        "global_id": "7758202"
       },
       "search": {
         "property_type": "all",
@@ -27,22 +27,22 @@
       "title": "Example title",
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "url": "https://www.fundainbusiness.nl/example/73857",
-      "category": "Bedrijfshal",
+      "category": "Overig",
       "status": "Beschikbaar"
     },
     "listing": {
-      "listing_id": "77395513",
+      "listing_id": "70360046",
       "listing_type": "Example listing_type",
-      "deal_type": "both",
-      "offer_type": "rent",
-      "source_category": "Bedrijfshal",
+      "deal_type": "buy",
+      "offer_type": "buy",
+      "source_category": "Belegging",
       "source_listing_type": "regular",
       "is_featured": false,
       "labels": [],
       "available_from": "Example available_from"
     },
     "pricing": {
-      "price": 654,
+      "price": 2093154,
       "currency": "EUR",
       "price_text": "Example price_text",
       "service_costs": null
@@ -53,23 +53,23 @@
       "city": "Amsterdam",
       "region": "Noord-Holland",
       "country": "Netherlands",
-      "latitude": 46.6,
-      "longitude": 4.72,
+      "latitude": 46.61,
+      "longitude": 4.89,
       "map_marker_title": "Example map_marker_title"
     },
     "property": {
-      "property_id": "6521051",
+      "property_id": "3588302",
       "property_type": "all",
       "usage_types": [
-        "Bedrijfshal"
+        "Belegging"
       ],
-      "floor_area": 4175,
+      "floor_area": 575,
       "energy_label": "Example energy_label",
-      "construction_year": "4835",
+      "construction_year": "0985",
       "construction_type": "Example construction_type",
       "features": {
         "Overdracht": {
-          "Huurprijs": "Example huurprijs",
+          "Vraagprijs": "Example vraagprijs",
           "Aangeboden sinds": "",
           "Status": "Beschikbaar",
           "Aanvaarding": "Example aanvaarding"
@@ -77,28 +77,23 @@
         "Bouw": {
           "Hoofdfunctie": "Example hoofdfunctie",
           "Soort bouw": "Example soort bouw",
-          "Bouwjaar": "0751"
+          "Bouwjaar": "7661"
         },
         "Oppervlakten": {
           "Oppervlakte": "Example oppervlakte",
-          "Bedrijfshal oppervlak": "Example bedrijfshal oppervlak",
-          "Kantoor oppervlak": "Example kantoor oppervlak",
-          "Vrije hoogte": "Example vrije hoogte",
-          "Vrije overspanning": "Example vrije overspanning",
-          "Draagvermogen": "Example draagvermogen"
-        },
-        "Indeling": {
-          "Aantal bouwlagen": "Example aantal bouwlagen",
-          "Voorzieningen": "Example voorzieningen: mock text standing in for the real value. Same field and type, made-up content."
+          "Perceel": "Example perceel"
         },
         "Energie": {
           "Energielabel": "Example energielabel"
         },
         "Omgeving": {
-          "Ligging": "Example ligging"
+          "Ligging": "Example ligging",
+          "Bereikbaarheid": "Example bereikbaarheid: mock text standing in for the real value. Same field and type, made-up content."
         },
-        "Parkeergelegenheid": {
-          "Parkeerplaatsen": "Example parkeerplaatsen"
+        "Beleggingsobject": {
+          "Bruto huuropbrengst": "Example bruto huuropbrengst",
+          "Huurders": "Example huurders",
+          "Verhuurd": "Example verhuurd"
         }
       }
     },
@@ -115,7 +110,7 @@
         "name": "Example name",
         "url": "https://www.fundainbusiness.nl/example/73857",
         "phone": "+1 555 0100",
-        "broker_id": "94307"
+        "broker_id": "62084"
       }
     },
     "availability": {

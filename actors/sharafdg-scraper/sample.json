@@ -1,0 +1,59 @@
+[
+  {
+    "kind": "product",
+    "id": "691739",
+    "sku": "2172112",
+    "main_sku": "s766732820",
+    "old_sku": null,
+    "model_number": "Example model_number",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title_ar": "Example title_ar: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://uae.sharafdg.com/example/7734",
+    "url_ar": "https://uae.sharafdg.com/example/98833",
+    "description_html": "Example description_html: mock text standing in for the real value. Same field and type, made-up content.",
+    "description_ar": "Example description_ar: mock text standing in for the real value. Same field and type, made-up content.",
+    "excerpt": "Example excerpt: mock text standing in for the real value. Same field and type, made-up content.",
+    "excerpt_ar": "Example excerpt_ar: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Apple",
+    "brand_ar": "Example brand_ar",
+    "categories": [
+      "Example categories",
+      "Mobiles"
+    ],
+    "categories_ar": [
+      "Example categories_ar",
+      "Example categories_ar"
+    ],
+    "parent_category": "Example parent_category",
+    "parent_category_ar": "Example parent_category_ar",
+    "product_type": "Example product_type",
+    "product_type_ar": "Example product_type_ar",
+    "tags": [
+      "Example tags",
+      "Example tags"
+    ],
+    "tags_ar": [
+      "Example tags_ar",
+      "Example tags_ar"
+    ],
+    "market": "uae",
+    "country": "Example country",
+    "currency": "AED",
+    "price": 5276,
+    "regular_price": 1823,
+    "sale_price": 1848,
+    "discount_percent": 4,
+    "discount_amount": 409,
+    "savings": null,
+    "store_price": 9096,
+    "store_was_price": 0,
+    "in_stock": true,
+    "free_shipping": false,
+    "images": [
+      "https://pimcdn.sharafdg.com/example/56721.jpg",
+      "https://pimcdn.sharafdg.com/example/93627.jpg"
+    ],
+    "image": "https://pimcdn.sharafdg.com/example/55159.jpg",
+    "rating": 3.65
+  }
+]

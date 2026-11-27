@@ -1,22 +1,22 @@
 [
   {
-    "id": "851923429",
+    "id": "680670265",
     "idInt": 243088811,
     "url": "https://www.finn.no/example/46582",
     "title": "Example title",
-    "subtitle": null,
+    "subtitle": "Example subtitle",
     "employer": "Example employer",
-    "employerUrl": "https://www.fossefall.ai/example/27778",
-    "employerHomepage": "https://www.fossefall.ai/example/48978",
+    "employerUrl": "https://www.capgemini.com/example/27778",
+    "employerHomepage": null,
     "employerLogo": "https://images.finncdn.no/example/50712.jpg",
     "streetAddress": "Example street address",
-    "postalCode": "3410",
+    "postalCode": "0852",
     "city": "Oslo",
     "addressCountry": "Example address country",
     "locationDisplay": "Example location display",
     "locationLink": "https://www.finn.no/example/48975",
     "latitude": 64.71,
-    "longitude": 12.02,
+    "longitude": 11.97,
     "datePosted": "2026-01-15",
     "datePostedEpochMs": 6246549367984,
     "relativePosted": "Example relative posted",
@@ -32,13 +32,12 @@
     "employmentTypeRequested": "fulltime",
     "sector": "Example sector",
     "industries": [
-      "Example industries",
-      "IT"
+      "IT",
+      "Example industries"
     ],
     "jobFunction": "Example job function",
     "internalJobTitle": null,
     "workingLanguages": [
-      "Engelsk",
       "Norsk"
     ],
     "contactPersons": [],

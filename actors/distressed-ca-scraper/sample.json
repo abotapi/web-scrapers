@@ -6,36 +6,36 @@
     "title": "Example title",
     "distressType": "tax-sale",
     "url": "https://www.taxsales.ca/example/11493",
-    "caseNumber": "242060678551266282",
+    "caseNumber": "1895534383054652197",
     "deadlineAt": "2026-01-15T10:00:00Z",
     "location": {
       "address": "Example address",
-      "city": "Windsor",
+      "city": "Ottawa",
       "region": "ON",
       "country": "ca"
     },
     "valueText": "Example value text",
-    "valueAmount": 4676.53,
+    "valueAmount": 106428.87,
     "valueCurrency": "CAD",
     "attachments": [
       {
         "label": "Example label",
-        "url": "https://server.arcgisonline.com/example/11493.jpg"
+        "url": "https://scontent-iad3-2.xx.fbcdn.net/example/11493"
       }
     ],
     "details": {
       "saleMethod": "tender",
       "valueKind": "Example value kind",
-      "pin": "46449-4022",
+      "pin": "65794-8828",
       "legalDescription": "Example legal description: mock text standing in for the real value. Same field and type, made-up content.",
-      "assessedValue": 8517,
+      "assessedValue": 764517,
       "submitTenders": "Example submit tenders: mock text standing in for the real value. Same field and type, made-up content.",
       "municipalNotice": "Example municipal notice: mock text standing in for the real value. Same field and type, made-up content.",
       "noticeConditions": [
         "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content.",
         "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content."
       ],
-      "geo": "47.34903490529144,-61.1227824714043",
+      "geo": "28.765406,-00.5087131",
       "locationApproximate": false,
       "officialSourceUrl": "https://www.ontario.ca/example/81383",
       "statusHistory": [

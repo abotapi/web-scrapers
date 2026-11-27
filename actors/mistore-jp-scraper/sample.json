@@ -2,7 +2,7 @@
   {
     "searchMode": "search",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "productId": "000346598358320732279328",
+    "productId": "426299247574552300379502",
     "title": "Example title",
     "brand": "Example brand",
     "url": "https://www.mistore.jp/example/75112",
@@ -11,27 +11,27 @@
     "priceMin": 71108,
     "priceMax": 84766,
     "currency": "JPY",
-    "onSale": false,
+    "onSale": true,
     "inStock": true,
     "colorCodes": [
       "94389409843096033678",
       "20990038380182723440"
     ],
     "badgeCodes": [
-      "9329606",
-      "5156927"
+      "4560177",
+      "6097888"
     ],
     "saleStartsAt": "2026-01-15T10:00:00Z",
     "saleEndsAt": null,
     "cardholderOnly": false,
     "digitalProduct": null,
-    "brandCode": "762455",
+    "brandCode": "243240",
     "brandUrl": "https://www.mistore.jp/example/77284",
-    "sku": null,
+    "sku": "3141034191675015437571413058",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "originalPrice": null,
     "discountPercent": null,
-    "availability": null,
+    "availability": "Example availability",
     "stockNote": null,
     "images": [
       "https://isetan.scene7.com/example/54068.jpg",
@@ -44,37 +44,37 @@
     "videos": [],
     "variants": [
       {
-        "variantId": "707188131909206151646842",
+        "variantId": "872661885152249682207516",
         "color": "Example color",
-        "colorCode": "23",
-        "size": null,
-        "sizeCode": null,
-        "barcode": "9534795349982",
+        "colorCode": "32",
+        "size": "F",
+        "sizeCode": "F",
+        "barcode": "5527454213450",
         "price": 61773,
         "originalPrice": null,
         "discountPercent": null,
         "currency": "JPY",
-        "stock": 4,
-        "inStock": true,
-        "onSale": false,
+        "stock": 0,
+        "inStock": false,
+        "onSale": true,
         "image": "https://isetan.scene7.com/example/74418.jpg",
         "saleStartsAt": "2026-01-15T10:00:00Z",
         "saleEndsAt": null
       },
       {
-        "variantId": "308089811614406299289652",
+        "variantId": "837220825418011658750927",
         "color": "Example color",
-        "colorCode": "46",
-        "size": null,
-        "sizeCode": null,
-        "barcode": "4839090152427",
+        "colorCode": "41",
+        "size": "F",
+        "sizeCode": "F",
+        "barcode": "7628853956045",
         "price": 71695,
         "originalPrice": null,
         "discountPercent": null,
         "currency": "JPY",
-        "stock": 8,
+        "stock": 62,
         "inStock": true,
-        "onSale": false,
+        "onSale": true,
         "image": "https://isetan.scene7.com/example/40647.jpg",
         "saleStartsAt": "2026-01-15T10:00:00Z",
         "saleEndsAt": null
@@ -87,7 +87,7 @@
       },
       {
         "name": "Example name",
-        "value": "Example value"
+        "value": "Example value: mock text standing in for the real value. Same field and type, made-up content."
       }
     ],
     "allergens": [],
@@ -107,8 +107,14 @@
       "Example payment methods",
       "Example payment methods"
     ],
-    "badges": [],
-    "notices": [],
+    "badges": [
+      "SALE",
+      "Example badges"
+    ],
+    "notices": [
+      "Example notices: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example notices"
+    ],
     "breadcrumbs": [
       {
         "name": "Example name",

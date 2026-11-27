@@ -14,19 +14,19 @@
     "phone": "+1 555 0100",
     "prices": {
       "U95": {
-        "price": 291.43,
+        "price": 258.2,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
       },
       "PremDSL": {
-        "price": 316.29,
+        "price": 294.82,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
       },
       "U91": {
-        "price": 255.83,
+        "price": 214.02,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
@@ -69,9 +69,9 @@
     "postalCode": "1332",
     "latitude": -37.98,
     "longitude": 184.43,
-    "u91Price": 219.61,
+    "u91Price": 183.72,
     "e10Price": null,
-    "u95Price": 190.85,
+    "u95Price": 169.09,
     "u98Price": null,
     "dieselPrice": null,
     "lpgPrice": null,

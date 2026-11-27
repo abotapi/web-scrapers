@@ -1,8 +1,8 @@
-# Yellow Pages NZ Scraper
+# Yellow NZ Scraper
 
-Scrapes business listings from Yellow.co.nz (New Zealand Yellow Pages). Extract comprehensive business information, including contact details, emails, ratings, reviews, opening hours, and geo coordinates.
+Scrape Yellow.co.nz (New Zealand Yellow Pages) business listings. Extract business names, addresses, phone numbers, emails, websites, ratings, customer reviews, opening hours and GPS coordinates. Ideal for B2B lead generation, local SEO, competitor analysis and market research.
 
-**[Open Yellow Pages NZ Scraper on Apify](https://apify.com/abotapi/yellow-nz-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Yellow NZ Scraper on Apify](https://apify.com/abotapi/yellow-nz-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

@@ -1,19 +1,19 @@
 [
   {
-    "id": "72536",
+    "id": "234648",
     "name": "Example name",
-    "slug": "polytrack",
+    "slug": "Example slug",
     "url": "https://www.crazygames.com/example/64174",
-    "rating": 10.32,
-    "upvotes": 521010,
-    "downvotes": 58428,
-    "ratingCount": 807172,
-    "totalLikes": 503995,
-    "totalPlays": 69069430,
-    "developer": "Example developer",
-    "developerId": "2yurmjmxj9nf9l67mtaac5chg8b6",
-    "category": "Driving",
-    "categorySlug": "driving",
+    "rating": 9.74,
+    "upvotes": 71010,
+    "downvotes": 4428,
+    "ratingCount": 87172,
+    "totalLikes": 53995,
+    "totalPlays": 6069430,
+    "developer": "myke62",
+    "developerId": "fevhkuuhslqfciquefhewrtziuw5",
+    "category": "Simulation",
+    "categorySlug": "sim",
     "tags": [
       {
         "name": "Example name",
@@ -29,27 +29,27 @@
     "hierarchy": [
       {
         "name": "Example name",
-        "slug": "driving",
+        "slug": "sim",
         "isCategory": true
       },
       {
         "name": "Example name",
-        "slug": "car",
+        "slug": "airplane",
         "isCategory": false
       }
     ],
-    "collection": "car",
+    "collection": "airplane",
     "descriptionFirst": "Example description first: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionRest": "Example description rest: mock text standing in for the real value. Same field and type, made-up content.",
     "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
     "controls": "Example controls: mock text standing in for the real value. Same field and type, made-up content.",
     "faq": [
       {
-        "question": "Example question",
+        "question": "Example question: mock text standing in for the real value. Same field and type, made-up content.",
         "answer": "Example answer: mock text standing in for the real value. Same field and type, made-up content."
       },
       {
-        "question": "Example question",
+        "question": "Example question: mock text standing in for the real value. Same field and type, made-up content.",
         "answer": "Example answer: mock text standing in for the real value. Same field and type, made-up content."
       }
     ],
@@ -57,10 +57,10 @@
     "basicLaunchOn": "2026-01-15",
     "releaseYear": 5364,
     "lastFileUpdatedOn": "2026-01-15",
-    "lastSignificantUpdatedOn": "2026-01-15",
-    "loaderType": "html5",
-    "loaderTypeLabel": "HTML5",
-    "technology": "iframe",
+    "lastSignificantUpdatedOn": null,
+    "loaderType": "id13278647",
+    "loaderTypeLabel": "Example loader type label",
+    "technology": "unity",
     "orientation": "LANDSCAPE",
     "status": "PUBLISHED",
     "isKids": false,

@@ -69,7 +69,8 @@
     ],
     "mainImage": "https://image.uniqlo.com/example/51895.jpg",
     "subImages": [
-      "https://image.uniqlo.com/example/84785.jpg"
+      "https://image.uniqlo.com/example/84785.jpg",
+      "https://image.uniqlo.com/example/90083.jpg"
     ],
     "flags": [
       {
@@ -85,86 +86,6 @@
       "unisex"
     ],
     "isNew": false,
-    "isNewColor": false
-  },
-  {
-    "kind": "product",
-    "uniqueKey": "Example unique key",
-    "productId": "e420551-460",
-    "styleCode": "677787",
-    "name": "Example name",
-    "url": "https://www.uniqlo.com/example/85773",
-    "country": "us",
-    "countryName": "Example country name",
-    "language": "en",
-    "department": "KIDS",
-    "genderCategory": "KIDS",
-    "sizeGender": "KIDS",
-    "price": 24.68,
-    "basePrice": 23.08,
-    "promoPrice": null,
-    "originalPrice": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "isOnSale": false,
-    "currency": "USD",
-    "currencySymbol": "Example currency symbol",
-    "taxPolicy": "EXCLUSIVE",
-    "isDualPrice": false,
-    "priceGroup": "14",
-    "promotionText": null,
-    "rating": 0,
-    "reviewCount": 0,
-    "ratingBreakdown": null,
-    "fitRating": null,
-    "colors": [
-      {
-        "code": "COL07",
-        "displayCode": "00",
-        "name": "Example name",
-        "group": "GRAY",
-        "hex": null,
-        "imageUrl": "https://image.uniqlo.com/example/22905.jpg",
-        "chipUrl": "https://image.uniqlo.com/example/25583.jpg"
-      }
-    ],
-    "colorCount": 2,
-    "sizes": [
-      {
-        "code": "kag217",
-        "displayCode": "695",
-        "name": "Example name"
-      },
-      {
-        "code": "kag912",
-        "displayCode": "824",
-        "name": "Example name"
-      }
-    ],
-    "sizeCount": 1,
-    "images": [
-      "https://image.uniqlo.com/example/83057.jpg",
-      "https://image.uniqlo.com/example/40775.jpg"
-    ],
-    "mainImage": "https://image.uniqlo.com/example/82798.jpg",
-    "subImages": [
-      "https://image.uniqlo.com/example/55146.jpg",
-      "https://image.uniqlo.com/example/72156.jpg"
-    ],
-    "flags": [
-      {
-        "code": "Example code",
-        "name": "Example name",
-        "type": "product_flag",
-        "detail": null,
-        "startsAt": "2026-01-15T10:00:00Z",
-        "endsAt": "2026-01-15T10:00:00Z"
-      }
-    ],
-    "flagCodes": [
-      "Example flag codes"
-    ],
-    "isNew": true,
     "isNewColor": false
   }
 ]

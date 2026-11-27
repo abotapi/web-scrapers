@@ -1,8 +1,8 @@
-# Curtsy Fashion Resale Scraper
+# Curtsy Scraper
 
-Scrape Curtsy, the US secondhand fashion marketplace: listings with brand, size, list vs original retail price, condition, photos and seller profile. Keyword and brand search, category browse, item and closet links, seller reviews, incremental monitoring, resume, MCP export.
+Scrape Curtsy secondhand fashion by keyword, brand, category or URL. Extract brands, sizes, listing and retail prices, conditions, photos, seller profiles and reviews. Supports item and closet links, incremental monitoring, resume and MCP export.
 
-**[Open Curtsy Fashion Resale Scraper on Apify](https://apify.com/abotapi/curtsy-app-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Curtsy Scraper on Apify](https://apify.com/abotapi/curtsy-app-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -60,10 +60,10 @@ Full details on the [scraper page](https://apify.com/abotapi/curtsy-app-scraper?
 | `brand` | string |
 | `brandId` | string |
 | `price` | integer |
-| `retailPrice` | integer |
+| `retailPrice` | null |
 | `suggestedPrice` | integer |
 | `priceWithFees` | float |
-| `shippingPrice` | integer |
+| `shippingPrice` | float |
 | `shippingCost` | float |
 | `size` | string |
 | `sizeCategory` | string |

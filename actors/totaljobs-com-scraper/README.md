@@ -1,8 +1,8 @@
-# Totaljobs Scraper
+# Totaljobs UK Scraper
 
-Scrape UK job listings from Totaljobs.com by keyword, location, filters, or URL. Extract 40+ fields including title, parsed salary range and period, employer, logo, GPS location, skills, employment type, full description, posting date, and apply link.
+Scrape Totaljobs.com UK job listings by keyword, location, filters or URL. Extract 40+ fields including job titles, salary ranges, pay periods, employers, logos, GPS coordinates, required skills, employment types, full descriptions, posting dates and apply links.
 
-**[Open Totaljobs Scraper on Apify](https://apify.com/abotapi/totaljobs-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Totaljobs UK Scraper on Apify](https://apify.com/abotapi/totaljobs-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

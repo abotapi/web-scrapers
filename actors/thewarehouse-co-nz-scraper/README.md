@@ -1,6 +1,6 @@
 # The Warehouse NZ Scraper
 
-Scrape The Warehouse New Zealand search results, category pages, and direct product URLs. Extract prices, availability, brand, images, breadcrumbs, attributes, product details, and optional customer reviews. Supports search mode, URL mode, sorting, pagination, and MCP connector export.
+Scrape The Warehouse NZ (thewarehouse.co.nz) products by keyword, category or URL. Extract prices, stock availability, brands, images, category paths, attributes and product details, with optional customer reviews. Supports sorting, pagination and MCP export.
 
 **[Open The Warehouse NZ Scraper on Apify](https://apify.com/abotapi/thewarehouse-co-nz-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/thewarehouse-co-nz-
 | `image` | string |
 | `images` | list |
 | `imageCount` | integer |
-| `ratingValue` | float |
+| `ratingValue` | integer |
 | `ratingCount` | null |
 | `reviewCount` | null |
 | `categoryPath` | list |

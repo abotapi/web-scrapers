@@ -1,6 +1,6 @@
 # Vogue Scraper
 
-Scrape Vogue fashion, beauty and culture articles with full text, runway shows, look galleries, designer archives and shopping picks with product details. Browse by channel, season or tag. Supports resume, incremental monitoring and MCP export.
+Scrape Vogue fashion, beauty and culture articles, runway shows, designer archives and shopping picks. Extract full text, look galleries and product details. Browse by channel, season or tag. Supports resume, incremental monitoring and MCP export.
 
 **[Open Vogue Scraper on Apify](https://apify.com/abotapi/vogue-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -74,6 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vogue-com-scraper?u
 | `keywords` | list |
 | `bodyText` | string |
 | `accessibleFree` | boolean |
+| `isBasedOn` | string |
 | `inLanguage` | string |
 | `thumbnailUrl` | string |
 | `wordCount` | integer |
@@ -89,7 +90,6 @@ Full details on the [scraper page](https://apify.com/abotapi/vogue-com-scraper?u
 | `templateType` | string |
 | `revisions` | integer |
 | `galleryImages` | integer |
-| `breadcrumbs` | list |
 
 ---
 

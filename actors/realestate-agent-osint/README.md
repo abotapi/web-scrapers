@@ -35,11 +35,6 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~realestate-agent-osint/ru
 | `includeReviews` | boolean | Reviews (agent level) |
 | `includeLicenceCheck` | boolean | Licence & disciplinary check |
 | `includeNetwork` | boolean | Co-listing network |
-| `includeAgencyData` | boolean | Agency profile block |
-| `includeCurrentListings` | boolean | Current listings |
-| `includeAgentWebsites` | boolean | Agency website profiles |
-| `includeMedia` | boolean | Media mentions |
-| `includeAgencyEntity` | boolean | Agency business entity (Australia) |
 | `aiAnalysis` | boolean | Deprecated option |
 | `suburbLeaderboard` | boolean | Suburb leaderboard |
 | `maxItems` | integer | Max results per run |
@@ -64,29 +59,11 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-agent-os
 | `name` | string |
 | `title` | string |
 | `phones` | list |
-| `phoneDetails` | list |
 | `emails` | list |
-| `emailDetails` | list |
 | `agencyName` | string |
 | `agencyGroup` | null |
 | `officeAddress` | string |
 | `socialLinks` | object |
-| `socialLinkDetails` | list |
-| `website` | null |
-| `agencyProfileUrl` | null |
-| `bio` | null |
-| `bioSource` | null |
-| `yearsExperienceStated` | null |
-| `yearsExperienceEvidence` | null |
-| `languages` | list |
-| `specialities` | list |
-| `agency` | object |
-| `currentListings` | object |
-| `nzStats` | list |
-| `servicedSuburbs` | list |
-| `nzRecentSales` | list |
-| `mediaMentions` | list |
-| `mentionLeads` | list |
 | `memberships` | list |
 | `suburbs` | list |
 | `region` | string |
@@ -96,6 +73,24 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-agent-os
 | `soldAnalysis` | object |
 | `statistics` | object |
 | `photo` | string |
+| `mode` | string |
+| `queryLabel` | string |
+| `awards` | list |
+| `reviews` | object |
+| `licence` | object |
+| `licenceCandidates` | list |
+| `score` | object |
+| `network` | object |
+| `matchConfidence` | integer |
+| `matchEvidence` | list |
+| `sources` | list |
+| `country` | string |
+| `soldHistory` | list |
+| `soldHistoryComplete` | boolean |
+| `unreadSections` | list |
+| `licenceCheck` | string |
+| `changeType` | string |
+| `changedFields` | list |
 
 ---
 

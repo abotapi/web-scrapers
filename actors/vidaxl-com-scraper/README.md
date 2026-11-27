@@ -50,7 +50,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vidaxl-com-scraper?
 | `recordId` | string |
 | `productId` | string |
 | `ean` | string |
-| `url` | string |
+| `url` | null |
 | `title` | string |
 | `brand` | string |
 | `sku` | string |
@@ -65,13 +65,6 @@ Full details on the [scraper page](https://apify.com/abotapi/vidaxl-com-scraper?
 | `imageUrl` | string |
 | `market` | string |
 | `marketHost` | string |
-| `description` | string |
-| `specifications` | object |
-| `imageUrls` | list |
-| `imageCount` | integer |
-| `availability` | string |
-| `stockStatus` | string |
-| `deliveryEstimate` | string |
 | `scrapedAt` | string |
 
 ---

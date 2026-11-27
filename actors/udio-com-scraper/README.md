@@ -1,6 +1,6 @@
 # Udio Scraper
 
-Collect public Udio tracks with the complete generation prompt, full lyrics, style tags, like and play counts, duration, artwork and a direct audio link. Search the catalogue by keyword and ordering, read a list of track addresses, or pull a public playlist in its original order.
+Scrape public Udio tracks by keyword, track URL or playlist. Extract song titles, complete generation prompts, lyrics, style tags, likes, plays, duration, artwork and direct audio links. Supports search sorting, bulk track URLs and playlists in their original order.
 
 **[Open Udio Scraper on Apify](https://apify.com/abotapi/udio-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

@@ -23,14 +23,14 @@
       "fiveStar": 69066
     },
     "ratingDistributionPercent": {
-      "oneStar": 1.79,
+      "oneStar": 1.81,
       "twoStar": 0.76,
-      "threeStar": 1.29,
-      "fourStar": 4.06,
-      "fiveStar": 89.05
+      "threeStar": 1.28,
+      "fourStar": 4.08,
+      "fiveStar": 89.02
     },
     "ratingDistributionTotal": 16554,
-    "negativeReviewShare": 2.57,
+    "negativeReviewShare": 2.58,
     "positiveReviewShare": 110.88,
     "reviewLanguages": [
       {
@@ -56,8 +56,8 @@
     "verifiedByGoogle": false,
     "verifiedPaymentMethod": true,
     "verifiedUserIdentity": false,
-    "replyPercentage": 80.67,
-    "averageDaysToReply": 0.78,
+    "replyPercentage": 80.53,
+    "averageDaysToReply": 0.77,
     "negativeReviewsWithRepliesCount": 336,
     "totalNegativeReviewsCount": 531,
     "lastReplyToNegativeReview": "Example last reply to negative review",

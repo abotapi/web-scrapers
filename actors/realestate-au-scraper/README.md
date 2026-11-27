@@ -60,7 +60,6 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-au-scrap
 | `url` | string |
 | `listingType` | string |
 | `propertyType` | string |
-| `status` | object |
 | `address` | object |
 | `coordinates` | object |
 | `price` | object |
@@ -89,9 +88,6 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-au-scrap
 | `scrapedAt` | string |
 | `auctionDate` | string |
 | `auctionDateDisplay` | string |
-| `badge` | string |
-| `dateListed` | string |
-| `dateListedPrecision` | string |
 
 ---
 

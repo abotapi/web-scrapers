@@ -1,22 +1,22 @@
 [
   {
     "kind": "listing",
-    "recordId": "59338",
-    "listingId": "50850",
-    "maskedId": "id81318159",
+    "recordId": "58344",
+    "listingId": "09147",
+    "maskedId": "ozxhknrl",
     "url": "https://www.hipcamp.com/example/27102",
     "title": "Example title",
-    "pricePerNight": 17.82,
-    "totalPricePerNight": 37.93,
+    "pricePerNight": 47,
+    "totalPricePerNight": 40.98,
     "currency": "USD",
     "recommendsPercentage": 82,
     "recommendsCount": 9016,
     "bookingsCount": 3599,
-    "favoritesCount": 6828,
+    "favoritesCount": 528,
     "campsitesCount": 27,
-    "landCategory": "farm",
-    "latitude": 40.11,
-    "longitude": -99.68,
+    "landCategory": "camping",
+    "latitude": 40.99,
+    "longitude": -99.02,
     "cityName": "Example city name",
     "countyName": "Example county name",
     "stateName": "Example state name",
@@ -27,7 +27,7 @@
       "rv"
     ],
     "isStarHost": false,
-    "summary": "user77@example.com",
+    "summary": "Example summary: mock text standing in for the real value. Same field and type, made-up content.",
     "tileSummary": "Example tile summary",
     "imageUrl": "https://hipcamp-res.cloudinary.com/example/43021.jpg",
     "photoFilenames": [
@@ -39,27 +39,27 @@
       "__typename": "Example __typename",
       "totalCampsitesCount": 99,
       "url": "Example url",
-      "id": "49347",
-      "maskedId": "id81318159",
+      "id": "68710",
+      "maskedId": "ozxhknrl",
       "uuid": "id23679361",
       "area": {
         "formatLong": "Example format long"
       },
       "coordinate": {
-        "latitude": 40.11,
-        "longitude": -99.68
+        "latitude": 40.99,
+        "longitude": -99.02
       },
       "minPricePerNight": {
         "format": "Example format",
         "symbol": "Example symbol",
         "minorAmount": 1971,
-        "amount": 26.84
+        "amount": 86
       },
       "totalPricePerNight": {
         "format": "Example format",
         "symbol": "Example symbol",
         "minorAmount": 1971,
-        "amount": 37.93
+        "amount": 40.98
       },
       "name": "Example name",
       "recommendsPercentage": 82,
@@ -67,14 +67,14 @@
       "hasEnoughRecommends": true,
       "ukGeoHierarchyWithoutCountry": null,
       "bookingsCount": 3599,
-      "favoritesCount": 6828,
+      "favoritesCount": 528,
       "cityName": "Example city name",
       "contextualPhotoCount": 0,
       "countyName": "Example county name",
       "stateName": "Example state name",
       "stateAbbrvName": "Example state abbrv name",
       "countryCode": "US",
-      "summary": "user77@example.com",
+      "summary": "Example summary: mock text standing in for the real value. Same field and type, made-up content.",
       "tileSummary": "Example tile summary",
       "distance": null,
       "allAccommodationKeys": [
@@ -84,23 +84,23 @@
       "isStarHost": false,
       "isHipbook": true,
       "isExternal": false,
-      "landCategory": "farm",
+      "landCategory": "camping",
       "coverPhoto": {
         "filename": "Example filename: mock text standing in for the real value. Same field and type, made-up content.",
-        "description": ""
+        "description": "Example description"
       },
       "topPhotos": [
         {
           "id": null,
           "uuid": "id23679361",
-          "description": null,
+          "description": "Example description",
           "filename": "Example filename: mock text standing in for the real value. Same field and type, made-up content.",
           "isContextual": false
         },
         {
           "id": null,
           "uuid": "id17439982",
-          "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+          "description": null,
           "filename": "Example filename: mock text standing in for the real value. Same field and type, made-up content.",
           "isContextual": false
         }

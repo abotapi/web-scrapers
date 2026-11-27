@@ -49,6 +49,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bol-com-scraper/run-sync-
 | `trafficBudgetMb` | integer | Traffic budget (MB) |
 | `preferDatacenter` | boolean | Prefer the cheaper connection first |
 | `autoDowngradeProxy` | boolean | Use the cheaper connection when possib |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -73,7 +79,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bol-com-scraper?utm
 | `categories` | list |
 | `categoryHierarchy` | list |
 | `price` | integer |
-| `list_price` | null |
+| `list_price` | integer |
 | `currency` | string |
 | `price_currency` | string |
 | `discount_percentage` | null |
@@ -81,10 +87,10 @@ Full details on the [scraper page](https://apify.com/abotapi/bol-com-scraper?utm
 | `buyBoxPriceRange` | object |
 | `alternative_prices` | list |
 | `isOnSpecial` | boolean |
-| `originalPrice` | null |
-| `savingsAmount` | null |
+| `originalPrice` | integer |
+| `savingsAmount` | integer |
 | `savingsPercent` | null |
-| `promoLabel` | null |
+| `promoLabel` | string |
 | `specialsCategory` | null |
 | `condition` | string |
 | `availability` | string |

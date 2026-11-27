@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/we-work-remotely-jo
 | `applyUrlDomain` | string |
 | `companyWebsiteUrl` | string |
 | `companyWebsiteDomain` | string |
-| `companyLogoUrl` | null |
+| `companyLogoUrl` | string |
 | `headquarters` | string |
 | `locationText` | string |
 | `region` | string |

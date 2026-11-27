@@ -84,12 +84,12 @@ Full details on the [scraper page](https://apify.com/abotapi/dubizzle-com-scrape
 | `isPremium` | boolean |
 | `coordinates` | object |
 | `tourUrl` | null |
-| `videoUrl` | string |
+| `videoUrl` | null |
 | `tour360` | null |
 | `featuredListing` | boolean |
 | `promoted` | boolean |
 | `highlightedAd` | boolean |
-| `building` | null |
+| `building` | object |
 | `neighborhoods` | object |
 | `hasWhatsappNumber` | boolean |
 | `agencySlug` | string |

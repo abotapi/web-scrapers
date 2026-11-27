@@ -60,7 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/monster-com?utm_sou
 | `title` | string |
 | `companyName` | string |
 | `companyUrl` | null |
-| `companyLogo` | string |
+| `companyLogo` | null |
 | `companyDescription` | string |
 | `location` | string |
 | `streetAddress` | string |
@@ -82,8 +82,8 @@ Full details on the [scraper page](https://apify.com/abotapi/monster-com?utm_sou
 | `educationRequirements` | null |
 | `employmentTypes` | list |
 | `employmentTypesText` | string |
-| `salaryMin` | null |
-| `salaryMax` | null |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
 | `salaryCurrency` | string |
 | `salaryUnit` | string |
 | `remote` | boolean |

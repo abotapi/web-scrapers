@@ -67,11 +67,11 @@ Full details on the [scraper page](https://apify.com/abotapi/casasbahia-com-br-s
 | `categoryName` | string |
 | `categoryPath` | list |
 | `categoryIds` | list |
-| `price` | float |
+| `price` | integer |
 | `originalPrice` | float |
 | `discountPercent` | integer |
 | `discountAmount` | float |
-| `listPrice` | float |
+| `listPrice` | integer |
 | `currency` | string |
 | `onSale` | boolean |
 | `cashPrice` | null |
@@ -93,8 +93,8 @@ Full details on the [scraper page](https://apify.com/abotapi/casasbahia-com-br-s
 | `sellerName` | string |
 | `sellerCount` | integer |
 | `offerCount` | integer |
-| `minOfferPrice` | float |
-| `maxOfferPrice` | float |
+| `minOfferPrice` | integer |
+| `maxOfferPrice` | integer |
 | `image` | string |
 | `images` | list |
 | `videos` | list |

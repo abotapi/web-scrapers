@@ -50,7 +50,7 @@ Full details on the [scraper page](https://apify.com/abotapi/idealo-de-price-com
 | `category` | string |
 | `gtin` | null |
 | `lowPrice` | float |
-| `highPrice` | integer |
+| `highPrice` | float |
 | `currency` | string |
 | `priceFormatted` | string |
 | `offerCount` | integer |

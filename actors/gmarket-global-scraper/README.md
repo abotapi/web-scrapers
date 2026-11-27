@@ -94,7 +94,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gmarket-global-scra
 | `discountRatePercent` | integer |
 | `isOnSpecial` | boolean |
 | `isBigSmilePromo` | boolean |
-| `bigSmileImageUrl` | string |
+| `bigSmileImageUrl` | null |
 | `isSponsored` | boolean |
 
 ---

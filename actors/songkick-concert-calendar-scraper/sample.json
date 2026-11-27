@@ -49,6 +49,10 @@
       {
         "vendor": "Example vendor",
         "saleStatus": "Example sale status"
+      },
+      {
+        "vendor": "Example vendor",
+        "saleStatus": "Example sale status"
       }
     ],
     "ticketUrl": "https://www.songkick.com/example/70880",

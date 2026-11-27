@@ -9,15 +9,15 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "categorySpecificDescription": "Example category specific description: mock text standing in for the real value. Same field and type, made-up content.",
     "thinContent": false,
-    "price": 13995,
-    "priceCents": 9907527,
-    "priceType": "MIN_BID",
-    "city": "Diest",
+    "price": 4995,
+    "priceCents": 907527,
+    "priceType": "FIXED",
+    "city": "Lommel",
     "countryName": "Example country name",
     "countryAbbreviation": null,
     "country": "BE",
-    "latitude": 44.37,
-    "longitude": 4.98,
+    "latitude": 44.57,
+    "longitude": 5.2,
     "distanceMeters": -4257,
     "location": "Example location",
     "date": "Example date",
@@ -39,7 +39,7 @@
         "extraExtraLargeUrl": "https://images.2dehands.com/example/54991.jpg",
         "aspectRatio": {
           "width": 5,
-          "height": 36
+          "height": 9
         }
       },
       {
@@ -52,7 +52,7 @@
         "extraExtraLargeUrl": "https://images.2dehands.com/example/99797.jpg",
         "aspectRatio": {
           "width": 4,
-          "height": 71
+          "height": 8
         }
       }
     ],
@@ -65,6 +65,7 @@
       "sellerName": "Example seller name",
       "showSoiUrl": true,
       "showWebsiteUrl": false,
+      "sellerLogoUrl": "Example seller logo url: mock text standing in for the real value. Same field and type, made-up content.",
       "isVerified": false
     },
     "categoryId": 15,
@@ -75,7 +76,7 @@
     "reserved": false,
     "extendedAttributes": [
       {
-        "key": "transmission",
+        "key": "Example key",
         "value": "Example value",
         "values": [
           "Example values"
@@ -85,14 +86,13 @@
         "key": "Example key",
         "value": "Example value",
         "values": [
-          "Example values",
           "Example values"
         ]
       }
     ],
     "traits": [
-      "dag_topper_3days",
-      "PACKAGE_PREMIUM"
+      "MICROTIP",
+      "EXTRA_BRANDING"
     ],
     "verticals": [
       "cars",

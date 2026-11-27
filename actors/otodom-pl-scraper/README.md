@@ -44,6 +44,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~otodom-pl-scraper/run-syn
 | `maxListings` | integer | Max listings (total) |
 | `fetchDetails` | boolean | Fetch detail pages (richer data, slowe |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -62,38 +68,38 @@ Full details on the [scraper page](https://apify.com/abotapi/otodom-pl-scraper?u
 | `estate` | string |
 | `priceTotal` | integer |
 | `priceCurrency` | string |
-| `pricePerSquareMeter` | integer |
+| `pricePerSquareMeter` | float |
 | `rentPrice` | integer |
-| `rentAdditional` | integer |
+| `rentAdditional` | null |
 | `deposit` | null |
-| `areaInSquareMeters` | integer |
+| `areaInSquareMeters` | float |
 | `rooms` | integer |
 | `floor` | string |
-| `buildingFloors` | integer |
-| `buildYear` | integer |
-| `marketType` | string |
-| `ownership` | string |
-| `buildingType` | string |
-| `buildingMaterial` | string |
-| `heating` | string |
-| `condition` | string |
+| `buildingFloors` | null |
+| `buildYear` | null |
+| `marketType` | null |
+| `ownership` | null |
+| `buildingType` | null |
+| `buildingMaterial` | null |
+| `heating` | null |
+| `condition` | null |
 | `extras` | list |
 | `images` | list |
-| `dateModified` | string |
-| `agencyUrl` | string |
-| `agencyLicenseNumber` | string |
+| `dateModified` | null |
+| `agencyUrl` | null |
+| `agencyLicenseNumber` | null |
 | `subdistrict` | null |
 | `windowsType` | null |
-| `city` | string |
-| `province` | string |
+| `city` | null |
+| `province` | null |
 | `district` | string |
 | `street` | string |
 | `postalCode` | null |
-| `latitude` | float |
-| `longitude` | float |
+| `latitude` | null |
+| `longitude` | null |
 | `agencyName` | string |
 | `advertiserType` | string |
-| `contactName` | string |
+| `contactName` | null |
 | `phone` | null |
 
 ---

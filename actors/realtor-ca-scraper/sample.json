@@ -1,8 +1,8 @@
 [
   {
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "propertyId": "66909116",
-    "mlsNumber": "w20826788",
+    "propertyId": "07757727",
+    "mlsNumber": "w41796708",
     "url": "https://www.realtor.ca/example/2424",
     "listingType": "buy",
     "propertyType": "condo",
@@ -24,11 +24,11 @@
       "street": "Example street",
       "city": "Mississauga",
       "province": "Example province",
-      "postalCode": "l3e0e5"
+      "postalCode": "l9a9a5"
     },
     "coordinates": {
       "latitude": 54.49,
-      "longitude": -62.06
+      "longitude": -62.11
     },
     "price": {
       "display": "Example display",
@@ -58,7 +58,7 @@
     "agents": [
       {
         "name": "Example name",
-        "id": "8560278",
+        "id": "4394899",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "organizationType": "Firm",
@@ -67,7 +67,24 @@
         "position": "Example position",
         "profileUrl": "https://www.realtor.ca/example/94295",
         "organization": "Example organization",
-        "organizationId": "161699",
+        "organizationLogo": "https://cdn.realtor.ca/example/63960.jpg",
+        "organizationId": "470461",
+        "organizationDesignation": "Example organization designation",
+        "organizationPhone": "+1 555 0100"
+      },
+      {
+        "name": "Example name",
+        "id": "4125978",
+        "firstName": "Example first name",
+        "lastName": "Example last name",
+        "organizationType": "Firm",
+        "organizationUrl": "https://www.realtor.ca/example/54748",
+        "phone": "+1 555 0100",
+        "position": "Example position",
+        "profileUrl": "https://www.realtor.ca/example/58336",
+        "organization": "Example organization",
+        "organizationLogo": "https://cdn.realtor.ca/example/88728.jpg",
+        "organizationId": "613721",
         "organizationDesignation": "Example organization designation",
         "organizationPhone": "+1 555 0100"
       }

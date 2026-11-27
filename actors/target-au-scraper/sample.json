@@ -1,7 +1,7 @@
 [
   {
     "kind": "product",
-    "id": "w8231954899",
+    "id": "w8719211687",
     "name": "Example name",
     "title": "Example title",
     "url": "https://www.target.com.au/example/93153",
@@ -32,20 +32,20 @@
       "Example breadcrumbs",
       "Example breadcrumbs"
     ],
-    "topLevelCategory": "Men",
-    "merchDepartmentCode": "542",
+    "topLevelCategory": "Women",
+    "merchDepartmentCode": "745",
     "productType": "normal",
     "availability": "NORMAL",
     "groupIds": [
-      "w2688645",
-      "w0777323"
+      "w412239",
+      "w794120"
     ],
     "colour": "Example colour",
-    "colourVariantCode": "99786237",
-    "sizeVariantCode": "60306568",
+    "colourVariantCode": "68533955",
+    "sizeVariantCode": "36150434",
     "inStock": true,
-    "availableOnlineQty": 5,
-    "availableStoreQty": 75,
+    "availableOnlineQty": 14,
+    "availableStoreQty": 435,
     "bulkyProduct": false,
     "targetExclusive": false,
     "onlineExclusive": false,

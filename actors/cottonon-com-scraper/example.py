@@ -1,4 +1,4 @@
-"""Cotton On Scraper: minimal example. Docs: https://apify.com/abotapi/cottonon-com-scraper
+"""Cotton On Group Scraper: minimal example. Docs: https://apify.com/abotapi/cottonon-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

@@ -1,13 +1,9 @@
 [
   {
-    "propertyId": "829840145",
+    "propertyId": "198454166",
     "url": "https://www.realestate.com.au/example/41457",
     "listingType": "buy",
     "propertyType": "apartment",
-    "status": {
-      "label": "Example label",
-      "type": "new_listing"
-    },
     "address": {
       "street": "Example street",
       "suburb": "Example suburb",
@@ -16,8 +12,8 @@
       "full": "Example full"
     },
     "coordinates": {
-      "latitude": -27.43,
-      "longitude": 164.82
+      "latitude": -27.44,
+      "longitude": 164.81
     },
     "price": {
       "display": "Example display"
@@ -31,7 +27,7 @@
       "hasPool": false,
       "hasGarage": false
     },
-    "landSize": 638,
+    "landSize": 98,
     "landSizeUnit": "m2",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "headline": "Example headline",
@@ -51,14 +47,14 @@
           "isFloorplan": false
         },
         {
-          "url": "https://img.youtube.com/example/3976.jpg",
+          "url": "https://i3.au.reastatic.net/example/3976.jpg",
           "isFloorplan": false
         }
       ],
       "floorplanUrl": "https://i3.au.reastatic.net/example/5859.jpg"
     },
     "agent": {
-      "id": "87867",
+      "id": "720036",
       "name": "Example name",
       "phone": "+1 555 0100",
       "officePhone": "+1 555 0100",
@@ -71,7 +67,7 @@
     },
     "agents": [
       {
-        "id": "87867",
+        "id": "720036",
         "name": "Example name",
         "phone": "+1 555 0100",
         "officePhone": "+1 555 0100",
@@ -81,30 +77,18 @@
         "photoUrl": "https://i3.au.reastatic.net/example/91259.jpg",
         "profileUrl": "https://www.realestate.com.au/example/23143",
         "powerProfile": true
-      },
-      {
-        "id": "4273441",
-        "name": "Example name",
-        "phone": "+1 555 0100",
-        "officePhone": "+1 555 0100",
-        "mobilePhone": "+1 555 0100",
-        "email": "user32@example.com",
-        "jobTitle": "Example job title",
-        "photoUrl": "https://i3.au.reastatic.net/example/1526.jpg",
-        "profileUrl": "https://www.realestate.com.au/example/56349",
-        "powerProfile": false
       }
     ],
     "agency": {
       "name": "Example name",
-      "id": "MZLZZU",
+      "id": "TCMLHR",
       "phone": "+1 555 0100",
       "email": "user75@example.com",
-      "website": "http://www.morton.com.au/example/37340",
-      "address": "Example address",
+      "website": "http://www.sothebysrealty.com/example/37340",
+      "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
       "addressStructured": {
         "streetAddress": "Example street address",
-        "postcode": "1565",
+        "postcode": "9692",
         "suburb": "Example suburb",
         "state": "NSW"
       },
@@ -126,24 +110,21 @@
       }
     ],
     "constructionStatus": "established",
-    "productDepth": "signature",
+    "productDepth": "standard",
     "featured": false,
-    "agencyListingId": "7p01905",
+    "agencyListingId": "82467890",
     "channel": "buy",
     "isBuy": true,
     "isRent": false,
     "isSold": false,
     "isProject": false,
     "tier": {
-      "signature": true,
+      "signature": false,
       "midtier": false,
-      "standard": false
+      "standard": true
     },
     "scrapedAt": "2026-01-15T10:00:00Z",
     "auctionDate": "2026-01-15T10:00:00Z",
-    "auctionDateDisplay": "Example auction date display",
-    "badge": "Example badge",
-    "dateListed": "+1 555 0100",
-    "dateListedPrecision": "+1 555 0100"
+    "auctionDateDisplay": "Example auction date display"
   }
 ]

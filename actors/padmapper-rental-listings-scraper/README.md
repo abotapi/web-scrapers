@@ -68,7 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/padmapper-rental-li
 | `bathroomsMax` | integer |
 | `squareFeetMin` | null |
 | `squareFeetMax` | null |
-| `dateAvailable` | null |
+| `dateAvailable` | string |
 | `address` | string |
 | `city` | string |
 | `state` | string |

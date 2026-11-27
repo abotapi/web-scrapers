@@ -27,9 +27,11 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~commercialguru-sg-scraper
 | `mode` | string | Mode |
 | `listing_type` | string | Listing Type |
 | `property_type` | string | Property Type |
+| `property_types` | array | Property Types (multi-select) |
 | `locations` | array | Locations |
 | `search` | string | Location Search |
 | `district` | string | District Code |
+| `districts` | array | Districts (multi-select) |
 | `min_price` | integer | Min Price (SGD) |
 | `max_price` | integer | Max Price (SGD) |
 | `min_floor_area` | integer | Min Floor Area (sqft) |
@@ -41,6 +43,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~commercialguru-sg-scraper
 | `fetch_details` | boolean | Fetch detail pages |
 | `max_properties` | integer | Max Properties |
 | `max_pages` | integer | Max Pages |
+| `verified_listings_only` | boolean | Verified listings only |
 | `proxy` | object | Proxy Configuration |
 
 `*` required

@@ -55,7 +55,7 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `url` | string |
 | `brand` | string |
 | `price` | integer |
-| `listPrice` | null |
+| `listPrice` | integer |
 | `currency` | string |
 | `rating` | float |
 | `reviewsCount` | integer |
@@ -76,7 +76,7 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `images` | list |
 | `thumbnailImage` | string |
 | `sponsored` | boolean |
-| `promoLabel` | null |
+| `promoLabel` | string |
 | `searchMode` | string |
 | `originalAsin` | string |
 | `loadedCountryCode` | string |

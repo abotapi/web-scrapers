@@ -9,14 +9,14 @@
     "imageUrl": "https://hnau.imgix.net/example/76512.jpg",
     "rating": 4.18,
     "reviewCount": 375,
-    "promotion": null,
+    "promotion": "Example promotion",
     "searchMode": "search",
     "source": "Example source",
     "price": 1102,
     "currency": "AUD",
-    "wasPrice": null,
-    "discountAmount": 0,
-    "discountPercent": 0,
+    "wasPrice": 5099,
+    "discountAmount": 3122,
+    "discountPercent": 44.76,
     "urlKey": "id23195250",
     "urlSuffix": "Example url suffix",
     "hidePrice": 0,
@@ -28,7 +28,10 @@
       "__typename": "Example __typename"
     },
     "offers": {
-      "bonus": null,
+      "bonus": {
+        "type": "Bonus",
+        "title": "Example title"
+      },
       "cashback": null,
       "standout": null
     },
@@ -40,15 +43,18 @@
           "__typename": "Example __typename"
         },
         "discount": {
-          "amount_off": 0,
-          "percent_off": 0,
+          "amount_off": 1558,
+          "percent_off": 27.07,
           "__typename": "Example __typename"
         },
         "__typename": "Example __typename"
       },
       "__typename": "Example __typename"
     },
+    "promotionData": {
+      "name": "Example name"
+    },
     "title": "Example title",
-    "isOnSpecial": false
+    "isOnSpecial": true
   }
 ]

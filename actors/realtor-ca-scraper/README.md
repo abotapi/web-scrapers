@@ -1,6 +1,6 @@
 # Realtor.ca Scraper
 
-Scrape Realtor.ca property listings with prices, descriptions, images, agent and brokerage details, coordinates, open house times, building features, and more.
+Scrape Realtor.ca real estate listings across Canada. Extract property prices, descriptions, photos, agent contacts, brokerage details, GPS coordinates, open house schedules, building features and listing details. Ideal for property research, price comparison and market analysis.
 
 **[Open Realtor.ca Scraper on Apify](https://apify.com/abotapi/realtor-ca-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

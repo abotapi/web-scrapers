@@ -57,8 +57,8 @@ Full details on the [scraper page](https://apify.com/abotapi/craigslist-classifi
 | `postingUuid` | string |
 | `title` | string |
 | `url` | string |
-| `price` | null |
-| `priceString` | null |
+| `price` | integer |
+| `priceString` | string |
 | `currency` | string |
 | `categoryId` | integer |
 | `categoryAbbr` | string |

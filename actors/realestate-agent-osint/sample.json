@@ -13,17 +13,8 @@
     "phones": [
       "+1 555 0100"
     ],
-    "phoneDetails": [],
     "emails": [
       "user57@example.com"
-    ],
-    "emailDetails": [
-      {
-        "value": "user65@example.com",
-        "kind": "personal",
-        "source": "reiwa",
-        "basis": "Example basis"
-      }
     ],
     "agencyName": "Example agency name",
     "agencyGroup": null,
@@ -33,111 +24,6 @@
       "linkedin": "https://au.linkedin.com/example/39627",
       "website": "http://www.banovichhillman.com.au/example/52916"
     },
-    "socialLinkDetails": [
-      {
-        "platform": "facebook",
-        "url": "https://www.facebook.com/example/64673",
-        "kind": "personal",
-        "source": "reiwa"
-      },
-      {
-        "platform": "linkedin",
-        "url": "https://au.linkedin.com/example/50741",
-        "kind": "personal",
-        "source": "reiwa"
-      }
-    ],
-    "website": null,
-    "agencyProfileUrl": null,
-    "bio": null,
-    "bioSource": null,
-    "yearsExperienceStated": null,
-    "yearsExperienceEvidence": null,
-    "languages": [],
-    "specialities": [],
-    "agency": {
-      "name": "Example name",
-      "website": "http://www.banovichhillman.com.au/example/52916",
-      "email": "user63@example.com",
-      "emailKind": "Example email kind",
-      "phone": "+1 555 0100",
-      "address": "Example address",
-      "logoUrl": "https://rimh2.domainstatic.com.au/example/27243.jpg",
-      "profileTier": "branded",
-      "teamSize": 9,
-      "team": [
-        {
-          "name": "Example name",
-          "role": null,
-          "profileUrl": "https://www.domain.com.au/example/69347"
-        },
-        {
-          "name": "Example name",
-          "role": null,
-          "profileUrl": "https://www.domain.com.au/example/51768"
-        }
-      ],
-      "source": "domain",
-      "entity": {
-        "abn": "23301621183",
-        "entityName": "Example entity name",
-        "entityType": "Example entity type",
-        "status": "Active",
-        "statusSince": "2026-01-15",
-        "gstRegistered": true,
-        "gstRegisteredSince": "2026-01-15",
-        "businessNames": [
-          "Example business names",
-          "Example business names: mock text standing in for the real value. Same field and type, made-up content."
-        ],
-        "state": "WA",
-        "postcode": "6479",
-        "source": "abr",
-        "basis": "Example basis: mock text standing in for the real value. Same field and type, made-up content.",
-        "confirmed": true,
-        "url": "https://abr.business.gov.au/example/64673"
-      },
-      "entityCandidates": []
-    },
-    "currentListings": {
-      "count": 83,
-      "listingsRead": 16,
-      "suburbs": [
-        {
-          "suburb": "Example suburb",
-          "count": 2
-        },
-        {
-          "suburb": "Example suburb",
-          "count": 1
-        }
-      ],
-      "propertyTypes": [
-        {
-          "type": "house",
-          "count": 83
-        },
-        {
-          "type": "apartment",
-          "count": 1
-        }
-      ],
-      "priceTexts": [
-        "Example price texts",
-        "Example price texts"
-      ],
-      "auctionShare": 0,
-      "sampleUrls": [
-        "https://www.domain.com.au/example/97810",
-        "https://www.domain.com.au/example/24106"
-      ],
-      "source": "domain"
-    },
-    "nzStats": [],
-    "servicedSuburbs": [],
-    "nzRecentSales": [],
-    "mediaMentions": [],
-    "mentionLeads": [],
     "memberships": [
       {
         "agencyName": "Example agency name",
@@ -220,7 +106,7 @@
       "time": {
         "firstSale": "2026-01-15",
         "lastSale": "2026-01-15",
-        "activeYears": 0.64,
+        "activeYears": 0.72,
         "perYear": [
           {
             "year": "4762",
@@ -241,7 +127,7 @@
           "count": 83
         },
         {
-          "method": "sold",
+          "method": "Example method",
           "count": 1
         }
       ]
@@ -252,7 +138,7 @@
       "rmaSoldListings": 46,
       "rmaForSale": 89,
       "rmaAverageDaysOnMarket": 11,
-      "rmaAveragePrice": 2152440.0,
+      "rmaAveragePrice": 2073459.13,
       "rmaTotalSalesValue": 98119502,
       "rmaHasEmailAddress": true,
       "rmaPhoto": "https://cdn.ratemyagent.com.au/example/21651.jpg",
@@ -271,7 +157,7 @@
       "domainTotalSold": 23,
       "domainTotalForRent": 0,
       "domainTotalLeased": 0,
-      "domainAverageDaysOnMarket": 24.28,
+      "domainAverageDaysOnMarket": 24.19,
       "domainAverageSoldPrice": 5291623,
       "domainHasEmail": true,
       "reiwaAgentId": "63435",
@@ -283,10 +169,304 @@
       "reiwaLeasedTotal": null,
       "reiwaListingsSold12m": "85",
       "reiwaMedianSalePrice": "Example reiwa median sale price",
-      "reiwaMedianDaysOnMarket": "11",
+      "reiwaMedianDaysOnMarket": "25",
       "rmaAgentCode": "Example rma agent code",
       "reiwaPhoto": "https://imagecdn.reiwa.com.au/example/81528.jpg"
     },
-    "photo": "https://cdn.ratemyagent.com.au/example/63339.jpg"
+    "photo": "https://cdn.ratemyagent.com.au/example/63339.jpg",
+    "mode": "suburbs",
+    "queryLabel": "Example query label",
+    "awards": [
+      {
+        "title": "Example title",
+        "period": "0113",
+        "rank": null
+      },
+      {
+        "title": "Example title",
+        "period": "9430",
+        "rank": null
+      }
+    ],
+    "reviews": {
+      "count": 623,
+      "average": 3.5,
+      "bayesian": 4.79,
+      "confidence": 0.76,
+      "byRole": {
+        "VENDOR": 54,
+        "BUYER": 9
+      },
+      "textsAnalysed": 36,
+      "themes": [
+        {
+          "aspect": "Example aspect",
+          "count": 83,
+          "positive": 69,
+          "negative": 0,
+          "neutral": 0,
+          "positiveShare": 1,
+          "fromRating": 0,
+          "sampleQuote": {
+            "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+            "date": "2026-01-15T10:00:00Z",
+            "role": "VENDOR",
+            "rating": 9,
+            "source": "rma",
+            "basis": "Example basis"
+          },
+          "counterQuote": null
+        },
+        {
+          "aspect": "Example aspect",
+          "count": 1,
+          "positive": 5,
+          "negative": 0,
+          "neutral": 0,
+          "positiveShare": 8,
+          "fromRating": 0,
+          "sampleQuote": {
+            "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+            "date": "2026-01-15T10:00:00Z",
+            "role": "VENDOR",
+            "rating": 3,
+            "source": "domain",
+            "basis": "Example basis"
+          },
+          "counterQuote": null
+        }
+      ],
+      "recent": [
+        {
+          "rating": 9,
+          "date": "2026-01-15T10:00:00Z",
+          "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+          "role": "VENDOR",
+          "branch": null,
+          "source": "rma"
+        },
+        {
+          "rating": 3,
+          "date": "2026-01-15T10:00:00Z",
+          "text": "Example text",
+          "role": "VENDOR",
+          "branch": null,
+          "source": "rma"
+        }
+      ],
+      "highlights": {
+        "positive": [
+          {
+            "rating": 9,
+            "date": "2026-01-15T10:00:00Z",
+            "role": "VENDOR",
+            "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+            "branch": null
+          },
+          {
+            "rating": 3,
+            "date": "2026-01-15T10:00:00Z",
+            "role": "VENDOR",
+            "text": "Example text",
+            "branch": null
+          }
+        ],
+        "negative": []
+      },
+      "anomalies": [],
+      "sources": [
+        "domain",
+        "rma"
+      ]
+    },
+    "licence": {
+      "register": "Example register",
+      "jurisdiction": "WA",
+      "licenceNumber": "64575",
+      "licenceType": "Example licence type",
+      "status": "Granted",
+      "granted": null,
+      "expires": "2026-01-15T10:00:00Z",
+      "disciplinary": {
+        "flagged": false,
+        "items": [],
+        "sourceUrl": null,
+        "matchConfidence": 7
+      },
+      "sourceUrl": "https://ols.demirs.wa.gov.au/example/92684"
+    },
+    "licenceCandidates": [],
+    "score": {
+      "overall": 27,
+      "uncapped": 24,
+      "pillars": {
+        "performance": {
+          "percentile": 87,
+          "confidence": 9,
+          "drivers": [
+            {
+              "pillar": "performance",
+              "metric": "Example metric",
+              "value": 15,
+              "percentile": 87,
+              "weight": 0.41,
+              "label": "Example label: mock text standing in for the real value. Same field and type, made-up content.",
+              "source": "Example source",
+              "impact": 0
+            },
+            {
+              "pillar": "performance",
+              "metric": "Example metric",
+              "value": 45605207,
+              "percentile": 57,
+              "weight": 0.25,
+              "label": "Example label: mock text standing in for the real value. Same field and type, made-up content.",
+              "source": "Example source",
+              "impact": 0
+            }
+          ],
+          "reason": null
+        },
+        "results": {
+          "percentile": null,
+          "confidence": 0,
+          "drivers": [],
+          "reason": "Example reason: mock text standing in for the real value. Same field and type, made-up content."
+        },
+        "reputation": {
+          "percentile": 87,
+          "confidence": 0.76,
+          "drivers": [
+            {
+              "pillar": "reputation",
+              "metric": "Example metric",
+              "value": "2026-01-15T10:00:00Z",
+              "percentile": null,
+              "weight": 0.19,
+              "label": "Example label",
+              "source": "Example source",
+              "impact": -2.36
+            },
+            {
+              "pillar": "reputation",
+              "metric": "rating",
+              "value": 3.73,
+              "percentile": 57,
+              "weight": 0.52,
+              "label": "Example label: mock text standing in for the real value. Same field and type, made-up content.",
+              "source": "Example source",
+              "impact": 0
+            }
+          ],
+          "reason": null
+        },
+        "experience": {
+          "percentile": 87,
+          "confidence": 0.69,
+          "drivers": [
+            {
+              "pillar": "experience",
+              "metric": "awards",
+              "value": 15,
+              "percentile": null,
+              "weight": 0,
+              "label": "Example label",
+              "source": "Example source",
+              "impact": 2.58
+            },
+            {
+              "pillar": "experience",
+              "metric": "Example metric",
+              "value": "Example value",
+              "percentile": null,
+              "weight": 0,
+              "label": "Example label",
+              "source": "Example source",
+              "impact": 1.7
+            }
+          ],
+          "reason": null
+        }
+      },
+      "confidence": 0.85,
+      "peerGroup": "Example peer group",
+      "drivers": [
+        {
+          "pillar": "experience",
+          "metric": "awards",
+          "value": 15,
+          "percentile": null,
+          "weight": 0,
+          "label": "Example label",
+          "source": "Example source",
+          "impact": 2.58
+        },
+        {
+          "pillar": "reputation",
+          "metric": "Example metric",
+          "value": "2026-01-15T10:00:00Z",
+          "percentile": null,
+          "weight": 0.11,
+          "label": "Example label",
+          "source": "Example source",
+          "impact": -2.34
+        }
+      ],
+      "cappedByDisciplinary": false
+    },
+    "network": {
+      "partnerCount": 0,
+      "inRunPartnerCount": 0,
+      "topPartners": [],
+      "listingsAnalysed": 47,
+      "htmlKey": "Example html key"
+    },
+    "matchConfidence": 7,
+    "matchEvidence": [
+      {
+        "rule": "Example rule",
+        "detail": "Example detail: mock text standing in for the real value. Same field and type, made-up content.",
+        "confidence": 0.95
+      },
+      {
+        "rule": "Example rule",
+        "detail": "Example detail: mock text standing in for the real value. Same field and type, made-up content.",
+        "confidence": 0.73
+      }
+    ],
+    "sources": [
+      "rma",
+      "domain"
+    ],
+    "country": "au",
+    "soldHistory": [
+      {
+        "address": "Example address",
+        "suburb": "Example suburb",
+        "soldDate": "2026-01-15T10:00:00Z",
+        "price": 8535828,
+        "method": "Example method",
+        "leadAgent": "Example lead agent",
+        "supportAgents": [],
+        "source": "rma",
+        "url": "https://www.ratemyagent.com.au/example/64673"
+      },
+      {
+        "address": "Example address",
+        "suburb": "Example suburb",
+        "soldDate": "2026-01-15T10:00:00Z",
+        "price": 2046263,
+        "method": "Example method",
+        "leadAgent": "Example lead agent",
+        "supportAgents": [],
+        "source": "rma",
+        "url": "https://www.ratemyagent.com.au/example/50741"
+      }
+    ],
+    "soldHistoryComplete": true,
+    "unreadSections": [],
+    "licenceCheck": "matched",
+    "changeType": "NEW",
+    "changedFields": []
   }
 ]

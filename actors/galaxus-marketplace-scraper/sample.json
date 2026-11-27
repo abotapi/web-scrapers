@@ -1,10 +1,10 @@
 [
   {
     "recordType": "product",
-    "id": "57008301",
+    "id": "73573774",
     "productId": 85203680,
     "name": "Example name",
-    "brand": "Lenovo",
+    "brand": "HP",
     "productTypeName": "Example product type name",
     "productTypeId": 9,
     "url": "https://www.galaxus.ch/example/47442",
@@ -13,25 +13,23 @@
       "https://www.galaxus.ch/example/8178.jpg",
       "https://www.galaxus.ch/example/24796.jpg"
     ],
-    "price": 479,
-    "priceExclVat": 376.48,
+    "price": 4979,
+    "priceExclVat": 1414.41,
     "currency": "CHF",
-    "oldPrice": 807,
-    "discountPercent": 71,
-    "ratingAverage": 4.16,
-    "ratingCount": 702,
+    "oldPrice": null,
+    "discountPercent": null,
+    "ratingAverage": 3.86,
+    "ratingCount": 72,
     "availability": "TICK",
     "stock": {
       "stockCount": null,
       "stockStatus": null,
       "expectedDelivery": null
     },
-    "soldCount": 98,
-    "promotionType": "SELLOUT",
-    "promotionRemainingDays": 85,
-    "labels": [
-      "DISCOUNT"
-    ],
+    "soldCount": null,
+    "promotionType": null,
+    "promotionRemainingDays": null,
+    "labels": [],
     "nameFull": "Example name full",
     "inStock": true,
     "category": "Notebooks",

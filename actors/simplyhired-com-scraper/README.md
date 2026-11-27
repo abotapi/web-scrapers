@@ -74,11 +74,11 @@ Full details on the [scraper page](https://apify.com/abotapi/simplyhired-com-scr
 | `jobTypes` | list |
 | `workSettings` | list |
 | `remoteAttributes` | list |
-| `salary` | null |
-| `salaryMin` | null |
-| `salaryMax` | null |
-| `salaryCurrency` | null |
-| `salaryPeriod` | null |
+| `salary` | string |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
+| `salaryCurrency` | string |
+| `salaryPeriod` | string |
 | `compensation` | null |
 | `snippet` | string |
 | `descriptionHtml` | string |

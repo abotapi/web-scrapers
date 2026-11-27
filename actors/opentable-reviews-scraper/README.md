@@ -78,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/opentable-reviews-s
 | `restaurantReplyText` | null |
 | `reviewerName` | string |
 | `reviewerInitials` | string |
-| `reviewerIsVip` | boolean |
+| `reviewerIsVip` | null |
 | `reviewerLocation` | string |
 | `reviewerApprovedReviewCount` | integer |
 | `reviewerProfileColor` | string |

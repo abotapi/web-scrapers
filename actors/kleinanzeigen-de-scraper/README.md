@@ -44,6 +44,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kleinanzeigen-de-scraper/
 | `maxListings` | integer | Max listings total |
 | `fetchDetails` | boolean | Fetch full ad details |
 | `proxy` | object | Proxy configuration |
+| `recheckUnchangedAds` | boolean | Re-read unchanged ads (incremental  de |
 
 `*` required
 
@@ -90,7 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/kleinanzeigen-de-sc
 | `street` | null |
 | `adStatus` | string |
 | `sellerSatisfaction` | string |
-| `sellerFriendliness` | null |
+| `sellerFriendliness` | string |
 | `sellerReliability` | string |
 | `sellerBadges` | list |
 | `rentCold` | null |

@@ -1,6 +1,6 @@
 # Hepsiemlak Scraper
 
-Scrape hepsiemlak.com sale and rental listings by city or district, or paste listing links. Every row carries price, area, rooms, seller and location. Detail enrichment adds specs, description and contact.
+Scrape Hepsiemlak (hepsiemlak.com) property listings for sale and rent across Turkey. Search by city, district or listing URL. Extract prices, property sizes, rooms, seller details and locations. Optional enrichment adds full specifications, descriptions and contact information.
 
 **[Open Hepsiemlak Scraper on Apify](https://apify.com/abotapi/hepsiemlak-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

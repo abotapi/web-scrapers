@@ -1,4 +1,4 @@
-"""AniList Anime & Manga Scraper: minimal example. Docs: https://apify.com/abotapi/anilist-anime-manga-scraper
+"""AniList Scraper: minimal example. Docs: https://apify.com/abotapi/anilist-anime-manga-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

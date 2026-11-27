@@ -1,11 +1,11 @@
 [
   {
-    "code": "17889",
+    "code": "467668",
     "name": "Example name",
     "title": "Example title",
     "englishName": "Example english name",
     "url": "https://www.costco.com.au/example/13336",
-    "brand": "SWISSWIN",
+    "brand": "mbeat",
     "price": 57.39,
     "priceFormatted": "Example price formatted",
     "currency": "AUD",
@@ -14,7 +14,7 @@
     "priceRange": null,
     "priceHidden": false,
     "membershipRequired": false,
-    "averageRating": 5.89,
+    "averageRating": 6.02,
     "numberOfReviews": 76,
     "summary": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -23,7 +23,7 @@
     "returns": "Example returns: mock text standing in for the real value. Same field and type, made-up content.",
     "categories": [
       "Example categories",
-      "Example categories"
+      "MBEAT"
     ],
     "breadcrumbs": [
       "Example breadcrumbs",
@@ -32,7 +32,7 @@
     "specs": [
       {
         "name": "Example name",
-        "value": "SWISSWIN"
+        "value": "mbeat"
       },
       {
         "name": "Example name",
@@ -46,7 +46,7 @@
       "https://www.costco.com.au/example/28986.jpg"
     ],
     "stockStatus": "inStock",
-    "stockLevel": 46,
+    "stockLevel": 1,
     "isProductAvailable": false,
     "purchasable": true,
     "availableForPickup": false,

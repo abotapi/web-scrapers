@@ -46,9 +46,7 @@
     "images": [
       {
         "url": "https://s3-ap-southeast-2.amazonaws.com/example/88940.jpg",
-        "classifications": [
-          "front_house"
-        ],
+        "classifications": null,
         "quality": "",
         "caption": "",
         "inspiring": null
@@ -56,7 +54,7 @@
       {
         "url": "https://s3-ap-southeast-2.amazonaws.com/example/28032.jpg",
         "classifications": [
-          "living_room"
+          "bedroom"
         ],
         "quality": "",
         "caption": "",
@@ -73,8 +71,8 @@
       },
       {
         "date": "2026-01-15",
-        "start_time": "00:44",
-        "end_time": "48:81"
+        "start_time": "01:50",
+        "end_time": "61:44"
       }
     ]
   }

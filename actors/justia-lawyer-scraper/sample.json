@@ -1,24 +1,25 @@
 [
   {
     "type": "profile",
-    "id": 148449,
+    "id": 58449,
     "url": "https://lawyers.justia.com/example/59552",
     "profileUrl": "https://lawyers.justia.com/example/36866",
     "slug": "Example slug",
     "name": "Example name",
     "telephones": [
+      "+1 555 0100",
       "+1 555 0100"
     ],
     "firstName": "Example first name",
     "lastName": "Example last name",
     "freeConsultation": false,
-    "topRated": false,
+    "topRated": true,
     "profileImage": "https://justatic.com/example/28498.jpg",
     "servingLocationText": null,
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "jobTitle": "Example job title: mock text standing in for the real value. Same field and type, made-up content.",
+    "jobTitle": "Example job title",
     "jobTitles": [
-      "Example job titles: mock text standing in for the real value. Same field and type, made-up content."
+      "Example job titles"
     ],
     "yearsOfExperience": 42,
     "headerFacts": [],
@@ -30,7 +31,7 @@
       "Example badges"
     ],
     "claimedProfile": true,
-    "offersVideoConferencing": false,
+    "offersVideoConferencing": true,
     "connectPro": false,
     "liiPlatinum": false,
     "hasSocialMedia": true,
@@ -45,13 +46,17 @@
       },
       {
         "area": "Example area",
-        "subAreas": null
+        "subAreas": [
+          "Example sub areas",
+          "Example sub areas"
+        ]
       }
     ],
-    "additionalPracticeAreas": [
-      "Example additional practice areas"
+    "additionalPracticeAreas": null,
+    "videoConferencing": [
+      "Example video conferencing",
+      "Example video conferencing"
     ],
-    "videoConferencing": null,
     "fees": [
       "Example fees",
       "Example fees"
@@ -62,18 +67,19 @@
         "name": "Example name",
         "organization": null,
         "idNumber": null,
-        "since": "2066"
-      },
-      {
-        "name": "Example name",
-        "organization": null,
-        "idNumber": null,
-        "since": "1329"
+        "since": "7714"
       }
     ],
     "languages": [
       {
         "language": "English",
+        "modalities": [
+          "Example modalities",
+          "Example modalities"
+        ]
+      },
+      {
+        "language": "Greek",
         "modalities": [
           "Example modalities",
           "Example modalities"
@@ -90,8 +96,8 @@
       {
         "role": "Example role",
         "organization": "Example organization",
-        "startDate": null,
-        "endDate": null
+        "startDate": "4088",
+        "endDate": "9403"
       }
     ],
     "education": [
@@ -100,7 +106,7 @@
         "degree": "Example degree",
         "field": null,
         "startDate": null,
-        "endDate": "0039",
+        "endDate": null,
         "honors": null
       },
       {
@@ -108,7 +114,7 @@
         "degree": "Example degree",
         "field": null,
         "startDate": null,
-        "endDate": "7346",
+        "endDate": null,
         "honors": null
       }
     ],
@@ -116,7 +122,12 @@
       {
         "title": "Example title",
         "organization": "Example organization",
-        "year": null
+        "year": "5297"
+      },
+      {
+        "title": "Example title",
+        "organization": "Example organization",
+        "year": "6222"
       }
     ],
     "associations": [
@@ -129,6 +140,17 @@
         "role": "Example role"
       }
     ],
-    "speakingEngagements": null
+    "speakingEngagements": [
+      {
+        "title": "Example title",
+        "date": "6553",
+        "description": null
+      },
+      {
+        "title": "Example title",
+        "date": "3626",
+        "description": null
+      }
+    ]
   }
 ]

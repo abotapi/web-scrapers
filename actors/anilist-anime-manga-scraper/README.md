@@ -1,8 +1,8 @@
-# AniList Anime & Manga Scraper
+# AniList Scraper
 
-Scrape AniList anime and manga: titles (romaji/English/native), scores, popularity, favourites, genres, studios, airing schedule, synopses, charts (trending, popular, top-rated, most-favourited), keyword search and URL/ID lookup.
+Scrape AniList (anilist.co) anime and manga by keyword, URL or ID. Extract romaji, English and native titles, scores, popularity, favourites, genres, studios, airing schedules and synopses. Supports trending, popular, top-rated and most-favourited charts.
 
-**[Open AniList Anime & Manga Scraper on Apify](https://apify.com/abotapi/anilist-anime-manga-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open AniList Scraper on Apify](https://apify.com/abotapi/anilist-anime-manga-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

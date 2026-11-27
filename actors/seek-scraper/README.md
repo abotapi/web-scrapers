@@ -85,9 +85,9 @@ Full details on the [scraper page](https://apify.com/abotapi/seek-scraper?utm_so
 | `contentSections` | list |
 | `bulletPoints` | list |
 | `companyName` | string |
-| `companyId` | string |
-| `companyUrl` | string |
-| `companyNameSlug` | string |
+| `companyId` | null |
+| `companyUrl` | null |
+| `companyNameSlug` | null |
 | `companyProfileId` | integer |
 | `companyOverview` | null |
 | `companyIndustry` | null |
@@ -95,7 +95,7 @@ Full details on the [scraper page](https://apify.com/abotapi/seek-scraper?utm_so
 | `companyWebsite` | null |
 | `companySpecialities` | list |
 | `companyPrimaryLocation` | null |
-| `companyLogo` | null |
+| `companyLogo` | string |
 | `companyCoverImage` | null |
 | `companyRating` | null |
 | `companyReviewCount` | null |

@@ -1,4 +1,4 @@
-"""Totaljobs Scraper: minimal example. Docs: https://apify.com/abotapi/totaljobs-com-scraper
+"""Totaljobs UK Scraper: minimal example. Docs: https://apify.com/abotapi/totaljobs-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

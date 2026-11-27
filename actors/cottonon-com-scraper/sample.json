@@ -56,7 +56,7 @@
     "fitFeedback": "Example fit feedback",
     "sizeNote": "Example size note",
     "availability": "Example availability",
-    "reviewsAverage": 3.25,
+    "reviewsAverage": 3.24,
     "reviewsCount": 855,
     "reviewsRecommended": null,
     "ratingDistribution": [
@@ -71,11 +71,11 @@
     ],
     "reviews": [
       {
-        "reviewId": "2695240351",
+        "reviewId": "0891063151",
         "reviewRating": 3,
-        "reviewTitle": "Example review title",
+        "reviewTitle": "gift",
         "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewAuthor": "Example review author",
+        "reviewAuthor": "id97718015",
         "reviewDate": "2026-01-15T10:00:00Z",
         "verifiedBuyer": true,
         "valueRating": 3,

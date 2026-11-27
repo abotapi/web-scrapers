@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/crazygames-scraper?
 | `basicLaunchOn` | string |
 | `releaseYear` | integer |
 | `lastFileUpdatedOn` | string |
-| `lastSignificantUpdatedOn` | string |
+| `lastSignificantUpdatedOn` | null |
 | `loaderType` | string |
 | `loaderTypeLabel` | string |
 | `technology` | string |

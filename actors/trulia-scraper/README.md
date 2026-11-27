@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~trulia-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchLocation": "New_York,NY", "searchListingType": "FOR_SALE", "searchSort": "RECOMMENDED", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyCountry": "US"}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchLocation": "New_York,NY", "searchListingType": "FOR_SALE", "searchSort": "RECOMMENDED", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"}, "changeScope": "all"}'
 ```
 
 ## Inputs

@@ -1,8 +1,8 @@
-# Globo Esporte Scraper
+# GE Globo Scraper
 
-Scrape public sports content from ge.globo.com, including news, videos, matches and feed records. Extract clean, structured data for sports coverage, content monitoring, match tracking and analysis.
+Scrape GE Globo (ge.globo.com) sports news, videos, matches and content feeds. Extract structured articles, video details, match information and feed records. Ideal for sports news monitoring, match tracking, content aggregation and analysis.
 
-**[Open Globo Esporte Scraper on Apify](https://apify.com/abotapi/globo-ge?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open GE Globo Scraper on Apify](https://apify.com/abotapi/globo-ge?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

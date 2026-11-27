@@ -69,8 +69,8 @@ Full details on the [scraper page](https://apify.com/abotapi/renttherunway-scrap
 | `materialsAndMeasurements` | string |
 | `imageUrl` | string |
 | `imageUrls` | list |
-| `ratingValue` | null |
-| `reviewCount` | null |
+| `ratingValue` | integer |
+| `reviewCount` | integer |
 | `reviewAverageRating` | null |
 | `reviewFitCounts` | null |
 | `reviewPhotoCount` | null |

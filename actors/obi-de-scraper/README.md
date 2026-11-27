@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/obi-de-scraper?utm_
 | `brand` | string |
 | `category` | string |
 | `url` | string |
-| `price` | integer |
+| `price` | float |
 | `currency` | string |
 | `originalPrice` | null |
 | `originalPriceType` | null |
@@ -68,8 +68,8 @@ Full details on the [scraper page](https://apify.com/abotapi/obi-de-scraper?utm_
 | `isOnSpecial` | boolean |
 | `unitPrice` | null |
 | `unitPriceUnit` | null |
-| `rating` | null |
-| `reviewCount` | null |
+| `rating` | float |
+| `reviewCount` | integer |
 | `onlineAvailable` | boolean |
 | `inStock` | boolean |
 | `onlineAvailabilityStatus` | string |

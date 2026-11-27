@@ -1,11 +1,11 @@
 [
   {
-    "id": "giv0q9qwbck",
-    "shortSku": "giv4q5qwbck",
-    "model": "giv6q9qw",
+    "id": "cel44nj7bck",
+    "shortSku": "cel23nj3bck",
+    "model": "cel58nj9",
     "name": "Example name",
     "title": "Example title",
-    "brand": "GIVENCHY",
+    "brand": "CELINE",
     "color": "Black",
     "price": 3148,
     "discountPrice": null,
@@ -27,18 +27,18 @@
     "sizes": [
       {
         "label": "Example label",
-        "sku": "giv8q7qwbcki93a948",
+        "sku": "cel57nj4bcki90a076",
         "inStock": true
       },
       {
         "label": "Example label",
-        "sku": "giv5q7qwbckuza6a08",
+        "sku": "cel04nj1bckuza1a54",
         "inStock": true
       }
     ],
     "skus": [
-      "giv5q1qwbckja10a09",
-      "giv7q4qwbcki01a732"
+      "cel13nj4bckja25a56",
+      "cel41nj2bckzza4831"
     ],
     "otherColors": [],
     "images": [

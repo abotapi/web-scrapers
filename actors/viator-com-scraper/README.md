@@ -64,8 +64,8 @@ Full details on the [scraper page](https://apify.com/abotapi/viator-com-scraper?
 | `offerCurrency` | string |
 | `availability` | string |
 | `priceValidUntil` | string |
-| `ratingValue` | integer |
-| `exactRating` | integer |
+| `ratingValue` | float |
+| `exactRating` | float |
 | `bestRating` | integer |
 | `worstRating` | integer |
 | `reviewCount` | integer |

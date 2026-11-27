@@ -59,11 +59,6 @@ Full details on the [scraper page](https://apify.com/abotapi/walgreens-com?utm_s
 | `hairToolType` | string |
 | `size` | list |
 | `toothPasteAttribute` | string |
-| `bogoCode` | string |
-| `pluCode` | string |
-| `familyCodeValue` | string |
-| `familyCodeQuantity` | integer |
-| `familyCodeRule` | string |
 | `storeInv` | string |
 | `fulfillerType` | string |
 | `webExclusive` | string |
@@ -73,12 +68,12 @@ Full details on the [scraper page](https://apify.com/abotapi/walgreens-com?utm_s
 | `skuId` | string |
 | `imageUrl` | string |
 | `upc` | string |
+| `couponCode` | string |
 | `productURL` | string |
 | `reviewCount` | string |
 | `productSize` | string |
 | `newItem` | string |
-| `familyCodePrice` | string |
-| `wBrandInd` | string |
+| `couponAvailable` | boolean |
 | `autoReorder` | string |
 | `unitPrice` | string |
 | `unitPriceSize` | string |
@@ -92,9 +87,14 @@ Full details on the [scraper page](https://apify.com/abotapi/walgreens-com?utm_s
 | `productName` | string |
 | `imageUrl50` | string |
 | `productType` | string |
+| `couponId` | string |
 | `isAgeRestricted` | boolean |
 | `excludeLocalDelivery` | boolean |
 | `sameDayPurchaseLimit` | integer |
+| `storeUPC` | string |
+| `temperatureCode` | list |
+| `gtin` | string |
+| `shipToStoreInd` | string |
 
 ---
 

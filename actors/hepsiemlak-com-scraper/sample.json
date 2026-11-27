@@ -1,7 +1,7 @@
 [
   {
     "recordType": "listing",
-    "listingId": "219319-061",
+    "listingId": "887115-238",
     "url": "https://www.hepsiemlak.com/example/84506",
     "title": "Example title",
     "price": 4028640,
@@ -36,11 +36,11 @@
       "https://hecdn01.hemlak.com/example/36664.jpg"
     ],
     "imageCount": 79,
-    "latitude": 36.93,
+    "latitude": 36.92,
     "longitude": 28.37,
     "mapLocation": {
-      "lat": 30.78,
-      "lon": 36.4
+      "lat": 30.77,
+      "lon": 36.39
     },
     "roomCount": 7,
     "livingRoomCount": 4,

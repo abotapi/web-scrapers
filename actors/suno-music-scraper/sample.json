@@ -18,12 +18,9 @@
     "dislikeCount": null,
     "commentCount": 81,
     "flagCount": 0,
-    "durationSeconds": 304.39,
-    "styleTags": "Example style tags: mock text standing in for the real value. Same field and type, made-up content.",
-    "displayTags": [
-      "Example display tags",
-      "Afrobeat"
-    ],
+    "durationSeconds": 123.3,
+    "styleTags": "Example style tags",
+    "displayTags": [],
     "lyrics": "Example lyrics: mock text standing in for the real value. Same field and type, made-up content.",
     "modelName": "Example model name",
     "modelVersion": null,

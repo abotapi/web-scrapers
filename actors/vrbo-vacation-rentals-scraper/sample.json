@@ -1,32 +1,29 @@
 [
   {
     "mode": "search",
-    "vrboId": "6292984",
+    "vrboId": "1311610",
     "listingUrl": "https://www.vrbo.com/example/9384",
     "title": "Example title",
-    "propertyType": "House",
-    "sleeps": 1,
-    "bedrooms": 2,
+    "propertyType": "Apartment",
+    "sleeps": null,
+    "bedrooms": null,
     "bathrooms": null,
-    "pricePerNight": 547,
+    "pricePerNight": 97,
     "priceFormatted": "Example price formatted",
     "priceStrikeout": "Example price strikeout",
     "priceCurrency": "USD",
     "rating": 12.38,
     "ratingScale": 20,
     "ratingLabel": "Example rating label",
-    "reviewCount": null,
+    "reviewCount": 23,
     "latitude": null,
     "longitude": null,
-    "image": "https://mediaim.expedia.com/example/48080.jpg",
-    "images": [
-      "https://mediaim.expedia.com/example/4108.jpg",
-      "https://media.vrbo.com/example/17990.jpg"
-    ],
-    "imagesCount": 2,
+    "image": null,
+    "images": [],
+    "imagesCount": 0,
     "badges": [
       "Example badges",
-      "Ad"
+      "Example badges"
     ],
     "description": null,
     "address": null,

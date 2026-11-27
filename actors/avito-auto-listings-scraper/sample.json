@@ -1,9 +1,9 @@
 [
   {
-    "id": "1708460335",
+    "id": "9373561727",
     "url": "https://www.avito.ru/example/56190",
     "title": "Example title",
-    "price": 77158333,
+    "price": 5158333,
     "currency": "RUB",
     "priceText": "Example price text",
     "availability": "limited",
@@ -22,11 +22,11 @@
     "areaSqm": null,
     "floor": null,
     "totalFloors": null,
-    "postedDate": "",
+    "postedDate": "Example posted date",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://60.img.avito.st/example/23086.jpg",
-      "https://c70.img.avito.st/example/40490.jpg"
+      "https://20.img.avito.st/example/23086.jpg",
+      "https://30.img.avito.st/example/40490.jpg"
     ],
     "photoCount": 50,
     "badges": [
@@ -40,11 +40,11 @@
     "sellerRating": null,
     "sellerReviewsCount": null,
     "sellerSince": "Example seller since",
-    "viewsCount": null,
+    "viewsCount": 468,
     "todayViews": 550,
     "postedDateFull": "Example posted date full",
     "attributes": {
-      "Год выпуска": "5883",
+      "Год выпуска": "4682",
       "Поколение": "Example поколение",
       "Пробег": "Example пробег",
       "История пробега": "Example история пробега",
@@ -60,9 +60,10 @@
       "Тип кузова": "Example тип кузова",
       "Цвет": "Example цвет",
       "Руль": "Example руль",
-      "VIN или номер кузова": "Example v i n или номер кузова"
+      "VIN или номер кузова": "Example v i n или номер кузова",
+      "Обмен": "Example обмен"
     },
-    "lat": 55.73,
-    "lng": 43.55
+    "lat": 55.83,
+    "lng": 43.52
   }
 ]

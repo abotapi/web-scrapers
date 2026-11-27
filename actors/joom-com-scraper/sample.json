@@ -5,8 +5,8 @@
     "productId": "id87722408",
     "url": "https://www.joom.com/example/66797",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 58.27,
-    "currency": "USD",
+    "price": 130.09,
+    "currency": "PEN",
     "originalPrice": null,
     "onSale": false,
     "discountPercent": 0,
@@ -16,35 +16,40 @@
       "https://img.joomcdn.net/example/91236.jpg"
     ],
     "inStock": true,
-    "averageRating": null,
-    "reviewCountText": null,
+    "averageRating": 5.11,
+    "reviewCountText": "/ 197",
     "isAd": true,
     "storeId": "id92854479",
     "position": 0,
     "searchTerm": "headphones",
     "scopeKind": "search",
-    "categoryId": "4485148180869515916-664-0-4213-459663257",
+    "categoryId": "5589751708098104271-08-1-5-4604634381",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "minPrice": 1176.16,
-    "maxPrice": 1382.78,
-    "shippingMinPrice": 0,
-    "shippingMaxPrice": 0,
-    "shippingCurrency": "MXN",
+    "minPrice": 44,
+    "maxPrice": 57,
+    "shippingMinPrice": 4,
+    "shippingMaxPrice": 1,
+    "shippingCurrency": "EUR",
     "category": "Example category",
     "storeName": "Example store name",
-    "storeRating": 4.41,
-    "reviewCount": 0,
+    "storeRating": 4.12,
+    "reviewCount": 613,
     "ratingDistribution": {
-      "all": 0
+      "all": 620,
+      "withPhoto": 80
     },
-    "variantsCount": 5,
-    "variantSizes": [],
-    "variantColors": [
-      "Example variant colors"
+    "variantsCount": 41,
+    "variantSizes": [
+      "M",
+      "L"
     ],
-    "variantMinPrice": 0,
-    "variantMaxPrice": 0,
-    "inventoryTotal": 628,
+    "variantColors": [
+      "Example variant colors",
+      "Green"
+    ],
+    "variantMinPrice": 32,
+    "variantMaxPrice": 54,
+    "inventoryTotal": 1528,
     "deliveryMinDays": 60,
     "deliveryMaxDays": 95
   }

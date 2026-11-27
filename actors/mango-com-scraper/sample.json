@@ -1,11 +1,11 @@
 [
   {
-    "productId": "28657323",
+    "productId": "94171263",
     "name": "Example name",
     "brand": "Mango",
     "section": "Example section",
     "collection": "oi1858",
-    "model": "KOTUA",
+    "model": "PINA",
     "category": "Example category",
     "families": [
       {
@@ -15,43 +15,43 @@
       }
     ],
     "url": "https://shop.mango.com/example/60151",
-    "defaultColorId": "28",
+    "defaultColorId": "20",
     "colors": [
       {
-        "id": "83",
+        "id": "13",
         "label": "Example label",
-        "rgb": "842,007,105",
+        "rgb": "37,46,43",
         "sizes": [
           {
-            "id": "08",
-            "label": "Example label",
+            "id": "48",
+            "label": "XXS",
             "plusSize": false
           },
           {
-            "id": "25",
-            "label": "Example label",
+            "id": "83",
+            "label": "XS",
             "plusSize": false
           }
         ],
         "images": [
           {
-            "code": "Example code",
+            "code": "096",
             "url": "https://media.mango.com/example/60151.jpg",
             "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
           },
           {
-            "code": "O1",
+            "code": "684",
             "url": "https://media.mango.com/example/7020.jpg",
-            "alt": "Example alt"
+            "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
           }
         ],
-        "price": 125.99,
+        "price": 35.27,
         "currency": "EUR",
-        "originalPrice": null,
-        "discountAmount": null,
-        "discountPercent": null,
-        "isOnSpecial": false,
-        "promoLabel": null
+        "originalPrice": 39.99,
+        "discountAmount": 43,
+        "discountPercent": 59,
+        "isOnSpecial": true,
+        "promoLabel": "Example promo label"
       }
     ],
     "reviews": {
@@ -59,33 +59,33 @@
       "totalReviewCount": 0,
       "items": []
     },
-    "price": 125.99,
+    "price": 35.27,
     "currency": "EUR",
-    "originalPrice": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "isOnSpecial": false,
-    "promoLabel": null,
+    "originalPrice": 39.99,
+    "discountAmount": 43,
+    "discountPercent": 59,
+    "isOnSpecial": true,
+    "promoLabel": "Example promo label",
     "image": "https://media.mango.com/example/2553.jpg",
     "site": "mango",
-    "isSale": false,
-    "color": "Blanco",
+    "isSale": true,
+    "color": "Vino",
     "rating": null,
     "ratingCount": 0,
     "sizes": [
-      "S",
-      "M"
+      "XXS",
+      "XS"
     ],
     "galleryImages": [
       "https://media.mango.com/example/52937.jpg",
       "https://media.mango.com/example/71417.jpg"
     ],
     "details": {
-      "productId": "28657323",
-      "colorId": "23",
-      "discountPercent": null,
+      "productId": "94171263",
+      "colorId": "47",
+      "discountPercent": 59,
       "gender": "Women",
-      "subcategory": "blancos"
+      "subcategory": "fiesta"
     },
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

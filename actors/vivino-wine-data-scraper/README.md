@@ -73,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vivino-wine-data-sc
 | `price` | float |
 | `currency` | string |
 | `merchant_url` | string |
-| `discounted_from` | integer |
+| `discounted_from` | null |
 | `discount_percent` | null |
 | `is_on_sale` | boolean |
 | `discount_amount` | null |
@@ -85,13 +85,13 @@ Full details on the [scraper page](https://apify.com/abotapi/vivino-wine-data-sc
 | `label_image_url` | string |
 | `food_pairings` | list |
 | `description` | string |
-| `alcohol` | float |
+| `alcohol` | integer |
 | `winery_id` | integer |
 | `winery_seo_name` | string |
 | `region_id` | integer |
 | `country_code` | string |
 | `requested_vintage` | null |
-| `matchScore` | integer |
+| `matchScore` | null |
 | `lwin` | null |
 | `lwin_canonical` | null |
 | `taste_profile` | object |

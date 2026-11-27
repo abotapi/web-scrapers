@@ -1,6 +1,6 @@
 # Naver Land Scraper
 
-Scrape structured property listings from Naver Land map URLs. Extract listing titles, prices, areas, addresses, GPS coordinates, property types, transaction types and source links for clean real estate datasets.
+Scrape Naver Land (land.naver.com) real estate listings from map URLs. Extract property titles, prices, floor areas, addresses, GPS coordinates, property types, transaction types and source links. Ideal for South Korean property research, price comparison and market analysis.
 
 **[Open Naver Land Scraper on Apify](https://apify.com/abotapi/naver-land-listings?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -85,9 +85,9 @@ Full details on the [scraper page](https://apify.com/abotapi/naver-land-listings
 | `movingInType` | null |
 | `movingInNegotiable` | null |
 | `priceLabel` | null |
-| `id` | string |
-| `articleNo` | null |
-| `complexNo` | string |
+| `salePrice` | null |
+| `depositPrice` | null |
+| `monthlyRentPrice` | null |
 
 ---
 

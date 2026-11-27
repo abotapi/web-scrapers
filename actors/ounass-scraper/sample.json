@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "product",
+    "productId": "id43243861",
+    "parentSku": "058013521",
+    "sku": "274272686",
+    "name": "Example name",
+    "nameEnglish": "Example name english",
+    "brand": "Prada",
+    "brandEnglish": "Prada",
+    "url": "https://www.ounass.ae/example/77127",
+    "market": "AE",
+    "language": "en",
+    "currency": "AED",
+    "price": 6140,
+    "originalPrice": null,
+    "discountPercent": null,
+    "isOnSale": false,
+    "inStock": true,
+    "availableSizes": [
+      "Example available sizes"
+    ],
+    "totalStock": 1,
+    "variantCount": 9,
+    "variants": [
+      {
+        "variantSku": "056658600",
+        "size": "Example size",
+        "sizeCodeId": 475,
+        "variantPrice": 8485,
+        "variantOriginalPrice": null,
+        "variantInStock": true,
+        "stockQuantity": 9,
+        "isReturnable": true
+      }
+    ],
+    "sizeType": "colorOnlySimple",
+    "color": "Brown",
+    "colors": [
+      {
+        "productId": "id43243861",
+        "color": "Brandy",
+        "hex": "Example hex",
+        "url": "https://www.ounass.ae/example/77127",
+        "image": "https://ounass-ae.atgcdn.ae/example/89338.jpg",
+        "inStock": true
+      },
+      {
+        "productId": "id80582173",
+        "color": "Blue",
+        "hex": "Example hex",
+        "url": "https://www.ounass.ae/example/63255",
+        "image": "https://ounass-ae.atgcdn.ae/example/63103.jpg",
+        "inStock": true
+      }
+    ],
+    "categoryPath": "Example category path",
+    "division": "Example division",
+    "group": "Example group",
+    "department": "Example department",
+    "productClass": "Example product class",
+    "subClass": "Example sub class",
+    "productType": "Bags",
+    "gender": "Womens",
+    "season": "Example season",
+    "badges": [],
+    "twoHourDelivery": true,
+    "isExclusive": false,
+    "isClearance": false,
+    "isPromotion": false,
+    "wishlistCount": 54,
+    "image": "https://ounass-ae.atgcdn.ae/example/89338.jpg"
+  }
+]

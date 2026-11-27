@@ -63,9 +63,11 @@ Full details on the [scraper page](https://apify.com/abotapi/yandex-serp-scraper
 | `url` | string |
 | `domain` | string |
 | `breadcrumb` | string |
-| `snippet` | string |
+| `snippet` | null |
 | `searchedAt` | string |
 | `servedDomain` | string |
+| `servedLr` | integer |
+| `totalResultsFound` | string |
 
 ---
 

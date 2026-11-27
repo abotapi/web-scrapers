@@ -87,14 +87,14 @@ Full details on the [scraper page](https://apify.com/abotapi/werk-nl-scraper?utm
 | `contractType` | string |
 | `contractTypeCode` | integer |
 | `contractStartDate` | string |
-| `contractEndDate` | null |
+| `contractEndDate` | string |
 | `minHours` | integer |
 | `maxHours` | integer |
 | `workingHoursCode` | integer |
 | `studyLevel` | string |
 | `salaryTypeCode` | integer |
 | `salaryIndication` | string |
-| `termsOfEmployment` | null |
+| `termsOfEmployment` | string |
 | `functionName` | string |
 | `functionCode` | string |
 | `customDescription` | string |

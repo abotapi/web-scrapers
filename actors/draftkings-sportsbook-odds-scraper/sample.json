@@ -1,66 +1,151 @@
 [
   {
-    "kind": "result",
+    "kind": "event",
     "recordId": "Example record id",
-    "eventId": null,
-    "matchKey": "Example match key",
-    "resultsEventId": "9814859",
-    "source": "dfs",
+    "eventId": "70842092",
     "name": "Example name",
-    "sport": "basketball",
-    "league": "nba",
+    "slug": "Example slug",
+    "sportId": "9",
     "sportName": "Example sport name",
-    "leagueName": "Example league name",
     "leagueId": "06894",
-    "startTime": "2026-01-15T10:00:00Z",
-    "status": "Final",
-    "statusDetail": "Final",
-    "homeTeam": "Example home team",
-    "awayTeam": "Example away team",
-    "homeTeamAbbr": "UTA",
-    "awayTeamAbbr": "MIA",
-    "homeScore": 418,
-    "awayScore": 917,
-    "winner": "away",
-    "winnerTeam": "Example winner team",
-    "venue": "Example venue",
-    "seasonName": "Example season name",
-    "capturedAt": "2026-01-15T10:00:00Z",
-    "changeType": "NEW",
-    "changedFields": [],
-    "firstSeenAt": "2026-01-15T10:00:00Z",
-    "lastSeenAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "kind": "result",
-    "recordId": "Example record id",
-    "eventId": null,
-    "matchKey": "Example match key",
-    "resultsEventId": "5472007",
-    "source": "dfs",
-    "name": "Example name",
-    "sport": "basketball",
-    "league": "nba",
-    "sportName": "Example sport name",
     "leagueName": "Example league name",
-    "leagueId": "02892",
+    "leagueSlug": "nba",
+    "url": "https://sportsbook.draftkings.com/example/35123",
     "startTime": "2026-01-15T10:00:00Z",
-    "status": "Final",
-    "statusDetail": "Final",
+    "status": "NOT_STARTED",
+    "isLive": false,
     "homeTeam": "Example home team",
+    "homeTeamId": "83403",
+    "homeTeamAbbr": "PHI",
     "awayTeam": "Example away team",
-    "homeTeamAbbr": "PHX",
-    "awayTeamAbbr": "LAC",
-    "homeScore": 101,
-    "awayScore": 465,
-    "winner": "home",
-    "winnerTeam": "Example winner team",
-    "venue": "Example venue",
-    "seasonName": "Example season name",
+    "awayTeamId": "84643",
+    "awayTeamAbbr": "MIA",
+    "marketGroup": "game-lines",
+    "marketGroupLabel": "Example market group label",
+    "subcategoryId": "5044",
+    "subcategoryLabel": "Example subcategory label",
+    "markets": [
+      {
+        "marketId": "id45521546",
+        "name": "Example name",
+        "marketTypeName": "Example market type name",
+        "subcategoryId": "5044",
+        "subcategoryLabel": "Example subcategory label",
+        "tags": [
+          "SGP",
+          "YourBetEligible"
+        ],
+        "isPrimaryMarket": true,
+        "selections": [
+          {
+            "selectionId": "8ml56839358_4",
+            "label": "Example label",
+            "points": null,
+            "outcomeType": "Away",
+            "oddsAmerican": "-619",
+            "oddsDecimal": "3.10",
+            "oddsFractional": "7/1",
+            "impliedProbability": "Example implied probability",
+            "trueOdds": 1.89,
+            "participantIds": [
+              "87626"
+            ],
+            "participantNames": [
+              "Example participant names"
+            ],
+            "tags": [
+              "SGP",
+              "OSB"
+            ]
+          },
+          {
+            "selectionId": "8ml99343412_4",
+            "label": "Example label",
+            "points": null,
+            "outcomeType": "Home",
+            "oddsAmerican": "+117",
+            "oddsDecimal": "6.41",
+            "oddsFractional": "85/22",
+            "impliedProbability": "Example implied probability",
+            "trueOdds": 1.81,
+            "participantIds": [
+              "00555"
+            ],
+            "participantNames": [
+              "Example participant names"
+            ],
+            "tags": [
+              "SGP",
+              "OSB"
+            ]
+          }
+        ]
+      },
+      {
+        "marketId": "id67603732",
+        "name": "Example name",
+        "marketTypeName": "Example market type name",
+        "subcategoryId": "8149",
+        "subcategoryLabel": "Example subcategory label",
+        "tags": [
+          "SGP",
+          "YourBetEligible"
+        ],
+        "isPrimaryMarket": true,
+        "selections": [
+          {
+            "selectionId": "5hc99223529n264_5",
+            "label": "Example label",
+            "points": -1.17,
+            "outcomeType": "Away",
+            "oddsAmerican": "-161",
+            "oddsDecimal": "0.35",
+            "oddsFractional": "61/07",
+            "impliedProbability": "Example implied probability",
+            "trueOdds": 1.65,
+            "participantIds": [
+              "72522"
+            ],
+            "participantNames": [
+              "Example participant names"
+            ],
+            "tags": [
+              "MainPointLine",
+              "SGP"
+            ]
+          },
+          {
+            "selectionId": "2hc77359758p758_3",
+            "label": "Example label",
+            "points": 1.89,
+            "outcomeType": "Home",
+            "oddsAmerican": "-955",
+            "oddsDecimal": "3.89",
+            "oddsFractional": "57/19",
+            "impliedProbability": "Example implied probability",
+            "trueOdds": 1.55,
+            "participantIds": [
+              "89031"
+            ],
+            "participantNames": [
+              "Example participant names"
+            ],
+            "tags": [
+              "MainPointLine",
+              "SGP"
+            ]
+          }
+        ]
+      }
+    ],
     "capturedAt": "2026-01-15T10:00:00Z",
-    "changeType": "NEW",
-    "changedFields": [],
-    "firstSeenAt": "2026-01-15T10:00:00Z",
-    "lastSeenAt": "2026-01-15T10:00:00Z"
+    "homeMoneylineAmerican": "+605",
+    "awayMoneylineAmerican": "-114",
+    "spreadLine": -1.74,
+    "spreadHomeAmerican": "-500",
+    "spreadAwayAmerican": "-255",
+    "totalLine": 195.57,
+    "overAmerican": "-400",
+    "underAmerican": "-885"
   }
 ]

@@ -1,8 +1,8 @@
-# Apple App Store Reviews Scraper
+# Apple App Store Scraper
 
-Scrape Apple App Store reviews across 150+ country storefronts. Search by app name or URL and extract ratings, review titles and text, authors, dates, app versions, and country in clean JSON, with optional app metadata enrichment.
+Scrape Apple App Store reviews across 150+ countries by app name or URL. Extract ratings, review titles, text, authors, dates, app versions and storefront countries in structured JSON. Supports optional app metadata enrichment for app research, sentiment analysis and competitor monitoring.
 
-**[Open Apple App Store Reviews Scraper on Apify](https://apify.com/abotapi/app-store-reviews-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Apple App Store Scraper on Apify](https://apify.com/abotapi/app-store-reviews-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

@@ -58,11 +58,11 @@ Full details on the [scraper page](https://apify.com/abotapi/biccamera-com-scrap
 | `url` | string |
 | `price` | integer |
 | `currency` | string |
-| `pointAmount` | null |
-| `pointRate` | null |
-| `effectivePrice` | null |
-| `rating` | null |
-| `reviewCount` | null |
+| `pointAmount` | integer |
+| `pointRate` | integer |
+| `effectivePrice` | integer |
+| `rating` | integer |
+| `reviewCount` | integer |
 | `thumbnail` | string |
 | `images` | list |
 | `deliveryText` | string |

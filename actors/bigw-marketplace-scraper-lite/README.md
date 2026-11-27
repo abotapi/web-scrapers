@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bigw-marketplace-sc
 | `gtin` | string |
 | `ean` | string |
 | `mpn` | string |
-| `barcodes` | list |
+| `barcodes` | null |
 | `name` | string |
 | `title` | string |
 | `brand` | string |
@@ -89,13 +89,13 @@ Full details on the [scraper page](https://apify.com/abotapi/bigw-marketplace-sc
 | `pricePerUnitQuantity` | null |
 | `pricePerUnitUnit` | null |
 | `currency` | string |
-| `priceLabel` | string |
-| `priceLabelType` | string |
+| `priceLabel` | null |
+| `priceLabelType` | null |
 | `clearance` | boolean |
 | `onlineOnlyPromotion` | boolean |
 | `promotions` | list |
 | `paymentOptions` | object |
-| `rating` | float |
+| `rating` | null |
 | `description` | string |
 | `imageUrl` | string |
 | `images` | list |

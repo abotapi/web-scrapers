@@ -14,6 +14,7 @@ run = client.actor("abotapi/gupy-io-scraper").call(
     run_input={
         "mode": "search",
         "searchTerm": "developer",
+        "state": "São Paulo",
         "sortBy": "newest",
         "maxItems": 10,
         "maxPages": 1,

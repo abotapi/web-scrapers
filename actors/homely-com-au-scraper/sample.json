@@ -4,16 +4,16 @@
     "id": 91834810,
     "uri": "id28899741",
     "url": "https://www.homely.com.au/example/56359",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "statusType": "available",
     "listingType": "sale",
-    "propertyType": "Apartment",
+    "propertyType": "Studio",
     "tierType": "basic",
     "isExclusiveList": false,
     "isUnderOffer": false,
     "daysOnMarket": "Example days on market",
     "daysOnHomely": 3,
-    "isNew": true,
+    "isNew": false,
     "price": {
       "display": "Example display",
       "short": null
@@ -42,13 +42,6 @@
         "phone": "+1 555 0100",
         "mobile": "+1 555 0100",
         "email": null
-      },
-      {
-        "id": 8622459,
-        "name": "Example name",
-        "phone": "+1 555 0100",
-        "mobile": "+1 555 0100",
-        "email": null
       }
     ],
     "office": {
@@ -61,110 +54,17 @@
     ],
     "videos": [],
     "externalLinks": [],
-    "inspections": [
-      {
-        "startsOn": "2026-01-15T10:00:00Z",
-        "endsOn": null
-      },
-      {
-        "startsOn": "2026-01-15T10:00:00Z",
-        "endsOn": null
-      }
-    ],
+    "inspections": [],
     "auction": null,
     "landFeatures": null,
     "slugs": {},
-    "nextInspection": "Example next inspection",
+    "nextInspection": null,
     "soldOn": null,
     "soldPrice": "Example sold price",
     "soldPriceValue": null,
     "auctionOn": null,
     "loanPriceEstimate": 1891813,
     "sourceUrl": "https://www.homely.com.au/example/41416",
-    "scrapedAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "mode": "buy",
-    "id": 28765099,
-    "uri": "id69315481",
-    "url": "https://www.homely.com.au/example/18355",
-    "title": "Example title",
-    "statusType": "available",
-    "listingType": "sale",
-    "propertyType": "Apartment",
-    "tierType": "basic",
-    "isExclusiveList": false,
-    "isUnderOffer": false,
-    "daysOnMarket": "Example days on market",
-    "daysOnHomely": 7,
-    "isNew": false,
-    "price": {
-      "display": "Example display",
-      "short": null
-    },
-    "priceValue": 3922592,
-    "address": {
-      "streetAddress": "Example street address",
-      "longAddress": "Example long address"
-    },
-    "location": {
-      "address": "Example address",
-      "isHidden": false,
-      "latitude": -25.08,
-      "longitude": 131.6
-    },
-    "features": {
-      "bedrooms": 6,
-      "bathrooms": 1,
-      "cars": 8
-    },
-    "featureTags": [],
-    "agents": [
-      {
-        "id": 865099,
-        "name": "Example name",
-        "phone": "+1 555 0100",
-        "mobile": "+1 555 0100",
-        "email": null
-      },
-      {
-        "id": 3320289,
-        "name": "Example name",
-        "phone": "+1 555 0100",
-        "mobile": "+1 555 0100",
-        "email": null
-      }
-    ],
-    "office": {
-      "id": 55099,
-      "name": "Example name"
-    },
-    "images": [
-      "https://www.homely.com.au/example/6758.jpg",
-      "https://www.homely.com.au/example/714.jpg"
-    ],
-    "videos": [],
-    "externalLinks": [],
-    "inspections": [
-      {
-        "startsOn": "2026-01-15T10:00:00Z",
-        "endsOn": null
-      },
-      {
-        "startsOn": "2026-01-15T10:00:00Z",
-        "endsOn": null
-      }
-    ],
-    "auction": null,
-    "landFeatures": null,
-    "slugs": {},
-    "nextInspection": "Example next inspection",
-    "soldOn": null,
-    "soldPrice": "Example sold price",
-    "soldPriceValue": null,
-    "auctionOn": null,
-    "loanPriceEstimate": 4409244,
-    "sourceUrl": "https://www.homely.com.au/example/80291",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

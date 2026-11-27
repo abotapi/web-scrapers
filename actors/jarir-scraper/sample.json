@@ -1,0 +1,69 @@
+[
+  {
+    "kind": "product",
+    "productId": "958060",
+    "sku": "620408",
+    "name": "Example name",
+    "shortName": "Example short name",
+    "brand": "Apple",
+    "model": "Example model",
+    "mpn": "mk590aha",
+    "barcode": "270258759128",
+    "barcodes": [
+      "319369451982"
+    ],
+    "itemNumber": "02-mk751aha",
+    "url": "https://www.jarir.com/example/89384",
+    "market": "SA",
+    "language": "en",
+    "currency": "SAR",
+    "price": 2942,
+    "originalPrice": null,
+    "priceExVat": 9111,
+    "discountPercent": null,
+    "isOnSale": false,
+    "specialPriceFrom": null,
+    "specialPriceTo": null,
+    "inStock": true,
+    "availability": "Example availability",
+    "productType": "Smartphones",
+    "categories": [
+      "Smartphones",
+      "Apple"
+    ],
+    "categoryIds": [
+      "6290",
+      "6513"
+    ],
+    "tags": [
+      "Example tags"
+    ],
+    "color": "Example color",
+    "author": null,
+    "isbn": null,
+    "specifications": {
+      "Cam resolution": "Example cam resolution",
+      "Color family": "White",
+      "Color": "Example color",
+      "Mobile OS": "+1 555 0100",
+      "Number of sim supported": "Example number of sim supported",
+      "Operating system": "Example operating system",
+      "Product Type": "Smartphone",
+      "Display size": "Example display size",
+      "Display type": "Example display type",
+      "Model series": "Example model series",
+      "Total storage capacity": "Example total storage capacity"
+    },
+    "internationalShipping": false,
+    "image": "https://ak-asset.jarir.com/example/60462.jpg",
+    "images": [
+      "https://ak-asset.jarir.com/example/4029.jpg",
+      "https://ak-asset.jarir.com/example/12855.jpg"
+    ],
+    "videoUrl": null,
+    "description": null,
+    "shortDescription": "Example short description",
+    "promoTagline": null,
+    "maxSaleQuantity": 2
+  }
+]

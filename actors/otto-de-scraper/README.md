@@ -58,7 +58,7 @@ Full details on the [scraper page](https://apify.com/abotapi/otto-de-scraper?utm
 | `url` | string |
 | `image` | string |
 | `images` | list |
-| `price` | integer |
+| `price` | float |
 | `currency` | string |
 | `originalPrice` | integer |
 | `discountPercent` | integer |

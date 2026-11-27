@@ -18,7 +18,7 @@
     "requiresRefrigeration": false,
     "soldBy": "drogasil",
     "categories": [
-      "Example categories",
+      "Medicamentos",
       "Example categories"
     ],
     "categoryPath": "Example category path",
@@ -43,8 +43,8 @@
     "searchUrl": "https://www.drogasil.com.br/example/80787",
     "searchTerm": "dipirona",
     "ean": "5051709898123",
-    "originalPrice": 7.26,
-    "discountPercent": 41.92,
+    "originalPrice": 7.69,
+    "discountPercent": 44.0,
     "onSale": true,
     "multiBuyUnitPrice": null,
     "multiBuyMinQuantity": null,
@@ -53,6 +53,9 @@
     "installments": [],
     "stockQuantity": 2,
     "inStock": true,
-    "breadcrumb": []
+    "breadcrumb": [
+      "Example breadcrumb",
+      "Example breadcrumb"
+    ]
   }
 ]

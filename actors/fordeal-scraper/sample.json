@@ -1,0 +1,229 @@
+[
+  {
+    "kind": "product",
+    "id": 99065776,
+    "title": "Example title",
+    "url": "https://www.fordeal.com/example/87054",
+    "region": "SA",
+    "language": "en",
+    "cur": "SAR",
+    "price": 212.98,
+    "originalPrice": 159.31,
+    "display_discount_price_text": "Example display_discount_price_text",
+    "display_discount_price_nocur_text": "078.63",
+    "display_original_price_text": "Example display_original_price_text",
+    "realOriginalPrice": "763.33",
+    "discount": 3,
+    "isDiscount": false,
+    "discountTimerSeconds": 0,
+    "inStock": true,
+    "status": 2,
+    "sellNum": 143,
+    "sevenDaySales": 0,
+    "orderNumber": 902,
+    "likeNum": 531,
+    "shopId": 2262438,
+    "catPath": [
+      84,
+      39410459
+    ],
+    "newCatId": 44300949,
+    "category_name": null,
+    "categoryId": null,
+    "categoryPath": null,
+    "display_image": "https://s3.forcloudcdn.com/example/7787.jpg",
+    "imageUrls": [
+      "https://s3.forcloudcdn.com/example/11743.jpg",
+      "https://s3.forcloudcdn.com/example/73969.jpg"
+    ],
+    "images": {
+      "materialDTOS": [
+        {
+          "materialType": 0,
+          "name": "Example name",
+          "materialUrls": [
+            "https://s3.forcloudcdn.com/example/29183.jpg",
+            "https://s3.forcloudcdn.com/example/26635.jpg"
+          ]
+        }
+      ],
+      "headPics": [
+        "https://s3.forcloudcdn.com/example/81339.jpg",
+        "https://s3.forcloudcdn.com/example/76835.jpg"
+      ],
+      "detailDescPics": [
+        "https://s3.forcloudcdn.com/example/11660.jpg",
+        "https://s3.forcloudcdn.com/example/23646.jpg"
+      ]
+    },
+    "videoUrl": null,
+    "detail": [
+      {
+        "key": "Example key",
+        "value": "Example value"
+      },
+      {
+        "key": "Example key",
+        "value": "Example value"
+      }
+    ],
+    "specifications": [
+      {
+        "key": "Example key",
+        "value": "Example value"
+      }
+    ],
+    "skus": [
+      {
+        "id": 279065776,
+        "attr": [
+          "88970:642757",
+          "00263:362725"
+        ],
+        "stock": 74,
+        "calcPrice": 201.24,
+        "calcWeight": 131,
+        "image": "https://s3.forcloudcdn.com/example/78990.jpg",
+        "status": 2,
+        "display_discount_price_text": "Example display_discount_price_text"
+      },
+      {
+        "id": 917719999,
+        "attr": [
+          "24347:797580",
+          "14177:833000"
+        ],
+        "stock": 57,
+        "calcPrice": 216.33,
+        "calcWeight": 211,
+        "image": "https://s3.forcloudcdn.com/example/67990.jpg",
+        "status": 5,
+        "display_discount_price_text": "Example display_discount_price_text"
+      }
+    ],
+    "skuAttrs": [
+      {
+        "title": "Example title",
+        "type": 7,
+        "values": [
+          {
+            "key": "15975:528186",
+            "value": "Example value",
+            "enValue": "Example en value"
+          }
+        ]
+      },
+      {
+        "title": "Example title",
+        "type": 2,
+        "values": [
+          {
+            "key": "33544:153747",
+            "value": "Example value",
+            "enValue": "Example en value"
+          },
+          {
+            "key": "35179:197568",
+            "value": "Example value",
+            "enValue": "Example en value"
+          }
+        ]
+      }
+    ],
+    "sizeChartDTO": {
+      "sizePicLocationEnum": "right",
+      "sizeChartInchHeader": [
+        "Example size chart inch header",
+        "Example size chart inch header"
+      ],
+      "sizeChartInchContent": [
+        {
+          "left": "Example left",
+          "right": [
+            "11.6",
+            "32.7"
+          ],
+          "value": [
+            "66.3",
+            "17.6"
+          ],
+          "key": "Example key"
+        },
+        {
+          "left": "Example left",
+          "right": [
+            "33.7",
+            "76.4"
+          ],
+          "value": [
+            "55.2",
+            "34.2"
+          ],
+          "key": "Example key"
+        }
+      ],
+      "sizeChartContent": [
+        {
+          "left": "Example left",
+          "right": [
+            "40",
+            "149.5"
+          ],
+          "value": [
+            "69",
+            "760.1"
+          ],
+          "key": "Example key"
+        },
+        {
+          "left": "Example left",
+          "right": [
+            "34",
+            "353.3"
+          ],
+          "value": [
+            "52",
+            "643.8"
+          ],
+          "key": "Example key"
+        }
+      ],
+      "sizeChartHeader": [
+        "Example size chart header",
+        "Example size chart header"
+      ],
+      "measurePic": "http://s3.forcloudcdn.com/example/32277",
+      "clothMeasureDesc": [
+        "Example cloth measure desc: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "measureDesc": [
+        "Example measure desc: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "measureTitle": "Example measure title",
+      "clothMeasurePic": "https://s3.forcloudcdn.com/example/6758",
+      "clothMeasureTitle": "Example cloth measure title",
+      "skuAttr2SizePos": {
+        "11049:365015": 0,
+        "11049:365018": 2,
+        "11049:365017": 4,
+        "11049:365016": 6
+      },
+      "suggestTitle": [
+        "Example suggest title",
+        "Example suggest title: mock text standing in for the real value. Same field and type, made-up content."
+      ]
+    },
+    "freeReturn": {
+      "returnTitle": "Example return title",
+      "freeTitle": "Example free title",
+      "freeDesc": "Example free desc",
+      "returnDesc": [
+        "Example return desc: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example return desc: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "summaryTitle": "Example summary title"
+    },
+    "shipExpectTime": "https://h5.fordeal.com/example/33960",
+    "regionCanSale": true
+  }
+]

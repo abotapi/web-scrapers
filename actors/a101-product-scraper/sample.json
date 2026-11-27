@@ -1,8 +1,8 @@
 [
   {
-    "product_id": "57858043",
-    "base_id": "81330111",
-    "barcode": "1728159458368",
+    "product_id": "27618991",
+    "base_id": "91953367",
+    "barcode": "7312286362805",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "seo_name": "Example seo_name: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.a101.com.tr/example/92960",
@@ -31,7 +31,7 @@
     "discount_rate": 1,
     "discount_rate_text": "Example discount_rate_text",
     "is_on_special": true,
-    "savings_amount": 490,
+    "savings_amount": 7690,
     "savings_percent": 9,
     "promo_label": "Example promo_label",
     "specials_category": null,
@@ -51,7 +51,7 @@
       "Example channel_names"
     ],
     "channel_scope": "ekstra",
-    "origin_country_id": "TR",
+    "origin_country_id": "CN",
     "origin_country": "Example origin_country"
   }
 ]

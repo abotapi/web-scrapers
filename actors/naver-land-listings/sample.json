@@ -4,7 +4,7 @@
     "url": "https://new.land.naver.com/example/41302",
     "detailUrl": "https://new.land.naver.com/example/16775",
     "buildingName": null,
-    "complexNumber": "08421",
+    "complexNumber": "17068",
     "unit": null,
     "dealType": null,
     "dealTypeKo": null,
@@ -21,7 +21,7 @@
     "city": "Example city",
     "district": "Example district",
     "neighbourhood": "Example neighbourhood",
-    "regionCode": "9268070114",
+    "regionCode": "9149009737",
     "isOwnerVerified": null,
     "confirmedDate": null,
     "brokerageName": null,
@@ -37,8 +37,8 @@
     "movingInType": null,
     "movingInNegotiable": null,
     "priceLabel": null,
-    "id": "46970",
-    "articleNo": null,
-    "complexNo": "97881"
+    "salePrice": null,
+    "depositPrice": null,
+    "monthlyRentPrice": null
   }
 ]

@@ -37,6 +37,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~costco-au-scraper/run-syn
 | `productCode` | string | Product code or URL |
 | `minRating` | string | Minimum average rating |
 | `urls` | array | Costco Australia URLs |
+| `level` | integer | Category depth |
+| `includeNonCos` | boolean | Include promotional collections |
 | `minPrice` | integer | Minimum price (AUD) |
 | `maxPrice` | integer | Maximum price (AUD) |
 | `fetchDetails` | boolean | Fetch product details |

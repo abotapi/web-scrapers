@@ -1,96 +1,80 @@
 [
   {
-    "sku": "hp097ama",
+    "sku": "hpd64s4pa",
     "name": "Example name",
     "title": "Example title",
     "brand": "HP",
     "url": "https://www.officeworks.com.au/example/65580",
-    "seoPath": "Example seo path: mock text standing in for the real value. Same field and type, made-up content.",
+    "seoPath": "Example seo path",
     "price": 405,
     "currency": "AUD",
-    "gtin": "753393143739",
-    "manufacturerPartNumber": "w7209a",
+    "gtin": "623879178854",
+    "manufacturerPartNumber": "d85s9pa",
     "productType": "STANDARD",
-    "colour": "Magenta",
-    "multipackSize": 6,
-    "unitsPerPack": 6,
-    "category": "Example category",
-    "categoryPath": "Example category path",
-    "availableStates": [
-      "WA",
-      "NT"
-    ],
-    "isAvailableInStore": true,
-    "availableOnline": true,
-    "isClearance": false,
-    "isOnSpecial": false,
-    "isNew": false,
-    "promoLabel": null,
-    "wasPrice": null,
-    "savingsAmount": null,
-    "savingsPercent": null,
-    "rating": 5.32,
-    "reviewCount": 45,
-    "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/71801.jpg",
-    "images": [
-      "https://s3-ap-southeast-2.amazonaws.com/example/44686.jpg"
-    ],
-    "searchMode": "url",
-    "source": "Example source",
-    "country": "AU",
-    "rangedOnline": true,
-    "rangedRetail": null,
-    "published": true,
-    "changeType": "NEW",
-    "changedFields": [],
-    "firstSeenAt": "2026-01-15T10:00:00Z",
-    "lastSeenAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "sku": "hp0813xlbk",
-    "name": "Example name",
-    "title": "Example title",
-    "brand": "HP",
-    "url": "https://www.officeworks.com.au/example/48397",
-    "seoPath": "Example seo path: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 65,
-    "currency": "AUD",
-    "gtin": "689509532108",
-    "manufacturerPartNumber": "b8rt3aa",
-    "productType": "STANDARD",
-    "colour": "Black",
-    "multipackSize": 8,
+    "colour": "Silver",
+    "multipackSize": null,
     "unitsPerPack": 6,
     "category": "Example category",
     "categoryPath": "Example category path",
     "availableStates": [
       "NSW",
-      "SA"
+      "QLD"
     ],
     "isAvailableInStore": true,
     "availableOnline": true,
     "isClearance": false,
-    "isOnSpecial": false,
+    "isOnSpecial": true,
     "isNew": false,
-    "promoLabel": null,
+    "promoLabel": "Example promo label",
     "wasPrice": null,
     "savingsAmount": null,
     "savingsPercent": null,
-    "rating": 5.46,
-    "reviewCount": 38,
-    "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/39525.jpg",
+    "rating": 4.49,
+    "reviewCount": 45,
+    "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/71801.jpg",
     "images": [
-      "https://s3-ap-southeast-2.amazonaws.com/example/40942.jpg"
+      "https://s3-ap-southeast-2.amazonaws.com/example/44686.jpg",
+      "https://s3-ap-southeast-2.amazonaws.com/example/12637.jpg"
     ],
-    "searchMode": "url",
+    "searchMode": "search",
     "source": "Example source",
     "country": "AU",
     "rangedOnline": true,
     "rangedRetail": true,
     "published": true,
-    "changeType": "NEW",
-    "changedFields": [],
-    "firstSeenAt": "2026-01-15T10:00:00Z",
-    "lastSeenAt": "2026-01-15T10:00:00Z"
+    "variants": [
+      {
+        "sku": "hpd4fe0pa",
+        "url": "https://www.officeworks.com.au/example/65580",
+        "attributes": {
+          "Variation": "25-core"
+        },
+        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/71801.jpg"
+      },
+      {
+        "sku": "hpd44s9pa",
+        "url": "https://www.officeworks.com.au/example/59210",
+        "attributes": {
+          "Variation": "Example variation"
+        },
+        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/94262.jpg"
+      }
+    ],
+    "variantAxes": {
+      "Variation": [
+        "25-core",
+        "Example variation"
+      ]
+    },
+    "variantCount": 2,
+    "categoryHierarchy": [
+      [
+        "Technology",
+        "Example category hierarchy"
+      ],
+      [
+        "Example category hierarchy"
+      ]
+    ]
   }
 ]

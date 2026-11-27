@@ -1,4 +1,4 @@
-"""StepStone.de Scraper: minimal example. Docs: https://apify.com/abotapi/stepstone-de
+"""StepStone Germany Scraper: minimal example. Docs: https://apify.com/abotapi/stepstone-de
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

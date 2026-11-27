@@ -39,6 +39,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~avito-ru-scraper/run-sync
 | `fetchDetails` | boolean | Fetch detail pages |
 | `fetchPhones` | boolean | Reveal seller phones |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -68,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/avito-ru-scraper?ut
 | `metro` | string |
 | `metroId` | integer |
 | `metroDistanceMin` | integer |
-| `rooms` | null |
+| `rooms` | integer |
 | `areaSqm` | float |
 | `floor` | integer |
 | `totalFloors` | integer |
@@ -84,12 +90,12 @@ Full details on the [scraper page](https://apify.com/abotapi/avito-ru-scraper?ut
 | `sellerRating` | null |
 | `sellerReviewsCount` | null |
 | `sellerSince` | string |
-| `viewsCount` | integer |
-| `todayViews` | integer |
+| `viewsCount` | null |
+| `todayViews` | null |
 | `postedDateFull` | string |
 | `attributes` | object |
-| `lat` | float |
-| `lng` | float |
+| `lat` | null |
+| `lng` | null |
 
 ---
 

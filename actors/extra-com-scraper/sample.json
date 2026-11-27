@@ -1,0 +1,71 @@
+[
+  {
+    "productCode": "449470313",
+    "sku": "981913366",
+    "mpn": "oled01c88la",
+    "modelNumber": "oled49c12la",
+    "barCode": [
+      "8160548886402",
+      "2766503268766"
+    ],
+    "gtin": "0464149570863",
+    "url": "https://www.extra.com/example/52497",
+    "urlEn": "https://www.extra.com/example/10165",
+    "urlAr": "https://www.extra.com/example/92499",
+    "name": "Example name",
+    "nameEn": "Example name en",
+    "nameAr": "Example name ar",
+    "title": "Example title",
+    "summaryEn": "Example summary en",
+    "summaryAr": "Example summary ar",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "LG",
+    "brandEn": "LG",
+    "brandAr": "Example brand ar",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "categoryEn": [
+      "Electronics"
+    ],
+    "categoryAr": [
+      "Example category ar"
+    ],
+    "familyEn": "Example family en",
+    "subFamilyEn": "Example sub family en",
+    "breadcrumb": [
+      {
+        "name": "Example name",
+        "url": "https://www.extra.com/example/52497"
+      },
+      {
+        "name": "Example name",
+        "url": "https://www.extra.com/example/84446"
+      }
+    ],
+    "image": "https://media.extra.com/example/46843.jpg",
+    "imageUrl": [
+      "https://media.extra.com/example/96301.jpg"
+    ],
+    "imageGallery": [
+      "https://media.extra.com/example/9762.jpg",
+      "https://media.extra.com/example/63399.jpg"
+    ],
+    "price": 2244,
+    "wasPrice": 14969,
+    "currency": "SAR",
+    "discountPercentage": 60,
+    "installmentAmount": 374.63,
+    "cashbackValue": null,
+    "availability": "Example availability",
+    "inStockFlag": true,
+    "inStockCities": [
+      "Example in stock cities",
+      "Example in stock cities"
+    ],
+    "cfsAvailableCities": null,
+    "comingSoon": false,
+    "preorder": false
+  }
+]

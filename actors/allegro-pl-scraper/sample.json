@@ -1,6 +1,6 @@
 [
   {
-    "offerId": "90696312946",
+    "offerId": "51367195330",
     "title": "Example title",
     "brand": null,
     "url": "https://allegro.pl/example/98541",
@@ -12,15 +12,15 @@
     "freeReturn": false,
     "lowestDeliveryPrice": 10.59,
     "sponsored": true,
-    "bestPriceGuarantee": false,
+    "bestPriceGuarantee": true,
     "smart": true,
     "sellerName": "Example seller name",
     "sellerBusiness": true,
-    "sellerFeedbackPercent": 109.12,
+    "sellerFeedbackPercent": 108.02,
     "superSeller": false,
-    "category": "045515",
+    "category": "604242",
     "parameters": {
-      "Kolor": "czarny",
+      "Kolor": "niebieski",
       "Przekątna ekranu": "Example przekątna ekranu",
       "Wbudowana pamięć": "Example wbudowana pamięć",
       "Pamięć RAM": "Example pamięć  r a m"
@@ -30,23 +30,23 @@
       "https://a.allegroimg.com/example/31780.jpg",
       "https://a.allegroimg.com/example/603.jpg"
     ],
-    "ratingValue": 3.82,
+    "ratingValue": 3.85,
     "ratingCount": 550,
-    "offerCount": 9,
+    "offerCount": 792,
     "hasVariants": false,
     "recentBuyersLabel": "Example recent buyers label",
     "purchasesCount": 647,
     "sellerInfo": {
-      "login": "Example login",
+      "login": "abcsmartfony",
       "url": "https://allegro.pl/example/98541",
-      "feedbackPercent": 115.07,
+      "feedbackPercent": 113.91,
       "superSeller": false,
       "business": true
     },
     "deliveryCost": 11.85,
     "shippingInfo": "Example shipping info",
     "isDiscount": false,
-    "isInStock": true,
+    "isInStock": false,
     "thumbnail": "https://a.allegroimg.com/example/36551.jpg",
     "sourceUrl": "https://allegro.pl/example/90366",
     "sourceLabel": "Example source label"

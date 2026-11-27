@@ -50,6 +50,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~airbnb-stays-reviews-scra
 | `includeReviews` | boolean | Read the review history |
 | `maxReviewsPerListing` | integer | Max reviews per listing |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -69,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/airbnb-stays-review
 | `stayCategory` | string |
 | `locationLabel` | string |
 | `subtitle` | string |
-| `badges` | null |
+| `badges` | list |
 | `isGuestFavorite` | null |
 | `latitude` | float |
 | `longitude` | float |
@@ -82,22 +88,25 @@ Full details on the [scraper page](https://apify.com/abotapi/airbnb-stays-review
 | `coordinates` | object |
 | `detailLoaded` | boolean |
 | `reviewsFetched` | integer |
-| `rating` | integer |
+| `rating` | float |
 | `reviewsCount` | integer |
 | `priceLabel` | string |
 | `priceTotal` | integer |
-| `priceOriginalTotal` | null |
+| `priceOriginalTotal` | integer |
 | `pricePerNight` | float |
 | `pricePerNightListed` | float |
 | `priceCurrency` | string |
 | `priceCurrencyRequested` | string |
 | `priceQualifier` | string |
 | `nights` | integer |
-| `bedrooms` | integer |
-| `beds` | integer |
-| `bathrooms` | integer |
+| `bedrooms` | null |
+| `beds` | null |
+| `bathrooms` | null |
 | `cardHighlights` | list |
 | `locale` | string |
+| `changeType` | string |
+| `changedFields` | list |
+| `firstSeenAt` | string |
 
 ---
 

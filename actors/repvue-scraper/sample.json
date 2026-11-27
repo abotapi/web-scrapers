@@ -16,6 +16,7 @@
     "funding_source": "Example funding_source",
     "has_active_jobs": false,
     "has_reviews": true,
+    "inactive": false,
     "indexable": true,
     "indexable_company_salaries": false,
     "industry": "Example industry",
@@ -38,7 +39,6 @@
     "verified_ratings_percent": 54,
     "website": "https://www.hansons.com/example/76021",
     "url": "https://www.repvue.com/example/72221",
-    "repvueScore": null,
-    "averageRating": 2.57
+    "repvueScore": null
   }
 ]

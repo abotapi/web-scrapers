@@ -3,9 +3,9 @@
     "listingId": "id72412637",
     "url": "https://easyauto123.com.au/example/16729",
     "title": "Example title",
-    "make": "HOLDEN",
-    "model": "TRAILBLAZER",
-    "variant": "LTZ",
+    "make": "NISSAN",
+    "model": "X-TRAIL",
+    "variant": "ST",
     "year": 2342,
     "price": 42324,
     "priceType": "DAP",
@@ -13,24 +13,28 @@
     "location": "Example location",
     "region": "Brisbane",
     "siteCode": "EH",
-    "odometer": 742735,
-    "vin": "mmu531mk7jh467590",
-    "fuelType": "Diesel",
+    "odometer": 22735,
+    "vin": "jnit39je6a5235355",
+    "fuelType": "Petrol",
     "transmission": "Automatic",
     "driveType": "Example drive type",
-    "engineCapacity": "7.0",
-    "colour": "Silver",
+    "engineCapacity": "2.7",
+    "colour": "White",
     "vehicleTypes": [
       "Wagon",
-      "Example vehicle types"
+      "SUV"
     ],
-    "fuelConsumption": "6.2",
+    "fuelConsumption": "1.9",
     "carType": "Example car type",
     "banner": "Example banner",
-    "status": "Example status",
+    "status": "IN-STOCK",
     "updatedAt": "2026-01-15T10:00:00Z",
-    "imageUrls": [],
-    "imageCount": 0,
+    "primaryImage": "https://steagprdinventoryaue01.blob.core.windows.net/example/79583.jpg",
+    "imageUrls": [
+      "https://steagprdinventoryaue01.blob.core.windows.net/example/86455.jpg",
+      "https://steagprdinventoryaue01.blob.core.windows.net/example/47074.jpg"
+    ],
+    "imageCount": 32,
     "contractPrice": [
       {
         "component": "LIST_PRICE",
@@ -38,8 +42,8 @@
         "taxIncluded": true,
         "calculationInfo": "Example calculation info",
         "displayText": "Example display text",
-        "dollarValue": 20854.42,
-        "taxValue": 1721.93
+        "dollarValue": 26402.74,
+        "taxValue": 2180.04
       },
       {
         "component": "SD",
@@ -57,10 +61,6 @@
     "storeAddress": "Example store address",
     "storeRating": 3.3,
     "storeRaw": {
-      "salesPersonEmail": "user51@example.com",
-      "siteCode": "EH",
-      "region": "Brisbane",
-      "friendlyName": "Example friendly name",
       "addressComponents": [
         {
           "longName": "296",
@@ -79,7 +79,7 @@
       ],
       "businessStatus": "OPERATIONAL",
       "currentOpeningHours": {
-        "openNow": false,
+        "openNow": true,
         "periods": [
           {
             "close": {
@@ -106,14 +106,16 @@
             }
           }
         ],
+        "specialDays": [],
         "weekdayText": [
           "Example weekday text",
           "Example weekday text"
-        ],
-        "specialDays": null
+        ]
       },
+      "dealershipId": "Example dealership id",
       "formattedAddress": "Example formatted address",
       "formattedPhoneNumber": "+1 555 0100",
+      "friendlyName": "Example friendly name",
       "geometry": {
         "location": {
           "lat": -32.89,
@@ -121,42 +123,53 @@
         }
       },
       "internationalPhoneNumber": "+1 555 0100",
+      "isPickupLocation": false,
       "name": "Example name",
       "openingHours": {
-        "openNow": false,
+        "openNow": true,
         "weekdayText": [
           "Example weekday text",
           "Example weekday text"
         ]
       },
       "placeId": "chijebmbhe9ykwsrgnenxus6nae",
+      "purchaseFlow": "V1",
       "rating": 4.36,
+      "region": "Brisbane",
+      "salesPersonEmail": "user51@example.com",
+      "siteCode": "EH",
       "url": "https://maps.google.com/example/16729",
       "userRatingsTotal": 3919,
       "website": "https://easyauto123.com.au/example/80374",
+      "state": null,
+      "transportRegion": null,
       "distanceBySiteCode": {
         "EB": 1389.07,
-        "EK": 891.62,
-        "EN": 449.43,
         "EC": 2848.84,
-        "EH": 0,
-        "EM": 2077.73,
-        "EV": 768.76,
-        "EJ": 3294.87,
-        "EO": 2228.52,
-        "ER": 431.5,
-        "EL": 3615.87,
-        "EQ": 3838.82,
-        "EE": 6.81,
         "ED": 1286.75,
+        "EE": 6.81,
+        "EG": 440.12,
+        "EH": 0,
+        "EJ": 3294.87,
+        "EK": 891.62,
+        "EL": 3615.87,
+        "EM": 2077.73,
+        "EN": 449.43,
+        "EO": 2228.52,
+        "EQ": 3838.82,
+        "ER": 431.5,
+        "EV": 768.76,
         "EY": 659.51,
-        "EG": 440.12
+        "QI": 29.77,
+        "QR": 17.37,
+        "SS": 1848.44,
+        "VW": 1159.97,
+        "YS": 699.36
       }
     },
     "detailFetched": true,
     "productCategory": "USED",
     "availableSince": "Example available since: mock text standing in for the real value. Same field and type, made-up content.",
-    "ancapRating": "0",
-    "co2Emission": "753"
+    "ancapRating": "0"
   }
 ]

@@ -1,0 +1,115 @@
+[
+  {
+    "rowId": "61958052",
+    "recordType": "event",
+    "eventId": 43978575,
+    "url": "https://fon.bet/example/88393",
+    "title": "Example title",
+    "sportName": "Example sport name",
+    "tournamentName": "Example tournament name",
+    "startTimeIso": "2026-01-15T10:00:00Z",
+    "isLive": true,
+    "oddsCount": 0,
+    "subEventCount": 0,
+    "sport": {
+      "id": 3,
+      "parentId": null,
+      "kind": "sport",
+      "name": "Example name",
+      "alias": "football"
+    },
+    "tournament": {
+      "id": 64695,
+      "name": "Example name",
+      "tournamentInfoId": 990,
+      "caption": "Example caption",
+      "icon": "Example icon",
+      "sportCategoryId": null,
+      "geoCategoryId": 669,
+      "regionId": 935
+    },
+    "event": {
+      "id": 36964695,
+      "parentId": null,
+      "level": 6,
+      "num": 44813,
+      "sportId": 28525,
+      "kind": 5,
+      "rootKind": 4,
+      "team1Id": 907975,
+      "team2Id": 259021,
+      "team1": "Example team1",
+      "team2": "Example team2",
+      "team1RegionId": null,
+      "team2RegionId": null,
+      "name": "",
+      "startTime": 1743503056,
+      "place": "live",
+      "priority": 4,
+      "hasPromos": [],
+      "tv": [
+        5
+      ],
+      "matchOfTheDay": false,
+      "willStartSoon": false,
+      "statisticsTypes": null,
+      "state": "blocked",
+      "info": null,
+      "url": "https://fon.bet/example/88393"
+    },
+    "live": {
+      "timer": "62:51",
+      "timerSeconds": 7104,
+      "scoreFunction": "Example score function",
+      "scoreComment": "Example score comment",
+      "scores": [
+        [
+          {
+            "c1": "6",
+            "c2": "0"
+          }
+        ],
+        [
+          {
+            "c1": "8",
+            "c2": "9",
+            "title": "Example title"
+          },
+          {
+            "c1": "7",
+            "c2": "7",
+            "title": "Example title"
+          }
+        ]
+      ],
+      "liveDelay": 4,
+      "timerDirection": 1,
+      "finished": null,
+      "subscores": [
+        {
+          "kindId": "-3",
+          "kindName": "Example kind name",
+          "alias": "Example alias",
+          "c1": "6",
+          "c2": "8"
+        }
+      ],
+      "scoreCommentHead": null,
+      "scoreCommentTail": "Example score comment tail",
+      "tvLink": null,
+      "score1": 6,
+      "score2": 4
+    },
+    "odds": [],
+    "subEvents": [],
+    "publicPromos": [
+      "6"
+    ],
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "changeType": null,
+    "changedFields": null,
+    "firstSeenAt": null,
+    "lastSeenAt": null,
+    "expiredAt": null
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "kind": "product",
+    "productId": "449471283",
+    "url": "https://www.mvideo.ru/example/6201",
+    "name": "Example name",
+    "nameTranslit": "id17076864",
+    "brandName": "Example brand name",
+    "brandId": "9124",
+    "modelName": "h86k02gux",
+    "categoryId": "1229",
+    "categoryName": "Example category name",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "categoryPathIds": [
+      "8",
+      "14"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "specifications": [
+      {
+        "group": "Example group",
+        "properties": [
+          {
+            "name": "Example name",
+            "value": "Example value",
+            "measure": null,
+            "description": null
+          },
+          {
+            "name": "Example name",
+            "value": "Example value",
+            "measure": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "group": "Example group",
+        "properties": [
+          {
+            "name": "Example name",
+            "value": "K85G",
+            "measure": null,
+            "description": null
+          },
+          {
+            "name": "Example name",
+            "value": "h84k48gux",
+            "measure": null,
+            "description": null
+          }
+        ]
+      }
+    ],
+    "keySpecs": [
+      {
+        "name": "Example name",
+        "value": "Example value",
+        "measure": null
+      },
+      {
+        "name": "Example name",
+        "value": "71",
+        "measure": "Example measure"
+      }
+    ],
+    "image": "https://img.mvideo.ru/example/17341.jpg",
+    "images": [
+      "https://img.mvideo.ru/example/81018.jpg",
+      "https://img.mvideo.ru/example/95992.jpg"
+    ],
+    "images3d": [],
+    "variants": [],
+    "usedProductType": null,
+    "productType": "ZCON",
+    "isPreorder": false,
+    "soldOut": false,
+    "inStock": true,
+    "cityName": "Example city name",
+    "availableOnlyInRetailStore": false,
+    "showCase": false,
+    "isPrepayment": false,
+    "ratingStar": 5.54,
+    "ratingCount": 47,
+    "weightKg": 8.3,
+    "sellerId": null,
+    "sellerName": null,
+    "certificates": [
+      "https://img.mvideo.ru/example/26172.jpg"
+    ],
+    "instructions": [
+      "https://img.mvideo.ru/example/68322.jpg"
+    ],
+    "videos": [],
+    "currency": "RUB",
+    "basePrice": 95156,
+    "salePrice": 22505,
+    "basePromoPrice": 19357
+  }
+]

@@ -1,7 +1,7 @@
 [
   {
     "kind": "event",
-    "eventId": "191445062",
+    "eventId": "533842366",
     "url": "https://www.bandsintown.com/example/84237",
     "title": "Example title",
     "datetime": "2026-01-15T10:00:00Z",
@@ -46,12 +46,12 @@
     "artistLocation": null,
     "artistLinks": [
       {
-        "type": "twitter",
-        "url": "https://x.com/example/84237"
+        "type": "itunes",
+        "url": "https://music.apple.com/example/84237"
       },
       {
-        "type": "itunes",
-        "url": "https://music.apple.com/example/74498"
+        "type": "twitter",
+        "url": "https://x.com/example/74498"
       }
     ],
     "artistUpcomingEvents": null,

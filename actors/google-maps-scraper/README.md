@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~google-maps-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"searchStringsArray": ["restaurants"], "location": "New York, NY", "maxReviews": 10, "reviewsSort": "relevant", "language": "en", "proxyConfiguration": {"useApifyProxy": false}}'
+  -d '{"searchStringsArray": ["restaurants"], "startUrls": [{"url": "https://www.google.com/maps/place/Louvre+Museum/data=!4m7!3m6!1s0x47e671d877937b0f:0xb975fcfa192f84d4!8m2!3d48.8606111!4d2.337644!16zL20vMDRnZHI!19sChIJD3uTd9hx5kcR1IQvGfr8dbk?hl=en"}], "location": "New York, NY", "maxReviews": 10, "reviewsSort": "relevant", "language": "en", "proxyConfiguration": {"useApifyProxy": false}}'
 ```
 
 ## Inputs
@@ -63,20 +63,13 @@ Full details on the [scraper page](https://apify.com/abotapi/google-maps-scraper
 | `categoryName` | string |
 | `address` | string |
 | `street` | string |
-| `city` | string |
-| `state` | string |
-| `postalCode` | string |
-| `countryCode` | string |
 | `phone` | string |
 | `website` | string |
 | `totalScore` | float |
 | `reviewsCount` | integer |
+| `priceLevel` | string |
 | `plusCode` | string |
 | `imageUrls` | list |
-| `openingHours` | list |
-| `searchString` | string |
-| `rank` | integer |
-| `isAdvertisement` | boolean |
 | `reviews` | list |
 
 ---

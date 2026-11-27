@@ -64,10 +64,10 @@ Full details on the [scraper page](https://apify.com/abotapi/ziprecruiter-com-sc
 | `companyUrl` | string |
 | `companyWebsite` | null |
 | `companyLogo` | string |
-| `location` | null |
-| `city` | null |
-| `state` | null |
-| `county` | null |
+| `location` | string |
+| `city` | string |
+| `state` | string |
+| `county` | string |
 | `postalCode` | null |
 | `streetAddress` | null |
 | `country` | string |

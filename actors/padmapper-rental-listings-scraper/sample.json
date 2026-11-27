@@ -16,7 +16,7 @@
     "bathroomsMax": 3,
     "squareFeetMin": null,
     "squareFeetMax": null,
-    "dateAvailable": null,
+    "dateAvailable": "9891/37/39",
     "address": "Example address",
     "city": "Austin",
     "state": "TX",
@@ -36,6 +36,7 @@
       2
     ],
     "petAmenities": [
+      "Example pet amenities",
       "Example pet amenities"
     ],
     "buildingAmenities": [

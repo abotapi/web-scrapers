@@ -1,0 +1,78 @@
+[
+  {
+    "id": "27141299",
+    "legacyJobNo": "31851310",
+    "jobHubId": "1rst11xpe625t",
+    "url": "https://www.jobkorea.co.kr/example/74138",
+    "title": "Example title",
+    "statusType": "POSTING",
+    "postingType": "GENERAL",
+    "createdAt": "2026-01-15T10:00:00Z",
+    "firstPostedAt": "2026-01-15T10:00:00Z",
+    "updatedAt": "2026-01-15T10:00:00Z",
+    "applicationStartAt": "2026-01-15T10:00:00Z",
+    "applicationEndAt": "2026-01-15T10:00:00Z",
+    "alwaysHire": false,
+    "closeOnHire": false,
+    "vacancy": "3",
+    "workFields": [
+      "DBA"
+    ],
+    "jobClassificationCodes": [
+      "8901739753",
+      "5866629729"
+    ],
+    "industryCodes": [
+      "7569078919"
+    ],
+    "keywords": null,
+    "employmentType": "PERMANENT",
+    "careers": [
+      {
+        "type": "EXPERIENCED",
+        "range": {
+          "from": 8,
+          "to": null,
+          "fromInclusive": true,
+          "toInclusive": false
+        }
+      }
+    ],
+    "careerType": "EXPERIENCED",
+    "educationCode": "8821808009",
+    "graduationType": "GRADUATED",
+    "gender": "ANY",
+    "ageRange": null,
+    "languages": null,
+    "preferences": null,
+    "payType": "COMPANY_POLICY",
+    "payRange": null,
+    "payOptionTypes": null,
+    "benefits": null,
+    "workplaceAddress": "Example workplace address",
+    "latitude": 27.0,
+    "longitude": 119.39,
+    "nearbySubway": null,
+    "workSchedule": {
+      "workWeekType": "NONE",
+      "selectedDayOfWeeks": [],
+      "workWeekDescription": null,
+      "workHoursDescription": null,
+      "workHoursRanges": [],
+      "breakTime": null,
+      "workTermType": "NONE",
+      "shortTermRange": null,
+      "workScheduleOptionTypes": []
+    },
+    "applyChannels": [
+      {
+        "type": "HOMEPAGE",
+        "contents": [
+          "https://xg18kywe.ninehire.site/example/40585"
+        ]
+      }
+    ],
+    "hrContactName": "Example hr contact name",
+    "hrContactDepartment": null
+  }
+]

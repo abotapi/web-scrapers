@@ -1,0 +1,84 @@
+[
+  {
+    "recordType": "listing",
+    "adId": "97030359",
+    "id": "52777088",
+    "url": "https://www.tori.fi/example/29977",
+    "canonicalUrl": "https://www.tori.fi/example/39707",
+    "title": "Example title",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "price": 173,
+    "currency": "EUR",
+    "tradeType": "Example trade type",
+    "adType": 90,
+    "flags": [
+      "private"
+    ],
+    "labels": [
+      {
+        "id": "private",
+        "text": "Example text",
+        "type": "SECONDARY"
+      }
+    ],
+    "sellerType": "Example seller type",
+    "condition": "Example condition",
+    "organisationName": null,
+    "brand": "Merida",
+    "location": "Example location",
+    "postalCode": "18671",
+    "postalName": "Example postal name",
+    "lat": 68.86,
+    "lng": 20.01,
+    "coordinateAccuracy": 3,
+    "publishedAt": "2026-01-15T10:00:00Z",
+    "editedAt": "2026-01-15T10:00:00Z",
+    "imageUrl": "https://img.tori.net/example/93943.jpg",
+    "imageUrls": [
+      "https://img.tori.net/example/68361.jpg",
+      "https://img.tori.net/example/53712.jpg"
+    ],
+    "images": [
+      {
+        "url": "https://img.tori.net/example/29977.jpg",
+        "width": 3346,
+        "height": 7443,
+        "description": null
+      },
+      {
+        "url": "https://img.tori.net/example/59443.jpg",
+        "width": 4512,
+        "height": 4070,
+        "description": null
+      }
+    ],
+    "categoryId": 531,
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "attributes": [
+      {
+        "id": "condition",
+        "label": "Example label",
+        "value": "Example value",
+        "valueId": 3
+      },
+      {
+        "id": "bike_frame_size",
+        "label": "Example label",
+        "value": "Example value",
+        "valueId": 9969
+      }
+    ],
+    "isInactive": false,
+    "buyNow": false,
+    "sellerPaysShipping": false,
+    "eligibleForShipping": true,
+    "isWebstore": false,
+    "ownerId": 441626598,
+    "availability": "Example availability",
+    "shop": null,
+    "matchCount": 62347
+  }
+]

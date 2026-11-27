@@ -47,7 +47,8 @@
     "showAddress": true,
     "geocodeLevel": "Postcode",
     "pictures": [
-      "https://files-api.properstar.com/example/52849"
+      "https://files-api.properstar.com/example/52849",
+      "https://files-api.properstar.com/example/41052"
     ],
     "picturesCount": 7,
     "floorPlans": [],

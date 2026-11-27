@@ -1,4 +1,4 @@
-"""Appliances Online Scraper: minimal example. Docs: https://apify.com/abotapi/appliancesonline-com-au-scraper
+"""Appliances Online AU Scraper: minimal example. Docs: https://apify.com/abotapi/appliancesonline-com-au-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

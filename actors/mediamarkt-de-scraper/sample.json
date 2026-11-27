@@ -11,7 +11,7 @@
     ],
     "category": "Example category",
     "url": "https://www.mediamarkt.de/example/33732",
-    "rating": 5.15,
+    "rating": 5.12,
     "reviewCount": 38,
     "isMarketplace": false,
     "price": 637,
@@ -22,19 +22,11 @@
     "isOnSpecial": true,
     "strikePriceType": "RRP",
     "shippingCost": 0,
-    "installment": {
-      "__typename": "Example __typename",
-      "duration": 62,
-      "finalRate": null,
-      "interestEffective": 9.27,
-      "interestNominal": 13.2,
-      "interestTotal": 64.56,
-      "monthlyRate": 31.75,
-      "totalAmount": 720.88
-    },
+    "installment": null,
     "image": "https://assets.mmsrg.com/example/96984.jpg",
     "images": [
-      "https://assets.mmsrg.com/example/62822.jpg"
+      "https://assets.mmsrg.com/example/62822.jpg",
+      "https://assets.mmsrg.com/example/10111.jpg"
     ],
     "onlineAvailable": true,
     "availabilityStatus": "AVAILABLE",
@@ -45,11 +37,11 @@
     "imageUrl": "https://assets.mmsrg.com/example/98166.jpg",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "reviews": {
-      "averageRating": 3.92,
+      "averageRating": 3.9,
       "totalReviewCount": 63,
       "items": [
         {
-          "id": "2208042968",
+          "id": "6951421605",
           "rating": 3,
           "title": "Example title",
           "text": "Example text",

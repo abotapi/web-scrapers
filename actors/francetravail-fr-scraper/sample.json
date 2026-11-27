@@ -1,9 +1,9 @@
 [
   {
     "type": "job",
-    "id": "4057234",
+    "id": "2498686",
     "url": "https://candidat.francetravail.fr/example/64208",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "seedId": "id36459633",
     "seedType": "query",
     "seedValue": "developpeur",
@@ -14,7 +14,7 @@
     "addressLocality": "Example address locality",
     "addressRegion": null,
     "addressCountry": "Example address country",
-    "mapUrl": "https://fr.mappy.com/example/86801",
+    "mapUrl": null,
     "contractType": "CDI",
     "workTime": "Example work time",
     "publishedAt": "Example published at",

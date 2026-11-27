@@ -49,6 +49,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rumah123-indonesia-proper
 | `maxListings` | integer | Max listings (0  up to 100000) |
 | `limit` | integer | Limit (alias of Max listings) |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -83,16 +89,16 @@ Full details on the [scraper page](https://apify.com/abotapi/rumah123-indonesia-
 | `installmentMonthly` | string |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `carports` | integer |
+| `carports` | null |
 | `garages` | null |
 | `floors` | integer |
-| `landSize` | integer |
+| `landSize` | null |
 | `buildingSize` | integer |
 | `maidBedrooms` | null |
 | `maidBathrooms` | null |
 | `certificate` | string |
 | `electricity` | string |
-| `furnishing` | null |
+| `furnishing` | string |
 | `paymentMethod` | null |
 | `isStudioType` | string |
 | `locationText` | string |

@@ -57,7 +57,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lemon8-media-scrape
 | `groupId` | string |
 | `url` | string |
 | `title` | string |
-| `content` | string |
+| `content` | null |
 | `articleClass` | string |
 | `likes` | integer |
 | `saves` | integer |
@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lemon8-media-scrape
 | `authorNickname` | string |
 | `authorAvatar` | string |
 | `authorFollowers` | integer |
-| `videoUrl` | null |
+| `videoUrl` | string |
 | `thumbnailUrl` | string |
 | `hashtags` | list |
 | `topComments` | list |

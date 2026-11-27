@@ -10,7 +10,7 @@
     "originalPrice": 42499,
     "discountPercent": 62,
     "currency": "KHR",
-    "rating": 4.57,
+    "rating": 4.58,
     "ratingCount": 297,
     "ratingDistribution": [
       602,
@@ -117,7 +117,8 @@
         "recommended_platform_voucher_info": null,
         "original_price": 9607157481,
         "pix_discount_info": null,
-        "applied_product_promo_price": 2524745197
+        "applied_product_promo_price": 2524745197,
+        "applied_payment_channel_promotion": null
       },
       "item_card_display_sold_count": null,
       "is_sold_out": false,
@@ -148,7 +149,7 @@
       },
       "overlay_images": null,
       "item_rating": {
-        "rating_star": 6.15,
+        "rating_star": 6.17,
         "rating_count": [
           748,
           6
@@ -218,7 +219,8 @@
       "transparent_background_image": null,
       "historical_lowest_price": null,
       "virtual_sku_info": null,
-      "real_sku_info_list": null
+      "real_sku_info_list": null,
+      "payment_channel_selection_result": null
     },
     "displayAssets": {
       "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",

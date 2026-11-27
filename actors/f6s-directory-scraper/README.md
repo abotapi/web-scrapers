@@ -66,8 +66,8 @@ Full details on the [scraper page](https://apify.com/abotapi/f6s-directory-scrap
 | `verified` | boolean |
 | `deadline` | string |
 | `investmentRaw` | string |
-| `investmentAmount` | null |
-| `investmentCurrency` | null |
+| `investmentAmount` | integer |
+| `investmentCurrency` | string |
 | `equityRaw` | null |
 | `equityPercent` | null |
 | `entity_type` | string |
@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/f6s-directory-scrap
 | `program_city` | string |
 | `program_sector` | list |
 | `program_benefits` | list |
-| `program_investment_amount` | null |
+| `program_investment_amount` | integer |
 | `program_equity_taken` | null |
 | `program_duration` | null |
 | `program_application_deadline` | string |

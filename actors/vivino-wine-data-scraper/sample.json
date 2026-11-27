@@ -1,27 +1,26 @@
 [
   {
     "wineId": 12276,
-    "vintageId": 6362751,
+    "vintageId": 555362751,
     "vivino_url": "https://www.vivino.com/example/88430",
     "name": "Example name",
     "winery": "Example winery",
     "vintage": 9642,
-    "wine_type": "Sparkling",
-    "region": "Champagne",
-    "country": "France",
+    "wine_type": "White",
+    "region": "Marlborough",
+    "country": "Example country",
     "appellation": "Example appellation",
     "grape_varieties": [
-      "Example grape_varieties",
       "Example grape_varieties"
     ],
-    "average_rating": 4.74,
-    "ratings_count": 25402,
-    "wine_average_rating": 3.4,
-    "wine_ratings_count": 834220,
-    "price": 482.59,
+    "average_rating": 4.33,
+    "ratings_count": 22,
+    "wine_average_rating": 3.11,
+    "wine_ratings_count": 24220,
+    "price": 32.65,
     "currency": "EUR",
-    "merchant_url": "https://www.vinhosesabores.com.br/example/61353",
-    "discounted_from": 0,
+    "merchant_url": "https://www.club-of-wine.de/example/61353",
+    "discounted_from": null,
     "discount_percent": null,
     "is_on_sale": false,
     "discount_amount": null,
@@ -36,29 +35,29 @@
       "Example food_pairings"
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "alcohol": 9.5,
-    "winery_id": 768911,
+    "alcohol": 16,
+    "winery_id": 3911,
     "winery_seo_name": "Example winery_seo_name",
     "region_id": 271,
-    "country_code": "fr",
+    "country_code": "nz",
     "requested_vintage": null,
-    "matchScore": 2,
+    "matchScore": null,
     "lwin": null,
     "lwin_canonical": null,
     "taste_profile": {
       "body": null,
-      "acidity": 4.72,
+      "acidity": 4.82,
       "tannins": null,
-      "sweetness": null,
-      "fizziness": 4.02,
-      "intensity": 3.04,
+      "sweetness": 0.99,
+      "fizziness": null,
+      "intensity": 2.01,
       "flavor_notes": [
-        "brioche",
-        "toast"
+        "citrus",
+        "grapefruit"
       ],
       "flavor_groups": [
         {
-          "group": "non_oak",
+          "group": "citrus_fruit",
           "keywords": [
             {
               "name": "Example name",
@@ -71,7 +70,7 @@
           ]
         },
         {
-          "group": "tree_fruit",
+          "group": "tropical_fruit",
           "keywords": [
             {
               "name": "Example name",

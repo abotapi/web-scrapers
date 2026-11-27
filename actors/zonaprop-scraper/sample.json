@@ -1,7 +1,7 @@
 [
   {
-    "postingId": "99814477",
-    "postingCode": "100431",
+    "postingId": "45396314",
+    "postingCode": "440155",
     "alphanumericKey": "id20353075",
     "url": "https://www.zonaprop.com.ar/example/56913",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
@@ -12,11 +12,11 @@
     "operationType": "Venta",
     "status": "ONLINE",
     "postingType": "PROPERTY",
-    "premier": true,
+    "premier": false,
     "reserved": false,
     "isDuplicated": null,
     "price": 101229,
-    "priceFormatted": "251.141",
+    "priceFormatted": "685.417",
     "currency": "USD",
     "priceUsd": 994180,
     "priceArs": null,
@@ -25,7 +25,7 @@
         "operationType": "Venta",
         "operationTypeId": "5",
         "amount": 559285,
-        "formattedAmount": "478.297",
+        "formattedAmount": "313.843",
         "currency": "USD",
         "currencyId": "0"
       }

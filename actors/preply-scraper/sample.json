@@ -1,0 +1,70 @@
+[
+  {
+    "id": 3924986,
+    "position": 7,
+    "publicUrl": "https://preply.com/example/93417",
+    "canonicalUrl": "https://preply.com/example/23828",
+    "fullName": "Example full name",
+    "firstName": "Example first name",
+    "avatarUrl": "https://avatars.preply.com/example/93472.jpg",
+    "isOnline": false,
+    "lastSeen": "2026-01-15T10:00:00Z",
+    "dateJoined": "2026-01-15T10:00:00Z",
+    "timezone": "Example timezone",
+    "headline": "Example headline: mock text standing in for the real value. Same field and type, made-up content.",
+    "shortBio": "Example short bio: mock text standing in for the real value. Same field and type, made-up content.",
+    "countryOfBirth": "Example country of birth",
+    "countryCode": "US",
+    "countryFlagUrl": "https://static.preply.com/example/13042",
+    "teachingType": "PROFESSIONAL",
+    "isSuperTutor": false,
+    "isProfessionalTutor": true,
+    "verifiedTutor": true,
+    "isVolunteer": false,
+    "attributes": [
+      {
+        "name": "Example name",
+        "title": "Example title",
+        "description": "Example description"
+      },
+      {
+        "name": "speaks_shared_language_b0",
+        "title": "Example title",
+        "description": null
+      }
+    ],
+    "averageScore": 4.44,
+    "lessonRatingAverageScore": 4.51,
+    "numberReviews": 80,
+    "activeStudentsCount": 40,
+    "totalLessons": 9793,
+    "yearsOfExperience": 1,
+    "preplyTenureYears": 3,
+    "responseTime": 5.83,
+    "lessonsBookedLast48h": 69,
+    "recentLeadsAmount": 2,
+    "hasAvailability": true,
+    "price": 33,
+    "currencyCode": "USD",
+    "priceTrial": 27,
+    "seoPriceUsd": 71,
+    "subjects": [
+      {
+        "alias": "english",
+        "name": "Example name",
+        "languageCode": "en",
+        "topLessonsBadge": "TOP_5",
+        "retentionTier": null,
+        "retentionTypicalLessons": 69,
+        "popularityBookings": 15,
+        "popularityWindowHours": 27
+      }
+    ],
+    "subjectPopularityNudge": {
+      "alias": "english",
+      "numberOfRecentBookings": 42,
+      "windowHours": 99
+    },
+    "topLessonsBadge": "TOP_5"
+  }
+]

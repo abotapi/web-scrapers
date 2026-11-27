@@ -1,13 +1,13 @@
 [
   {
-    "recordId": "93431087",
+    "recordId": "15473630",
     "rowType": "product",
-    "productId": "07800936",
+    "productId": "83264575",
     "url": "https://www.ssense.com/example/68156",
     "title": "Example title",
     "brand": "Example brand",
-    "brandId": "198",
-    "sku": "306638m281582",
+    "brandId": "465",
+    "sku": "829650m424142",
     "gender": "men",
     "categoryIds": [
       "7",
@@ -29,17 +29,17 @@
     "sizes": [
       {
         "name": "Example name",
-        "sku": "110957m84828178",
+        "sku": "119560m36762088",
         "inStock": false
       },
       {
         "name": "Example name",
-        "sku": "882189m85820408",
+        "sku": "320664m87916440",
         "inStock": false
       }
     ],
     "composition": "Example composition",
-    "countryOfOrigin": "Portugal",
+    "countryOfOrigin": "Italy",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

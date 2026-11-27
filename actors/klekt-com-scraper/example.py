@@ -1,4 +1,4 @@
-"""KLEKT Sneaker & Apparel Resale Scraper: minimal example. Docs: https://apify.com/abotapi/klekt-com-scraper
+"""KLEKT Scraper: minimal example. Docs: https://apify.com/abotapi/klekt-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

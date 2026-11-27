@@ -1,37 +1,37 @@
 [
   {
-    "productId": "s8egh9ev",
-    "variationId": "s5egh6evebc6",
-    "articleNumber": "s3egh8evgyf",
+    "productId": "383218342",
+    "variationId": "5195554780",
+    "articleNumber": "92410637",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "thematys",
+    "brand": "Example brand",
     "url": "https://www.otto.de/example/92532",
     "image": "https://i.otto.de/example/68309.jpg",
     "images": [
       "https://i.otto.de/example/38997.jpg",
       "https://i.otto.de/example/27128.jpg"
     ],
-    "price": 5738,
+    "price": 729.59,
     "currency": "EUR",
-    "originalPrice": 6347,
+    "originalPrice": 947,
     "discountPercent": 54,
     "isOnSpecial": true,
     "promoLabel": "Example promo label",
     "availability": "AVAILABLE",
     "availabilityText": "Example availability text",
     "rating": 4.54,
-    "reviewCount": 49,
+    "reviewCount": 409,
     "variants": [
       {
-        "variationId": "s2egh4evgnv2",
-        "color": "Example color",
-        "hexCode": "159736",
+        "variationId": "7459785622",
+        "color": "beige",
+        "hexCode": "cdc1bc",
         "selected": false
       },
       {
-        "variationId": "s6egh4evughc",
-        "color": "Example color",
-        "hexCode": "609135",
+        "variationId": "7606569673",
+        "color": "olive",
+        "hexCode": "313c76",
         "selected": false
       }
     ],
@@ -46,7 +46,7 @@
     "returnPolicy": null,
     "reviews": {
       "averageRating": 3.24,
-      "reviewCount": 49,
+      "reviewCount": 409,
       "items": [
         {
           "reviewId": "id19181106",
@@ -68,7 +68,7 @@
     "priceCurrency": "EUR",
     "aggregateRating": {
       "ratingValue": 5.67,
-      "reviewCount": 49
+      "reviewCount": 409
     }
   }
 ]

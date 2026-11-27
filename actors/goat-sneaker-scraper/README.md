@@ -49,6 +49,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~goat-sneaker-scraper/run-
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -87,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/goat-sneaker-scrape
 | `season` | string |
 | `retailPrice` | integer |
 | `lowestAsk` | integer |
-| `instantShipLowestAsk` | integer |
+| `instantShipLowestAsk` | null |
 | `lowestAskSource` | string |
 | `isUnderRetail` | boolean |
 | `hasStock` | boolean |

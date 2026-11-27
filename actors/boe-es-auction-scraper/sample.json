@@ -1,58 +1,69 @@
 [
   {
-    "idSub": "sub-ja-2271-918706",
+    "idSub": "sub-ja-5370-452603",
     "titulo": "Example titulo",
     "estado": "EJ",
     "estadoDetalle": "Example estado detalle",
     "tipoSubasta": "Example tipo subasta",
-    "cuentaExpediente": "4957 9602 99 1389 79",
-    "expediente": "7472/75",
+    "cuentaExpediente": "3284 2652 44 8013 95",
+    "expediente": "8906/88",
     "fechaInicio": "Example fecha inicio",
     "fechaConclusion": "Example fecha conclusion",
     "fechaFin": "Example fecha fin",
     "fechaPublicacion": "",
     "cantidadReclamada": "Example cantidad reclamada",
-    "lotes": "9",
-    "anuncioBOE": "boe-b-2452-68378",
+    "lotes": "7",
+    "anuncioBOE": "boe-b-7651-04451",
     "valorSubasta": "Example valor subasta: mock text standing in for the real value. Same field and type, made-up content.",
     "tasacion": "Example tasacion: mock text standing in for the real value. Same field and type, made-up content.",
     "pujaMinima": "Example puja minima",
     "tramos": "Example tramos",
     "deposito": "Example deposito: mock text standing in for the real value. Same field and type, made-up content.",
     "descripcion": "Example descripcion: mock text standing in for the real value. Same field and type, made-up content.",
-    "autoridadCodigo": "7470340026",
+    "autoridadCodigo": "0038647349",
     "autoridadDescripcion": "Example autoridad descripcion",
     "autoridadDireccion": "Example autoridad direccion",
     "autoridadTelefono": "+1 555 0100",
-    "autoridadFax": "573166238",
+    "autoridadFax": "733677887",
     "autoridadEmail": "user0@example.com",
     "autoridad": {
-      "codigo": "4140639312",
+      "codigo": "3470233780",
       "descripcion": "Example descripcion",
       "direccion": "Example direccion",
       "telefono": "+1 555 0100",
-      "fax": "422135825",
+      "fax": "222757684",
       "email": "user81@example.com"
     },
     "bienes": [
       {
-        "descripcion": "Example descripcion: mock text standing in for the real value. Same field and type, made-up content.",
+        "descripcion": "Example descripcion",
         "direccion": "Example direccion",
-        "codigoPostal": "88980",
-        "localidad": "Example localidad",
+        "codigoPostal": "57225",
+        "localidad": "OVIEDO",
         "provincia": "Example provincia",
         "situacionPosesoria": "Example situacion posesoria",
         "visitable": "Example visitable",
         "inscripcionRegistral": "Example inscripcion registral: mock text standing in for the real value. Same field and type, made-up content."
       }
     ],
-    "documentos": [],
+    "documentos": [
+      {
+        "titulo": "Example titulo",
+        "idDoc": "id51431354",
+        "url": "https://subastas.boe.es/example/24216"
+      },
+      {
+        "titulo": "Example titulo",
+        "idDoc": "id24059142",
+        "url": "https://subastas.boe.es/example/12917"
+      }
+    ],
     "pujasEstado": "",
     "hasBids": false,
     "provincia": "Example provincia",
-    "localidad": "Example localidad",
+    "localidad": "OVIEDO",
     "direccion": "Example direccion",
-    "codigoPostal": "88980",
+    "codigoPostal": "57225",
     "detailUrl": "https://subastas.boe.es/example/28256"
   }
 ]

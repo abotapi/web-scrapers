@@ -1,6 +1,6 @@
 # SSENSE Scraper
 
-Scrape SSENSE by keyword, category, designer or URL. Every row carries the selling price and the regular price, the discount percent, stock state and images. Sale axes, designer pages and recurring change tracking are first-class.
+Scrape SSENSE (ssense.com) designer fashion by keyword, category, designer or URL. Extract product names, selling prices, regular prices, discount percentages, stock availability and images. Supports sale listings, designer pages and recurring price and stock change tracking.
 
 **[Open SSENSE Scraper on Apify](https://apify.com/abotapi/ssense-product-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

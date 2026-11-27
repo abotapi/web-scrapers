@@ -87,9 +87,9 @@ Full details on the [scraper page](https://apify.com/abotapi/cian-ru-scraper?utm
 | `metroTime` | integer |
 | `metroLineId` | integer |
 | `metroLineColor` | string |
-| `roomsCount` | null |
-| `totalArea` | integer |
-| `livingArea` | float |
+| `roomsCount` | integer |
+| `totalArea` | float |
+| `livingArea` | integer |
 | `kitchenArea` | integer |
 | `floorNumber` | integer |
 | `floorsCount` | integer |

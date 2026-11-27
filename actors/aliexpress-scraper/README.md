@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/aliexpress-scraper?
 | `title` | string |
 | `price` | float |
 | `discountPercentage` | integer |
-| `rating` | float |
+| `rating` | integer |
 | `totalSold` | string |
 | `totalSoldCount` | integer |
 | `imageUrl` | string |
@@ -80,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/aliexpress-scraper?
 | `productType` | string |
 | `currentPrice` | float |
 | `discountPct` | integer |
-| `ratingScore` | float |
+| `ratingScore` | integer |
 | `itemSold` | string |
 | `itemSoldCount` | integer |
 | `isSponsored` | boolean |

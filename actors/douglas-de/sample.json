@@ -15,22 +15,22 @@
     "isMarketplace": false,
     "breadcrumbs": [],
     "price": {
-      "current": 77.93,
+      "current": 81.57,
       "original": 100.79,
       "currency": "EUR",
       "formattedCurrent": null,
       "formattedOriginal": null,
-      "discountPercent": 6.71
+      "discountPercent": 3.15
     },
     "unitPrice": {
-      "amount": 1191.02,
+      "amount": 9591,
       "currency": "EUR",
       "unit": "Example unit"
     },
     "isOnSpecial": true,
     "wasPrice": 94.39,
-    "savingsAmount": 7.51,
-    "savingsPercent": 10.29,
+    "savingsAmount": 3.53,
+    "savingsPercent": 4.83,
     "promoLabel": "Example promo label",
     "availability": {
       "code": "AVAILABLE",
@@ -60,10 +60,11 @@
     "scrapedAt": "2026-01-15T10:00:00Z",
     "currency": "EUR",
     "recommendedRetailPrice": 966,
-    "lowestPrice30d": 81.82,
+    "lowestPrice30d": 79.4,
     "basePriceUnit": "Example base price unit",
     "flags": [
-      "Example flags"
+      "Example flags",
+      "refillable"
     ],
     "contentAmount": 62
   }

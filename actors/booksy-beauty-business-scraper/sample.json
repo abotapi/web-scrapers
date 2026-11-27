@@ -1,0 +1,90 @@
+[
+  {
+    "recordId": "Example record id",
+    "kind": "business",
+    "businessId": 377052,
+    "name": "Example name",
+    "slug": "Example slug",
+    "url": "https://booksy.com/example/8379",
+    "bookingUrl": "https://booksy.com/example/88834",
+    "subdomain": "thebarberspot",
+    "market": "us",
+    "currency": "USD",
+    "primaryCategoryId": 1,
+    "primaryCategoryName": "Example primary category name",
+    "address": "Example address",
+    "city": "Orlando",
+    "state": "Florida",
+    "county": "Example county",
+    "metro": "Example metro",
+    "zipCode": "02014",
+    "country": "USA",
+    "latitude": 33.08,
+    "longitude": -65.92,
+    "distanceKm": 9778,
+    "rating": 3.58,
+    "reviewsCount": 601,
+    "reviewsStars": 2,
+    "relevanceScore": 15351.43,
+    "serviceCount": 8,
+    "priceFrom": 25,
+    "priceTo": 25,
+    "services": [
+      {
+        "categoryId": null,
+        "categoryName": null,
+        "serviceId": 599134,
+        "variantId": 85833694,
+        "name": "Example name",
+        "description": "Example description",
+        "durationMin": 63,
+        "price": 95,
+        "priceText": "Example price text",
+        "listPriceText": "Example list price text",
+        "discountPercent": 50,
+        "discountPriceText": "Example discount price text",
+        "deposit": null,
+        "onlineBookable": true,
+        "isOnlineService": false,
+        "isTravelingService": false,
+        "stafferIds": [
+          507235
+        ]
+      },
+      {
+        "categoryId": null,
+        "categoryName": null,
+        "serviceId": 895674,
+        "variantId": 66202256,
+        "name": "Example name",
+        "description": null,
+        "durationMin": 24,
+        "price": 87,
+        "priceText": "Example price text",
+        "listPriceText": "Example list price text",
+        "discountPercent": 88,
+        "discountPriceText": "Example discount price text",
+        "deposit": null,
+        "onlineBookable": true,
+        "isOnlineService": false,
+        "isTravelingService": false,
+        "stafferIds": [
+          482442
+        ]
+      }
+    ],
+    "imageUrl": "https://d2zdpiztbgorvt.cloudfront.net/example/83692.jpg",
+    "imageCoverUrl": "https://d2zdpiztbgorvt.cloudfront.net/example/23441.jpg",
+    "imageUrls": [
+      "https://d2zdpiztbgorvt.cloudfront.net/example/65794.jpg",
+      "https://d2zdpiztbgorvt.cloudfront.net/example/61664.jpg"
+    ],
+    "promoted": true,
+    "isRecommended": true,
+    "isRentingVenue": false,
+    "traveling": true,
+    "lowAvailability": false,
+    "maxDiscountRate": 61,
+    "bestOfBooksyBadge": false
+  }
+]

@@ -1,6 +1,6 @@
 # GetYourGuide Scraper
 
-Scrape GetYourGuide tours and activities by keyword, city or link. Get prices, discounts, ratings, review counts, duration, languages, activity provider, categories, badges, highlights, meeting-point coordinates, images and traveler reviews with provider replies and photos.
+Scrape GetYourGuide (getyourguide.com) tours and activities by keyword, city or URL. Extract prices, discounts, ratings, duration, languages, providers, categories, highlights, GPS coordinates, images and traveler reviews with photos and provider replies.
 
 **[Open GetYourGuide Scraper on Apify](https://apify.com/abotapi/getyourguide-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

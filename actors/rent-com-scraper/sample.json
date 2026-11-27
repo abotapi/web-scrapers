@@ -2,7 +2,7 @@
   {
     "id": "id75661868",
     "url": "https://www.rent.com/example/16594",
-    "name": "Example name",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "propertyType": "APARTMENTS",
     "listingTier": "tier3",
     "isLuxury": null,
@@ -12,8 +12,8 @@
     "city": "Example city",
     "state": "CA",
     "stateName": "Example state name",
-    "zip": "65743",
-    "latitude": 37.81,
+    "zip": "46262",
+    "latitude": 37.83,
     "longitude": -149.06,
     "bedsMin": 0,
     "bedsMax": 0,
@@ -39,6 +39,9 @@
     "dealTypes": [],
     "tourUrls": [],
     "videoUrls": [],
-    "priceDropAmounts": []
+    "priceDropAmounts": [
+      172,
+      137
+    ]
   }
 ]

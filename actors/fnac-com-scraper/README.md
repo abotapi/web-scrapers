@@ -82,8 +82,8 @@ Full details on the [scraper page](https://apify.com/abotapi/fnac-com-scraper?ut
 | `sellerLocation` | string |
 | `isRefurbished` | boolean |
 | `conditionDetail` | null |
-| `availability` | null |
-| `inStock` | null |
+| `availability` | string |
+| `inStock` | boolean |
 | `reviews` | object |
 | `scrapedAt` | string |
 

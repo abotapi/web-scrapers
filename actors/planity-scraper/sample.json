@@ -1,0 +1,90 @@
+[
+  {
+    "object_id": "0898--n75zbl587yol6nyabuz",
+    "name": "Example name",
+    "slug": "id29006055",
+    "url": "https://www.planity.com/example/96178",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "type": "Example type",
+    "main_type": "hair_care",
+    "types": "hair_care",
+    "pl_categories": [
+      "hair_care",
+      "jp02"
+    ],
+    "phone": "+1 555 0100",
+    "phone_number": "+1 555 0100",
+    "address": {
+      "locality": "Example locality",
+      "postalCode": "04570",
+      "street": "Example street"
+    },
+    "street": "Example street",
+    "city": "Paris",
+    "postal_code": "17294",
+    "postalCode": "04570",
+    "country_code": "FR",
+    "latitude": 40.55,
+    "longitude": 1.78,
+    "location": {
+      "lat": 47.88,
+      "lng": 2.77
+    },
+    "geoloc": {
+      "lat": 47.88,
+      "lng": 2.77
+    },
+    "language": "fr",
+    "opening_hours": "Example opening_hours: mock text standing in for the real value. Same field and type, made-up content.",
+    "pictures": [
+      {
+        "acceptedId": "id89426459",
+        "id": "id50946541",
+        "origin": "pro"
+      },
+      {
+        "acceptedId": "id29877537",
+        "id": "id4129612",
+        "origin": "pro"
+      }
+    ],
+    "rating": 4.42,
+    "ratingAverage": 3.93,
+    "global_rating": 5.32,
+    "global_average": 5,
+    "ratings_count": 859,
+    "ratingCount": 478,
+    "reviewCount": 176,
+    "reviews": [
+      {
+        "author": {
+          "userPseudo": ""
+        },
+        "id": "-p7px2gyqgvdbbpbb-at",
+        "itemReviewed": "Example item reviewed",
+        "ratedAt": 1692401048522,
+        "reviewRating": 1,
+        "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewAnswer": "Example review answer: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      {
+        "author": {
+          "userPseudo": ""
+        },
+        "id": "Example id: mock text standing in for the real value. Same field and type, made-up content.",
+        "itemReviewed": "Example item reviewed: mock text standing in for the real value. Same field and type, made-up content.",
+        "ratedAt": 6934231941020,
+        "reviewRating": 2,
+        "reviewAnswer": "Example review answer: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    ],
+    "place_id": "Example place_id",
+    "parent_place_id": "Example parent_place_id",
+    "pl_status": 6,
+    "_pl_status": 0,
+    "campaign_sms_sender": "Example campaign_sms_sender",
+    "has_availabilities": 6,
+    "has_cm": false,
+    "has_pos": 1
+  }
+]

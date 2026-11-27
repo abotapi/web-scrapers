@@ -2,7 +2,7 @@
   {
     "kind": "event",
     "recordId": "id18077924",
-    "eventId": "469321913",
+    "eventId": "051302381",
     "url": "https://www.viagogo.com/example/42331",
     "title": "Example title",
     "dayOfWeek": "Example day of week",
@@ -19,9 +19,9 @@
     "hasListings": false,
     "allowPublicPurchase": true,
     "isUnderHundred": false,
-    "venueId": 3944,
+    "venueId": 835158944,
     "venueName": "Example venue name",
-    "venueCity": "Manchester",
+    "venueCity": "Lancaster",
     "venueLocation": "Example venue location",
     "countryCode": "GB",
     "countryName": "Example country name",
@@ -40,13 +40,19 @@
       "isDateConfirmed": true,
       "isTimeConfirmed": true,
       "eventState": 2,
-      "venueId": 3944,
+      "venueId": 835158944,
       "venueName": "Example venue name",
       "allowPublicPurchase": true,
       "formattedVenueLocation": "Example formatted venue location",
       "countryCode": "GB",
       "hasActiveListings": false,
-      "venueCity": "Manchester",
+      "venueCity": "Lancaster",
+      "holidayMessage": {
+        "message": "Example message",
+        "hasValue": true,
+        "tagKind": "Neutral",
+        "theme": "calendar"
+      },
       "isParkingEvent": false,
       "countryName": "Example country name",
       "eventMetadata": {
@@ -78,7 +84,7 @@
     },
     "isFavorite": false,
     "aggregateFavorites": 0,
-    "userDistanceFromVenue": "2377447.3991",
+    "userDistanceFromVenue": "4943581.1329",
     "isRefetchedGlobalEvent": false,
     "eventMetadata": {
       "common": {

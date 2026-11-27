@@ -16,12 +16,12 @@
       "id": 2886482,
       "name": "Example name",
       "url": "https://www.caterer.com/example/61137",
-      "logoUrl": "https://recruit.caterer.com/example/51084.jpg",
+      "logoUrl": "https://tjgliveassets.s3.eu-west-1.amazonaws.com/example/51084.jpg",
       "isAnonymous": false
     },
     "location": {
       "text": "Example text",
-      "postalCode": "",
+      "postalCode": null,
       "locality": null,
       "region": null,
       "country": null,
@@ -31,15 +31,15 @@
     },
     "salary": {
       "rawText": "Example raw text",
-      "min": 94205,
-      "max": 75818,
+      "min": null,
+      "max": 16.27,
       "currency": "GBP",
-      "period": "year"
+      "period": "hour"
     },
     "workFromHome": null,
     "skills": [],
     "textSnippet": "Example text snippet: mock text standing in for the real value. Same field and type, made-up content.",
-    "crossPostedCount": 4,
+    "crossPostedCount": 0,
     "isSponsored": false,
     "isHighlighted": false,
     "isTopJob": false,

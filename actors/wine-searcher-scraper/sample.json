@@ -25,7 +25,7 @@
       "CellarTracker": 50
     },
     "avgPrice": 573,
-    "avgPriceCurrency": "USD",
+    "avgPriceCurrency": "EUR",
     "cheapestPriceAmount": null,
     "cheapestPriceCurrency": null,
     "cheapestPriceMerchant": null,
@@ -36,13 +36,13 @@
     "bottlesPerUnit": null,
     "offers": [],
     "offersPages": null,
-    "offersCount": 81,
+    "offersCount": 9,
     "highestPriceAmount": null,
     "highestPriceCurrency": null,
     "medianPriceAmount": null,
     "merchantCount": null,
     "wineryName": "Example winery name",
-    "searchLocation": "USA",
+    "searchLocation": "Example search location",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

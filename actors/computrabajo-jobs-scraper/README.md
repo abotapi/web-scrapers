@@ -1,6 +1,6 @@
 # Computrabajo Scraper
 
-Scrape Computrabajo jobs across 17 Latin American country portals by keyword or URL. Extract salaries, requirements, skills and apply links. Collect company profiles, employee ratings, reviews and comments. Supports job, company and evaluation URLs with incremental tracking.
+Scrape Computrabajo jobs across 17 Latin American countries by keyword or URL. Extract salaries, requirements, skills and apply links. Collect company profiles, employee ratings, reviews and comments. Supports job, company and review URLs with incremental tracking.
 
 **[Open Computrabajo Scraper on Apify](https://apify.com/abotapi/computrabajo-jobs-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -56,7 +56,7 @@ Full details on the [scraper page](https://apify.com/abotapi/computrabajo-jobs-s
 | `location` | string |
 | `postedText` | string |
 | `salaryText` | null |
-| `workMode` | string |
+| `workMode` | null |
 | `isUrgent` | boolean |
 | `isFeatured` | boolean |
 | `applyUrl` | string |
@@ -65,26 +65,19 @@ Full details on the [scraper page](https://apify.com/abotapi/computrabajo-jobs-s
 | `sourceUrl` | string |
 | `sourceMode` | string |
 | `detailFetched` | boolean |
-| `description` | string |
-| `descriptionHtml` | string |
-| `industry` | string |
-| `datePosted` | string |
-| `validThrough` | string |
-| `employmentType` | string |
-| `directApply` | boolean |
-| `salaryCurrency` | string |
-| `salaryValue` | integer |
-| `salaryUnit` | string |
-| `city` | string |
-| `region` | string |
-| `addressCountry` | string |
-| `companyLogoUrl` | string |
-| `employerId` | string |
 | `education` | string |
 | `experience` | string |
 | `ageRange` | string |
-| `otherRequirements` | list |
-| `skills` | list |
+| `description` | string |
+| `descriptionHtml` | string |
+| `contractType` | string |
+| `workingHours` | string |
+| `employmentType` | string |
+| `keywords` | list |
+| `updatedText` | string |
+| `city` | string |
+| `region` | string |
+| `jobStatus` | string |
 
 ---
 

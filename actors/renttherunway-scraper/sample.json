@@ -1,9 +1,9 @@
 [
   {
     "recordId": "Example record id",
-    "styleId": "amr183",
+    "styleId": "BH293",
     "url": "https://www.renttherunway.com/example/83365",
-    "designer": "AMUR",
+    "designer": "Example designer",
     "title": "Example title",
     "category": "Example category",
     "breadcrumbs": [
@@ -17,14 +17,13 @@
     "availability": "Example availability",
     "inStock": true,
     "shortDescription": "Example short description: mock text standing in for the real value. Same field and type, made-up content.",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": "Example description",
     "sizesAvailable": [
       "6",
       "8"
     ],
-    "sizeRange": "6-33",
+    "sizeRange": "7r-25r",
     "modelInfo": [
-      "Example model info",
       "Example model info"
     ],
     "materialsAndMeasurements": "Example materials and measurements: mock text standing in for the real value. Same field and type, made-up content.",
@@ -33,8 +32,8 @@
       "https://pc-ap.rtrcdn.com/example/26367.jpg",
       "https://pc-ap.rtrcdn.com/example/49629.jpg"
     ],
-    "ratingValue": null,
-    "reviewCount": null,
+    "ratingValue": 3,
+    "reviewCount": 9,
     "reviewAverageRating": null,
     "reviewFitCounts": null,
     "reviewPhotoCount": null,

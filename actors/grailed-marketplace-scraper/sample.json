@@ -1,63 +1,66 @@
 [
   {
-    "recordId": "602022463",
+    "recordId": "45133162",
     "rowType": "product",
-    "listingId": "831391138",
+    "listingId": "80980617",
     "url": "https://www.grailed.com/example/62560",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "createdAt": "2026-01-15T10:00:00Z",
     "bumpedAt": "2026-01-15T10:00:00Z",
     "designer": "Example designer",
     "designers": [
       "Example designers"
     ],
-    "price": 31,
-    "originalPrice": null,
-    "askHistory": [],
+    "price": 661,
+    "originalPrice": 603,
+    "askHistory": [
+      950,
+      379
+    ],
     "sold": false,
     "soldAt": null,
     "soldPrice": 0,
-    "size": "l",
+    "size": "s",
     "condition": "is_used",
     "conditionLabel": "Used",
     "category": "outerwear",
     "categoryPath": "Example category path",
     "department": "menswear",
-    "color": "black",
+    "color": "multi",
     "location": "Example location",
-    "strata": "basic",
+    "strata": "hype",
     "styles": [
-      "vintage"
+      "streetwear"
     ],
     "badges": [],
     "buyNow": true,
     "makeOffer": true,
     "photoCount": 7,
     "coverPhoto": "https://media-assets.grailed.com/example/12037.jpg",
-    "shippingUs": 20.22,
+    "shippingUs": 23.79,
     "shipping": {
       "us": {
-        "amount": 18.01,
+        "amount": 21.19,
         "enabled": true
       },
       "ca": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "uk": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "eu": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "asia": {
-        "amount": 76,
+        "amount": 0,
         "enabled": false
       },
       "au": {
-        "amount": 76,
+        "amount": 0,
         "enabled": false
       },
       "other": {
@@ -65,13 +68,13 @@
         "enabled": true
       }
     },
-    "heat": 5086.11,
+    "heat": 4856.3,
     "measurementCount": 0,
     "sellerAvatarUrl": "https://media-assets.grailed.com/example/76414.jpg",
     "followerCount": 20,
     "sellerId": 473479,
     "sellerUsername": "Example seller username",
     "sellerUrl": "https://www.grailed.com/example/36439",
-    "sellerRating": null
+    "sellerRating": 5.36
   }
 ]

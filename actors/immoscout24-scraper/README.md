@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~immoscout24-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "location", "locations": [{"state": "berlin", "city": "Berlin"}], "listingType": "buy", "propertyType": "apartment", "sortBy": "default", "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "DE"}}'
+  -d '{"mode": "location", "locations": [{"state": "berlin", "city": "Berlin"}], "listingType": "buy", "propertyType": "apartment", "sortBy": "default", "priceHistoryDirection": "cuts", "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "DE"}}'
 ```
 
 ## Inputs
@@ -50,6 +50,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~immoscout24-scraper/run-s
 | `radiusCenter` | string | Radius centre (latitude, longitude) |
 | `sortBy` | string | Sort By |
 | `urls` | array | Search URLs (URL mode) |
+| `agencyFocusTypes` | array | Agency types |
+| `agencyNameStartsWith` | string | Agency name starts with |
+| `includeListingCounts` | boolean | Include listing counts |
+| `minListingCount` | integer | Minimum listing count |
+| `priceHistoryDirection` | string | Direction |
+| `priceCutMinEur` | integer | Minimum change (EUR) |
+| `priceCutMinPct` | number | Minimum change (%) |
+| `priceCutWithinDays` | integer | Changes within days |
+| `includeRemovedListings` | boolean | Include removed listings |
+| `minDaysTracked` | integer | Minimum days tracked |
+| `priceFirstSeenAfter` | string | First seen on or after |
 | `includeDetails` | boolean | Include listing details |
 | `excludeNewBuildProjects` | boolean | Exclude new-build projects |
 | `maxPages` | integer | Max Pages |

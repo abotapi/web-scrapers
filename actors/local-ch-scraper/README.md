@@ -83,12 +83,12 @@ Full details on the [scraper page](https://apify.com/abotapi/local-ch-scraper?ut
 | `phone` | string |
 | `phoneAlt` | null |
 | `mobile` | null |
-| `fax` | null |
+| `fax` | string |
 | `email` | string |
-| `emailAlt` | null |
+| `emailAlt` | string |
 | `website` | string |
 | `whatsapp` | null |
-| `facebook` | null |
+| `facebook` | string |
 | `instagram` | string |
 | `linkedin` | null |
 | `twitter` | null |

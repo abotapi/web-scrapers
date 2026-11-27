@@ -3,19 +3,19 @@
     "listingId": "id72988782",
     "url": "https://www.autoscout24.com/example/51185",
     "title": "Example title",
-    "make": "Volvo",
-    "model": "V40",
-    "modelGroup": "V40",
-    "variant": "V40",
+    "make": "Renault",
+    "model": "Clio",
+    "modelGroup": "Clio",
+    "variant": "Example variant",
     "modelVersion": "Example model version",
     "year": 9581,
-    "firstRegistration": "79/7083",
+    "firstRegistration": "23/4492",
     "bodyType": "",
     "transmission": "Manual",
     "fuel": "Diesel",
     "engineDisplacement": "Example engine displacement",
-    "powerKw": 234,
-    "powerHp": 160,
+    "powerKw": 54,
+    "powerHp": 70,
     "mileageKm": 350846,
     "mileageDisplay": "Example mileage display",
     "price": 4404,
@@ -27,29 +27,29 @@
     "vehicleType": "Car",
     "isDeliverable": null,
     "country": "NL",
-    "city": "DRACHTEN",
+    "city": "VEEN",
     "zip": "Example zip",
     "street": "Example street",
     "sellerType": "Example seller type",
-    "sellerId": "69216265",
+    "sellerId": "26815666",
     "companyName": "Example company name",
     "contactName": "Example contact name",
     "phones": [
       {
         "phoneType": "+1 555 0100",
-        "formattedNumber": "+61 (1)945 - 309877",
-        "callTo": "+92021916244"
+        "formattedNumber": "+05 (6)870 - 226103",
+        "callTo": "+48123299689"
       },
       {
         "phoneType": "+1 555 0100",
-        "formattedNumber": "+88 (9)813 - 218586",
-        "callTo": "+92238250270"
+        "formattedNumber": "+16 (6)524 - 323970",
+        "callTo": "+90320150655"
       }
     ],
     "ratingsCount": null,
     "ratingsStars": null,
     "whatsappNumber": "",
-    "dealerLogoUrl": "https://prod.pictures.autoscout24.net/example/92938.jpg",
+    "dealerLogoUrl": "",
     "dealerInfoPageUrl": "https://www.autoscout24.com/example/90138"
   }
 ]

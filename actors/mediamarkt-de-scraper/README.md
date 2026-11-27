@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/mediamarkt-de-scrap
 | `isOnSpecial` | boolean |
 | `strikePriceType` | string |
 | `shippingCost` | integer |
-| `installment` | object |
+| `installment` | null |
 | `image` | string |
 | `images` | list |
 | `onlineAvailable` | boolean |

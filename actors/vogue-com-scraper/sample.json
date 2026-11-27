@@ -34,6 +34,7 @@
     ],
     "bodyText": "Example body text: mock text standing in for the real value. Same field and type, made-up content.",
     "accessibleFree": true,
+    "isBasedOn": "https://www.vogue.com/example/16001",
     "inLanguage": "en-US",
     "thumbnailUrl": "https://assets.vogue.com/example/23038.jpg",
     "wordCount": 223,
@@ -49,11 +50,7 @@
     "affiliateLinksCount": 0,
     "hasBuyButtons": false,
     "templateType": "Example template type",
-    "revisions": 610,
-    "galleryImages": 0,
-    "breadcrumbs": [
-      "Example breadcrumbs",
-      "Example breadcrumbs"
-    ]
+    "revisions": 70,
+    "galleryImages": 0
   }
 ]

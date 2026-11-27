@@ -1,6 +1,6 @@
 # Jobsite UK Scraper
 
-Scrape Jobsite.co.uk job listings at scale by keyword, location, filters or URL. Extract 35+ structured fields per job, including titles, salaries and company details. Optional enrichment adds full descriptions, GPS coordinates, employment types and company profiles.
+Scrape Jobsite.co.uk jobs by keyword, location, filters or URL. Extract 35+ fields, including job titles, salaries and company details. Optional enrichment adds full descriptions, GPS coordinates, employment types and company profiles. Ideal for recruitment research and job market analysis.
 
 **[Open Jobsite UK Scraper on Apify](https://apify.com/abotapi/jobsite-co-uk-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

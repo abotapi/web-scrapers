@@ -1,6 +1,6 @@
 # s1jobs Scraper
 
-Scrape jobs from s1jobs.com across Scotland and the UK. Search by keyword, location, or URLs. Returns title, parsed salary band, company, logo, GPS location, skills, contract type, and 90+ fields per job, with optional full description, postcode, and apply links.
+Scrape s1jobs.com job listings across Scotland and the UK by keyword, location or URL. Extract 90+ fields including job titles, salary ranges, companies, logos, GPS coordinates, skills and contract types. Optional enrichment adds full descriptions, postcodes and apply links.
 
 **[Open s1jobs Scraper on Apify](https://apify.com/abotapi/s1jobs-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

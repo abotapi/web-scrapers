@@ -3,11 +3,11 @@
     "trackId": "id31027662",
     "url": "https://www.udio.com/example/22752",
     "title": "Example title",
-    "artist": "Example artist",
+    "artist": "ceruleanthrobbingbalafon055651",
     "artistImageUrl": "https://lh3.googleusercontent.com/example/35319.jpg",
     "creatorId": "id54484536",
     "prompt": "Example prompt: mock text standing in for the real value. Same field and type, made-up content.",
-    "lyrics": "Example lyrics: mock text standing in for the real value. Same field and type, made-up content.",
+    "lyrics": "",
     "description": "",
     "tags": [
       "Example tags",
@@ -15,9 +15,9 @@
     ],
     "userTags": [],
     "attribution": null,
-    "likeCount": 7,
+    "likeCount": 0,
     "playCount": 2,
-    "durationSeconds": 142.92,
+    "durationSeconds": 142.64,
     "createdAt": "2026-01-15T10:00:00Z",
     "publishedAt": "2026-01-15T10:00:00Z",
     "audioUrl": "https://storage.googleapis.com/example/82241",
@@ -39,7 +39,7 @@
     "raw": {
       "id": "id9965537",
       "user_id": "id89882734",
-      "artist": "Example artist",
+      "artist": "ceruleanthrobbingbalafon055651",
       "artist_image": "https://lh3.googleusercontent.com/example/25081.jpg",
       "title": "Example title",
       "created_at": "2026-01-15T10:00:00Z",
@@ -48,18 +48,33 @@
       "error_code": null,
       "generation_id": "id1451355",
       "image_path": "https://imagedelivery.net/example/62494.jpg",
-      "lyrics": "Example lyrics: mock text standing in for the real value. Same field and type, made-up content.",
+      "lyrics": "",
       "prompt": "Example prompt: mock text standing in for the real value. Same field and type, made-up content.",
-      "likes": 9,
+      "likes": 0,
       "plays": 1,
       "published_at": "2026-01-15T10:00:00Z",
-      "replaced_tags": null,
+      "replaced_tags": {
+        "R&B, emotional, gospel swing, introspective, slow 6/8, expressive, blues, soul, gospel": {
+          "tags": [
+            "soul",
+            "Example tags"
+          ],
+          "type": "tags"
+        },
+        "soul, r&b, soul jazz, female vocalist, melancholic, sensual, warm, ballad, sentimental, lush, bittersweet, conscious, rhythmic, religious, melodic, passionate, christian": {
+          "tags": [
+            "Example tags",
+            "soul"
+          ],
+          "type": "tags"
+        }
+      },
       "song_path": "https://storage.googleapis.com/example/45411",
       "tags": [
         "Example tags",
         "Example tags"
       ],
-      "duration": 116.69,
+      "duration": 116.46,
       "video_path": null,
       "error_detail": null,
       "finished": true,

@@ -1,8 +1,8 @@
 [
   {
     "id": "Example id",
-    "entityId": "4002721",
-    "recordType": "track",
+    "entityId": "2970465",
+    "recordType": "album",
     "title": "Example title",
     "url": "https://tidal.com/example/98555",
     "countryCode": "US",
@@ -15,37 +15,28 @@
         "picture": "id69536412"
       }
     ],
-    "album": {
-      "id": 1264421,
-      "title": "Example title",
-      "cover": "id16234705",
-      "vibrantColor": "Example vibrant color",
-      "videoCover": null,
-      "releaseDate": "2026-01-15"
-    },
-    "duration": 103,
-    "releaseDate": null,
+    "album": null,
+    "duration": 9103,
+    "releaseDate": "2026-01-15",
     "explicit": false,
     "popularity": 12,
-    "numberOfTracks": null,
+    "numberOfTracks": 72,
     "audioQuality": "LOSSLESS",
     "audioModes": [
       "STEREO"
     ],
-    "isrc": "gbduw9917044",
-    "upc": null,
+    "isrc": null,
+    "upc": "2222772969092",
     "copyright": "Example copyright",
     "description": null,
-    "imageUrl": null,
+    "imageUrl": "https://resources.tidal.com/example/79279.jpg",
     "creator": null,
-    "mixes": {
-      "TRACK_MIX": "id57884104"
-    },
+    "mixes": null,
     "mixType": null,
-    "trackNumber": 9,
-    "volumeNumber": 8,
-    "sourceUrl": null,
-    "query": "Example query",
+    "trackNumber": null,
+    "volumeNumber": null,
+    "sourceUrl": "https://tidal.com/example/91708",
+    "query": null,
     "sourceSection": null,
     "tracks": [],
     "tracksTotal": null,
@@ -53,29 +44,29 @@
     "raw": {
       "id": 1264421,
       "title": "Example title",
-      "duration": 103,
-      "replayGain": -5.6,
-      "peak": 0.73,
-      "allowStreaming": true,
+      "duration": 9103,
       "streamReady": true,
       "payToStream": false,
       "adSupportedStreamReady": true,
       "djReady": true,
       "stemReady": false,
       "streamStartDate": "2026-01-15T10:00:00Z",
+      "allowStreaming": true,
       "premiumStreamingOnly": false,
-      "trackNumber": 9,
-      "volumeNumber": 8,
-      "version": null,
-      "popularity": 12,
+      "numberOfTracks": 72,
+      "numberOfVideos": 0,
+      "numberOfVolumes": 2,
+      "releaseDate": "2026-01-15",
       "copyright": "Example copyright",
-      "bpm": 498,
-      "key": "Example key",
-      "keyScale": "MAJOR",
+      "type": "ALBUM",
+      "version": null,
       "url": "http://www.tidal.com/example/98555",
-      "isrc": "gbduw9917044",
-      "editable": false,
+      "cover": "id16234705",
+      "vibrantColor": "Example vibrant color",
+      "videoCover": null,
       "explicit": false,
+      "upc": "2222772969092",
+      "popularity": 12,
       "audioQuality": "LOSSLESS",
       "audioModes": [
         "STEREO"
@@ -86,9 +77,14 @@
         ]
       },
       "upload": false,
-      "accessType": null,
-      "spotlighted": false,
       "ai": false,
+      "artist": {
+        "id": 4421,
+        "name": "Example name",
+        "handle": null,
+        "type": "MAIN",
+        "picture": "id69536412"
+      },
       "artists": [
         {
           "id": 4421,
@@ -97,18 +93,7 @@
           "type": "MAIN",
           "picture": "id69536412"
         }
-      ],
-      "album": {
-        "id": 1264421,
-        "title": "Example title",
-        "cover": "id16234705",
-        "vibrantColor": "Example vibrant color",
-        "videoCover": null,
-        "releaseDate": "2026-01-15"
-      },
-      "mixes": {
-        "TRACK_MIX": "id57884104"
-      }
+      ]
     },
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

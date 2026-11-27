@@ -51,7 +51,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hipcamp-camping-gla
 | `maskedId` | string |
 | `url` | string |
 | `title` | string |
-| `pricePerNight` | float |
+| `pricePerNight` | integer |
 | `totalPricePerNight` | float |
 | `currency` | string |
 | `recommendsPercentage` | integer |

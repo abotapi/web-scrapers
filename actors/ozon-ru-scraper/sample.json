@@ -8,16 +8,16 @@
     "originalPrice": 887646,
     "discountPercent": 87,
     "currency": "RUB",
-    "rating": 2,
+    "rating": 5.98,
     "reviewCount": 8767,
     "questionCount": 2414,
     "availability": "Example availability",
-    "coverImage": "https://ir.ozone.ru/example/30364.jpg",
+    "coverImage": "https://ir-5.ozone.ru/example/30364.jpg",
     "images": [
-      "https://ir.ozone.ru/example/88137.jpg",
-      "https://ir.ozone.ru/example/57577.jpg"
+      "https://ir-5.ozone.ru/example/88137.jpg",
+      "https://ir-5.ozone.ru/example/57577.jpg"
     ],
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": null,
     "specs": [
       {
         "name": "Example name",
@@ -73,11 +73,11 @@
       "productLink": null,
       "productSku": null
     },
-    "otherSellersCount": 48,
+    "otherSellersCount": 3,
     "otherSellersMinPrice": 97563,
     "buyboxSellers": [
       {
-        "sellerId": "3977158",
+        "sellerId": "9638352",
         "name": "Example name",
         "link": "https://www.ozon.ru/example/95958",
         "legalName": null,
@@ -85,20 +85,20 @@
         "rating": null,
         "ordersCount": null,
         "isPremium": false,
-        "price": null,
-        "originalPrice": null,
+        "price": 36346,
+        "originalPrice": 887646,
         "deliveryText": "Example delivery text",
-        "authorizedSeller": "Example authorized seller",
-        "coverImage": "https://ir.ozone.ru/example/30364.jpg",
+        "authorizedSeller": null,
+        "coverImage": "https://ir-5.ozone.ru/example/30364.jpg",
         "productLink": "https://www.ozon.ru/example/74682",
-        "productSku": "4824754026"
+        "productSku": "1111439607"
       },
       {
-        "sellerId": "3024828",
+        "sellerId": "8753591",
         "name": "Example name",
         "link": "https://www.ozon.ru/example/85295",
-        "legalName": null,
-        "registryNumber": null,
+        "legalName": "Example legal name",
+        "registryNumber": "481754826308079",
         "rating": null,
         "ordersCount": null,
         "isPremium": false,
@@ -106,14 +106,14 @@
         "originalPrice": null,
         "deliveryText": "Example delivery text",
         "authorizedSeller": "Example authorized seller",
-        "coverImage": "https://ir.ozone.ru/example/77078.jpg",
+        "coverImage": "https://ir-5.ozone.ru/example/77078.jpg",
         "productLink": "https://www.ozon.ru/example/51109",
-        "productSku": "3079310570"
+        "productSku": "0563977041"
       }
     ],
     "reviews": [],
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "mainImage": "https://ir.ozone.ru/example/90279.jpg",
+    "mainImage": "https://ir-5.ozone.ru/example/90279.jpg",
     "priceString": "Example price string",
     "originalPriceString": "Example original price string",
     "videos": [],

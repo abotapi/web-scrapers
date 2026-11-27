@@ -32,11 +32,15 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kaufland-de-scraper/run-s
 | `minPrice` | integer | Minimum price (EUR) |
 | `maxPrice` | integer | Maximum price (EUR) |
 | `sortBy` | string | Sort order |
+| `includeSponsored` | boolean | Include sponsored products |
 | `urls` | array | URLs to scrape |
 | `fetchDetails` | boolean | Fetch full product detail |
 | `fetchReviews` | boolean | Fetch reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
 | `keywordReviews` | string | Review keyword filter |
+| `fetchOffers` | boolean | Fetch competing offers |
+| `maxOffersPerProduct` | integer | Max offers per product |
+| `fetchSellerDetails` | boolean | Fetch seller details |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max products total |
 | `proxy` | object | Proxy configuration |
@@ -55,17 +59,32 @@ Full details on the [scraper page](https://apify.com/abotapi/kaufland-de-scraper
 | `title` | string |
 | `url` | string |
 | `image` | string |
-| `price` | null |
-| `currency` | null |
-| `originalPrice` | null |
-| `discountAmount` | null |
-| `discountPercent` | null |
+| `price` | integer |
+| `currency` | string |
+| `originalPrice` | float |
+| `discountAmount` | float |
+| `discountPercent` | float |
 | `isOnSpecial` | boolean |
 | `unitPrice` | object |
 | `promoLabel` | null |
 | `seller` | string |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
+| `priceText` | string |
+| `sponsored` | boolean |
+| `bestPrice` | boolean |
+| `ean` | string |
+| `brand` | string |
+| `categoryId` | integer |
+| `categoryTitle` | string |
+| `images` | list |
+| `sellerId` | string |
+| `shippingCost` | integer |
+| `deliveryEstimate` | object |
+| `inStock` | boolean |
+| `condition` | string |
+| `badges` | list |
+| `scrapedAt` | string |
 
 ---
 

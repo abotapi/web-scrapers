@@ -1,8 +1,8 @@
-# RemoteOK Jobs Scraper
+# RemoteOK Scraper
 
-Scrape RemoteOK jobs by keyword or job URL. Extract title, company, location, remote details, tags, salary when available, listing URL, description, and metadata into clean structured dataset rows.
+Scrape RemoteOK (remoteok.com) job listings by keyword or URL. Extract job titles, companies, locations, remote work details, skills and tags, salary ranges when available, full descriptions, listing URLs and metadata. Returns clean, structured data for job market research.
 
-**[Open RemoteOK Jobs Scraper on Apify](https://apify.com/abotapi/remoteok-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open RemoteOK Scraper on Apify](https://apify.com/abotapi/remoteok-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -65,8 +65,9 @@ Full details on the [scraper page](https://apify.com/abotapi/remoteok-com-scrape
 | `position` | string |
 | `tags` | list |
 | `description` | string |
-| `location` | null |
+| `location` | string |
 | `apply_url` | string |
+| `original` | boolean |
 | `salary_min` | null |
 | `salary_max` | null |
 | `logo` | string |
@@ -74,8 +75,8 @@ Full details on the [scraper page](https://apify.com/abotapi/remoteok-com-scrape
 | `jobId` | string |
 | `title` | string |
 | `companyName` | string |
-| `locationText` | null |
-| `rawLocation` | null |
+| `locationText` | string |
+| `rawLocation` | string |
 | `descriptionText` | string |
 | `tagCount` | integer |
 | `applyUrl` | string |
@@ -95,7 +96,6 @@ Full details on the [scraper page](https://apify.com/abotapi/remoteok-com-scrape
 | `company_slug` | string |
 | `company_url` | string |
 | `company_logo_url` | null |
-| `type` | null |
 
 ---
 

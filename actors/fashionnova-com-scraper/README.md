@@ -63,9 +63,9 @@ Full details on the [scraper page](https://apify.com/abotapi/fashionnova-com-scr
 | `currency` | string |
 | `price` | float |
 | `maxPrice` | null |
-| `compareAtPrice` | null |
+| `compareAtPrice` | float |
 | `onSale` | boolean |
-| `discountPercent` | null |
+| `discountPercent` | float |
 | `availableForSale` | boolean |
 | `isGiftCard` | boolean |
 | `options` | list |
@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/fashionnova-com-scr
 | `variantCount` | integer |
 | `inStockVariantCount` | integer |
 | `sizesAvailable` | list |
-| `sizesUnavailable` | list |
+| `sizesUnavailable` | null |
 | `variants` | list |
 | `imageUrl` | string |
 | `imageUrls` | list |

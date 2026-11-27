@@ -56,10 +56,14 @@ Full details on the [scraper page](https://apify.com/abotapi/realtor-com-scraper
 | `listingType` | string |
 | `status` | string |
 | `address` | object |
+| `listingKey` | string |
 | `coordinates` | object |
 | `price` | object |
+| `hoaFee` | integer |
+| `estimateDate` | string |
+| `descriptionText` | string |
+| `pricePerSqft` | integer |
 | `features` | object |
-| `flags` | object |
 | `streetViewUrl` | string |
 | `countyFips` | string |
 | `agents` | list |

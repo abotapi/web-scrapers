@@ -59,13 +59,7 @@
             "__typename": "Example __typename"
           },
           {
-            "homesites": [
-              {
-                "isHotw": false,
-                "status": "MOVE_IN_READY",
-                "__typename": "Example __typename"
-              }
-            ],
+            "homesites": [],
             "__typename": "Example __typename"
           }
         ],
@@ -88,23 +82,11 @@
         "divisionNumber": "TPULEN",
         "plans": [
           {
-            "homesites": [
-              {
-                "isHotw": false,
-                "status": "MOVE_IN_READY",
-                "__typename": "Example __typename"
-              }
-            ],
+            "homesites": [],
             "__typename": "Example __typename"
           },
           {
-            "homesites": [
-              {
-                "isHotw": false,
-                "status": "MOVE_IN_READY",
-                "__typename": "Example __typename"
-              }
-            ],
+            "homesites": [],
             "__typename": "Example __typename"
           }
         ],
@@ -176,13 +158,7 @@
               "__typename": "Example __typename"
             },
             {
-              "homesites": [
-                {
-                  "isHotw": false,
-                  "status": "MOVE_IN_READY",
-                  "__typename": "Example __typename"
-                }
-              ],
+              "homesites": [],
               "__typename": "Example __typename"
             }
           ],
@@ -205,23 +181,11 @@
           "divisionNumber": "TPULEN",
           "plans": [
             {
-              "homesites": [
-                {
-                  "isHotw": false,
-                  "status": "MOVE_IN_READY",
-                  "__typename": "Example __typename"
-                }
-              ],
+              "homesites": [],
               "__typename": "Example __typename"
             },
             {
-              "homesites": [
-                {
-                  "isHotw": false,
-                  "status": "MOVE_IN_READY",
-                  "__typename": "Example __typename"
-                }
-              ],
+              "homesites": [],
               "__typename": "Example __typename"
             }
           ],

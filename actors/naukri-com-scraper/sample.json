@@ -1,39 +1,35 @@
 [
   {
-    "recordId": "359584481977",
-    "jobId": "948390609910",
+    "recordId": "418463986374",
+    "jobId": "307302144281",
     "kind": "job",
     "title": "Example title",
     "url": "https://www.naukri.com/example/48469",
     "companyName": "Example company name",
-    "companyId": 717140,
+    "companyId": 6140,
     "companyLogo": "https://img.naukimg.com/example/19345.jpg",
     "skills": [
-      "Example skills",
+      "API",
       "Example skills"
     ],
     "experience": "Example experience",
     "minimumExperience": 2,
-    "maximumExperience": 9,
+    "maximumExperience": 63,
     "salary": "Example salary",
     "location": "Example location",
     "descriptionSnippet": "Example description snippet: mock text standing in for the real value. Same field and type, made-up content.",
-    "vacancy": 18,
+    "vacancy": 9,
     "postedDaysAgoLabel": "Example posted days ago label",
     "postedAt": "2026-01-15T10:00:00Z",
     "currency": "INR",
     "walkinJob": false,
     "searchScope": "Example search scope",
-    "groupId": 53671,
+    "groupId": 8671,
     "isTopGroup": false,
     "listingSource": "jp",
     "externalApply": false,
-    "diversityTags": [
-      "women",
-      "Example diversity tags"
-    ],
     "companyJobsUrl": "https://www.naukri.com/example/39432",
-    "roleCategoryId": "5684",
+    "roleCategoryId": "8847",
     "hasApplyQuestionnaire": true,
     "salaryDetail": {
       "minimumSalary": 0,
@@ -45,8 +41,8 @@
       "variablePercentage": 0
     },
     "companyRating": {
-      "aggregateRating": "4.2",
-      "reviewsCount": "43199",
+      "aggregateRating": "6.3",
+      "reviewsCount": "36528",
       "reviewsUrl": "https://www.ambitionbox.com/example/12199"
     },
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -54,7 +50,7 @@
     "descriptionMarkdown": "Example description markdown: mock text standing in for the real value. Same field and type, made-up content.",
     "keySkills": {
       "preferred": [
-        "Example preferred",
+        "API",
         "Example preferred"
       ],
       "other": [
@@ -83,9 +79,14 @@
     "companyDetails": {
       "name": "Example name",
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-      "address": "Example address",
+      "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
       "overviewUrl": "https://www.naukri.com/example/38247"
     },
-    "education": "Example education"
+    "education": "Example education",
+    "educationDetails": {
+      "ug": [
+        "Example ug"
+      ]
+    }
   }
 ]

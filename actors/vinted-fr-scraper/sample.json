@@ -1,14 +1,14 @@
 [
   {
-    "itemId": "80399867243",
+    "itemId": "44231117968",
     "title": "Example title",
     "url": "https://www.vinted.fr/example/91081",
-    "path": "Example path: mock text standing in for the real value. Same field and type, made-up content.",
+    "path": "Example path",
     "brandTitle": "Nike",
-    "priceAmount": 3,
+    "priceAmount": 1.94,
     "currency": "EUR",
     "isVisible": null,
-    "promoted": true,
+    "promoted": false,
     "photos": [
       {
         "id": null,
@@ -25,9 +25,9 @@
     "isClosed": null,
     "isHeavyBulky": null,
     "itemClosingAction": null,
-    "serviceFee": 0.73,
-    "totalPrice": 6.2,
-    "sellerId": "6674036589",
+    "serviceFee": 0.55,
+    "totalPrice": 1.76,
+    "sellerId": "6693919218",
     "sellerPhoto": "https://images1.vinted.net/example/39602.jpg",
     "isBusinessSeller": false,
     "sellerUrl": "https://www.vinted.fr/example/62483",
@@ -36,26 +36,30 @@
       "username": "id47111463",
       "photo": null,
       "business": false,
-      "feedbackCount": 0,
-      "feedbackRating": 0
+      "feedbackCount": 75,
+      "feedbackRating": 0.64
     },
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": "Example description",
     "mainImage": "https://images1.vinted.net/example/75047.jpg",
     "conditionSchema": "UsedCondition",
     "categoryPath": "Example category path",
     "category": "Example category",
     "colors": [
-      "Bleu"
+      "Noir"
     ],
-    "size": "M",
-    "color": "Bleu",
+    "color": "Noir",
     "condition": "Example condition",
-    "catalogId": "4223",
-    "categoryId": "6983",
+    "catalogId": "754",
+    "categoryId": "115",
     "isReserved": false,
     "isHidden": false,
     "instantBuy": true,
-    "canBuy": true
+    "canBuy": true,
+    "brand": {
+      "id": "64",
+      "title": "Example title",
+      "slug": "nike"
+    }
   }
 ]

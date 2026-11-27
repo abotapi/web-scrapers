@@ -82,21 +82,21 @@ Full details on the [scraper page](https://apify.com/abotapi/auction-com-scraper
 | `squareFootage` | integer |
 | `lotSize` | float |
 | `yearBuilt` | integer |
-| `propertyValuation` | integer |
+| `propertyValuation` | null |
 | `startingBid` | integer |
 | `auctionType` | string |
-| `auctionStartDate` | string |
+| `auctionStartDate` | null |
 | `auctionEndDate` | null |
-| `auctionVisibleStartDate` | string |
+| `auctionVisibleStartDate` | null |
 | `isOnline` | boolean |
 | `nosAmount` | null |
-| `estimatedValue` | integer |
-| `estimatedValueLow` | integer |
-| `estimatedValueHigh` | integer |
-| `estimatedValueType` | string |
-| `rentalEstimate` | integer |
-| `rentalEstimateLow` | integer |
-| `rentalEstimateHigh` | integer |
+| `estimatedValue` | null |
+| `estimatedValueLow` | null |
+| `estimatedValueHigh` | null |
+| `estimatedValueType` | null |
+| `rentalEstimate` | null |
+| `rentalEstimateLow` | null |
+| `rentalEstimateHigh` | null |
 
 ---
 

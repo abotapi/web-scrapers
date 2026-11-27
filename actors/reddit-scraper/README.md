@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~reddit-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"target": "python", "limit": 10, "sort": "new", "timeframe": "all", "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["UNBLOCKER"]}}'
+  -d '{"target": "python", "limit": 10, "sort": "new", "timeframe": "all", "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -50,20 +50,30 @@ Full details on the [scraper page](https://apify.com/abotapi/reddit-scraper?utm_
 | `author` | string |
 | `subreddit` | string |
 | `created_utc` | string |
+| `edited_utc` | null |
 | `permalink` | string |
 | `url` | string |
-| `score` | null |
-| `upvote_ratio` | null |
-| `num_comments` | null |
+| `score` | integer |
+| `upvote_ratio` | float |
+| `num_comments` | integer |
 | `num_crossposts` | null |
 | `selftext` | string |
 | `post_type` | string |
-| `is_nsfw` | null |
-| `is_spoiler` | null |
-| `flair` | null |
-| `total_awards` | null |
+| `is_nsfw` | boolean |
+| `is_spoiler` | boolean |
+| `flair` | string |
+| `total_awards` | integer |
 | `has_media` | boolean |
+| `domain` | string |
+| `locked` | boolean |
+| `subreddit_subscribers` | integer |
+| `author_info` | object |
+| `awards` | list |
+| `poll` | null |
+| `video_info` | null |
+| `crosspost_from` | null |
 | `media_urls` | object |
+| `subreddit_info` | object |
 | `type` | string |
 
 ---

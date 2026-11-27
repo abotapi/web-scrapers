@@ -1,27 +1,27 @@
 [
   {
-    "productId": "14418930",
+    "productId": "727105546",
     "sku": "id26056093",
     "spu": "id46186238",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://au.shein.com/example/955",
-    "category": "Cups",
-    "categoryId": "9046",
-    "price": 2.92,
-    "originalPrice": null,
-    "discountPercent": null,
-    "discountAmount": null,
-    "isOnSale": false,
+    "category": "Example category",
+    "categoryId": "0274",
+    "price": 16.79,
+    "originalPrice": 20.35,
+    "discountPercent": 68,
+    "discountAmount": 2.72,
+    "isOnSale": true,
     "currency": "Example currency",
-    "priceUsd": 1.5,
-    "rating": 4.25,
-    "reviewsCount": 5558,
+    "priceUsd": 8.34,
+    "rating": 3.78,
+    "reviewsCount": 158,
     "inStock": true,
     "stock": 856,
     "isFlashSale": false,
     "isClearance": false,
     "hasVideo": false,
-    "storeCode": "9687869435",
+    "storeCode": "1263514294",
     "mallCode": "8",
     "image": "https://img.ltwebstatic.com/example/33446.jpg",
     "images": [
@@ -30,11 +30,11 @@
     ],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "priceFormatted": "Example price formatted",
-    "originalPriceFormatted": null,
+    "originalPriceFormatted": "Example original price formatted",
     "currencyCode": "AUD",
     "country": "AU",
     "estimatedPrice": null,
-    "reviewsCountText": "2338+",
+    "reviewsCountText": "566+",
     "fit": {
       "trueSize": "Example true size",
       "large": "Example large",
@@ -49,11 +49,22 @@
       },
       {
         "text": "Example text",
-        "type": "sales"
+        "type": "trend"
       }
     ],
     "dealEndsAt": null,
-    "promotions": [],
+    "promotions": [
+      {
+        "id": "86498235",
+        "typeId": "27",
+        "endTime": "2026-01-15T10:00:00Z",
+        "endTimestamp": 2845108829,
+        "endsAt": "2026-01-15T10:00:00Z",
+        "isReturn": true,
+        "isFullShop": false,
+        "note": "Example note"
+      }
+    ],
     "quickShip": false,
     "isCustomizable": false
   }

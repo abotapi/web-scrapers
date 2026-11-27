@@ -78,9 +78,9 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `price` | integer |
 | `formattedPrice` | string |
 | `currency` | string |
-| `zestimate` | integer |
-| `rentZestimate` | integer |
 | `taxAssessedValue` | integer |
+| `priceChange` | integer |
+| `priceChangeDate` | string |
 | `streetAddress` | string |
 | `unit` | string |
 | `city` | string |
@@ -93,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `livingArea` | integer |
-| `lotAreaValue` | float |
+| `lotAreaValue` | integer |
 | `lotAreaUnit` | string |
 | `daysOnZillow` | integer |
 | `brokerName` | string |

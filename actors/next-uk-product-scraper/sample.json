@@ -1,20 +1,20 @@
 [
   {
     "kind": "product",
-    "id": "719293",
+    "id": "w58195",
     "title": "Example title",
     "url": "https://www.next.co.uk/example/88942",
-    "price": 44,
+    "price": 404,
     "currency": "GBP",
     "wasPrice": null,
-    "priceMin": 79,
-    "priceMax": 67,
+    "priceMin": 169,
+    "priceMax": 247,
     "sizes": [
-      "2",
-      "3"
+      "6",
+      "89"
     ],
-    "outOfStockMarkers": 2,
-    "lowStock": true,
+    "outOfStockMarkers": 0,
+    "lowStock": false,
     "images": [
       "https://xcdn.next.co.uk/example/82438.jpg",
       "https://xcdn.next.co.uk/example/50693.jpg"
@@ -24,15 +24,29 @@
     "availableFits": [
       "Example available fits"
     ],
-    "brand": "Sosandar",
-    "colour": "Black",
+    "brand": "Example brand",
+    "colour": "Green",
     "department": "Example department",
     "productCategory": "Dresses",
     "detailFetched": true,
     "image": "https://xcdn.next.co.uk/example/26450.jpg",
-    "rating": null,
-    "reviewCount": 0,
-    "reviews": [],
+    "rating": 5.2,
+    "reviewCount": 5,
+    "reviews": [
+      {
+        "id": "9524422948",
+        "reviewer": "Example reviewer",
+        "rating": 9,
+        "date": "2026-01-15T10:00:00Z",
+        "title": "Example title",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "helpfulVotes": 0,
+        "unhelpfulVotes": 0,
+        "recommended": null,
+        "verifiedPurchase": true,
+        "replies": []
+      }
+    ],
     "rank": 1,
     "searchTerm": "dresses",
     "territory": "GB",
@@ -41,8 +55,8 @@
     "colourwaysCount": 8,
     "language": "en",
     "realm": "next",
-    "itemNumber": "129198",
-    "minPrice": 30,
-    "maxPrice": 58
+    "itemNumber": "w20321",
+    "minPrice": 570,
+    "maxPrice": 598
   }
 ]

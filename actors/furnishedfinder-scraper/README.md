@@ -1,8 +1,8 @@
-# FurnishedFinder Scraper
+# Furnished Finder Scraper
 
-Scrape furnishedfinder.com listings by city or URL. Extract structured data including price, beds, baths, occupancy, amenities, photos, location, square footage, ratings, reviews, utilities, house rules, and fees. Fast and reliable via the site's data API.
+Scrape Furnished Finder (furnishedfinder.com) rental listings by city or URL. Extract prices, bedrooms, bathrooms, occupancy, amenities, photos, locations, square footage, ratings, reviews, utilities, house rules and fees. Fast, structured data extraction via the site's API.
 
-**[Open FurnishedFinder Scraper on Apify](https://apify.com/abotapi/furnishedfinder-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Furnished Finder Scraper on Apify](https://apify.com/abotapi/furnishedfinder-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -59,12 +59,12 @@ Full details on the [scraper page](https://apify.com/abotapi/furnishedfinder-scr
 | `propertyType` | string |
 | `propertyTypeClass` | string |
 | `bedroomCount` | integer |
-| `bathroomCount` | float |
-| `bathroomType` | null |
+| `bathroomCount` | integer |
+| `bathroomType` | string |
 | `totalSleeps` | integer |
 | `laundryType` | string |
 | `priceFormatted` | string |
-| `priceValue` | integer |
+| `priceValue` | float |
 | `priceCurrency` | string |
 | `latitude` | float |
 | `longitude` | float |

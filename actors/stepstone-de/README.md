@@ -1,8 +1,8 @@
-# StepStone.de Scraper
+# StepStone Germany Scraper
 
-Scrape StepStone.de jobs by keyword, location, filters, or URL. Extract 35+ fields including employer, logo, location, posting date, home-office status, and optional full descriptions, GPS, employment type, and company profiles.
+Scrape StepStone.de job listings by keyword, location, filters or URL. Extract 35+ fields including job titles, employers, logos, locations, posting dates and home-office status. Optional enrichment adds full descriptions, GPS coordinates, employment types and company profiles.
 
-**[Open StepStone.de Scraper on Apify](https://apify.com/abotapi/stepstone-de?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open StepStone Germany Scraper on Apify](https://apify.com/abotapi/stepstone-de?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -85,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/stepstone-de?utm_so
 | `metaData` | object |
 | `hasFuturePosting` | null |
 | `cvToJobScore` | null |
-| `workFromHome` | string |
+| `workFromHome` | null |
 | `labels` | list |
 | `skills` | list |
 | `textSnippet` | string |

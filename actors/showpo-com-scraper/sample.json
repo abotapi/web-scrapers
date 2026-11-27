@@ -1,7 +1,7 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "78202365366869",
+    "productId": "41240019177998",
     "url": "https://showpo.com/example/37663",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": "Example brand",
@@ -16,14 +16,14 @@
         "value": "Example value"
       }
     ],
-    "price": 141.35,
-    "listPrice": 158.14,
-    "compareAtPrice": null,
-    "onSale": false,
-    "discountPercent": 0,
+    "price": 118.12,
+    "listPrice": 146.84,
+    "compareAtPrice": 122.15,
+    "onSale": true,
+    "discountPercent": 60,
     "currency": "USD",
     "availableForSale": true,
-    "inventoryLevel": 598,
+    "inventoryLevel": 58,
     "gtin": null,
     "condition": null,
     "categories": [
@@ -36,11 +36,11 @@
       "https://cdn.shopify.com/example/17404.jpg",
       "https://cdn.shopify.com/example/34758.jpg"
     ],
-    "ratingValue": 0,
-    "reviewCount": 0,
+    "ratingValue": 5.64,
+    "reviewCount": 25,
     "sizesAvailable": [
-      "Example sizes available",
-      "Example sizes available"
+      "7",
+      "7"
     ],
     "sizesUnavailable": [],
     "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
@@ -50,7 +50,7 @@
     "seoDescription": null,
     "canonicalUrl": null,
     "collections": [
-      "dresses",
+      "sale",
       "clothes"
     ],
     "options": [
@@ -61,29 +61,29 @@
     ],
     "variants": [
       {
-        "variantId": "14875185372795",
-        "title": "Example title",
-        "sku": "sd27935742-090",
-        "size": "Example size",
-        "price": 111.05,
-        "compareAtPrice": 103.35,
-        "onSale": false,
-        "availableForSale": false,
-        "quantityAvailable": 0,
-        "restockLabel": "Example restock label: mock text standing in for the real value. Same field and type, made-up content.",
+        "variantId": "60882050827941",
+        "title": "9",
+        "sku": "sd49338764-516",
+        "size": "3",
+        "price": 118.12,
+        "compareAtPrice": 122.15,
+        "onSale": true,
+        "availableForSale": true,
+        "quantityAvailable": 73,
+        "restockLabel": null,
         "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
       },
       {
-        "variantId": "20985091195119",
-        "title": "Example title",
-        "sku": "sd94627986-050",
-        "size": "Example size",
-        "price": 97.86,
-        "compareAtPrice": 82.46,
-        "onSale": false,
-        "availableForSale": false,
-        "quantityAvailable": 0,
-        "restockLabel": "Example restock label: mock text standing in for the real value. Same field and type, made-up content.",
+        "variantId": "73054275532987",
+        "title": "78",
+        "sku": "sd63261446-698",
+        "size": "69",
+        "price": 104.09,
+        "compareAtPrice": 97.46,
+        "onSale": true,
+        "availableForSale": true,
+        "quantityAvailable": 71,
+        "restockLabel": null,
         "imageUrl": "https://cdn.shopify.com/example/49999.jpg"
       }
     ],
@@ -91,7 +91,7 @@
       {
         "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
         "image": "https://cdn.shopify.com/example/87340.jpg",
-        "pdpColor": "Red",
+        "pdpColor": "Example pdp color",
         "plpSwatchColor": "Example plp swatch color"
       },
       {
@@ -104,7 +104,7 @@
     "colorways": [
       {
         "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
-        "color": "Red",
+        "color": "Example color",
         "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
       },
       {

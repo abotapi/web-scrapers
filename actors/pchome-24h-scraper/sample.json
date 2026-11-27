@@ -1,0 +1,68 @@
+[
+  {
+    "recordType": "product",
+    "product_id": "dyaj39-2983kflih",
+    "product_url": "https://24h.pchome.com.tw/example/70752",
+    "title": "Example title",
+    "nick": "Example nick",
+    "sales_name": "Example sales_name",
+    "description": "Example description",
+    "tagline": "Example tagline",
+    "brand": "Apple",
+    "brand_names": [
+      "Example brand_names",
+      "Example brand_names"
+    ],
+    "brand_id": "Example brand_id",
+    "price": 74466,
+    "original_price": 59002,
+    "lowest_price": 19141,
+    "regular_price": 42994,
+    "prime_price": null,
+    "discount_pct": 2.27,
+    "discount_text": null,
+    "currency": "TWD",
+    "rating": 3,
+    "review_count": 6,
+    "reviews": [
+      {
+        "review_id": "id41506231",
+        "rating": 3,
+        "date": "2026-01-15",
+        "text": "Example text",
+        "author": "Example author",
+        "variant": null,
+        "seller_reply": "Example seller_reply",
+        "likes": 0,
+        "photo_urls": null
+      }
+    ],
+    "reviews_delivered": 3,
+    "stock_qty": 18,
+    "stock_status": "in_stock",
+    "sale_status": "ForSale",
+    "sale_status_code": 5,
+    "is_24h_arrival": true,
+    "is_pchome_official": true,
+    "is_on_sale": false,
+    "is_preorder": false,
+    "preorder_date": null,
+    "has_coupon": true,
+    "coupon_act_ids": [
+      "c604740",
+      "c632519"
+    ],
+    "category_ids": [
+      "587323041096458",
+      "303783281061358"
+    ],
+    "category_path": [
+      "Example category_path",
+      "APPLE"
+    ],
+    "store_id": "dyaj94",
+    "seller": "Example seller",
+    "author": null,
+    "publish_date": null
+  }
+]

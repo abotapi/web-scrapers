@@ -1,7 +1,7 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "79236494",
+    "productId": "00045152",
     "kind": "product",
     "url": "https://www.vestiairecollective.com/example/95149",
     "slug": "Example slug",
@@ -12,8 +12,8 @@
     "currency": "AUD",
     "price": 9450,
     "priceCents": 668922,
-    "wasPrice": 4475,
-    "discountPercent": 66,
+    "wasPrice": null,
+    "discountPercent": null,
     "colorName": "Example color name",
     "colorNames": [
       "Example color names"
@@ -25,22 +25,19 @@
     "modelId": 5656,
     "size": null,
     "sizeStandard": null,
-    "likes": 17,
+    "likes": 8,
     "sold": false,
     "stock": false,
     "shouldBeGone": false,
     "localEligible": true,
     "directShippingEligible": false,
-    "editorPicks": [
-      "vintage",
-      "Example editor picks"
-    ],
+    "editorPicks": [],
     "pictureUrls": [
       "https://images.vestiairecollective.com/example/16877.jpg",
       "https://images.vestiairecollective.com/example/30939.jpg"
     ],
     "imageUrl": "https://images.vestiairecollective.com/example/85092.jpg",
-    "imageCount": 1,
+    "imageCount": 55,
     "sellerId": 47005888,
     "sellerName": "Example seller name",
     "sellerIsOfficialStore": false,

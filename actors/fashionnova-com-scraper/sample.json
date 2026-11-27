@@ -1,6 +1,6 @@
 [
   {
-    "productId": "5850432551807",
+    "productId": "0530858443722",
     "handle": "Example handle",
     "baseHandle": "Example base handle",
     "url": "https://www.fashionnova.com/example/29397",
@@ -12,11 +12,11 @@
     "category": "Dresses",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "currency": "USD",
-    "price": 72.79,
+    "price": 20.01,
     "maxPrice": null,
-    "compareAtPrice": null,
-    "onSale": false,
-    "discountPercent": null,
+    "compareAtPrice": 37.34,
+    "onSale": true,
+    "discountPercent": 62.85,
     "availableForSale": true,
     "isGiftCard": false,
     "options": [
@@ -36,35 +36,33 @@
     "variantCount": 4,
     "inStockVariantCount": 4,
     "sizesAvailable": [
-      "L"
-    ],
-    "sizesUnavailable": [
       "XS",
       "S"
     ],
+    "sizesUnavailable": null,
     "variants": [
       {
-        "variantId": "07973396686650",
+        "variantId": "30907329301565",
         "title": "XS",
-        "sku": "sdm2038jp_black_xs",
+        "sku": "dt9567_black_xs",
         "size": "XS",
         "color": null,
-        "price": 72.79,
-        "compareAtPrice": 66.39,
-        "onSale": false,
-        "availableForSale": false,
+        "price": 20.01,
+        "compareAtPrice": 37.34,
+        "onSale": true,
+        "availableForSale": true,
         "imageUrl": "https://cdn.shopify.com/example/67754.jpg"
       },
       {
-        "variantId": "93475485862633",
+        "variantId": "77465159839862",
         "title": "Example title",
-        "sku": "sdm9400jp_black_s",
+        "sku": "dt9792_black_s",
         "size": "S",
         "color": null,
-        "price": 86.39,
-        "compareAtPrice": 77.59,
-        "onSale": false,
-        "availableForSale": false,
+        "price": 23.75,
+        "compareAtPrice": 43.64,
+        "onSale": true,
+        "availableForSale": true,
         "imageUrl": "https://cdn.shopify.com/example/62943.jpg"
       }
     ],
@@ -84,8 +82,8 @@
     "updatedAt": "2026-01-15T10:00:00Z",
     "source": "search",
     "searchQuery": "dresses",
-    "reviewCount": 17,
-    "reviewsRating": 4.85,
+    "reviewCount": 377,
+    "reviewsRating": 4.36,
     "reviewsFit": "Example reviews fit"
   }
 ]

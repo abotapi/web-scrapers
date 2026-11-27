@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gap-us-shopping-scr
 | `brandCode` | string |
 | `url` | string |
 | `currency` | string |
-| `price` | integer |
+| `price` | float |
 | `priceMax` | float |
 | `regularPrice` | float |
 | `discountPercent` | integer |

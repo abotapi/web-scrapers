@@ -61,7 +61,6 @@ Full details on the [scraper page](https://apify.com/abotapi/castorama-fr-scrape
 | `discountPercentage` | integer |
 | `isOnSpecial` | boolean |
 | `promotionLabel` | string |
-| `sellerId` | string |
 | `sellerName` | string |
 | `soldByCastorama` | boolean |
 | `categoryPath` | list |
@@ -73,13 +72,13 @@ Full details on the [scraper page](https://apify.com/abotapi/castorama-fr-scrape
 | `image` | string |
 | `specifications` | list |
 | `description` | string |
+| `manuals` | list |
 | `manufacturerRaw` | object |
-| `offersRaw` | list |
 | `searchMode` | string |
 | `name` | string |
 | `scrapedAt` | string |
 | `inStock` | boolean |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `reviews` | list |
 

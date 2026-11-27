@@ -1,6 +1,6 @@
 [
   {
-    "id": "72530",
+    "id": "35531",
     "slug": "Example slug",
     "title": "Example title",
     "cover": "https://cdn.example.com/example/92908.jpg",
@@ -18,19 +18,19 @@
     "genres": [
       {
         "name": "Example name",
-        "slug": "Example slug",
-        "id": "833495"
+        "slug": "modern",
+        "id": "447020"
       },
       {
         "name": "Example name",
-        "slug": "Example slug",
-        "id": "736057"
+        "slug": "supernatural",
+        "id": "332268"
       }
     ],
     "category": {
       "name": "Example name",
       "slug": "Example slug",
-      "id": "879721"
+      "id": "054062"
     },
     "creator": "Example creator",
     "episodeList": [

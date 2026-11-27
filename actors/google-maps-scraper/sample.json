@@ -1,38 +1,22 @@
 [
   {
-    "placeId": "chij58krmjjzwokryrf04upachw",
+    "placeId": "chijd1utd9hx3kcr3iqvgfr7dbk",
     "title": "Example title",
     "url": "https://www.google.com/example/42345",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "categoryName": "Example category name",
     "address": "Example address",
     "street": "Example street",
-    "city": "Example city",
-    "state": "NY",
-    "postalCode": "75931",
-    "countryCode": "US",
     "phone": "+1 555 0100",
-    "website": "http://sicilynyc.com/example/16368",
-    "totalScore": 4.51,
-    "reviewsCount": 7737,
+    "website": "https://www.louvre.fr/example/16368",
+    "totalScore": 4.61,
+    "reviewsCount": 808737,
+    "priceLevel": "Example price level",
     "plusCode": "Example plus code",
     "imageUrls": [
       "https://lh3.googleusercontent.com/example/70219.jpg",
       "https://lh3.googleusercontent.com/example/33911.jpg"
     ],
-    "openingHours": [
-      {
-        "day": "Example day",
-        "hours": "Example hours"
-      },
-      {
-        "day": "Example day",
-        "hours": "Example hours"
-      }
-    ],
-    "searchString": "restaurants",
-    "rank": 8,
-    "isAdvertisement": false,
     "reviews": [
       {
         "rating": 9,
@@ -40,13 +24,12 @@
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "publishedAtDate": "2026-01-15T10:00:00Z",
         "isLocalGuide": false,
-        "responseFromOwnerText": "Example response from owner text: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewId": "ci8dqulrqunvzenodhljrjlvt9xkbwiyadvhmfi3wkvsu1dyvlpzbuzavdnstlzxyxab"
+        "reviewId": "ci7dqulrqunvzenodhljrjlvt0pknlfsodbkbfpyvfhkbe3xoxvjmdlnuku2uu0wrrab"
       }
     ]
   },
   {
-    "placeId": "chijotxwl2dbwokrpka0bjfvsga",
+    "placeId": "chijpz6kwyxzwokr-_-53slugmm",
     "title": "Example title",
     "url": "https://www.google.com/example/14370",
     "scrapedAt": "2026-01-15T10:00:00Z",
@@ -55,35 +38,20 @@
     "street": "Example street",
     "city": "Example city",
     "state": "NY",
-    "postalCode": "57819",
+    "postalCode": "33878",
     "countryCode": "US",
     "phone": "+1 555 0100",
-    "website": "https://www.manhattarestaurant.com/example/27988",
-    "totalScore": 4.18,
-    "reviewsCount": 9233,
-    "location": {
-      "lat": 32.97,
-      "lng": -88.07
-    },
+    "website": "https://goldensteer.com/example/27988",
+    "totalScore": 4.27,
+    "reviewsCount": 233,
     "plusCode": "Example plus code",
     "imageUrls": [
       "https://lh3.googleusercontent.com/example/88529.jpg",
       "https://lh3.googleusercontent.com/example/19356.jpg"
     ],
-    "openingHours": [
-      {
-        "day": "Example day",
-        "hours": "Example hours"
-      },
-      {
-        "day": "Example day",
-        "hours": "Example hours"
-      }
-    ],
-    "menuUrl": "https://www.manhattarestaurant.com/example/93956",
     "searchString": "restaurants",
     "rank": 8,
-    "isAdvertisement": false,
+    "isAdvertisement": true,
     "reviews": [
       {
         "rating": 1,
@@ -91,7 +59,8 @@
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "publishedAtDate": "2026-01-15T10:00:00Z",
         "isLocalGuide": false,
-        "reviewId": "ci9dqulrqunvzenodhljrjlvt3tjdfmyegpzbgruzg8xegiytnfjr9rpwlvomlmwrrab"
+        "responseFromOwnerText": "Example response from owner text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewId": "ci0dqulrqunvzenodhljrjlvt66wcgvqsnhxrfl8zvrgngvgvkpvmtllvvzkv3oyyxab"
       }
     ]
   }

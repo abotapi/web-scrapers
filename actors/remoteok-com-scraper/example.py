@@ -1,4 +1,4 @@
-"""RemoteOK Jobs Scraper: minimal example. Docs: https://apify.com/abotapi/remoteok-com-scraper
+"""RemoteOK Scraper: minimal example. Docs: https://apify.com/abotapi/remoteok-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

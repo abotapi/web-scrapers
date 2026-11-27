@@ -1,6 +1,6 @@
 # Distressed Property Scraper
 
-Find mortgagee-sale and distressed-property listings in Australia and New Zealand. NZ results require a confirmed mortgagee-sale flag; AU results use keyword filtering. Get property, price, location and agent details, plus auction dates where available. Resume runs or track incremental changes
+Scrape distressed property and mortgagee sale listings across Australia and New Zealand. Extract property details, prices, locations and listing information. Supports NZ mortgagee-sale flags, AU keyword filtering, detail enrichment, resume and incremental change tracking.
 
 **[Open Distressed Property Scraper on Apify](https://apify.com/abotapi/distressed-au-nz-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

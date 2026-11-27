@@ -1,0 +1,80 @@
+[
+  {
+    "recordType": "product",
+    "productCode": "828912077",
+    "productName": "Example product name",
+    "modelName": "nt339vjq-a04ag",
+    "brandName": "Example brand name",
+    "makerName": "Example maker name",
+    "makerCode": 848,
+    "makerWebsite": "https://www.samsung.com/example/98918",
+    "categorySeq1": 525,
+    "categorySeq2": 193,
+    "categorySeq3": 44350,
+    "categorySeq4": 0,
+    "categoryNameList": [
+      "Example category name list",
+      "Example category name list"
+    ],
+    "uiCategoryNavigation": "Example ui category navigation",
+    "minPrice": 2582053,
+    "averagePrice": 8792266,
+    "memberPrice": 1929600,
+    "totalPrice": 8271113,
+    "postPrice": 0,
+    "initialPrice": 0,
+    "priceTypeName": null,
+    "shopCount": 28,
+    "priceCompareStatusType": "Example price compare status type",
+    "wishlistCount": 73478,
+    "reviewCount": 2,
+    "commentCount": 0,
+    "rating": 5.03,
+    "makeDate": "73.36",
+    "inputDate": "70.90",
+    "priceModifyDate": "2026-01-15",
+    "imageUrl": "https://img.danuri.io/example/79647.jpg",
+    "images": [
+      "https://img.danuri.io/example/28359.jpg",
+      "https://img.danuri.io/example/33763.jpg"
+    ],
+    "linkUrl": "https://prod.danawa.com/example/70457",
+    "url": "https://prod.danawa.com/example/28699",
+    "bundleList": [
+      {
+        "productSeq": "145765280",
+        "bundleName": "Example bundle name",
+        "minPrice": 2582053,
+        "totalPrice": 8271113,
+        "memberPrice": 1929600,
+        "shopCount": 28,
+        "productPopularRank": 9,
+        "priceModifyDate": "2026-01-15",
+        "makeDate": "2026-01-15",
+        "cntSave": 95213,
+        "linkUrl": "https://prod.danawa.com/example/70457"
+      },
+      {
+        "productSeq": "145478494",
+        "bundleName": "Example bundle name",
+        "minPrice": 7314860,
+        "totalPrice": 1413059,
+        "memberPrice": 7486488,
+        "shopCount": 37,
+        "productPopularRank": 9,
+        "priceModifyDate": "2026-01-15",
+        "makeDate": "2026-01-15",
+        "cntSave": 1333,
+        "linkUrl": "https://prod.danawa.com/example/33232"
+      }
+    ],
+    "specs": [
+      "Example specs",
+      "Example specs"
+    ],
+    "videoId": null,
+    "kcCertificationCode": "r-r-sec-nt909vjk",
+    "offerCount": 13,
+    "lowPrice": 6792027
+  }
+]

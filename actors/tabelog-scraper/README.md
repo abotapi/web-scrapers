@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/tabelog-scraper?utm
 | `dinnerBudget` | string |
 | `budgetDinner` | string |
 | `priceDinner` | string |
-| `dinnerBudgetMin` | null |
+| `dinnerBudgetMin` | integer |
 | `dinnerBudgetMax` | integer |
 | `lunchBudget` | string |
 | `budgetLunch` | string |

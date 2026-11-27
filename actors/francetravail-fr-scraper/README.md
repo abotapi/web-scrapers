@@ -69,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/francetravail-fr-sc
 | `addressLocality` | string |
 | `addressRegion` | null |
 | `addressCountry` | string |
-| `mapUrl` | string |
+| `mapUrl` | null |
 | `contractType` | string |
 | `workTime` | string |
 | `publishedAt` | string |

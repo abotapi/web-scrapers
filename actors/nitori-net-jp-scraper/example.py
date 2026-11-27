@@ -1,4 +1,4 @@
-"""Nitori Japan Furniture & Home Goods Scraper: minimal example. Docs: https://apify.com/abotapi/nitori-net-jp-scraper
+"""Nitori Japan Scraper: minimal example. Docs: https://apify.com/abotapi/nitori-net-jp-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

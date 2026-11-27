@@ -1,11 +1,11 @@
 [
   {
-    "id": 66111926,
-    "propertyId": 61197387,
+    "id": 606111926,
+    "propertyId": 781197387,
     "listingId": 987734074,
     "url": "https://www.redfin.com/example/81386",
-    "mlsId": "49364788",
-    "mls": "48631005",
+    "mlsId": "94313733",
+    "mls": "94294465",
     "showMlsId": false,
     "mlsStatus": "Active",
     "dataSourceId": 19,
@@ -16,19 +16,19 @@
     "priceDisplayLevel": 9,
     "priceType": "Price",
     "hideSalePrice": false,
-    "pricePerSqFt": null,
+    "pricePerSqFt": 716,
     "hoa": null,
     "hoaDues": null,
     "isHoaFrequencyKnown": true,
     "beds": 5,
-    "baths": 4.95,
+    "baths": 3.85,
     "bathFull": 2,
     "bathPartial": 9,
-    "sqFt": null,
-    "sqft": null,
+    "sqFt": 7799,
+    "sqft": 1562,
     "lotSize": 3376,
-    "stories": null,
-    "yearBuilt": null,
+    "stories": 5,
+    "yearBuilt": 1062,
     "streetLine": "Example street line",
     "address": "Example address",
     "unitNumber": null,
@@ -40,8 +40,8 @@
     "countryCode": "US",
     "location": "Example location",
     "latLong": {
-      "latitude": 41.52,
-      "longitude": -64.01
+      "latitude": 41.54,
+      "longitude": -64.03
     }
   }
 ]

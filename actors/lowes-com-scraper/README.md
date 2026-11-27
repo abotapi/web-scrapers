@@ -57,7 +57,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lowes-com-scraper?u
 | `brand` | string |
 | `price` | integer |
 | `priceUnavailableReason` | null |
-| `wasPrice` | integer |
+| `wasPrice` | null |
 | `pricePerUnit` | null |
 | `currency` | string |
 | `stockQuantity` | integer |
@@ -81,9 +81,9 @@ Full details on the [scraper page](https://apify.com/abotapi/lowes-com-scraper?u
 | `lowesExclusive` | boolean |
 | `energyStar` | boolean |
 | `priceInfo` | object |
-| `savingsAmount` | integer |
-| `savingsPercent` | integer |
-| `saleEndsAt` | string |
+| `savingsAmount` | null |
+| `savingsPercent` | null |
+| `saleEndsAt` | null |
 | `promotions` | list |
 | `inventory` | list |
 | `storeInfo` | null |

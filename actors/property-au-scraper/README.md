@@ -1,6 +1,6 @@
 # AU Residential Property Scraper
 
-Scrape Australian real estate listings with detailed property information. Extract addresses, prices, bedrooms, bathrooms, property features, descriptions, photos and other available listing details. Includes rich detail-page enrichment for comprehensive property research.
+Scrape Australian property listings with detailed property information. Extract addresses, prices, bedrooms, bathrooms, property features, descriptions, photos and other available listing details. Includes rich detail-page enrichment for comprehensive property research.
 
 **[Open AU Residential Property Scraper on Apify](https://apify.com/abotapi/property-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -83,7 +83,6 @@ Full details on the [scraper page](https://apify.com/abotapi/property-au-scraper
 | `status` | string |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `carSpaces` | integer |
 | `propertyType` | string |
 | `councilArea` | string |
 | `url` | string |

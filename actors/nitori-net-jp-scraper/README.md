@@ -1,8 +1,8 @@
-# Nitori Japan Furniture & Home Goods Scraper
+# Nitori Japan Scraper
 
-Scrape Nitori Japan (nitori-net.jp) furniture and home goods by keyword, category or pasted link. Filter by category, brand, colour and price. Returns name, code, price, original price, images, variants, specifications, delivery and assembly terms and reviews. Incremental mode tracks daily changes.
+Scrape Nitori Japan (nitori-net.jp) furniture and home goods by keyword, category or URL. Extract product names, codes, prices, discounts, images, variants, specifications, delivery and assembly details, and reviews. Supports filters and incremental change tracking.
 
-**[Open Nitori Japan Furniture & Home Goods Scraper on Apify](https://apify.com/abotapi/nitori-net-jp-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Nitori Japan Scraper on Apify](https://apify.com/abotapi/nitori-net-jp-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -62,12 +62,12 @@ Full details on the [scraper page](https://apify.com/abotapi/nitori-net-jp-scrap
 | `price` | integer |
 | `priceFormatted` | string |
 | `currency` | string |
-| `priceMin` | null |
-| `priceMax` | null |
+| `priceMin` | integer |
+| `priceMax` | integer |
 | `onSale` | boolean |
 | `isOutlet` | boolean |
 | `taxExempt` | boolean |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
 | `image` | string |
 | `images` | list |
@@ -86,7 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/nitori-net-jp-scrap
 | `categoryName` | string |
 | `categoryUrl` | string |
 | `description` | string |
-| `shortDescription` | null |
+| `shortDescription` | string |
 | `catchCopy` | string |
 | `specifications` | object |
 | `dimensions` | string |

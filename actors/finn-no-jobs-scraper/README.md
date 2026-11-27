@@ -55,10 +55,10 @@ Full details on the [scraper page](https://apify.com/abotapi/finn-no-jobs-scrape
 | `idInt` | integer |
 | `url` | string |
 | `title` | string |
-| `subtitle` | null |
+| `subtitle` | string |
 | `employer` | string |
 | `employerUrl` | string |
-| `employerHomepage` | string |
+| `employerHomepage` | null |
 | `employerLogo` | string |
 | `streetAddress` | string |
 | `postalCode` | string |

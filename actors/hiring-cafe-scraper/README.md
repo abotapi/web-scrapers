@@ -71,6 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hiring-cafe-scraper
 | `job_information` | object |
 | `v5_processed_job_data` | object |
 | `v5_processed_company_data` | object |
+| `_geoloc` | list |
 | `job_title` | string |
 | `employment_types` | list |
 | `role_type` | string |
@@ -85,20 +86,19 @@ Full details on the [scraper page](https://apify.com/abotapi/hiring-cafe-scraper
 | `company_website` | string |
 | `company_tagline` | string |
 | `company_industry` | string |
+| `min_years_experience` | integer |
+| `education_required` | list |
+| `certifications` | list |
+| `technical_tools` | list |
 | `languages` | list |
 | `security_clearance` | string |
+| `benefits` | list |
 | `physical_requirements` | object |
 | `company_employees` | integer |
 | `company_founded` | integer |
 | `company_hq_country` | string |
-| `views_on_site` | integer |
-| `applies_on_site` | integer |
-| `workplace_continents` | list |
-| `core_job_title` | string |
-| `role_activities` | list |
-| `requirements_summary` | string |
-| `industries` | list |
-| `subsidiaries` | list |
+| `workplace_cities` | list |
+| `workplace_states` | list |
 
 ---
 

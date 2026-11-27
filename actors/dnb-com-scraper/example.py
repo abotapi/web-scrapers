@@ -18,7 +18,7 @@ run = client.actor("abotapi/dnb-com-scraper").call(
         "companyRole": "any",
         "maxPages": 1,
         "maxItems": 10,
-        "proxy": {"useApifyProxy": True},
+        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]},
     },
     logger=None,  # don't stream the run log to your console
 )

@@ -1,20 +1,20 @@
 [
   {
     "recordType": "profile",
-    "id": "476996",
-    "acct": "warandpeas",
+    "id": "443978342328320283",
+    "acct": "Example acct",
     "username": "Example username",
     "displayName": "Example display name",
-    "bio": "Example bio",
-    "bioHtml": "Example bio html",
-    "followersCount": 864613,
-    "followingCount": 90,
-    "statusesCount": 7436,
+    "bio": "Example bio: mock text standing in for the real value. Same field and type, made-up content.",
+    "bioHtml": "Example bio html: mock text standing in for the real value. Same field and type, made-up content.",
+    "followersCount": 54613,
+    "followingCount": 9630,
+    "statusesCount": 25436,
     "url": "https://mastodon.social/example/20154",
     "avatar": "https://files.mastodon.social/example/8815.jpg",
     "header": "https://files.mastodon.social/example/28608",
     "bot": false,
-    "locked": false,
+    "locked": true,
     "group": false,
     "discoverable": true,
     "createdAt": "2026-01-15T10:00:00Z",
@@ -24,26 +24,21 @@
         "name": "Example name",
         "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
         "verified_at": "2026-01-15T10:00:00Z"
-      },
-      {
-        "name": "Example name",
-        "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-        "verified_at": null
       }
     ],
     "emojis": [],
     "account": {
-      "id": "476996",
+      "id": "443978342328320283",
       "username": "Example username",
-      "acct": "warandpeas",
+      "acct": "Example acct",
       "display_name": "Example display_name",
-      "locked": false,
+      "locked": true,
       "bot": false,
       "discoverable": true,
       "indexable": false,
       "group": false,
       "created_at": "2026-01-15T10:00:00Z",
-      "note": "Example note",
+      "note": "Example note: mock text standing in for the real value. Same field and type, made-up content.",
       "url": "https://mastodon.social/example/20154",
       "uri": "https://mastodon.social/example/67520",
       "avatar": "https://files.mastodon.social/example/8815.jpg",
@@ -52,9 +47,9 @@
       "header": "https://files.mastodon.social/example/28608",
       "header_static": "https://files.mastodon.social/example/9377",
       "header_description": "",
-      "followers_count": 682785,
-      "following_count": 11,
-      "statuses_count": 9203,
+      "followers_count": 52785,
+      "following_count": 4061,
+      "statuses_count": 99203,
       "last_status_at": "2026-01-15",
       "hide_collections": false,
       "show_media": true,
@@ -63,7 +58,7 @@
       "noindex": false,
       "feature_approval": {
         "automatic": [
-          "public"
+          "followers"
         ],
         "manual": [],
         "current_user": "Example current_user"
@@ -75,56 +70,51 @@
           "name": "Example name",
           "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
           "verified_at": "2026-01-15T10:00:00Z"
-        },
-        {
-          "name": "Example name",
-          "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-          "verified_at": null
         }
       ]
     },
     "reviews": [
       {
         "recordType": "review",
-        "id": "846320549820266822",
+        "id": "742833713556246025",
         "reviewType": "post",
         "isReblog": false,
         "rebloggedByAcct": null,
-        "contentText": "https://warandpeas.com/example/7748",
+        "contentText": "Example content text: mock text standing in for the real value. Same field and type, made-up content.",
         "contentHtml": "Example content html: mock text standing in for the real value. Same field and type, made-up content.",
         "createdAt": "2026-01-15T10:00:00Z",
         "editedAt": null,
         "language": "en",
         "url": "https://mastodon.social/example/20154",
-        "repliesCount": 0,
-        "reblogsCount": 8,
-        "favouritesCount": 3,
-        "inReplyToId": "436485477350654525",
-        "inReplyToAccountId": "959035",
+        "repliesCount": 6,
+        "reblogsCount": 80,
+        "favouritesCount": 642,
+        "inReplyToId": "252560827309428127",
+        "inReplyToAccountId": "650588001177170044",
         "sensitive": false,
         "spoilerText": "",
         "visibility": "public",
         "mediaAttachments": [],
         "tags": [],
         "mentions": [],
-        "cardUrl": "https://warandpeas.com/example/20036",
-        "cardTitle": "Example card title",
-        "authorId": "456633",
+        "cardUrl": null,
+        "cardTitle": null,
+        "authorId": "798780104288684558",
         "authorAcct": "Example author acct",
         "authorDisplayName": "Example author display name",
         "authorUrl": "https://mastodon.social/example/32062",
         "account": {
-          "id": "476996",
+          "id": "443978342328320283",
           "username": "Example username",
-          "acct": "warandpeas",
+          "acct": "Example acct",
           "display_name": "Example display_name",
-          "locked": false,
+          "locked": true,
           "bot": false,
           "discoverable": true,
           "indexable": false,
           "group": false,
           "created_at": "2026-01-15T10:00:00Z",
-          "note": "Example note",
+          "note": "Example note: mock text standing in for the real value. Same field and type, made-up content.",
           "url": "https://mastodon.social/example/20154",
           "uri": "https://mastodon.social/example/67520",
           "avatar": "https://files.mastodon.social/example/8815.jpg",
@@ -133,9 +123,9 @@
           "header": "https://files.mastodon.social/example/28608",
           "header_static": "https://files.mastodon.social/example/9377",
           "header_description": "",
-          "followers_count": 682785,
-          "following_count": 11,
-          "statuses_count": 9203,
+          "followers_count": 52785,
+          "following_count": 4061,
+          "statuses_count": 99203,
           "last_status_at": "2026-01-15",
           "hide_collections": false,
           "show_media": true,
@@ -144,7 +134,7 @@
           "noindex": false,
           "feature_approval": {
             "automatic": [
-              "public"
+              "followers"
             ],
             "manual": [],
             "current_user": "Example current_user"
@@ -156,31 +146,26 @@
               "name": "Example name",
               "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
               "verified_at": "2026-01-15T10:00:00Z"
-            },
-            {
-              "name": "Example name",
-              "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-              "verified_at": null
             }
           ]
         },
         "uri": "https://mastodon.social/example/67520",
-        "text": "https://warandpeas.com/example/51807",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "author": {
-          "id": "476996",
+          "id": "443978342328320283",
           "username": "Example username",
-          "acct": "warandpeas",
+          "acct": "Example acct",
           "displayName": "Example display name",
           "avatar": "https://files.mastodon.social/example/8815.jpg",
-          "followersCount": 864613,
-          "followingCount": 90,
-          "statusesCount": 7436,
+          "followersCount": 54613,
+          "followingCount": 9630,
+          "statusesCount": 25436,
           "url": "https://mastodon.social/example/20154"
         },
         "engagement": {
-          "replies": 0,
-          "reblogs": 9,
-          "favourites": 1
+          "replies": 2,
+          "reblogs": 99,
+          "favourites": 577
         },
         "media": [],
         "isBoost": false,
@@ -191,7 +176,7 @@
       },
       {
         "recordType": "review",
-        "id": "988772879788582479",
+        "id": "500250353532242333",
         "reviewType": "post",
         "isReblog": false,
         "rebloggedByAcct": null,
@@ -201,61 +186,35 @@
         "editedAt": null,
         "language": "en",
         "url": "https://mastodon.social/example/44102",
-        "repliesCount": 1,
+        "repliesCount": 55,
         "reblogsCount": 367,
         "favouritesCount": 870,
-        "inReplyToId": null,
-        "inReplyToAccountId": null,
+        "inReplyToId": "875148673725870882",
+        "inReplyToAccountId": "584468369544587275",
         "sensitive": false,
         "spoilerText": "",
         "visibility": "public",
-        "mediaAttachments": [
-          {
-            "id": "708027104657376407",
-            "type": "image",
-            "url": "https://files.mastodon.social/example/44102",
-            "preview_url": "https://files.mastodon.social/example/79718",
-            "remote_url": null,
-            "preview_remote_url": null,
-            "text_url": null,
-            "meta": {
-              "original": {
-                "width": 1374,
-                "height": 3475,
-                "size": "id96522917",
-                "aspect": 0.9
-              },
-              "small": {
-                "width": 474,
-                "height": 775,
-                "size": "id96522917",
-                "aspect": 0.9
-              }
-            },
-            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-            "blurhash": "Example blurhash"
-          }
-        ],
+        "mediaAttachments": [],
         "tags": [],
         "mentions": [],
         "cardUrl": null,
         "cardTitle": null,
-        "authorId": "573441",
+        "authorId": "415520258975934140",
         "authorAcct": "Example author acct",
         "authorDisplayName": "Example author display name",
         "authorUrl": "https://mastodon.social/example/91791",
         "account": {
-          "id": "469719",
+          "id": "842409457449996789",
           "username": "Example username",
-          "acct": "warandpeas",
+          "acct": "Example acct",
           "display_name": "Example display_name",
-          "locked": false,
+          "locked": true,
           "bot": false,
           "discoverable": true,
           "indexable": false,
           "group": false,
           "created_at": "2026-01-15T10:00:00Z",
-          "note": "Example note",
+          "note": "Example note: mock text standing in for the real value. Same field and type, made-up content.",
           "url": "https://mastodon.social/example/44102",
           "uri": "https://mastodon.social/example/35569",
           "avatar": "https://files.mastodon.social/example/58364.jpg",
@@ -264,9 +223,9 @@
           "header": "https://files.mastodon.social/example/90887",
           "header_static": "https://files.mastodon.social/example/14520",
           "header_description": "",
-          "followers_count": 761764,
-          "following_count": 62,
-          "statuses_count": 9107,
+          "followers_count": 41764,
+          "following_count": 8792,
+          "statuses_count": 18107,
           "last_status_at": "2026-01-15",
           "hide_collections": false,
           "show_media": true,
@@ -275,7 +234,7 @@
           "noindex": false,
           "feature_approval": {
             "automatic": [
-              "public"
+              "followers"
             ],
             "manual": [],
             "current_user": "Example current_user"
@@ -287,41 +246,30 @@
               "name": "Example name",
               "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
               "verified_at": "2026-01-15T10:00:00Z"
-            },
-            {
-              "name": "Example name",
-              "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-              "verified_at": null
             }
           ]
         },
         "uri": "https://mastodon.social/example/35569",
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "author": {
-          "id": "469719",
+          "id": "842409457449996789",
           "username": "Example username",
-          "acct": "warandpeas",
+          "acct": "Example acct",
           "displayName": "Example display name",
           "avatar": "https://files.mastodon.social/example/58364.jpg",
-          "followersCount": 848113,
-          "followingCount": 70,
-          "statusesCount": 2325,
+          "followersCount": 38113,
+          "followingCount": 9430,
+          "statusesCount": 65325,
           "url": "https://mastodon.social/example/44102"
         },
         "engagement": {
-          "replies": 4,
+          "replies": 31,
           "reblogs": 802,
           "favourites": 698
         },
-        "media": [
-          {
-            "type": "image",
-            "url": "https://files.mastodon.social/example/44102",
-            "previewUrl": "https://files.mastodon.social/example/2157"
-          }
-        ],
+        "media": [],
         "isBoost": false,
-        "isReply": false,
+        "isReply": true,
         "source": "account",
         "instance": "Example instance",
         "crawledAt": "2026-01-15T10:00:00Z"

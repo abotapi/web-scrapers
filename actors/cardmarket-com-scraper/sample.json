@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Example id",
+    "kind": "product",
+    "title": "Example title",
+    "game": "Example game",
+    "expansion": null,
+    "rarity": null,
+    "fromPrice": null,
+    "imageUrl": null,
+    "url": "https://www.cardmarket.com/example/69867",
+    "sourceType": "search",
+    "sourceTitle": "Example source title",
+    "sourceUrl": "https://www.cardmarket.com/example/1126",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "position": 1,
+    "detailFetched": false,
+    "offers": []
+  }
+]

@@ -1,10 +1,10 @@
 [
   {
-    "productId": "1867352",
-    "productGroupId": "276277",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Electrolux",
-    "brandId": "056",
+    "productId": "1293146219",
+    "productGroupId": "91649646",
+    "title": "Example title",
+    "brand": "Consul",
+    "brandId": "222",
     "url": "https://www.casasbahia.com.br/example/22374",
     "categoryName": "Example category name",
     "categoryPath": [
@@ -15,11 +15,11 @@
       "95",
       "96"
     ],
-    "price": 2579.87,
-    "originalPrice": 2392.22,
+    "price": 4179,
+    "originalPrice": 2522.51,
     "discountPercent": 82,
-    "discountAmount": 1099.06,
-    "listPrice": 1959.9,
+    "discountAmount": 1083.55,
+    "listPrice": 3248,
     "currency": "BRL",
     "onSale": true,
     "cashPrice": null,
@@ -29,24 +29,24 @@
     "hasBoletoDiscount": false,
     "installmentText": "Example installment text",
     "installmentCount": 5,
-    "installmentValue": 2099.89,
+    "installmentValue": 381.85,
     "installmentInterestFree": true,
     "installmentOptions": [
       {
         "type": "Bandeira",
         "count": 4,
-        "installmentValue": 2099.89,
+        "installmentValue": 7155,
         "monthlyInterest": 0,
-        "totalPrice": 1479.93,
+        "totalPrice": 8744,
         "interestFree": true,
         "label": "Example label"
       },
       {
         "type": "Bandeira",
         "count": 8,
-        "installmentValue": 1049.95,
+        "installmentValue": 9855,
         "monthlyInterest": 0,
-        "totalPrice": 1459.93,
+        "totalPrice": 2083,
         "interestFree": true,
         "label": "Example label"
       }
@@ -60,12 +60,12 @@
     "pickupInStore": false,
     "deliveryEstimate": null,
     "shippingCost": null,
-    "sellerId": "14123",
+    "sellerId": "37942",
     "sellerName": "Example seller name",
     "sellerCount": 3,
     "offerCount": 3,
-    "minOfferPrice": 1499.93,
-    "maxOfferPrice": 2379.88,
+    "minOfferPrice": 7485,
+    "maxOfferPrice": 5249,
     "image": "https://imgs.casasbahia.com.br/example/2221.jpg",
     "images": [
       "https://imgs.casasbahia.com.br/example/71618.jpg",

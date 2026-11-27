@@ -2,7 +2,7 @@
   {
     "recordType": "place",
     "id": "65232193538238391",
-    "fullId": "57436512469666325_ozjsqe2633g35023419g1061fnv49c51g5g8g1i9g3i5g859wpqt79782jg0810136gjijgjkji1uv6c2541a26aj5h4hjj71",
+    "fullId": "19783824015393690_d5riq06495g32747476g8870sdpeib27g8g0g4i1g9i9g988wpqt721a2jg3303879gjijgjsdwquv0c544aa22aj2h5hjj18",
     "name": "Example name",
     "fullName": "Example full name",
     "shortName": "Example short name",
@@ -21,7 +21,7 @@
       "150"
     ],
     "primaryRubric": "Example primary rubric",
-    "rating": 5.83,
+    "rating": 5.95,
     "reviewCount": 348,
     "ratingCount": 517,
     "isReviewable": true,
@@ -58,7 +58,7 @@
   },
   {
     "recordType": "review",
-    "reviewId": "492507629",
+    "reviewId": "876836620",
     "placeId": "35332851994781102",
     "placeName": "Example place name",
     "rating": 5,
@@ -67,22 +67,25 @@
     "dateEdited": null,
     "reviewUrl": null,
     "authorName": "Example author name",
-    "authorId": "55523286",
+    "authorId": "35142303",
     "authorPublicId": "id12134406",
     "authorUrl": null,
     "authorPhotoUrl": "https://i2.photo.2gis.com/example/77002.jpg",
     "authorReviewsCount": 23,
     "likesCount": 0,
-    "commentsCount": 5,
+    "commentsCount": 0,
     "isVerified": false,
     "isHidden": false,
-    "hasOfficialAnswer": true,
+    "hasOfficialAnswer": false,
     "provider": "Example provider",
     "source": null,
-    "photos": [],
-    "photoCount": 0,
-    "officialAnswerText": "Example official answer text: mock text standing in for the real value. Same field and type, made-up content.",
-    "officialAnswerDate": "2026-01-15T10:00:00Z",
-    "officialAnswerOrg": "Example official answer org"
+    "photos": [
+      "https://cachizer1.2gis.com/example/2204.jpg",
+      "https://cachizer2.2gis.com/example/78381.jpg"
+    ],
+    "photoCount": 9,
+    "officialAnswerText": null,
+    "officialAnswerDate": null,
+    "officialAnswerOrg": null
   }
 ]

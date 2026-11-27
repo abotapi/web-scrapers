@@ -1,10 +1,10 @@
 [
   {
-    "jobId": "5296525",
+    "jobId": "1420392",
     "url": "https://www.bayt.com/example/85502",
     "title": "Example title",
     "company": "Example company",
-    "companyUrl": null,
+    "companyUrl": "https://www.bayt.com/example/174",
     "city": "Dubai",
     "country": "UAE",
     "location": "Example location",
@@ -12,7 +12,7 @@
     "logo": "https://secure.b8cdn.com/example/42604.jpg",
     "salary": "Example salary",
     "careerLevel": "Example career level",
-    "experience": null,
+    "experience": "Example experience",
     "workStyle": null,
     "postedDate": "Example posted date",
     "postedAtRelative": "Example posted at relative",
@@ -36,12 +36,13 @@
     "nationality": null,
     "gender": "Female",
     "age": null,
-    "degree": null,
+    "degree": "Example degree",
     "major": "Example major",
     "preferredCandidate": {
       "yearsOfExperience": "Example years of experience",
       "residenceLocation": "Example residence location",
       "gender": "Female",
+      "degree": "Example degree",
       "careerLevel": "Example career level",
       "major": "Example major"
     },

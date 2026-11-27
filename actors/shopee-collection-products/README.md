@@ -1,6 +1,6 @@
 # Shopee Cambodia Scraper
 
-Scrape public Shopee Cambodia collections and campaign products without signing in. Extract prices, ratings, images, variants, seller information and other structured product details from public listings.
+Scrape Shopee Cambodia (shopeekh.com) public collections and campaign products without login. Extract product names, prices, ratings, images, variants, seller details and structured product information. Ideal for price monitoring, competitor analysis and e-commerce market research.
 
 **[Open Shopee Cambodia Scraper on Apify](https://apify.com/abotapi/shopee-collection-products?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

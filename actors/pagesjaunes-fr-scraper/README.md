@@ -53,10 +53,11 @@ Full details on the [scraper page](https://apify.com/abotapi/pagesjaunes-fr-scra
 | `detailUrl` | string |
 | `activities` | list |
 | `address` | string |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `phone` | string |
 | `description` | string |
+| `paymentAccepted` | string |
 | `businessType` | string |
 | `fullAddress` | object |
 | `openingHours` | list |

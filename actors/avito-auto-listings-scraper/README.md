@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/avito-auto-listings
 | `sellerRating` | null |
 | `sellerReviewsCount` | null |
 | `sellerSince` | string |
-| `viewsCount` | null |
+| `viewsCount` | integer |
 | `todayViews` | integer |
 | `postedDateFull` | string |
 | `attributes` | object |

@@ -62,12 +62,12 @@ Full details on the [scraper page](https://apify.com/abotapi/coupang-scraper?utm
 | `images` | null |
 | `price` | integer |
 | `originalPrice` | null |
-| `discountPercent` | integer |
+| `discountPercent` | null |
 | `isOnSpecial` | boolean |
 | `savingsAmount` | null |
 | `unitPrice` | null |
 | `currency` | string |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
 | `rocketDelivery` | boolean |
 | `rocketFresh` | boolean |

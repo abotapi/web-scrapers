@@ -6,14 +6,14 @@
     "url": "https://rent.591.com.tw/example/99392",
     "title": "Example title",
     "price": 86416,
-    "priceText": "73,173",
+    "priceText": "65,776",
     "priceUnit": "Example price unit",
     "unitPrice": null,
     "kind": 4,
     "kindName": "Example kind name",
-    "room": "Example room",
-    "layout": "4",
-    "area": 18.6,
+    "room": null,
+    "layout": "9",
+    "area": 11.07,
     "areaText": "Example area text",
     "floor": "Example floor",
     "fitment": "Example fitment",
@@ -40,12 +40,12 @@
     ],
     "photos": [
       "https://img2.591.com.tw/example/56048.jpg",
-      "https://img1.591.com.tw/example/16881.jpg"
+      "https://img2.591.com.tw/example/16881.jpg"
     ],
     "coverPhoto": "https://img2.591.com.tw/example/64981.jpg",
-    "photoCount": 15,
+    "photoCount": 6,
     "isVideo": false,
-    "browseCount": 11,
+    "browseCount": 281,
     "contactRole": "Example contact role",
     "refreshedAt": "Example refreshed at",
     "descriptionHtml": "user53@example.com",
@@ -54,8 +54,8 @@
     "shape": "Example shape",
     "sectionId": 3,
     "sectionName": "Example section name",
-    "latitude": 26.05,
-    "longitude": 130.05,
+    "latitude": 26.07,
+    "longitude": 130.04,
     "leaseMinTerm": "Example lease min term"
   }
 ]

@@ -1,4 +1,4 @@
-"""Apple App Store Reviews Scraper: minimal example. Docs: https://apify.com/abotapi/app-store-reviews-scraper
+"""Apple App Store Scraper: minimal example. Docs: https://apify.com/abotapi/app-store-reviews-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
