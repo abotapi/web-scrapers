@@ -52,59 +52,5 @@
     ],
     "stock_quantity": null,
     "listing_id": "853379344"
-  },
-  {
-    "product_id": "opc-pgjmf4f-new-gb",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "detail_url": "https://www.onbuy.com/example/82575",
-    "brand": "Example brand",
-    "brand_name": "Example brand_name",
-    "brand_slug": null,
-    "brand_url": null,
-    "category_breadcrumbs": [
-      "Example category_breadcrumbs",
-      "Example category_breadcrumbs"
-    ],
-    "category_ids": [
-      "id11488577",
-      "id66357880"
-    ],
-    "category_id": "id22723647",
-    "category_name": "Example category_name",
-    "parent_category_id": "id46870354",
-    "category_breadcrumb_path": "Example category_breadcrumb_path: mock text standing in for the real value. Same field and type, made-up content.",
-    "subcategory_group_id": null,
-    "currency_code": "GBP",
-    "site_currency": "GBP",
-    "images": [
-      "https://cdn.onbuy.com/example/72023.jpg",
-      "https://cdn.onbuy.com/example/38265.jpg"
-    ],
-    "price_current": 25.37,
-    "price_was": null,
-    "saving_percent": null,
-    "cashback_percent": 6,
-    "variation_id": "opc-pgjmf3f-new-gb-866588552",
-    "condition": "new",
-    "listing_condition": "new",
-    "description_summary_bullets": null,
-    "description_long_text": "Example description_long_text: mock text standing in for the real value. Same field and type, made-up content.",
-    "features": null,
-    "tags": null,
-    "delivery_method": "Example delivery_method",
-    "delivery_cost": 0,
-    "delivery_estimate_date_range": "Example delivery_estimate_date_range",
-    "free_delivery_flag": true,
-    "returns_days": 44,
-    "free_returns_flag": null,
-    "payment_protection_days": 459,
-    "rating_avg": 4.23,
-    "review_count": 6,
-    "related_product_ids": [
-      "068596253",
-      "081649597"
-    ],
-    "stock_quantity": null,
-    "listing_id": "511234360"
   }
 ]

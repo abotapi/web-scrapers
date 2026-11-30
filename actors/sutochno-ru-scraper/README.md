@@ -91,15 +91,15 @@ Full details on the [scraper page](https://apify.com/abotapi/sutochno-ru-scraper
 | `countBeds` | integer |
 | `guests` | integer |
 | `isChildrenAllowed` | boolean |
-| `partyAllowed` | boolean |
+| `partyAllowed` | null |
 | `forCouple` | boolean |
 | `ownerId` | integer |
 | `metroStations` | list |
 | `hotSale` | boolean |
 | `externalReviews` | list |
-| `wifi` | boolean |
+| `wifi` | null |
 | `parking` | null |
-| `airConditioning` | null |
+| `airConditioning` | boolean |
 | `washmachine` | boolean |
 
 ---

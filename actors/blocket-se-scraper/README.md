@@ -78,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/blocket-se-scraper?
 | `mileageUnit` | string |
 | `mileageKm` | integer |
 | `make` | string |
-| `series` | null |
+| `series` | string |
 | `model` | string |
 | `modelSpecification` | string |
 | `bodyType` | string |
@@ -87,20 +87,20 @@ Full details on the [scraper page](https://apify.com/abotapi/blocket-se-scraper?
 | `enginePowerHp` | integer |
 | `engineVolume` | integer |
 | `wheelDrive` | string |
-| `doors` | null |
+| `doors` | integer |
 | `seats` | integer |
 | `color` | string |
-| `weight` | null |
+| `weight` | integer |
 | `maxTrailerWeight` | integer |
-| `bootLitres` | null |
-| `co2` | null |
-| `fuelConsumption` | null |
+| `bootLitres` | integer |
+| `co2` | integer |
+| `fuelConsumption` | float |
 | `regno` | string |
 | `chassisNumber` | string |
 | `registrationClass` | string |
 | `registrationDate` | string |
-| `inspectionLast` | null |
-| `inspectionNext` | null |
+| `inspectionLast` | string |
+| `inspectionNext` | string |
 | `previousOwners` | null |
 | `salesForm` | string |
 

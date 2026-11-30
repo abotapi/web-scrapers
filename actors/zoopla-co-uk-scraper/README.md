@@ -80,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zoopla-co-uk-scrape
 | `roomsCount` | list |
 | `price` | integer |
 | `priceLabel` | string |
-| `priceQualifier` | null |
+| `priceQualifier` | string |
 | `currency` | string |
 | `rentFrequencyLabel` | null |
 | `priceDrop` | object |
@@ -88,8 +88,8 @@ Full details on the [scraper page](https://apify.com/abotapi/zoopla-co-uk-scrape
 | `bathrooms` | integer |
 | `receptionRooms` | integer |
 | `propertyType` | string |
-| `sizeSqft` | null |
-| `sizeSource` | null |
+| `sizeSqft` | integer |
+| `sizeSource` | string |
 | `publishedOn` | string |
 | `publishedOnLabel` | string |
 | `availableFrom` | null |

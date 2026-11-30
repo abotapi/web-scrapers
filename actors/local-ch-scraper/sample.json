@@ -1,8 +1,8 @@
 [
   {
-    "id": "ojimejxnew2cmggf0fegva",
+    "id": "rq3bkt4ygspiaoych4ywla",
     "name": "Example name",
-    "subtitle": null,
+    "subtitle": "Example subtitle",
     "language": "de",
     "entryType": "BUSINESS",
     "schemaOrgType": "LocalBusiness",
@@ -11,19 +11,19 @@
     "professionalTitle": null,
     "address": "Example address",
     "street": "Example street",
-    "zipCode": "8867",
+    "zipCode": "2100",
     "city": "Example city",
     "canton": "ZH",
     "country": "CH",
     "latitude": 53.53,
-    "longitude": 10.72,
+    "longitude": 10.76,
     "phone": "+1 555 0100",
     "phoneAlt": null,
     "mobile": null,
-    "fax": "+53265802256",
+    "fax": null,
     "email": "user15@example.com",
-    "emailAlt": "user36@example.com",
-    "website": "http://www.ilbasilico.ch/example/56312",
+    "emailAlt": null,
+    "website": "http://churrasco.ch/example/56312",
     "whatsapp": null,
     "facebook": "https://www.facebook.com/example/64446",
     "instagram": "https://www.instagram.com/example/95196",
@@ -33,19 +33,18 @@
     "pinterest": null,
     "youtube": null,
     "xing": null,
-    "foursquare": null,
+    "foursquare": "https://foursquare.com/example/78111",
     "phones": [
       "+1 555 0100"
     ],
     "emails": [
-      "user34@example.com",
-      "user63@example.com"
+      "user34@example.com"
     ],
     "socialMediaUrls": [
-      "https://www.facebook.com/example/56370",
-      "https://www.instagram.com/example/31411"
+      "https://www.instagram.com/example/56370",
+      "https://www.facebook.com/example/31411"
     ],
-    "refusesAdvertising": true,
+    "refusesAdvertising": false,
     "poBoxZipCode": null,
     "poBoxCity": null
   }

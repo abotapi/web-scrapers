@@ -1,6 +1,6 @@
 [
   {
-    "rowId": "61958052",
+    "rowId": "04401911",
     "recordType": "event",
     "eventId": 43978575,
     "url": "https://fon.bet/example/88393",
@@ -23,7 +23,7 @@
       "name": "Example name",
       "tournamentInfoId": 990,
       "caption": "Example caption",
-      "icon": "Example icon",
+      "icon": null,
       "sportCategoryId": null,
       "geoCategoryId": 669,
       "regionId": 935
@@ -52,32 +52,32 @@
       ],
       "matchOfTheDay": false,
       "willStartSoon": false,
-      "statisticsTypes": null,
-      "state": "blocked",
+      "statisticsTypes": "Example statistics types",
+      "state": null,
       "info": null,
       "url": "https://fon.bet/example/88393"
     },
     "live": {
-      "timer": "62:51",
+      "timer": "60:97",
       "timerSeconds": 7104,
       "scoreFunction": "Example score function",
-      "scoreComment": "Example score comment",
+      "scoreComment": "(3-4)",
       "scores": [
         [
           {
-            "c1": "6",
+            "c1": "3",
             "c2": "0"
           }
         ],
         [
           {
-            "c1": "8",
-            "c2": "9",
+            "c1": "3",
+            "c2": "7",
             "title": "Example title"
           },
           {
-            "c1": "7",
-            "c2": "7",
+            "c1": "2",
+            "c2": "5",
             "title": "Example title"
           }
         ]
@@ -85,17 +85,9 @@
       "liveDelay": 4,
       "timerDirection": 1,
       "finished": null,
-      "subscores": [
-        {
-          "kindId": "-3",
-          "kindName": "Example kind name",
-          "alias": "Example alias",
-          "c1": "6",
-          "c2": "8"
-        }
-      ],
+      "subscores": [],
       "scoreCommentHead": null,
-      "scoreCommentTail": "Example score comment tail",
+      "scoreCommentTail": null,
       "tvLink": null,
       "score1": 6,
       "score2": 4

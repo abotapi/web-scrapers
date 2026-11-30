@@ -6,14 +6,14 @@
     "url": "https://rent.591.com.tw/example/99392",
     "title": "Example title",
     "price": 86416,
-    "priceText": "65,776",
+    "priceText": "45,424",
     "priceUnit": "Example price unit",
     "unitPrice": null,
     "kind": 4,
     "kindName": "Example kind name",
-    "room": null,
-    "layout": "9",
-    "area": 11.07,
+    "room": "Example room",
+    "layout": "1",
+    "area": 31,
     "areaText": "Example area text",
     "floor": "Example floor",
     "fitment": "Example fitment",
@@ -30,7 +30,7 @@
       {
         "type": "subway",
         "name": "Example name",
-        "distance": 508
+        "distance": 58
       },
       {
         "type": "bus",
@@ -40,22 +40,22 @@
     ],
     "photos": [
       "https://img2.591.com.tw/example/56048.jpg",
-      "https://img2.591.com.tw/example/16881.jpg"
+      "https://img1.591.com.tw/example/16881.jpg"
     ],
     "coverPhoto": "https://img2.591.com.tw/example/64981.jpg",
-    "photoCount": 6,
+    "photoCount": 15,
     "isVideo": false,
     "browseCount": 281,
     "contactRole": "Example contact role",
     "refreshedAt": "Example refreshed at",
-    "descriptionHtml": "user53@example.com",
-    "description": "user91@example.com",
+    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "deposit": "Example deposit",
     "shape": "Example shape",
     "sectionId": 3,
     "sectionName": "Example section name",
-    "latitude": 26.07,
-    "longitude": 130.04,
+    "latitude": 26.03,
+    "longitude": 130.05,
     "leaseMinTerm": "Example lease min term"
   }
 ]

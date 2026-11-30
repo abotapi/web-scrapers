@@ -1,6 +1,6 @@
 # France Travail Scraper
 
-Scrape job offers from France Travail with titles, companies, locations, salaries, contracts, descriptions, skills, employer details, and apply links. Search by keyword, location, contract, sector, salary, sort options, or paste job/search URLs.
+Scrape France Travail job listings by keyword, location, contract, sector, salary or URL. Extract job titles, companies, locations, salaries, contract types, descriptions, required skills, employer details and application links. Supports advanced filters and sorting.
 
 **[Open France Travail Scraper on Apify](https://apify.com/abotapi/francetravail-fr-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -69,19 +69,19 @@ Full details on the [scraper page](https://apify.com/abotapi/francetravail-fr-sc
 | `addressLocality` | string |
 | `addressRegion` | null |
 | `addressCountry` | string |
-| `mapUrl` | null |
+| `mapUrl` | string |
 | `contractType` | string |
 | `workTime` | string |
 | `publishedAt` | string |
 | `updatedAt` | string |
 | `validThrough` | null |
 | `description` | string |
-| `salary` | integer |
-| `salaryCurrency` | string |
-| `salaryMin` | integer |
-| `salaryMax` | integer |
-| `salaryUnit` | string |
-| `salaryText` | string |
+| `salary` | null |
+| `salaryCurrency` | null |
+| `salaryMin` | null |
+| `salaryMax` | null |
+| `salaryUnit` | null |
+| `salaryText` | null |
 | `employmentType` | null |
 | `workHours` | string |
 | `experienceRequirements` | list |

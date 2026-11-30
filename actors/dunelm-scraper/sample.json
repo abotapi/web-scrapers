@@ -1,0 +1,280 @@
+[
+  {
+    "kind": "product",
+    "productId": "3528068635",
+    "sku": "82969621",
+    "url": "https://www.dunelm.com/example/16532",
+    "productUrl": "id3815107",
+    "name": "Example name",
+    "brand": "Dunelm",
+    "department": "Example department",
+    "type": "Curtains",
+    "skuType": "Example sku type",
+    "category": "Example category",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Example name",
+        "url": "https://www.dunelm.com/example/16532"
+      },
+      {
+        "name": "Example name",
+        "url": "https://www.dunelm.com/example/77456"
+      }
+    ],
+    "price": 75,
+    "originalPrice": null,
+    "priceRangeMin": 88,
+    "priceRangeMax": 922,
+    "discountPercent": null,
+    "currency": "GBP",
+    "inStock": true,
+    "rating": 4.83,
+    "reviewCount": 1397,
+    "reviews": [
+      {
+        "author": "Example author",
+        "rating": 9,
+        "title": "Example title",
+        "text": "Example text",
+        "date": "2026-01-15T10:00:00Z"
+      }
+    ],
+    "image": "https://images.dunelm.com/example/4557.jpg",
+    "images": [
+      "https://images.dunelm.com/example/73986.jpg",
+      "https://images.dunelm.com/example/70665.jpg"
+    ],
+    "colours": [
+      "Example colours",
+      "Sage"
+    ],
+    "colourGroup": "Green",
+    "skuCount": 858,
+    "skus": [
+      {
+        "skuId": "56109841",
+        "name": "Example name",
+        "price": 795,
+        "originalPrice": null,
+        "inStock": true,
+        "options": {
+          "colour": "Example colour",
+          "curtainLining": "Example curtain lining",
+          "curtainSize": "Example curtain size"
+        },
+        "colourGroup": "Green",
+        "clickAndCollect": true,
+        "image": "https://images.dunelm.com/example/4557.jpg"
+      },
+      {
+        "skuId": "16353150",
+        "name": "Example name",
+        "price": 63,
+        "originalPrice": null,
+        "inStock": true,
+        "options": {
+          "colour": "Sage",
+          "curtainLining": "Example curtain lining",
+          "curtainSize": "Example curtain size"
+        },
+        "colourGroup": "Green",
+        "clickAndCollect": true,
+        "image": "https://images.dunelm.com/example/20666.jpg"
+      }
+    ],
+    "skuName": "Example sku name",
+    "skuOptions": {
+      "colour": "Sage",
+      "curtainLining": "Example curtain lining",
+      "curtainSize": "Example curtain size"
+    },
+    "options": {
+      "colour": [
+        "Example colour",
+        "Sage"
+      ],
+      "curtainLining": [
+        "Example curtain lining",
+        "Example curtain lining"
+      ],
+      "curtainSize": [
+        "Example curtain size",
+        "Example curtain size"
+      ]
+    },
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "features": [
+      {
+        "property": "Example property",
+        "value": "Example value: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      {
+        "property": "Example property",
+        "value": "Example value"
+      }
+    ],
+    "facets": {
+      "Shop By Discount": [
+        {
+          "value": "Example value",
+          "count": 8
+        },
+        {
+          "value": "Example value",
+          "count": 82
+        }
+      ],
+      "Colour": [
+        {
+          "value": "Example value",
+          "count": 53
+        },
+        {
+          "value": "Example value",
+          "count": 1
+        }
+      ],
+      "Product Type": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Curtain Drop": [
+        {
+          "value": "Example value",
+          "count": 8
+        },
+        {
+          "value": "Example value",
+          "count": 1
+        }
+      ],
+      "Curtain Width": [
+        {
+          "value": "Example value",
+          "count": 8
+        },
+        {
+          "value": "Example value",
+          "count": 1
+        }
+      ],
+      "Lining": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Design": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Highlights": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Room": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Type": [
+        {
+          "value": "Example value",
+          "count": 3473
+        },
+        {
+          "value": "Example value",
+          "count": 1
+        }
+      ],
+      "Material": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Brand": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 82
+        }
+      ],
+      "Department": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Style": [
+        {
+          "value": "Example value",
+          "count": 773
+        },
+        {
+          "value": "Example value",
+          "count": 712
+        }
+      ],
+      "Range": [
+        {
+          "value": "Example value",
+          "count": 8
+        },
+        {
+          "value": "Example value",
+          "count": 1
+        }
+      ]
+    },
+    "consciousChoice": [
+      "Example conscious choice"
+    ],
+    "supplierID": "CLE01",
+    "isBundle": false,
+    "sticker": null,
+    "clickAndCollect": true
+  }
+]

@@ -1,4 +1,4 @@
-"""Lidl.es Products Scraper: minimal example. Docs: https://apify.com/abotapi/lidl-es-scraper
+"""Lidl Spain Scraper: minimal example. Docs: https://apify.com/abotapi/lidl-es-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

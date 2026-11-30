@@ -3,26 +3,27 @@
     "recordType": "game",
     "gameId": 9375316,
     "title": "Example title",
-    "url": "https://tuyoki.itch.io/example/81213",
+    "url": "https://eduardscarpato.itch.io/example/81213",
     "slug": "Example slug",
     "developerName": "Example developer name",
-    "developerUrl": "https://tuyoki.itch.io/example/72055",
-    "developerSlug": "tuyoki",
+    "developerUrl": "https://eduardscarpato.itch.io/example/72055",
+    "developerSlug": "Example developer slug",
     "developerId": 9078461,
-    "shortText": null,
+    "shortText": "Example short text: mock text standing in for the real value. Same field and type, made-up content.",
     "coverImageUrl": "https://img.itch.zone/example/83966.jpg",
     "genre": null,
     "platforms": [
-      "Web"
+      "Windows",
+      "Linux"
     ],
     "rating": null,
     "ratingCount": null,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "sourceUrl": "https://itch.io/example/74802",
-    "priceUsd": null,
-    "priceLabel": null,
-    "isOnSale": false,
-    "salePercent": null,
+    "priceUsd": 4.07,
+    "priceLabel": "Example price label",
+    "isOnSale": true,
+    "salePercent": 28,
     "recordId": "id54832223"
   }
 ]

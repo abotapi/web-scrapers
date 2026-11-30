@@ -1,11 +1,11 @@
 [
   {
-    "id": 606111926,
-    "propertyId": 781197387,
+    "id": 66111926,
+    "propertyId": 61197387,
     "listingId": 987734074,
     "url": "https://www.redfin.com/example/81386",
-    "mlsId": "94313733",
-    "mls": "94294465",
+    "mlsId": "10330042",
+    "mls": "92041470",
     "showMlsId": false,
     "mlsStatus": "Active",
     "dataSourceId": 19,
@@ -21,27 +21,27 @@
     "hoaDues": null,
     "isHoaFrequencyKnown": true,
     "beds": 5,
-    "baths": 3.85,
+    "baths": 1.65,
     "bathFull": 2,
     "bathPartial": 9,
-    "sqFt": 7799,
-    "sqft": 1562,
+    "sqFt": 599,
+    "sqft": 662,
     "lotSize": 3376,
-    "stories": 5,
-    "yearBuilt": 1062,
+    "stories": 1.2,
+    "yearBuilt": null,
     "streetLine": "Example street line",
     "address": "Example address",
     "unitNumber": null,
     "city": "Chicago",
     "state": "IL",
-    "zip": "68667",
-    "zipCode": "70884",
-    "postalCode": "83269",
+    "zip": "38911",
+    "zipCode": "95045",
+    "postalCode": "36782",
     "countryCode": "US",
     "location": "Example location",
     "latLong": {
-      "latitude": 41.54,
-      "longitude": -64.03
+      "latitude": 41.51,
+      "longitude": -64.07
     }
   }
 ]

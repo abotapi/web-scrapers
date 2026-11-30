@@ -1,8 +1,8 @@
-# ProductReview.com.au Scraper
+# ProductReview Australia Scraper
 
-Scrape ProductReview.com.au products, businesses and customer reviews. Search by location, category or custom query with advanced filters. Extract business details, ratings, review content and structured review insights.
+Scrape ProductReview.com.au products, businesses and customer reviews. Search by location, category or keyword with advanced filters. Extract product and business details, ratings, review text and structured review insights for sentiment analysis, competitor research and market intelligence.
 
-**[Open ProductReview.com.au Scraper on Apify](https://apify.com/abotapi/product-reviews-australia-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open ProductReview Australia Scraper on Apify](https://apify.com/abotapi/product-reviews-australia-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

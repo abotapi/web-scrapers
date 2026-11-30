@@ -1,6 +1,6 @@
 [
   {
-    "id": "0679231646",
+    "id": "9484810481",
     "slug": "id99746436",
     "url": "https://www.depop.com/example/42284",
     "status": "STATUS_ONSALE",
@@ -19,7 +19,7 @@
     "pictureCount": 6,
     "sizes": [
       {
-        "id": 2,
+        "id": 38,
         "name": "Example name",
         "quantity": 9,
         "status": "STATUS_ONSALE"
@@ -28,7 +28,7 @@
     "variantSetId": 43,
     "variants": [
       {
-        "variantId": 4,
+        "variantId": 58,
         "quantity": 9
       }
     ],
@@ -36,24 +36,24 @@
     "isBoosted": false,
     "boostedAt": "2026-01-15T10:00:00Z",
     "isSold": null,
-    "price": 8,
-    "totalPrice": 10.72,
-    "buyerFee": 0.9,
+    "price": 7.43,
+    "totalPrice": 8.23,
+    "buyerFee": 0,
     "tax": 0,
     "taxType": "Example tax type",
-    "shippingCost": 6.89,
+    "shippingCost": 3.44,
     "shippingBoundary": "NATIONAL",
     "shippingId": "USPS",
     "nationalShippingCost": null,
     "nationalShippingType": null,
     "priceType": null,
     "currency": "USD",
-    "isReduced": false,
-    "discountPercentage": null,
-    "originalPriceBeforeDiscount": null,
-    "hasBuyerFee": true,
+    "isReduced": true,
+    "discountPercentage": 10,
+    "originalPriceBeforeDiscount": 810,
+    "hasBuyerFee": false,
     "hasTax": false,
-    "hasShippingPrice": true,
+    "hasShippingPrice": false,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
   }
 ]

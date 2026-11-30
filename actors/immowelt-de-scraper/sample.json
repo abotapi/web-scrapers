@@ -1,6 +1,6 @@
 [
   {
-    "id": "365q43gy5jl8",
+    "id": "33hysf3ixgkd",
     "legacyId": "id34108388",
     "url": "https://www.immowelt.de/example/31010",
     "listingType": "Buy",
@@ -20,14 +20,14 @@
     "rooms": 4,
     "livingSpace": 11,
     "plotArea": null,
-    "floor": "1",
+    "floor": "Example floor",
     "constructionYear": null,
-    "energyClass": "Example energy class",
+    "energyClass": null,
     "energyValue": null,
     "country": "DEU",
     "city": "Berlin",
     "district": "Example district",
-    "postcode": "21627",
+    "postcode": "91170",
     "street": "Example street",
     "latitude": null,
     "longitude": null,
@@ -36,15 +36,14 @@
     "agentCompany": "Example agent company",
     "agentType": "Example agent type",
     "agentPhones": [
-      "+1 555 0100",
       "+1 555 0100"
     ],
-    "agentWebsite": "http://www.immobilienkonzept-amberg.de/example/6120",
+    "agentWebsite": "https://www.engelvoelkers.com/example/6120",
     "agentProfileUrl": "https://www.immowelt.de/example/50505",
-    "agentRating": null,
-    "agentReviews": null,
+    "agentRating": 4.99,
+    "agentReviews": 45,
     "agentAddress": "Example agent address",
-    "imageCount": 42,
+    "imageCount": 6,
     "images": [
       "https://mms.immowelt.de/example/9588.jpg",
       "https://mms.immowelt.de/example/98335.jpg"

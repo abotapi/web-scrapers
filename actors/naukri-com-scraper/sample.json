@@ -1,20 +1,20 @@
 [
   {
-    "recordId": "418463986374",
-    "jobId": "307302144281",
+    "recordId": "078549118860",
+    "jobId": "120222065161",
     "kind": "job",
     "title": "Example title",
     "url": "https://www.naukri.com/example/48469",
     "companyName": "Example company name",
-    "companyId": 6140,
+    "companyId": 462417140,
     "companyLogo": "https://img.naukimg.com/example/19345.jpg",
     "skills": [
-      "API",
+      "Example skills",
       "Example skills"
     ],
     "experience": "Example experience",
-    "minimumExperience": 2,
-    "maximumExperience": 63,
+    "minimumExperience": 0,
+    "maximumExperience": 9,
     "salary": "Example salary",
     "location": "Example location",
     "descriptionSnippet": "Example description snippet: mock text standing in for the real value. Same field and type, made-up content.",
@@ -24,13 +24,14 @@
     "currency": "INR",
     "walkinJob": false,
     "searchScope": "Example search scope",
-    "groupId": 8671,
+    "groupId": 413671,
     "isTopGroup": false,
-    "listingSource": "jp",
-    "externalApply": false,
+    "listingSource": "crawled",
+    "externalApply": true,
+    "applyUrl": "https://careers.conneqtcorp.com/example/92163",
     "companyJobsUrl": "https://www.naukri.com/example/39432",
-    "roleCategoryId": "8847",
-    "hasApplyQuestionnaire": true,
+    "roleCategoryId": "5684",
+    "hasApplyQuestionnaire": false,
     "salaryDetail": {
       "minimumSalary": 0,
       "maximumSalary": 0,
@@ -41,52 +42,36 @@
       "variablePercentage": 0
     },
     "companyRating": {
-      "aggregateRating": "6.3",
-      "reviewsCount": "36528",
+      "aggregateRating": "6.9",
+      "reviewsCount": "22435",
       "reviewsUrl": "https://www.ambitionbox.com/example/12199"
     },
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionMarkdown": "Example description markdown: mock text standing in for the real value. Same field and type, made-up content.",
     "keySkills": {
-      "preferred": [
-        "API",
-        "Example preferred"
-      ],
       "other": [
         "Example other",
         "Example other"
       ]
     },
     "locations": [
-      "Example locations",
       "Example locations"
     ],
     "locationDetails": [
       {
         "label": "Example label",
         "url": "https://www.naukri.com/example/48469"
-      },
-      {
-        "label": "Example label",
-        "url": "https://www.naukri.com/example/59578"
       }
     ],
     "locationIds": [
-      "57",
-      "25"
+      "53"
     ],
     "companyDetails": {
       "name": "Example name",
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-      "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
       "overviewUrl": "https://www.naukri.com/example/38247"
     },
-    "education": "Example education",
-    "educationDetails": {
-      "ug": [
-        "Example ug"
-      ]
-    }
+    "education": "Example education"
   }
 ]

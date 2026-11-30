@@ -93,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/goat-sneaker-scrape
 | `season` | string |
 | `retailPrice` | integer |
 | `lowestAsk` | integer |
-| `instantShipLowestAsk` | null |
+| `instantShipLowestAsk` | integer |
 | `lowestAskSource` | string |
 | `isUnderRetail` | boolean |
 | `hasStock` | boolean |

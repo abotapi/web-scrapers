@@ -64,11 +64,11 @@ Full details on the [scraper page](https://apify.com/abotapi/hh-ru-jobs-scraper?
 | `searchSessionId` | string |
 | `company` | object |
 | `salaryFrom` | integer |
-| `salaryTo` | null |
+| `salaryTo` | integer |
 | `salaryCurrency` | string |
 | `salaryGross` | boolean |
 | `salaryMode` | string |
-| `salaryFrequency` | string |
+| `salaryFrequency` | null |
 | `compensation` | object |
 | `area` | object |
 | `address` | object |

@@ -73,7 +73,8 @@ Full details on the [scraper page](https://apify.com/abotapi/immoweb-scraper?utm
 | `bedrooms` | integer |
 | `rooms` | integer |
 | `livingArea` | integer |
-| `landArea` | integer |
+| `street` | string |
+| `number` | string |
 | `postalCode` | string |
 | `locality` | string |
 | `district` | string |
@@ -81,10 +82,13 @@ Full details on the [scraper page](https://apify.com/abotapi/immoweb-scraper?utm
 | `region` | string |
 | `regionCode` | string |
 | `country` | string |
+| `latitude` | float |
+| `longitude` | float |
 | `images` | list |
 | `imageCount` | integer |
 | `salePrice` | integer |
 | `lastModified` | string |
+| `listingFlag` | string |
 | `customerName` | string |
 | `lastModificationDate` | string |
 | `scrapedAt` | string |

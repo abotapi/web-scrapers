@@ -3,7 +3,7 @@
     "recordId": "Example record id",
     "kind": "offer",
     "offerId": "Example offer id",
-    "searchId": "avl_mo4fypnoy6",
+    "searchId": "avl_twwuclwkk2",
     "originCode": "JFK",
     "originName": "Example origin name",
     "destinationCode": "LHR",
@@ -20,7 +20,7 @@
     "points": 98649,
     "bestPricePoints": 55037,
     "pointsPerPerson": 37982,
-    "taxesUsd": "763.8",
+    "taxesUsd": "831.6",
     "taxesCurrency": "USD",
     "seatsRemaining": 8,
     "sourceUpdatedAt": "2026-01-15T10:00:00Z",
@@ -51,7 +51,7 @@
     "segments": [
       {
         "order": 0,
-        "flightNumber": "KL642",
+        "flightNumber": "KL644",
         "airlineCode": "KL",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",
@@ -80,7 +80,7 @@
       },
       {
         "order": 8,
-        "flightNumber": "kl5442",
+        "flightNumber": "kl2371",
         "airlineCode": "KL",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",

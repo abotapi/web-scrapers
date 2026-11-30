@@ -13,21 +13,21 @@
       {
         "soldDateLabel": "+1 555 0100",
         "soldDate": "2026-01-15",
-        "condition": "Mint",
+        "condition": "Good",
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 722,
-        "listingId": "lykb92020",
+        "listingId": "lamr63367",
         "listingUrl": "https://swappa.com/example/75805"
       },
       {
         "soldDateLabel": "+1 555 0100",
         "soldDate": "2026-01-15",
-        "condition": "Mint",
+        "condition": "Fair",
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 400,
-        "listingId": "lygc08322",
+        "listingId": "lamr40852",
         "listingUrl": "https://swappa.com/example/79425"
       }
     ],
@@ -36,7 +36,7 @@
     "salesHistoryTo": "2026-01-15",
     "soldPriceMin": 984,
     "soldPriceMax": 188,
-    "soldPriceAvg": 395.2,
+    "soldPriceAvg": 388.23,
     "priceTrend": [
       {
         "storage": "Example storage",

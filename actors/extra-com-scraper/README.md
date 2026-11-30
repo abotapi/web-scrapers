@@ -1,8 +1,8 @@
-# Danawa Scraper
+# eXtra Scraper
 
-Scrape Danawa (danawa.com), Korea's price comparison platform, by keyword, category or product URL. Extract lowest prices, individual shop offers, product variants, specifications, ratings and review counts. Ideal for price comparison, competitor analysis and market research.
+Scrape eXtra electronics and appliances across Saudi Arabia, Bahrain and Oman by keyword, brand, category or URL. Extract English/Arabic names, prices, discounts, city-level stock, images, ratings, review counts, specifications, warranties and seller details.
 
-**[Open Danawa Scraper on Apify](https://apify.com/abotapi/extra-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open eXtra Scraper on Apify](https://apify.com/abotapi/extra-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

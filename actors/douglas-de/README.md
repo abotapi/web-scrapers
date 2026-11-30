@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~douglas-de/run-sync-get-d
 | `maxItems` | integer | Max products total |
 | `maxResults` | integer | Max results (alias) |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -71,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/douglas-de?utm_sour
 | `price` | object |
 | `unitPrice` | object |
 | `isOnSpecial` | boolean |
-| `wasPrice` | float |
+| `wasPrice` | integer |
 | `savingsAmount` | float |
 | `savingsPercent` | float |
 | `promoLabel` | string |
@@ -92,8 +98,8 @@ Full details on the [scraper page](https://apify.com/abotapi/douglas-de?utm_sour
 | `reviewSummary` | string |
 | `scrapedAt` | string |
 | `currency` | string |
-| `recommendedRetailPrice` | integer |
-| `lowestPrice30d` | float |
+| `recommendedRetailPrice` | null |
+| `lowestPrice30d` | null |
 | `basePriceUnit` | string |
 | `flags` | list |
 | `contentAmount` | integer |

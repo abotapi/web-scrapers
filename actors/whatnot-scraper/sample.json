@@ -11,8 +11,8 @@
     "isScheduled": false,
     "startTime": "2026-01-15T10:00:00Z",
     "endTime": null,
-    "activeViewers": 83,
-    "watchlistUsers": 59,
+    "activeViewers": 173,
+    "watchlistUsers": 149,
     "isHiddenBySeller": false,
     "categories": [
       "Example categories"
@@ -22,27 +22,27 @@
     ],
     "tags": [
       "Example tags",
-      "Example tags"
+      "Vintage"
     ],
     "showLabels": [],
     "isFreeShippingEnabled": null,
     "buyerMaxShippingCost": null,
     "currency": null,
     "thumbnailUrl": "https://images.whatnot.com/example/60178.jpg",
-    "trailerUrl": "https://stream.mux.com/example/63592",
+    "trailerUrl": null,
     "searchMode": "search",
     "searchQuery": "charizard",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "sellerId": "61426559",
+    "sellerId": "457573",
     "sellerUsername": "Example seller username",
     "sellerUrl": "https://www.whatnot.com/example/13597",
     "sellerIsLive": true,
     "sellerIsVerified": false,
-    "sellerIsPremierShop": null,
-    "sellerFollowerCount": 1565,
-    "sellerSoldCount": 850,
+    "sellerIsPremierShop": true,
+    "sellerFollowerCount": 982565,
+    "sellerSoldCount": 368050,
     "sellerRating": 7,
-    "sellerReviewCount": 98,
+    "sellerReviewCount": 95228,
     "sellerProfileImageUrl": "https://images.whatnot.com/example/93692.jpg"
   }
 ]

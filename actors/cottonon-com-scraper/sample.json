@@ -8,7 +8,7 @@
     "brand": "Example brand",
     "brandId": "women",
     "color": "White",
-    "price": 17.32,
+    "price": 14.84,
     "wasPrice": 24.24,
     "discountPercent": null,
     "currency": "AUD",
@@ -56,7 +56,7 @@
     "fitFeedback": "Example fit feedback",
     "sizeNote": "Example size note",
     "availability": "Example availability",
-    "reviewsAverage": 3.24,
+    "reviewsAverage": 3.25,
     "reviewsCount": 855,
     "reviewsRecommended": null,
     "ratingDistribution": [
@@ -71,11 +71,11 @@
     ],
     "reviews": [
       {
-        "reviewId": "0891063151",
+        "reviewId": "7122618580",
         "reviewRating": 3,
-        "reviewTitle": "gift",
+        "reviewTitle": "Example review title",
         "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewAuthor": "id97718015",
+        "reviewAuthor": "Example review author",
         "reviewDate": "2026-01-15T10:00:00Z",
         "verifiedBuyer": true,
         "valueRating": 3,

@@ -3,10 +3,10 @@
     "court": "Example court",
     "stateName": "Example state name",
     "objectType": "Example object type",
-    "propertyType": "Kfz-Stellplatz",
-    "areaSqm": null,
-    "areaBasis": null,
-    "pricePerSqmEur": null,
+    "propertyType": "Eigentumswohnung",
+    "areaSqm": 75.22,
+    "areaBasis": "living",
+    "pricePerSqmEur": 4283.27,
     "daysUntilAuction": 4,
     "isNewSinceLastRun": null,
     "recordId": "Example record id",
@@ -24,9 +24,9 @@
       "region": "BE",
       "country": "de"
     },
-    "valueAmount": 78563,
+    "valueAmount": 348563,
     "valueCurrency": "EUR",
-    "valueText": "23.263,10",
+    "valueText": "092.137,28",
     "status": "scheduled",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "parties": [
@@ -42,14 +42,14 @@
       }
     ],
     "raw": {
-      "zvgId": "14103",
+      "zvgId": "79434",
       "landAbk": "be",
       "aktenzeichen": "Example aktenzeichen",
-      "updatedAt": "19-06-7102 60:60",
+      "updatedAt": "33-85-3924 60:27",
       "court": "Example court",
       "objectLage": "Example object lage",
       "address": "Example address",
-      "verkehrswert": "24.801,02",
+      "verkehrswert": "242.140,67",
       "termin": "Example termin",
       "attachments": [
         {
@@ -65,7 +65,7 @@
       "grundbuch": "Example grundbuch",
       "objektLage": "Example objekt lage: mock text standing in for the real value. Same field and type, made-up content.",
       "beschreibung": "Example beschreibung: mock text standing in for the real value. Same field and type, made-up content.",
-      "verkehrswert": "24.801,02",
+      "verkehrswert": "242.140,67",
       "termin": "Example termin",
       "ortDerVersteigerung": "Example ort der versteigerung: mock text standing in for the real value. Same field and type, made-up content.",
       "gericht": null,

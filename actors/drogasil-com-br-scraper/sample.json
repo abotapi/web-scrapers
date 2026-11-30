@@ -1,7 +1,7 @@
 [
   {
-    "productId": "10575",
-    "sku": "31613",
+    "productId": "905066",
+    "sku": "372150",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": "Example brand",
     "url": "https://www.drogasil.com.br/example/65646",
@@ -10,7 +10,7 @@
       "https://product-data.raiadrogasil.io/example/42623.jpg"
     ],
     "currency": "BRL",
-    "price": 2.93,
+    "price": 19.59,
     "packSize": "Example pack size",
     "prescriptionRequired": false,
     "isGenericMedicine": false,
@@ -42,9 +42,9 @@
     "rank": 9,
     "searchUrl": "https://www.drogasil.com.br/example/80787",
     "searchTerm": "dipirona",
-    "ean": "5051709898123",
-    "originalPrice": 7.69,
-    "discountPercent": 44.0,
+    "ean": "2653211599714",
+    "originalPrice": 37.72,
+    "discountPercent": 31.28,
     "onSale": true,
     "multiBuyUnitPrice": null,
     "multiBuyMinQuantity": null,

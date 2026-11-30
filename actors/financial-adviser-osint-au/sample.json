@@ -115,7 +115,7 @@
     "registerRowsFolded": 2,
     "registerDatasetDate": "2026-01-15",
     "registerDatasetMonth": "0670-63",
-    "registerDatasetAgeDays": 0,
+    "registerDatasetAgeDays": 6,
     "liveRegister": {
       "outcome": "unavailable",
       "checkedAt": "2026-01-15T10:00:00Z",

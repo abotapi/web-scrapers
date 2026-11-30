@@ -3,9 +3,9 @@
     "listingId": "id72412637",
     "url": "https://easyauto123.com.au/example/16729",
     "title": "Example title",
-    "make": "NISSAN",
-    "model": "X-TRAIL",
-    "variant": "ST",
+    "make": "MITSUBISHI",
+    "model": "TRITON",
+    "variant": "GLX",
     "year": 2342,
     "price": 42324,
     "priceType": "DAP",
@@ -13,20 +13,18 @@
     "location": "Example location",
     "region": "Brisbane",
     "siteCode": "EH",
-    "odometer": 22735,
-    "vin": "jnit39je6a5235355",
-    "fuelType": "Petrol",
+    "odometer": 742735,
+    "vin": "mmajrkb95ed299813",
+    "fuelType": "Diesel",
     "transmission": "Automatic",
     "driveType": "Example drive type",
     "engineCapacity": "2.7",
     "colour": "White",
     "vehicleTypes": [
-      "Wagon",
-      "SUV"
+      "UTE"
     ],
-    "fuelConsumption": "1.9",
-    "carType": "Example car type",
-    "banner": "Example banner",
+    "fuelConsumption": "6.1",
+    "carType": "Budget",
     "status": "IN-STOCK",
     "updatedAt": "2026-01-15T10:00:00Z",
     "primaryImage": "https://steagprdinventoryaue01.blob.core.windows.net/example/79583.jpg",
@@ -42,8 +40,8 @@
         "taxIncluded": true,
         "calculationInfo": "Example calculation info",
         "displayText": "Example display text",
-        "dollarValue": 26402.74,
-        "taxValue": 2180.04
+        "dollarValue": 12918.13,
+        "taxValue": 1066.64
       },
       {
         "component": "SD",
@@ -79,7 +77,7 @@
       ],
       "businessStatus": "OPERATIONAL",
       "currentOpeningHours": {
-        "openNow": true,
+        "openNow": false,
         "periods": [
           {
             "close": {
@@ -118,7 +116,7 @@
       "friendlyName": "Example friendly name",
       "geometry": {
         "location": {
-          "lat": -32.89,
+          "lat": -32.9,
           "lng": 177.57
         }
       },
@@ -126,7 +124,7 @@
       "isPickupLocation": false,
       "name": "Example name",
       "openingHours": {
-        "openNow": true,
+        "openNow": false,
         "weekdayText": [
           "Example weekday text",
           "Example weekday text"
@@ -144,32 +142,33 @@
       "state": null,
       "transportRegion": null,
       "distanceBySiteCode": {
-        "EB": 1389.07,
-        "EC": 2848.84,
-        "ED": 1286.75,
-        "EE": 6.81,
-        "EG": 440.12,
+        "EB": 1388.99,
+        "EC": 2848.87,
+        "ED": 1286.71,
+        "EE": 6.82,
+        "EG": 440.1,
         "EH": 0,
-        "EJ": 3294.87,
-        "EK": 891.62,
-        "EL": 3615.87,
-        "EM": 2077.73,
-        "EN": 449.43,
-        "EO": 2228.52,
-        "EQ": 3838.82,
-        "ER": 431.5,
-        "EV": 768.76,
-        "EY": 659.51,
-        "QI": 29.77,
-        "QR": 17.37,
-        "SS": 1848.44,
-        "VW": 1159.97,
-        "YS": 699.36
+        "EJ": 3294.85,
+        "EK": 891.56,
+        "EL": 3615.84,
+        "EM": 2077.67,
+        "EN": 449.4,
+        "EO": 2228.47,
+        "EQ": 3838.79,
+        "ER": 431.46,
+        "EV": 768.71,
+        "EY": 659.47,
+        "QI": 29.74,
+        "QR": 17.4,
+        "SS": 1848.39,
+        "VW": 1159.93,
+        "YS": 699.35
       }
     },
     "detailFetched": true,
     "productCategory": "USED",
     "availableSince": "Example available since: mock text standing in for the real value. Same field and type, made-up content.",
-    "ancapRating": "0"
+    "ancapRating": "0",
+    "co2Emission": "348"
   }
 ]

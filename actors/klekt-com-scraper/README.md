@@ -65,7 +65,6 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `size` | string |
 | `boxCondition` | string |
 | `condition` | string |
-| `seller` | string |
 | `priceCurrency` | string |
 | `imageUrl` | string |
 | `likesCount` | integer |
@@ -73,6 +72,7 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `sku` | string |
 | `description` | string |
 | `availability` | string |
+| `seller` | string |
 | `images` | list |
 | `model` | string |
 | `colorway` | string |

@@ -42,6 +42,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~woolworths-au-scraper/run
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per search |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -88,11 +94,11 @@ Full details on the [scraper page](https://apify.com/abotapi/woolworths-au-scrap
 | `thumbnailImage` | string |
 | `description` | string |
 | `promoLabel` | string |
+| `promotionInfo` | string |
 | `inStorePrice` | float |
 | `inStoreIsOnSpecial` | boolean |
 | `inStoreCupPrice` | float |
 | `inStoreCupString` | string |
-| `richDescription` | string |
 
 ---
 

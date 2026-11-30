@@ -1,43 +1,41 @@
 [
   {
-    "id": "56299676",
+    "id": "97106818",
     "listingUrl": "https://www.realestate.co.nz/example/96179",
-    "listingNo": "stn51687",
+    "listingNo": "526835",
     "address": {
-      "full": "Example full: mock text standing in for the real value. Same field and type, made-up content.",
+      "full": "Example full",
       "displayAddress": "Example display address",
-      "streetNumber": "6",
+      "streetNumber": "Example street number",
       "streetName": "Example street name",
-      "unitNumber": "533",
       "suburb": "Example suburb",
       "district": "Example district",
       "region": "Auckland",
-      "postcode": "1687",
       "country": "Example country",
       "countryCode": "NZ"
     },
     "price": {
       "display": "Example display",
+      "value": 196120,
       "currency": "NZD",
-      "priceType": "auction",
+      "priceType": "fixed",
       "priceCode": 3
     },
     "features": {
       "bedrooms": 9,
       "bathrooms": 5,
       "totalBathrooms": 5,
-      "ensuiteBathrooms": 5,
-      "garages": 0,
+      "ensuiteBathrooms": 0,
+      "garages": 1,
       "carparks": 0,
       "livingAreas": 0,
-      "floorAreaInSqm": 95,
-      "floorAreaUnit": "sqm",
-      "parking": 0,
+      "landAreaUnit": "SQM",
+      "parking": 3,
       "storeys": 0,
       "hasPool": false
     },
-    "propertyType": "apartment",
-    "sourcePropertyType": "Apartment",
+    "propertyType": "house",
+    "sourcePropertyType": "House",
     "listingType": "buy",
     "listingCategoryCode": "res_sale",
     "status": "active",
@@ -57,15 +55,9 @@
         "order": 6
       }
     ],
-    "floorPlans": [
-      {
-        "url": "https://s3-ap-southeast-2.amazonaws.com/example/86841.jpg",
-        "type": "floorplan"
-      }
-    ],
     "agents": [
       {
-        "id": "31455",
+        "id": "686265",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "name": "Example name",
@@ -74,53 +66,36 @@
         "slug": "Example slug",
         "listingCount": 50,
         "imageUrl": "https://images.realestate.co.nz/example/50872.jpg"
-      },
-      {
-        "id": "6496081",
-        "firstName": "Example first name",
-        "lastName": "Example last name",
-        "name": "Example name",
-        "phone": "+1 555 0100",
-        "email": "user23@example.com",
-        "slug": "Example slug",
-        "listingCount": 4,
-        "imageUrl": "https://images.realestate.co.nz/example/12824.jpg"
       }
     ],
     "office": {
-      "id": "0742869",
-      "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+      "id": "07147",
+      "name": "Example name",
       "colloquialName": "Example colloquial name",
       "phone": "+1 555 0100",
       "email": "user38@example.com",
-      "websiteUrl": "https://stonefields.co.nz/example/2816",
+      "websiteUrl": "https://www.barfoot.co.nz/example/2816",
       "slug": "id71773729",
       "brandColour": "Example brand colour",
       "imageUrl": "https://images.realestate.co.nz/example/50872.jpg"
     },
     "offices": [
       {
-        "id": "0742869",
-        "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+        "id": "07147",
+        "name": "Example name",
         "colloquialName": "Example colloquial name",
         "phone": "+1 555 0100",
         "email": "user38@example.com",
-        "websiteUrl": "https://stonefields.co.nz/example/2816",
+        "websiteUrl": "https://www.barfoot.co.nz/example/2816",
         "slug": "id71773729",
         "brandColour": "Example brand colour",
         "imageUrl": "https://images.realestate.co.nz/example/50872.jpg"
       }
     ],
     "location": {
-      "lat": -30.99,
-      "lon": 134.62
+      "lat": -30.88,
+      "lon": 134.55
     },
-    "openHomes": [
-      {
-        "startTime": "2026-01-15T10:00:00Z",
-        "endTime": "2026-01-15T10:00:00Z"
-      }
-    ],
     "schools": [
       {
         "name": "Example name",
@@ -137,13 +112,11 @@
         "distance": "Example distance"
       }
     ],
-    "auctionDate": "2026-01-15T10:00:00Z",
-    "auctionLocation": "Example auction location",
     "publishedDate": "2026-01-15T10:00:00Z",
     "createdDate": "2026-01-15T10:00:00Z",
     "isFeatured": false,
     "isShowcased": false,
-    "isNewConstruction": false,
+    "isNewConstruction": true,
     "isMortgageeSale": false,
     "isCoastalWaterfront": false,
     "maxTenants": 0,

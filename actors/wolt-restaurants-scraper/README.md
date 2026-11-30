@@ -42,6 +42,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~wolt-restaurants-scraper/
 | `maxItems` | integer | Max items |
 | `maxVenuesPerCity` | integer | Max venues per city |
 | `proxyConfiguration` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -58,10 +64,10 @@ Full details on the [scraper page](https://apify.com/abotapi/wolt-restaurants-sc
 | `name` | string |
 | `description` | string |
 | `shortDescription` | string |
-| `brandSlug` | string |
-| `brandName` | string |
-| `brandLogoImage` | string |
-| `brandLogoBlurhash` | string |
+| `brandSlug` | null |
+| `brandName` | null |
+| `brandLogoImage` | null |
+| `brandLogoBlurhash` | null |
 | `coverImage` | string |
 | `coverBlurhash` | string |
 | `address` | string |

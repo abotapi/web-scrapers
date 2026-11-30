@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~doordash-scraper/run-sync
 | `maxStores` | integer | Max stores |
 | `maxPages` | integer | Max search pages |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -55,7 +61,7 @@ Full details on the [scraper page](https://apify.com/abotapi/doordash-scraper?ut
 | `name` | string |
 | `url` | string |
 | `description` | string |
-| `storeBio` | null |
+| `storeBio` | string |
 | `isConvenience` | boolean |
 | `isShippingOnly` | boolean |
 | `rating` | float |

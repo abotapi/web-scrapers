@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/showpo-com-scraper?
 | `description` | string |
 | `imageUrl` | string |
 | `imageUrls` | list |
-| `ratingValue` | float |
+| `ratingValue` | integer |
 | `reviewCount` | integer |
 | `sizesAvailable` | list |
 | `sizesUnavailable` | list |

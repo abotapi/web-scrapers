@@ -57,9 +57,9 @@ Full details on the [scraper page](https://apify.com/abotapi/cdiscount-scraper?u
 | `price` | float |
 | `currency` | string |
 | `priceWithoutVAT` | float |
-| `originalPrice` | float |
-| `discountPercent` | float |
-| `discountAmount` | float |
+| `originalPrice` | null |
+| `discountPercent` | null |
+| `discountAmount` | null |
 | `promoLabel` | string |
 | `isAvailable` | boolean |
 | `sponsored` | boolean |

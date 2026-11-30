@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/suumo-jp-scraper?ut
 | `depositYen` | integer |
 | `keyMoneyYen` | integer |
 | `layout` | string |
-| `areaSqm` | integer |
+| `areaSqm` | float |
 | `url` | string |
 | `sourceType` | string |
 | `sourceId` | string |

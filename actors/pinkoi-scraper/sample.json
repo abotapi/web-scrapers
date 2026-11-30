@@ -1,0 +1,71 @@
+[
+  {
+    "kind": "product",
+    "product_id": "aqfhcn5t",
+    "url": "https://www.pinkoi.com/example/14167",
+    "title": "Example title",
+    "short_description": "Example short_description",
+    "shop_id": "Example shop_id",
+    "shop_name": "Example shop_name",
+    "image_url": "https://cdn01.pinkoi.com/example/84764.jpg",
+    "currency": "TWD",
+    "currency_symbol": "Example currency_symbol",
+    "price": 7945,
+    "original_price": 8138,
+    "site_price": 2142,
+    "site_original_price": 7155,
+    "site_currency": "TWD",
+    "min_price": 3878,
+    "max_price": 6336,
+    "origin_price": 7329,
+    "origin_currency": "JPY",
+    "origin_currency_symbol": "Example origin_currency_symbol",
+    "original_min_price": 1480,
+    "original_max_price": 5264,
+    "on_sale": true,
+    "discount": 42,
+    "discount_percent": 65,
+    "discount_transformed": 107.38,
+    "discount_original": 0,
+    "discount_ended": 4909387131,
+    "discount_ends_at": "2026-01-15T10:00:00Z",
+    "available_variation": null,
+    "free_shipping": false,
+    "free_shipping_geo": [
+      "MO",
+      "JP"
+    ],
+    "category_id": 2,
+    "subcategory_id": 501,
+    "classification": [
+      "id6196520",
+      "id39158168"
+    ],
+    "characteristic": [],
+    "feature_badges": [
+      {
+        "type": "readytobuy",
+        "type_class": "readytobuy",
+        "text": "Example text"
+      }
+    ],
+    "promo_badges": [
+      {
+        "type": "free_shipping",
+        "type_class": "free-shipping",
+        "text": "Example text"
+      },
+      {
+        "type": "discount",
+        "type_class": "discount",
+        "text": "Example text"
+      }
+    ],
+    "promo_badge": {
+      "type": "free_shipping",
+      "type_class": "free-shipping",
+      "text": "Example text"
+    },
+    "status_badges": []
+  }
+]

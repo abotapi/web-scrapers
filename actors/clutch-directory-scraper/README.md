@@ -1,6 +1,6 @@
 # Clutch Scraper
 
-Scrape Clutch company directories and profiles. Get names, ratings, review counts, hourly rate, min project size, employees, location, services, full reviews with reviewer details and per-criterion scores. Search and URL mode, 40+ fields per company.
+Scrape Clutch.co company directories and profiles by search or URL. Extract 40+ fields including company names, ratings, review counts, hourly rates, minimum project sizes, employees, locations and services. Includes full client reviews, reviewer details and per-criterion scores.
 
 **[Open Clutch Scraper on Apify](https://apify.com/abotapi/clutch-directory-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

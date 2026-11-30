@@ -49,6 +49,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobstreet-scraper/run-syn
 | `descriptionFormat` | string | Description format |
 | `maxTimeSec` | integer | Max run time (seconds) |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -72,10 +78,10 @@ Full details on the [scraper page](https://apify.com/abotapi/jobstreet-scraper?u
 | `contentSections` | list |
 | `bulletPoints` | list |
 | `companyName` | string |
-| `companyId` | string |
-| `companyUrl` | string |
-| `companyNameSlug` | string |
-| `companyOverview` | string |
+| `companyId` | null |
+| `companyUrl` | null |
+| `companyNameSlug` | null |
+| `companyOverview` | null |
 | `advertiserId` | string |
 | `advertiserName` | string |
 | `locationLabel` | string |
@@ -98,7 +104,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jobstreet-scraper?u
 | `listingDateDisplay` | string |
 | `expiresAt` | string |
 | `isVerified` | boolean |
-| `roleId` | null |
+| `roleId` | string |
 | `tags` | list |
 
 ---

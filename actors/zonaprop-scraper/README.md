@@ -1,6 +1,6 @@
 # Zonaprop Argentina Scraper
 
-Scrape Zonaprop.com.ar property listings across Argentina. Extract 140+ fields including USD/ARS prices, price per m², expenses, area, rooms, bedrooms, bathrooms, GPS, descriptions, photos, agency contacts, phone and WhatsApp. Supports buy, rent, temporary listings, filters, sorting and URLs.
+Scrape Zonaprop.com.ar property listings across Argentina. Extract 140+ fields, including USD/ARS prices, price per m², expenses, area, rooms, bedrooms, bathrooms, GPS, descriptions, photos, agency contacts, phone and WhatsApp. Supports buy, rent, temporary listings, filters, sorting and URLs.
 
 **[Open Zonaprop Argentina Scraper on Apify](https://apify.com/abotapi/zonaprop-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -88,7 +88,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zonaprop-scraper?ut
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `garages` | null |
-| `age` | integer |
+| `age` | null |
 | `areaUnit` | string |
 | `address` | string |
 | `addressVisibility` | string |

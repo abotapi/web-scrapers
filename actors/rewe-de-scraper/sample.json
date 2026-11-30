@@ -1,17 +1,14 @@
 [
   {
-    "productId": "111697",
+    "productId": "466272",
     "name": "Example name",
-    "brand": "Example brand",
-    "tags": [
-      "Bio",
-      "Example tags"
-    ],
+    "brand": "Weihenstephan",
+    "tags": [],
     "url": "https://www.rewe.de/example/42709",
     "hasVariants": false,
     "freeShipping": false,
-    "categoryId": "0162",
-    "category": "Frischmilch",
+    "categoryId": "650",
+    "category": "H-Milch",
     "categoryPath": [
       "Example category path",
       "Milch"
@@ -20,7 +17,7 @@
     "images": [
       "https://img.rewe-static.de/example/23325.jpg"
     ],
-    "price": 1.21,
+    "price": 1.43,
     "currency": "EUR",
     "originalPrice": null,
     "discountAmount": null,
@@ -31,7 +28,7 @@
     "available": true,
     "offerValidTo": null,
     "merchant": "REWE",
-    "gtin": "4819375555051",
+    "gtin": "1027411977815",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

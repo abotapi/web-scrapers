@@ -79,6 +79,8 @@ Full details on the [scraper page](https://apify.com/abotapi/bookmyshow-scraper?
 | `availability` | null |
 | `dateText` | null |
 | `timeText` | null |
+| `rating` | integer |
+| `ratingText` | string |
 
 ---
 

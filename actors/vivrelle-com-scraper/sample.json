@@ -3,17 +3,17 @@
     "recordId": "Example record id",
     "url": "https://www.vivrelle.com/example/77724",
     "slug": "id7993618",
-    "sku": "phcc592892",
+    "sku": "phcc39484",
     "itemId": "id76380158",
-    "productId": "phcc738023",
+    "productId": "phcc62920",
     "title": "Example title",
     "brand": "Chanel",
     "category": "handbag",
     "collectionType": "Handbags",
-    "itemType": "Shoulder",
+    "itemType": "Crossbody",
     "categoryTrail": [
       "Handbags",
-      "Shoulder"
+      "Crossbody"
     ],
     "tier": "Couture",
     "retailValue": 1759,
@@ -49,10 +49,10 @@
       "tier": "Couture",
       "category": "handbag",
       "collectionType": "Handbags",
-      "itemType": "Shoulder",
+      "itemType": "Crossbody",
       "categoryTrail": [
         "Handbags",
-        "Shoulder"
+        "Crossbody"
       ],
       "retailValue": 1759,
       "retailValueText": "Example retail value text",

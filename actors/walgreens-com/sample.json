@@ -1,34 +1,33 @@
 [
   {
-    "articleId": "786279512141164127",
+    "articleId": "489505852343830564",
     "hairToolType": "",
     "size": [],
-    "toothPasteAttribute": "Example tooth paste attribute",
     "storeInv": "instock",
     "fulfillerType": "SFS",
     "webExclusive": "5",
-    "wic": "985224",
+    "wic": "761228",
     "skuInvAvailMap": {
-      "400618541": "3694"
+      "400636376": "2173"
     },
-    "prodId": "374242270",
-    "skuId": "030677657",
+    "prodId": "103476698",
+    "skuId": "082258157",
     "imageUrl": "https://pics.walgreens.com/example/59314.jpg",
-    "upc": "8000809524",
+    "upc": "7068574810",
     "couponCode": "Example coupon code",
     "productURL": "Example product u r l: mock text standing in for the real value. Same field and type, made-up content.",
-    "reviewCount": "329",
+    "reviewCount": "028",
     "productSize": "Example product size",
     "newItem": "Example new item",
     "couponAvailable": true,
     "autoReorder": "8",
-    "unitPrice": "5.90",
+    "unitPrice": "4.60",
     "unitPriceSize": "oz",
     "loyaltyEligible": "2",
     "reviewURL": "Example review u r l",
-    "ingredientName": "Example ingredient name",
+    "ingredientName": "Example ingredient name: mock text standing in for the real value. Same field and type, made-up content.",
     "inactiveIngredients": "Example inactive ingredients: mock text standing in for the real value. Same field and type, made-up content.",
-    "pln": "91079446083",
+    "pln": "65076542825",
     "imageUrl220": "Example image url220",
     "imageUrl450": "Example image url450",
     "productName": "Example product name",
@@ -38,14 +37,15 @@
     "isAgeRestricted": false,
     "excludeLocalDelivery": false,
     "sameDayPurchaseLimit": 50,
-    "storeUPC": "03917114657",
+    "storeUPC": "42522154722",
     "temperatureCode": [
       {
         "key": "Example key",
         "value": "Example value"
       }
     ],
-    "gtin": "96847481168",
-    "shipToStoreInd": "5"
+    "gtin": "38954544367",
+    "shipToStoreInd": "5",
+    "oddEnabled": true
   }
 ]

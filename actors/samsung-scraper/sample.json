@@ -1,0 +1,262 @@
+[
+  {
+    "kind": "product",
+    "id": "10712",
+    "market": "br",
+    "currency": "BRL",
+    "productId": "86783",
+    "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
+    "productTitle": null,
+    "productReference": null,
+    "linkText": "id70576861",
+    "url": "https://shop.samsung.com/example/72430",
+    "brand": "Samsung",
+    "brandId": 2542043,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "metaTagDescription": null,
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "categoryId": "44",
+    "categoriesIds": [
+      "/7/8/56/",
+      "/4/6/"
+    ],
+    "categoryTree": [
+      {
+        "level": 1,
+        "id": "0",
+        "name": "Example name"
+      },
+      {
+        "level": 7,
+        "id": "6",
+        "name": "Example name"
+      }
+    ],
+    "releaseDate": 8153548779110,
+    "clusterHighlights": [],
+    "productClusters": [
+      {
+        "id": "225",
+        "name": "Example name"
+      },
+      {
+        "id": "251",
+        "name": "Example name"
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Example name",
+        "specifications": [
+          {
+            "name": "Example name",
+            "values": [
+              "https://samsungbrshop.vteximg.com.br/example/13316.jpg"
+            ]
+          },
+          {
+            "name": "Example name",
+            "values": [
+              "https://samsungbrshop.vteximg.com.br/example/27944.jpg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Example name",
+        "specifications": [
+          {
+            "name": "Example name",
+            "values": [
+              "Example values"
+            ]
+          }
+        ]
+      }
+    ],
+    "properties": [
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      },
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      }
+    ],
+    "skuSpecifications": [
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      },
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      }
+    ],
+    "itemId": "81101",
+    "skuName": "Example sku name",
+    "nameComplete": "Example name complete: mock text standing in for the real value. Same field and type, made-up content.",
+    "complementName": "Example complement name: mock text standing in for the real value. Same field and type, made-up content.",
+    "referenceId": "sm-x938nzahzto",
+    "ean": "8780422134671",
+    "measurementUnit": "un",
+    "unitMultiplier": 6,
+    "images": [
+      "https://samsungbrshop.vtexassets.com/example/75818.jpg",
+      "https://samsungbrshop.vtexassets.com/example/32536.jpg"
+    ],
+    "imageUrl": "https://samsungbrshop.vtexassets.com/example/11718.jpg",
+    "videos": [],
+    "color": "Cinza",
+    "memory": "Example memory",
+    "isKit": false,
+    "variants": [
+      {
+        "itemId": "81101",
+        "skuName": "Example sku name",
+        "color": "Cinza",
+        "memory": "Example memory"
+      }
+    ],
+    "sellerId": "9"
+  },
+  {
+    "kind": "product",
+    "id": "67072",
+    "market": "br",
+    "currency": "BRL",
+    "productId": "87259",
+    "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
+    "productTitle": null,
+    "productReference": null,
+    "linkText": "id11423185",
+    "url": "https://shop.samsung.com/example/68973",
+    "brand": "Samsung",
+    "brandId": 3323730,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "metaTagDescription": null,
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "categoryId": "94",
+    "categoriesIds": [
+      "/1/1/85/",
+      "/5/4/"
+    ],
+    "categoryTree": [
+      {
+        "level": 5,
+        "id": "1",
+        "name": "Example name"
+      },
+      {
+        "level": 4,
+        "id": "1",
+        "name": "Example name"
+      }
+    ],
+    "releaseDate": 8029980129375,
+    "clusterHighlights": [],
+    "productClusters": [
+      {
+        "id": "085",
+        "name": "Example name"
+      },
+      {
+        "id": "218",
+        "name": "Example name"
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Example name",
+        "specifications": [
+          {
+            "name": "Example name",
+            "values": [
+              "Example values"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Example name",
+        "specifications": [
+          {
+            "name": "Example name",
+            "values": [
+              "Example values"
+            ]
+          }
+        ]
+      }
+    ],
+    "properties": [
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      },
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      }
+    ],
+    "skuSpecifications": [
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      },
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ]
+      }
+    ],
+    "itemId": "49731",
+    "skuName": "Example sku name",
+    "nameComplete": "Example name complete: mock text standing in for the real value. Same field and type, made-up content.",
+    "complementName": "Example complement name: mock text standing in for the real value. Same field and type, made-up content.",
+    "referenceId": "sm-x912nzahzto",
+    "ean": "8165614117209",
+    "measurementUnit": "un",
+    "unitMultiplier": 1,
+    "images": [
+      "https://samsungbrshop.vtexassets.com/example/1256.jpg",
+      "https://samsungbrshop.vtexassets.com/example/23052.jpg"
+    ],
+    "imageUrl": "https://samsungbrshop.vtexassets.com/example/80122.jpg",
+    "videos": [],
+    "color": "Cinza",
+    "memory": "Example memory",
+    "isKit": false,
+    "variants": [
+      {
+        "itemId": "49731",
+        "skuName": "Example sku name",
+        "color": "Cinza",
+        "memory": "Example memory"
+      }
+    ],
+    "sellerId": "4"
+  }
+]

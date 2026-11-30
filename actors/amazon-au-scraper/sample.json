@@ -16,8 +16,8 @@
       "4": 14,
       "5": 45
     },
-    "availability": "Example availability",
-    "inStock": true,
+    "availability": null,
+    "inStock": null,
     "features": [
       "Example features: mock text standing in for the real value. Same field and type, made-up content.",
       "Example features: mock text standing in for the real value. Same field and type, made-up content."
@@ -66,9 +66,6 @@
     "visitStoreLink": "https://www.amazon.com.au/example/55687",
     "delivery": "Example delivery",
     "shippingPrice": "FREE",
-    "fastestDelivery": "Example fastest delivery",
-    "isAmazonChoice": true,
-    "amazonChoiceText": "Example amazon choice text",
     "returnPolicy": "Example return policy: mock text standing in for the real value. Same field and type, made-up content.",
     "variantAttributes": {
       "size_name": [
@@ -86,6 +83,18 @@
     "galleryThumbnails": [
       "https://m.media-amazon.com/example/49123.jpg",
       "https://m.media-amazon.com/example/61207.jpg"
+    ],
+    "stars": 4.83,
+    "starsBreakdown": {
+      "1": 8,
+      "2": 8,
+      "3": 7,
+      "4": 14,
+      "5": 45
+    },
+    "highResolutionImages": [
+      "https://m.media-amazon.com/example/86735.jpg",
+      "https://m.media-amazon.com/example/25207.jpg"
     ]
   }
 ]

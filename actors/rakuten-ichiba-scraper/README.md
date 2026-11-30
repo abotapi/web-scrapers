@@ -43,6 +43,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rakuten-ichiba-scraper/ru
 | `fetchReviews` | boolean | Fetch reviews |
 | `maxReviewsPerItem` | integer | Max reviews per product |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -60,8 +66,8 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-ichiba-scra
 | `url` | string |
 | `variantId` | string |
 | `name` | string |
-| `subtitle` | string |
-| `brand` | string |
+| `subtitle` | null |
+| `brand` | null |
 | `productUrl` | null |
 | `shopId` | string |
 | `shopName` | string |
@@ -79,14 +85,14 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-ichiba-scra
 | `unitPriceDisplay` | string |
 | `unitCount` | integer |
 | `unitLabel` | string |
-| `subscriptionPrice` | integer |
+| `subscriptionPrice` | null |
 | `originalPrice` | null |
 | `originalPriceLabel` | null |
 | `discountPercent` | null |
 | `pointCount` | integer |
 | `pointBaseMultiplier` | integer |
-| `pointItemMultiplier` | integer |
-| `pointShopMultiplier` | integer |
+| `pointItemMultiplier` | null |
+| `pointShopMultiplier` | null |
 | `pointDealMultiplier` | null |
 | `isSuperDeal` | boolean |
 | `isSponsored` | boolean |

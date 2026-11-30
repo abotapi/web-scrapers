@@ -80,8 +80,8 @@ Full details on the [scraper page](https://apify.com/abotapi/redfin-scraper?utm_
 | `sqFt` | integer |
 | `sqft` | integer |
 | `lotSize` | integer |
-| `stories` | integer |
-| `yearBuilt` | integer |
+| `stories` | float |
+| `yearBuilt` | null |
 | `streetLine` | string |
 | `address` | string |
 | `unitNumber` | null |

@@ -1,6 +1,6 @@
 # Marktplaats.nl Scraper
 
-Scrape Marktplaats.nl listings by keyword or URL. Extract title, price, condition, location and coordinates, photos, seller details, ratings and reviews, shipping, views, and category-specific attributes for cars, bikes, electronics, and more.
+Scrape Marktplaats.nl classifieds by keyword or URL. Extract titles, prices, conditions, locations, GPS coordinates, photos, seller details, ratings, reviews, shipping, views and category-specific attributes for cars, bikes, electronics and more.
 
 **[Open Marktplaats.nl Scraper on Apify](https://apify.com/abotapi/marktplaats-nl-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -61,7 +61,7 @@ Full details on the [scraper page](https://apify.com/abotapi/marktplaats-nl-scra
 | `adId` | string |
 | `title` | string |
 | `description` | string |
-| `descriptionHtml` | string |
+| `descriptionHtml` | null |
 | `categorySpecificDescription` | string |
 | `category_specific_description` | string |
 | `url` | string |

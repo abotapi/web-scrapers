@@ -1,0 +1,124 @@
+[
+  {
+    "kind": "product",
+    "productId": "0509618150200",
+    "variantId": "46325859333883",
+    "handle": "Example handle",
+    "url": "https://www.indigo.ca/example/3235",
+    "title": "Example title",
+    "format": "Paperback",
+    "authors": [
+      "Example authors"
+    ],
+    "illustrators": [],
+    "contributorIds": [
+      "676849886"
+    ],
+    "isbn13": "7118231465130",
+    "isbn10": "0966523944",
+    "upc": "8324223038775",
+    "sku": "0964996819159",
+    "price": 25,
+    "compareAtPrice": null,
+    "currency": "CAD",
+    "availability": "Example availability",
+    "availableForSale": true,
+    "inventoryATS": 141,
+    "inventoryPolicy": "DENY",
+    "availableInStores": [
+      "4660",
+      "2801"
+    ],
+    "storesInStockCount": 156,
+    "variantPromotion": [],
+    "publisher": "Example publisher",
+    "imprint": "Example imprint",
+    "language": "English",
+    "pageCount": 101,
+    "releaseDate": "2026-01-15",
+    "creationDate": "2026-01-15T10:00:00Z",
+    "seriesId": "lbt_eng_9",
+    "seriesName": "Example series name",
+    "seriesPosition": 2,
+    "productType": "Book",
+    "brand": null,
+    "merchCategoryId": "p66118",
+    "merchCategoryDesc": "Example merch category desc",
+    "layoutModuleDesc": "Example layout module desc",
+    "browseCategoryIds": [
+      "090448",
+      "5940661"
+    ],
+    "collections": [
+      {
+        "id": "Example id",
+        "name": "Example name"
+      },
+      {
+        "id": "id16528473",
+        "name": "Example name"
+      }
+    ]
+  },
+  {
+    "kind": "product",
+    "productId": "0510010314599",
+    "variantId": "23365403919142",
+    "handle": "Example handle",
+    "url": "https://www.indigo.ca/example/86911",
+    "title": "Example title",
+    "format": "Paperback",
+    "authors": [
+      "Example authors"
+    ],
+    "illustrators": [],
+    "contributorIds": [
+      "413671304"
+    ],
+    "isbn13": "9620633425307",
+    "isbn10": "4743390843",
+    "upc": "1359080835988",
+    "sku": "7447092883505",
+    "price": 63,
+    "compareAtPrice": null,
+    "currency": "CAD",
+    "availability": "Example availability",
+    "availableForSale": true,
+    "inventoryATS": 609,
+    "inventoryPolicy": "DENY",
+    "availableInStores": [
+      "4335",
+      "3462"
+    ],
+    "storesInStockCount": 547,
+    "variantPromotion": [],
+    "publisher": "Example publisher",
+    "imprint": "Example imprint",
+    "language": "English",
+    "pageCount": 822,
+    "releaseDate": "2026-01-15",
+    "creationDate": "2026-01-15T10:00:00Z",
+    "seriesId": "lbt_eng_0",
+    "seriesName": "Example series name",
+    "seriesPosition": 9,
+    "productType": "Book",
+    "brand": null,
+    "merchCategoryId": "p40035",
+    "merchCategoryDesc": "Example merch category desc",
+    "layoutModuleDesc": "Example layout module desc",
+    "browseCategoryIds": [
+      "689891",
+      "9566547"
+    ],
+    "collections": [
+      {
+        "id": "Example id",
+        "name": "Example name"
+      },
+      {
+        "id": "ebooks",
+        "name": "Example name"
+      }
+    ]
+  }
+]

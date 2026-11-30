@@ -35,6 +35,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~anghami-catalog-scraper/r
 | `yearTo` | integer | Year to |
 | `genre` | string | Genre contains |
 | `fetchDetails` | boolean | Fetch record details |
+| `includeArtistProfiles` | boolean | Artist profile rows |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |

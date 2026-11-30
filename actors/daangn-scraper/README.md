@@ -1,6 +1,6 @@
 # Daangn Scraper
 
-Scrape Daangn (당근) marketplace listings by keyword and region. Returns 35+ fields per item including price, status, condition, full image set, region, category and seller profile (nickname, score, reviews). Search and URL modes, category and on-sale filters, price range and sort.
+Scrape Daangn (당근) marketplace listings by keyword and region. Returns 35+ fields per item, including price, status, condition, full image set, region, category and seller profile (nickname, score, reviews). Search and URL modes, category and on-sale filters, price range and sort.
 
 **[Open Daangn Scraper on Apify](https://apify.com/abotapi/daangn-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

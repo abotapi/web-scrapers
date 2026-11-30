@@ -1,6 +1,6 @@
 # Vrbo Scraper
 
-Extract vacation rental data from Vrbo.com by location, region, coordinates, property URL, or property ID. Returns prices, availability signals, amenities, photos, geo data, ratings, full guest reviews, and structured listing details.
+Scrape Vrbo.com vacation rentals by location, region, GPS coordinates, property URL or ID. Extract prices, availability, amenities, photos, coordinates, ratings, full guest reviews and detailed property information. Ideal for rental market research and price comparison.
 
 **[Open Vrbo Scraper on Apify](https://apify.com/abotapi/vrbo-vacation-rentals-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vrbo-vacation-renta
 | `title` | string |
 | `propertyType` | string |
 | `sleeps` | null |
-| `bedrooms` | null |
+| `bedrooms` | integer |
 | `bathrooms` | null |
 | `pricePerNight` | integer |
 | `priceFormatted` | string |

@@ -75,19 +75,19 @@ Full details on the [scraper page](https://apify.com/abotapi/justia-lawyer-scrap
 | `connectPro` | boolean |
 | `liiPlatinum` | boolean |
 | `hasSocialMedia` | boolean |
-| `biography` | string |
+| `biography` | null |
 | `practiceAreas` | list |
 | `additionalPracticeAreas` | null |
-| `videoConferencing` | list |
+| `videoConferencing` | null |
 | `fees` | list |
 | `contingentFees` | boolean |
 | `jurisdictions` | list |
 | `languages` | list |
-| `experience` | list |
+| `experience` | null |
 | `education` | list |
 | `awards` | list |
 | `associations` | list |
-| `speakingEngagements` | list |
+| `speakingEngagements` | null |
 
 ---
 

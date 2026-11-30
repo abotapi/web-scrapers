@@ -52,7 +52,7 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `productId` | string |
 | `url` | string |
 | `title` | string |
-| `price` | float |
+| `price` | integer |
 | `currency` | string |
 | `originalPrice` | null |
 | `onSale` | boolean |
@@ -82,11 +82,11 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `variantsCount` | integer |
 | `variantSizes` | list |
 | `variantColors` | list |
-| `variantMinPrice` | integer |
-| `variantMaxPrice` | integer |
+| `variantMinPrice` | null |
+| `variantMaxPrice` | null |
 | `inventoryTotal` | integer |
-| `deliveryMinDays` | integer |
-| `deliveryMaxDays` | integer |
+| `deliveryMinDays` | null |
+| `deliveryMaxDays` | null |
 
 ---
 

@@ -1,8 +1,8 @@
-# Childcare AU Scraper
+# Care for Kids Scraper
 
-Scrape Australia’s largest childcare directory careforkids.com.au with long day care, preschool, family day care, OSHC, and vacation care services. Returns centre profiles with address, fees, ratings, vacancies, features, images, and ACECQA approval numbers.
+Scrape Australia’s largest childcare directory careforkids.com.au with long day care, preschool, family day care, OSHC, and vacation care services. Returns centre profiles with addresses, fees, ratings, vacancies, features, images, and ACECQA approval numbers.
 
-**[Open Childcare AU Scraper on Apify](https://apify.com/abotapi/careforkids-com-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Care for Kids Scraper on Apify](https://apify.com/abotapi/careforkids-com-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

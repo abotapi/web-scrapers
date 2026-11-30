@@ -7,12 +7,12 @@
     "region": "SA",
     "language": "en",
     "cur": "SAR",
-    "price": 212.98,
-    "originalPrice": 159.31,
+    "price": 234.81,
+    "originalPrice": 175.65,
     "display_discount_price_text": "Example display_discount_price_text",
-    "display_discount_price_nocur_text": "078.63",
+    "display_discount_price_nocur_text": "997.07",
     "display_original_price_text": "Example display_original_price_text",
-    "realOriginalPrice": "763.33",
+    "realOriginalPrice": "294.82",
     "discount": 3,
     "isDiscount": false,
     "discountTimerSeconds": 0,
@@ -20,7 +20,7 @@
     "status": 2,
     "sellNum": 143,
     "sevenDaySales": 0,
-    "orderNumber": 902,
+    "orderNumber": 8102,
     "likeNum": 531,
     "shopId": 2262438,
     "catPath": [
@@ -64,7 +64,7 @@
       },
       {
         "key": "Example key",
-        "value": "Example value"
+        "value": "style7"
       }
     ],
     "specifications": [
@@ -77,11 +77,11 @@
       {
         "id": 279065776,
         "attr": [
-          "88970:642757",
+          "97011:338960",
           "00263:362725"
         ],
         "stock": 74,
-        "calcPrice": 201.24,
+        "calcPrice": 221.87,
         "calcWeight": 131,
         "image": "https://s3.forcloudcdn.com/example/78990.jpg",
         "status": 2,
@@ -90,11 +90,11 @@
       {
         "id": 917719999,
         "attr": [
-          "24347:797580",
+          "43486:534096",
           "14177:833000"
         ],
-        "stock": 57,
-        "calcPrice": 216.33,
+        "stock": 0,
+        "calcPrice": 238.51,
         "calcWeight": 211,
         "image": "https://s3.forcloudcdn.com/example/67990.jpg",
         "status": 5,
@@ -107,9 +107,9 @@
         "type": 7,
         "values": [
           {
-            "key": "15975:528186",
-            "value": "Example value",
-            "enValue": "Example en value"
+            "key": "97491:712265",
+            "value": "style9",
+            "enValue": "style2"
           }
         ]
       },
@@ -140,24 +140,24 @@
         {
           "left": "Example left",
           "right": [
-            "11.6",
-            "32.7"
+            "69.8",
+            "16.1"
           ],
           "value": [
-            "66.3",
-            "17.6"
+            "04.7",
+            "92.2"
           ],
           "key": "Example key"
         },
         {
           "left": "Example left",
           "right": [
-            "33.7",
-            "76.4"
+            "67.7",
+            "56.2"
           ],
           "value": [
-            "55.2",
-            "34.2"
+            "34.4",
+            "81.7"
           ],
           "key": "Example key"
         }
@@ -166,24 +166,24 @@
         {
           "left": "Example left",
           "right": [
-            "40",
-            "149.5"
+            "25",
+            "440"
           ],
           "value": [
-            "69",
-            "760.1"
+            "64",
+            "911"
           ],
           "key": "Example key"
         },
         {
           "left": "Example left",
           "right": [
-            "34",
-            "353.3"
+            "492",
+            "832"
           ],
           "value": [
-            "52",
-            "643.8"
+            "218",
+            "401"
           ],
           "key": "Example key"
         }

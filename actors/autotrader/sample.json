@@ -1,6 +1,6 @@
 [
   {
-    "advertId": "617844507516524",
+    "advertId": "317944546357848",
     "url": "https://www.autotrader.co.uk/example/14184",
     "channel": "cars",
     "title": "Example title",
@@ -41,14 +41,14 @@
       "https://m.atcdn.co.uk/example/56937.jpg",
       "https://m.atcdn.co.uk/example/49173.jpg"
     ],
-    "numberOfImages": 10,
+    "numberOfImages": 1,
     "badges": [
       {
-        "type": "Example type",
+        "type": "MILEAGE",
         "text": "Example text"
       },
       {
-        "type": "MILEAGE",
+        "type": "REGISTERED_YEAR",
         "text": "Example text"
       }
     ]

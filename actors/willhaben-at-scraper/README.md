@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `priceDisplay` | string |
 | `country` | string |
 | `state` | string |
-| `district` | string |
+| `district` | null |
 | `postcode` | string |
 | `locationName` | string |
 | `address` | null |
@@ -85,12 +85,12 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `advertiserInfo` | object |
 | `rawAttributes` | list |
 | `attr_LOCATION` | string |
+| `attr_DISPOSED` | string |
 | `attr_p2penabled` | string |
 | `attr_CHANGED` | string |
-| `attr_categorytreeattributeids` | string |
 | `attr_CHANGED_String` | string |
+| `attr_categorytreeattributeids` | string |
 | `attr_POSTCODE` | string |
-| `attr_BODY_DYN` | string |
 | `attr_STATE` | string |
 
 ---

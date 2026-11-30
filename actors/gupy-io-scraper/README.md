@@ -1,8 +1,8 @@
-# Gupy Jobs Scraper
+# Gupy.io Scraper
 
-Scrape public jobs from Gupy.io by keyword, state, city, workplace type, job type, company, PWD, and feedback badge. Extract rich job details, company information, locations, application deadlines, and badge data.
+Scrape Gupy.io job listings by keyword, state, city, workplace type, job type, company, PWD or feedback badge. Extract job titles, descriptions, requirements, company details, locations, application deadlines and badge information for recruitment research.
 
-**[Open Gupy Jobs Scraper on Apify](https://apify.com/abotapi/gupy-io-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Gupy.io Scraper on Apify](https://apify.com/abotapi/gupy-io-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

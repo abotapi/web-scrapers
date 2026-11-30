@@ -60,7 +60,7 @@
       },
       {
         "type": "image",
-        "url": "https://ph-files.imgix.net/example/64293.jpg",
+        "url": "https://ph-static.imgix.net/example/64293.jpg",
         "alt": "Example alt",
         "width": null,
         "height": null

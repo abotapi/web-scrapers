@@ -1,4 +1,4 @@
-"""Gupy Jobs Scraper: minimal example. Docs: https://apify.com/abotapi/gupy-io-scraper
+"""Gupy.io Scraper: minimal example. Docs: https://apify.com/abotapi/gupy-io-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

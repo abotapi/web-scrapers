@@ -1,10 +1,10 @@
 [
   {
-    "jobId": "1420392",
+    "jobId": "1826753",
     "url": "https://www.bayt.com/example/85502",
     "title": "Example title",
     "company": "Example company",
-    "companyUrl": "https://www.bayt.com/example/174",
+    "companyUrl": null,
     "city": "Dubai",
     "country": "UAE",
     "location": "Example location",
@@ -12,7 +12,7 @@
     "logo": "https://secure.b8cdn.com/example/42604.jpg",
     "salary": "Example salary",
     "careerLevel": "Example career level",
-    "experience": "Example experience",
+    "experience": null,
     "workStyle": null,
     "postedDate": "Example posted date",
     "postedAtRelative": "Example posted at relative",
@@ -29,22 +29,17 @@
     "validThrough": "2026-01-15T10:00:00Z",
     "vacancies": 7,
     "companySize": "Example company size",
-    "companyIndustry": null,
+    "companyIndustry": "Example company industry",
     "jobCountryCode": "AE",
     "directApply": true,
-    "residenceLocation": "Example residence location",
+    "residenceLocation": null,
     "nationality": null,
-    "gender": "Female",
+    "gender": null,
     "age": null,
-    "degree": "Example degree",
-    "major": "Example major",
+    "degree": null,
+    "major": null,
     "preferredCandidate": {
-      "yearsOfExperience": "Example years of experience",
-      "residenceLocation": "Example residence location",
-      "gender": "Female",
-      "degree": "Example degree",
-      "careerLevel": "Example career level",
-      "major": "Example major"
+      "careerLevel": "Example career level"
     },
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

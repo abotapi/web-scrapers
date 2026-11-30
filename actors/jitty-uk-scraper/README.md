@@ -86,6 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jitty-uk-scraper?ut
 | `epc_current_rating` | string |
 | `epc_potential_score` | integer |
 | `epc_potential_rating` | string |
+| `lease_years_remaining` | integer |
 | `estate_agent` | string |
 
 ---

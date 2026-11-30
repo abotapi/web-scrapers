@@ -3,15 +3,15 @@
     "type": "campaign",
     "id": "Example id",
     "saleId": 877749,
-    "brand": "Example brand",
+    "brand": "Superdry",
     "name": "Example name",
     "brands": [
-      "Example brands"
+      "Superdry"
     ],
     "brandIds": [
       "id98753930"
     ],
-    "operationCode": "levis999",
+    "operationCode": "superdry987",
     "beginDate": "2026-01-15T10:00:00Z",
     "endDate": "2026-01-15T10:00:00Z",
     "saleTypeId": 9,

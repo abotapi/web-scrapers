@@ -58,7 +58,7 @@
             "defn": "V640P",
             "profile": "MP4",
             "path": "Example path: mock text standing in for the real value. Same field and type, made-up content.",
-            "url": "https://down-tx-kh.vod.susercontent.com/example/44372",
+            "url": "https://down-ws-kh.vod.susercontent.com/example/44372",
             "width": 432,
             "height": 9151
           }
@@ -172,7 +172,7 @@
               "defn": "V640P",
               "profile": "MP4",
               "path": "Example path: mock text standing in for the real value. Same field and type, made-up content.",
-              "url": "https://down-tx-kh.vod.susercontent.com/example/44372",
+              "url": "https://down-ws-kh.vod.susercontent.com/example/44372",
               "width": 432,
               "height": 9151
             }

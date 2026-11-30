@@ -70,12 +70,12 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `priceCurrency` | string |
 | `priceDisplay` | string |
 | `rooms` | integer |
-| `livingSpace` | integer |
+| `livingSpace` | float |
 | `bedrooms` | integer |
 | `floor` | null |
-| `hoaChargesYearly` | integer |
-| `propertyTaxYearly` | integer |
-| `heatingType` | null |
+| `hoaChargesYearly` | null |
+| `propertyTaxYearly` | null |
+| `heatingType` | string |
 | `description` | string |
 | `streetAddress` | string |
 | `city` | string |

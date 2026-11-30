@@ -1,6 +1,6 @@
 # StreetEasy Scraper
 
-Scrape StreetEasy sales, rentals and in-contract listings across NYC and Jersey City. Search with filters or URLs and extract prices, GPS coordinates, photos, amenities, building details, brokerages, agent contacts and price history.
+Scrape StreetEasy property listings across NYC and Jersey City, including sales, rentals and in-contract properties. Search by filters or URL. Extract prices, GPS coordinates, photos, amenities, building details, brokerages, agent contacts and price history.
 
 **[Open StreetEasy Scraper on Apify](https://apify.com/abotapi/streeteasy-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

@@ -1,6 +1,6 @@
 # REIWA Scraper
 
-Scrape REIWA.com.au across sale, rental, sold, commercial, business and rural properties. Search with filters or URLs and extract structured listings, agents, agencies and market insights across Western Australia.
+Scrape REIWA.com.au property listings across Western Australia, including sales, rentals, sold properties, commercial, business and rural listings. Search by filters or URL. Extract property details, prices, agents, agencies and market insights for real estate research.
 
 **[Open REIWA Scraper on Apify](https://apify.com/abotapi/reiwa-com-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -60,6 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/reiwa-com-au-scrape
 | `url` | string |
 | `sourceUrl` | string |
 | `price` | string |
+| `priceValue` | integer |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `parkingSpaces` | integer |

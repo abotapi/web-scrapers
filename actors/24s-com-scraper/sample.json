@@ -1,15 +1,15 @@
 [
   {
-    "id": "cel44nj7bck",
-    "shortSku": "cel23nj3bck",
-    "model": "cel58nj9",
+    "id": "cam259nzbck",
+    "shortSku": "cam554nzbck",
+    "model": "cam416nz",
     "name": "Example name",
     "title": "Example title",
-    "brand": "CELINE",
+    "brand": "Example brand",
     "color": "Black",
-    "price": 3148,
+    "price": 448,
     "discountPrice": null,
-    "currentPrice": 2685,
+    "currentPrice": 885,
     "discountPercentage": null,
     "currency": "EUR",
     "onSale": false,
@@ -27,18 +27,18 @@
     "sizes": [
       {
         "label": "Example label",
-        "sku": "cel57nj4bcki90a076",
+        "sku": "cam881nzbcki87a534",
         "inStock": true
       },
       {
         "label": "Example label",
-        "sku": "cel04nj1bckuza1a54",
+        "sku": "cam850nzbckuza7a59",
         "inStock": true
       }
     ],
     "skus": [
-      "cel13nj4bckja25a56",
-      "cel41nj2bckzza4831"
+      "cam818nzbckja42a28",
+      "cam540nzbcki89a081"
     ],
     "otherColors": [],
     "images": [
@@ -54,7 +54,7 @@
       "https://www.24s.com/example/29375.jpg",
       "https://www.24s.com/example/84243.jpg"
     ],
-    "originalPrice": 2068,
+    "originalPrice": 268,
     "discount": null,
     "sku": null,
     "country": "GB",

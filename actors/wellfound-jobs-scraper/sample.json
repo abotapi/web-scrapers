@@ -1,6 +1,6 @@
 [
   {
-    "jobId": "5754732",
+    "jobId": "9358523",
     "jobUrl": "https://wellfound.com/example/21417",
     "jobSlug": "Example job slug",
     "jobTitle": "Example job title",
@@ -13,27 +13,27 @@
     "compensationMax": 797120,
     "compensationCurrency": "Example compensation currency",
     "hasCompensation": true,
-    "hasEquity": true,
+    "hasEquity": false,
     "locations": [
       "Example locations"
     ],
     "acceptedRemoteLocations": [],
-    "remote": false,
-    "remoteKind": null,
+    "remote": true,
+    "remoteKind": "ONSITE",
     "yearsExperienceMin": null,
     "yearsExperienceMax": null,
     "postedAtUnix": 8919354020,
     "postedAt": "2026-01-15T10:00:00Z",
-    "companyId": "9528895",
+    "companyId": "6293140",
     "companyName": "Example company name",
-    "companySlug": "id31271308",
+    "companySlug": "Example company slug",
     "companyUrl": "https://wellfound.com/example/22638",
     "companyLogoUrl": "https://photos.wellfound.com/example/16069.jpg",
     "companySize": "size_69_728",
     "companyHighConcept": "Example company high concept",
     "allBadgeLabels": [
       "Example all badge labels",
-      "B2B"
+      "B2C"
     ],
     "activelyHiring": true,
     "hasTopInvestors": true,

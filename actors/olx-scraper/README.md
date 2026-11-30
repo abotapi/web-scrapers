@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/olx-scraper?utm_sou
 | `lastRefreshTime` | string |
 | `validToTime` | string |
 | `displayDate` | null |
-| `price` | integer |
+| `price` | float |
 | `priceCurrency` | string |
 | `priceDisplay` | string |
 | `priceNegotiable` | boolean |
@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/olx-scraper?utm_sou
 | `categoryPath` | null |
 | `city` | string |
 | `region` | string |
-| `district` | null |
+| `district` | string |
 | `fullLocation` | string |
 | `latitude` | float |
 | `longitude` | float |
@@ -92,13 +92,13 @@ Full details on the [scraper page](https://apify.com/abotapi/olx-scraper?utm_sou
 | `sellerName` | string |
 | `sellerType` | string |
 | `sellerTag` | null |
-| `sellerLogo` | null |
+| `sellerLogo` | string |
 | `sellerCreatedAt` | string |
 | `sellerLastLogin` | string |
 | `sellerOtherAdsEnabled` | boolean |
 | `kycVerified` | null |
 | `businessFlag` | boolean |
-| `partnerCode` | string |
+| `partnerCode` | null |
 | `shopId` | null |
 | `hasPhone` | boolean |
 

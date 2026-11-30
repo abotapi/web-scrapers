@@ -47,7 +47,7 @@
     "featuredReview": {
       "id": "id87274198",
       "title": null,
-      "body": "Example body",
+      "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
       "rating": 4,
       "submittedAt": "2026-01-15T10:00:00Z",
       "authorName": "Example author name",
@@ -111,7 +111,7 @@
       {
         "id": "id87274198",
         "title": null,
-        "body": "Example body",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
         "rating": 4,
         "submittedAt": "2026-01-15T10:00:00Z",
         "hasVerifiedPurchase": false,
@@ -146,7 +146,7 @@
       {
         "id": "id36078153",
         "title": null,
-        "body": "Example body",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
         "rating": 3,
         "submittedAt": "2026-01-15T10:00:00Z",
         "hasVerifiedPurchase": false,
@@ -155,20 +155,10 @@
         "author": {
           "id": "id36078153",
           "displayName": "Example display name",
-          "locationName": "Example location name",
+          "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/70059.jpg"
         },
-        "comments": [
-          {
-            "id": "id36078153",
-            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-            "submittedAt": "2026-01-15T10:00:00Z",
-            "author": {
-              "displayName": "Example display name",
-              "isBrandManager": true
-            }
-          }
-        ],
+        "comments": [],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
         "isVerified": false,
@@ -202,12 +192,12 @@
       "id": "id24683951",
       "name": "Example name",
       "slug": "Example slug",
-      "url": "http://www.fantasticfurniture.com.au/example/46485",
+      "url": "https://www.plush.com.au/example/46485",
       "isManaged": true
     },
     "contact": {
-      "email": "user30@example.com",
-      "website": "http://www.fantasticfurniture.com.au/example/91501",
+      "email": null,
+      "website": "https://www.plush.com.au/example/91501",
       "phone": null
     },
     "categories": [
@@ -226,7 +216,7 @@
     ],
     "locations": [],
     "statistics": {
-      "rating": 5.55,
+      "rating": 5.93,
       "numberOfReviews": 13061,
       "numberOfQuestions": 598,
       "ratingDistribution": [
@@ -240,11 +230,11 @@
     "featuredReview": {
       "id": "id24683951",
       "title": null,
-      "body": "Example body",
+      "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
       "rating": 9,
       "submittedAt": "2026-01-15T10:00:00Z",
       "authorName": "Example author name",
-      "authorLocation": "Example author location",
+      "authorLocation": null,
       "hasVerifiedPurchase": false
     },
     "highlightedReviews": [],
@@ -286,17 +276,15 @@
       6858,
       7882
     ],
-    "officialLink": "https://www.fantasticfurniture.com.au/example/25065",
+    "officialLink": "https://www.plush.com.au/example/25065",
     "specificationValues": {
-      "7818699f-ff9f-4383-b434-005b0d511f46": false,
       "Type of Furniture Offered": [
-        "Bedroom",
-        "Mattresses"
-      ],
-      "After Sales Service": "Example after  sales  service"
+        "Sofas",
+        "Living"
+      ]
     },
     "universalIds": [
-      "35669613483"
+      "18882253141"
     ],
     "videos": [],
     "specHighlights": [],
@@ -308,7 +296,7 @@
       {
         "id": "id24683951",
         "title": null,
-        "body": "Example body",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
         "rating": 9,
         "submittedAt": "2026-01-15T10:00:00Z",
         "hasVerifiedPurchase": false,
@@ -317,10 +305,20 @@
         "author": {
           "id": "id24683951",
           "displayName": "Example display name",
-          "locationName": "Example location name",
+          "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/30796.jpg"
         },
-        "comments": [],
+        "comments": [
+          {
+            "id": "id24683951",
+            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+            "submittedAt": "2026-01-15T10:00:00Z",
+            "author": {
+              "displayName": "Example display name",
+              "isBrandManager": true
+            }
+          }
+        ],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
         "isVerified": false,
@@ -352,7 +350,7 @@
         "author": {
           "id": "id62995661",
           "displayName": "Example display name",
-          "locationName": "Example location name",
+          "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/79222.jpg"
         },
         "comments": [

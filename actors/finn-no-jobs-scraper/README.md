@@ -58,7 +58,7 @@ Full details on the [scraper page](https://apify.com/abotapi/finn-no-jobs-scrape
 | `subtitle` | string |
 | `employer` | string |
 | `employerUrl` | string |
-| `employerHomepage` | null |
+| `employerHomepage` | string |
 | `employerLogo` | string |
 | `streetAddress` | string |
 | `postalCode` | string |
@@ -71,8 +71,8 @@ Full details on the [scraper page](https://apify.com/abotapi/finn-no-jobs-scrape
 | `datePosted` | string |
 | `datePostedEpochMs` | integer |
 | `relativePosted` | string |
-| `applicationDeadline` | null |
-| `applicationDeadlineEpochMs` | null |
+| `applicationDeadline` | string |
+| `applicationDeadlineEpochMs` | integer |
 | `applicationDeadlineRaw` | string |
 | `lastModified` | string |
 | `lastModifiedEpochMs` | integer |

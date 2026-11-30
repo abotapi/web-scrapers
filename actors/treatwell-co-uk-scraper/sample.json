@@ -51,7 +51,7 @@
         },
         {
           "name": "Example name",
-          "average": 5.07,
+          "average": 5.08,
           "count": 3762
         }
       ]
@@ -66,7 +66,7 @@
       },
       {
         "name": "Example name",
-        "average": 5.07,
+        "average": 5.08,
         "count": 3762
       }
     ],
@@ -124,13 +124,12 @@
         "type": "treatment",
         "name": "Example name",
         "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-        "priceFrom": 94,
+        "priceFrom": 55.27,
         "priceTo": 537,
         "fullPriceFrom": 17,
         "fullPriceTo": 790,
         "maxDiscountPercentage": 15,
         "discountTypes": [
-          "jit",
           "offpeak"
         ],
         "durationMinutesFrom": 64,
@@ -174,13 +173,12 @@
         "type": "treatment",
         "name": "Example name",
         "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-        "priceFrom": 94,
+        "priceFrom": 55.27,
         "priceTo": 537,
         "fullPriceFrom": 17,
         "fullPriceTo": 790,
         "maxDiscountPercentage": 15,
         "discountTypes": [
-          "jit",
           "offpeak"
         ],
         "durationMinutesFrom": 64,

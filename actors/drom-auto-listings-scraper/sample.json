@@ -1,38 +1,38 @@
 [
   {
-    "id": "895088647",
+    "id": "327820157",
     "url": "https://auto.drom.ru/example/19131",
     "title": "Example title",
     "make": "Audi",
-    "model": "A5L",
-    "year": "5698",
-    "price": 8795893,
+    "model": "Q7",
+    "year": "8769",
+    "price": 695893,
     "currency": "RUB",
     "engine": "Example engine",
     "fuel": "Example fuel",
     "gearbox": "Example gearbox",
     "drivetrain": "Example drivetrain",
-    "mileageKm": 2506,
+    "mileageKm": 866506,
     "city": "Example city",
     "bullId": 273855734,
     "minimalPrice": 0,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "images": {
-      "total": 33,
+      "total": 6,
       "items": [
         {
-          "src": "https://s12.auto.drom.ru/example/82918.jpg",
-          "src2x": "https://s12.auto.drom.ru/example/5304.jpg",
+          "src": "https://s31.auto.drom.ru/example/82918.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/5304.jpg",
           "width": 930,
           "height": 546,
-          "alt": "Example alt"
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
         },
         {
-          "src": "https://s12.auto.drom.ru/example/14082.jpg",
-          "src2x": "https://s12.auto.drom.ru/example/82133.jpg",
+          "src": "https://s31.auto.drom.ru/example/14082.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/82133.jpg",
           "width": 540,
           "height": 334,
-          "alt": "Example alt"
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
         }
       ]
     },
@@ -40,11 +40,7 @@
     "showPlaceholder": false,
     "dealType": 3,
     "sold": false,
-    "marks": [
-      {
-        "type": 9
-      }
-    ],
+    "marks": [],
     "info": null,
     "dealerName": null,
     "hasDealerName": false,
@@ -55,26 +51,23 @@
         "payload": "Example payload"
       },
       {
-        "type": "balloon",
-        "payload": {
-          "text": "Example text",
-          "content": "Example content"
-        }
+        "type": "plain",
+        "payload": "Example payload"
       }
     ],
     "promotionStatus": 3,
     "date": "Example date",
     "location": "Example location",
     "carState": [],
-    "region": "moscow",
+    "region": "novokuznetsk",
     "category": "auto",
-    "engineVolume": 5,
+    "engineVolume": 3.99,
     "powerHp": 664,
     "photos": [
       "https://s31.auto.drom.ru/example/19516.jpg",
       "https://s31.auto.drom.ru/example/47880.jpg"
     ],
-    "photoCount": 42,
+    "photoCount": 6,
     "imageUrl": "https://s31.auto.drom.ru/example/22959.jpg",
     "recordType": "listing"
   }

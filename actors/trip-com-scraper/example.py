@@ -1,4 +1,4 @@
-"""Trip.com Hotels Scraper: minimal example. Docs: https://apify.com/abotapi/trip-com-scraper
+"""Trip.com Hotel Scraper: minimal example. Docs: https://apify.com/abotapi/trip-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

@@ -60,11 +60,11 @@ Full details on the [scraper page](https://apify.com/abotapi/furnishedfinder-scr
 | `propertyTypeClass` | string |
 | `bedroomCount` | integer |
 | `bathroomCount` | integer |
-| `bathroomType` | string |
+| `bathroomType` | null |
 | `totalSleeps` | integer |
 | `laundryType` | string |
 | `priceFormatted` | string |
-| `priceValue` | float |
+| `priceValue` | integer |
 | `priceCurrency` | string |
 | `latitude` | float |
 | `longitude` | float |

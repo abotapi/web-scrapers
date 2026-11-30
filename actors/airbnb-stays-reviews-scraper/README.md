@@ -92,8 +92,8 @@ Full details on the [scraper page](https://apify.com/abotapi/airbnb-stays-review
 | `reviewsCount` | integer |
 | `priceLabel` | string |
 | `priceTotal` | integer |
-| `priceOriginalTotal` | integer |
-| `pricePerNight` | float |
+| `priceOriginalTotal` | null |
+| `pricePerNight` | integer |
 | `pricePerNightListed` | float |
 | `priceCurrency` | string |
 | `priceCurrencyRequested` | string |
@@ -104,9 +104,6 @@ Full details on the [scraper page](https://apify.com/abotapi/airbnb-stays-review
 | `bathrooms` | null |
 | `cardHighlights` | list |
 | `locale` | string |
-| `changeType` | string |
-| `changedFields` | list |
-| `firstSeenAt` | string |
 
 ---
 

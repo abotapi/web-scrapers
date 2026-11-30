@@ -50,10 +50,10 @@ Full details on the [scraper page](https://apify.com/abotapi/tiktok-shop-scraper
 | `title` | string |
 | `url` | string |
 | `categoryPath` | list |
-| `price` | float |
+| `price` | integer |
 | `currency` | string |
-| `originalPrice` | float |
-| `discountPercent` | integer |
+| `originalPrice` | null |
+| `discountPercent` | null |
 | `soldCount` | integer |
 | `rating` | null |
 | `reviewCount` | integer |

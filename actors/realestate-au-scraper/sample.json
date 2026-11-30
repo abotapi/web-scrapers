@@ -85,7 +85,7 @@
       "phone": "+1 555 0100",
       "email": "user75@example.com",
       "website": "http://www.sothebysrealty.com/example/37340",
-      "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
+      "address": "Example address",
       "addressStructured": {
         "streetAddress": "Example street address",
         "postcode": "9692",

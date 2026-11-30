@@ -1,66 +1,66 @@
 [
   {
-    "productId": "0530858443722",
+    "productId": "9088282944506",
     "handle": "Example handle",
     "baseHandle": "Example base handle",
     "url": "https://www.fashionnova.com/example/29397",
     "title": "Example title",
     "baseTitle": "Example base title",
-    "color": "black",
-    "colorFamily": "Black",
+    "color": "brown",
+    "colorFamily": "Brown",
     "brand": "Example brand",
     "category": "Dresses",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "currency": "USD",
-    "price": 20.01,
+    "price": 15.46,
     "maxPrice": null,
-    "compareAtPrice": 37.34,
+    "compareAtPrice": 29.04,
     "onSale": true,
-    "discountPercent": 62.85,
+    "discountPercent": 63.22,
     "availableForSale": true,
     "isGiftCard": false,
     "options": [
       {
         "name": "Example name",
         "values": [
-          "XS",
-          "Example values"
+          "XXS",
+          "XS"
         ]
       }
     ],
     "colorValues": null,
     "sizeValues": [
-      "XS",
-      "S"
+      "XXS",
+      "XS"
     ],
     "variantCount": 4,
     "inStockVariantCount": 4,
     "sizesAvailable": [
-      "XS",
-      "S"
+      "XXS",
+      "XS"
     ],
     "sizesUnavailable": null,
     "variants": [
       {
-        "variantId": "30907329301565",
-        "title": "XS",
-        "sku": "dt9567_black_xs",
-        "size": "XS",
+        "variantId": "16448693263890",
+        "title": "XXS",
+        "sku": "43830_brown_xxs",
+        "size": "XXS",
         "color": null,
-        "price": 20.01,
-        "compareAtPrice": 37.34,
+        "price": 15.46,
+        "compareAtPrice": 29.04,
         "onSale": true,
         "availableForSale": true,
         "imageUrl": "https://cdn.shopify.com/example/67754.jpg"
       },
       {
-        "variantId": "77465159839862",
-        "title": "Example title",
-        "sku": "dt9792_black_s",
-        "size": "S",
+        "variantId": "95409731111009",
+        "title": "XS",
+        "sku": "16612_brown_xs",
+        "size": "XS",
         "color": null,
-        "price": 23.75,
-        "compareAtPrice": 43.64,
+        "price": 18.35,
+        "compareAtPrice": 33.94,
         "onSale": true,
         "availableForSale": true,
         "imageUrl": "https://cdn.shopify.com/example/62943.jpg"
@@ -71,7 +71,7 @@
       "https://cdn.shopify.com/example/88957.jpg",
       "https://cdn.shopify.com/example/45724.jpg"
     ],
-    "imageCount": 6,
+    "imageCount": 24,
     "tags": [
       "Example tags",
       "Example tags"
@@ -82,8 +82,8 @@
     "updatedAt": "2026-01-15T10:00:00Z",
     "source": "search",
     "searchQuery": "dresses",
-    "reviewCount": 377,
-    "reviewsRating": 4.36,
+    "reviewCount": 4877,
+    "reviewsRating": 4.65,
     "reviewsFit": "Example reviews fit"
   }
 ]

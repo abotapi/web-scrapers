@@ -74,8 +74,8 @@ Full details on the [scraper page](https://apify.com/abotapi/ebay-com-scraper?ut
 | `priceMax` | null |
 | `priceText` | string |
 | `currency` | string |
-| `originalPrice` | float |
-| `discountPercent` | float |
+| `originalPrice` | null |
+| `discountPercent` | null |
 | `listingType` | string |
 | `bidCount` | null |
 | `timeLeft` | null |
@@ -85,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ebay-com-scraper?ut
 | `itemLocation` | null |
 | `returnsText` | null |
 | `freeReturns` | null |
-| `soldCount` | integer |
+| `soldCount` | null |
 | `sellerName` | null |
 | `sellerUrl` | null |
 | `sellerFeedbackPercent` | null |

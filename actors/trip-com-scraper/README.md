@@ -1,8 +1,8 @@
-# Trip.com Hotels Scraper
+# Trip.com Hotel Scraper
 
-Pull structured hotel listings from trip.com with prices, room types, amenities, policies, nearby places, and full guest reviews with ratings breakdown and an AI review summary. Search by destination or paste trip.com URLs directly.
+Scrape Trip.com hotel listings by destination or URL. Extract hotel prices, room types, amenities, policies, nearby attractions and full guest reviews. Includes rating breakdowns and AI-generated review summaries for hotel research, price comparison and market analysis.
 
-**[Open Trip.com Hotels Scraper on Apify](https://apify.com/abotapi/trip-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Trip.com Hotel Scraper on Apify](https://apify.com/abotapi/trip-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

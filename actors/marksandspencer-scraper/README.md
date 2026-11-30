@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/marksandspencer-scr
 | `previousPrice` | integer |
 | `unitPrice` | null |
 | `currency` | string |
-| `averageRating` | float |
+| `averageRating` | integer |
 | `reviewCount` | integer |
 | `images` | list |
 | `colours` | list |

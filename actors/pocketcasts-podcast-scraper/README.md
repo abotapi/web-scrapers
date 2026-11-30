@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pocketcasts-podcast
 | `description` | string |
 | `descriptionHtml` | string |
 | `category` | string |
-| `explicit` | boolean |
+| `explicit` | null |
 | `showType` | string |
 | `audioOnly` | boolean |
 | `isPrivate` | boolean |
@@ -75,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pocketcasts-podcast
 | `ratingTotal` | integer |
 | `feedUrl` | null |
 | `itunesId` | null |
-| `website` | null |
+| `website` | string |
 | `episodeCountReturned` | integer |
 | `episodes` | list |
 | `podcastId` | null |
@@ -85,12 +85,12 @@ Full details on the [scraper page](https://apify.com/abotapi/pocketcasts-podcast
 | `genres` | list |
 | `primaryGenre` | string |
 | `country` | null |
-| `contentRating` | string |
+| `contentRating` | null |
 | `releaseDate` | string |
 | `searchTerm` | string |
-| `fullDescription` | string |
-| `guid` | null |
-| `episodeSource` | string |
+| `chartRank` | null |
+| `chartId` | null |
+| `chartType` | null |
 
 ---
 

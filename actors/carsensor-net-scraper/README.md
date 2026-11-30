@@ -64,8 +64,8 @@ Full details on the [scraper page](https://apify.com/abotapi/carsensor-net-scrap
 | `catchCopy` | string |
 | `bodyType` | string |
 | `color` | string |
-| `totalPriceManYen` | float |
-| `basePriceManYen` | integer |
+| `totalPriceManYen` | integer |
+| `basePriceManYen` | float |
 | `totalPriceJpy` | integer |
 | `basePriceJpy` | integer |
 | `extraCostsManYen` | float |

@@ -60,8 +60,8 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `rating` | float |
 | `reviewsCount` | integer |
 | `ratingDistribution` | object |
-| `availability` | string |
-| `inStock` | boolean |
+| `availability` | null |
+| `inStock` | null |
 | `features` | list |
 | `description` | null |
 | `categories` | null |
@@ -84,12 +84,12 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `visitStoreLink` | string |
 | `delivery` | string |
 | `shippingPrice` | string |
-| `fastestDelivery` | string |
-| `isAmazonChoice` | boolean |
-| `amazonChoiceText` | string |
 | `returnPolicy` | string |
 | `variantAttributes` | object |
 | `galleryThumbnails` | list |
+| `stars` | float |
+| `starsBreakdown` | object |
+| `highResolutionImages` | list |
 
 ---
 

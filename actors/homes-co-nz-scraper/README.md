@@ -55,7 +55,6 @@ Full details on the [scraper page](https://apify.com/abotapi/homes-co-nz-scraper
 | `type` | string |
 | `id` | string |
 | `listingId` | string |
-| `propertyId` | string |
 | `url` | string |
 | `canonicalUrl` | string |
 | `listingDetailUrl` | string |
@@ -92,6 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/homes-co-nz-scraper
 | `media` | list |
 | `mediaCount` | integer |
 | `openHomes` | list |
+| `openHomeCount` | integer |
 
 ---
 

@@ -76,8 +76,8 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-agent-os
 | `mode` | string |
 | `queryLabel` | string |
 | `awards` | list |
-| `reviews` | object |
-| `licence` | object |
+| `reviews` | null |
+| `licence` | null |
 | `licenceCandidates` | list |
 | `score` | object |
 | `network` | object |

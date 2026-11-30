@@ -1,29 +1,29 @@
 [
   {
-    "itemId": "40762018",
-    "sku": "pra1646001",
-    "variantId": "870300509",
+    "itemId": "73575440",
+    "sku": "chr171527",
+    "variantId": "209857242",
     "name": "Example name",
     "url": "https://www.therealreal.com/example/56356",
     "designer": "Example designer",
-    "designerId": "8155",
+    "designerId": "228",
     "artist": null,
     "itemClass": [
       "Example item class",
       "Example item class"
     ],
     "category": "Example category",
-    "condition": "Good",
+    "condition": "Excellent",
     "conditionNote": null,
-    "color": "Neutrals",
+    "color": "Burgundy",
     "gender": "Women",
     "primaryMaterial": "Example primary material",
     "attributes": {
       "Color": [
-        "Neutrals"
+        "Burgundy"
       ],
       "Condition": [
-        "Good"
+        "Excellent"
       ],
       "Gender": [
         "Women"
@@ -36,8 +36,8 @@
       ]
     },
     "retailPrice": null,
-    "listPrice": 981,
-    "originalPrice": 652,
+    "listPrice": 3681,
+    "originalPrice": 8752,
     "currency": "USD",
     "discountPct": 0,
     "vsRetailPct": null,
@@ -54,7 +54,7 @@
     ],
     "imageCount": 7,
     "sourceUrl": "https://www.therealreal.com/example/53544",
-    "slug": "id84546633",
+    "slug": "Example slug",
     "taxons": null,
     "valuationReportUrl": null,
     "measurementGuide": null,

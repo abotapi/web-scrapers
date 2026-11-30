@@ -39,7 +39,7 @@
         "savedCount": "4892",
         "likesCount": "1311",
         "commentsCount": "65",
-        "viewsCount": "590321"
+        "viewsCount": "180643"
       },
       "galleryImages": [],
       "searchQuery": null,
@@ -49,8 +49,8 @@
       ],
       "isVideo": true,
       "videoData": {
-        "posterUrl": "https://p19-lemon8-cross-sign.tiktokcdn-us.com/example/67775.jpg",
-        "videoUrl": "https://v19-lemon8.tiktokcdn-us.com/example/60379",
+        "posterUrl": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/67775.jpg",
+        "videoUrl": "https://v16-lemon8.tiktokcdn-us.com/example/60379",
         "videoType": "Example video type",
         "width": "634",
         "height": "910",
@@ -111,8 +111,8 @@
     "authorNickname": "Example author nickname",
     "authorAvatar": "https://p16-lemon8-va-sign.tiktokcdn-us.com/example/34832.jpg",
     "authorFollowers": 57269,
-    "videoUrl": "https://v19-lemon8.tiktokcdn-us.com/example/60379",
-    "thumbnailUrl": "https://p19-lemon8-cross-sign.tiktokcdn-us.com/example/41444.jpg",
+    "videoUrl": "https://v16-lemon8.tiktokcdn-us.com/example/60379",
+    "thumbnailUrl": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/41444.jpg",
     "hashtags": [
       "Example hashtags",
       "Example hashtags"

@@ -1,8 +1,8 @@
-# Dan Murphy’s Scraper
+# Dan Murphy's Scraper
 
-Scrape Dan Murphy’s products by category, keyword, or specials. Extract 45+ fields, including regular, sale and member prices, case and unit pricing, stock, ratings, reviews, country, variety, and ABV. Incremental mode tracks changes.
+Scrape Dan Murphy's products by category, keyword or specials. Extract 45+ fields, including regular, sale and member prices; case and unit pricing; stock availability; ratings, reviews, country of origin, variety and ABV. Supports incremental price and stock change tracking.
 
-**[Open Dan Murphy’s Scraper on Apify](https://apify.com/abotapi/danmurphys-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Dan Murphy's Scraper on Apify](https://apify.com/abotapi/danmurphys-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

@@ -13,7 +13,7 @@
     "discount": "Example discount",
     "savings": 532098,
     "isOnSpecial": true,
-    "promoGift": "Example promo gift",
+    "promoGift": null,
     "installmentOffer": "Example installment offer",
     "currency": "VND",
     "imageUrl": "https://cdnv2.tgdd.vn/example/13514.jpg",

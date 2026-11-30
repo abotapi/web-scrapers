@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/nuuly-com-scraper?u
 | `description` | string |
 | `additionalDescription` | string |
 | `fabricCare` | string |
-| `modelNotes` | string |
+| `modelNotes` | null |
 | `colors` | list |
 | `sizes` | list |
 | `attributes` | list |

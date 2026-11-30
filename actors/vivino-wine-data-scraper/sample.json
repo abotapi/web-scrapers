@@ -1,30 +1,31 @@
 [
   {
     "wineId": 12276,
-    "vintageId": 555362751,
+    "vintageId": 6362751,
     "vivino_url": "https://www.vivino.com/example/88430",
     "name": "Example name",
     "winery": "Example winery",
     "vintage": 9642,
-    "wine_type": "White",
-    "region": "Marlborough",
-    "country": "Example country",
+    "wine_type": "Sparkling",
+    "region": "Champagne",
+    "country": "France",
     "appellation": "Example appellation",
     "grape_varieties": [
+      "Example grape_varieties",
       "Example grape_varieties"
     ],
-    "average_rating": 4.33,
-    "ratings_count": 22,
-    "wine_average_rating": 3.11,
-    "wine_ratings_count": 24220,
-    "price": 32.65,
+    "average_rating": 4.74,
+    "ratings_count": 25402,
+    "wine_average_rating": 3.4,
+    "wine_ratings_count": 834220,
+    "price": 1003.9,
     "currency": "EUR",
-    "merchant_url": "https://www.club-of-wine.de/example/61353",
-    "discounted_from": null,
+    "merchant_url": "https://www.typiskeitalienskeprodukter.dk/example/61353",
+    "discounted_from": 0,
     "discount_percent": null,
     "is_on_sale": false,
     "discount_amount": null,
-    "bottle_volume_ml": 893,
+    "bottle_volume_ml": 1793,
     "vfm_score": 0,
     "vfm_category": 0,
     "is_natural": false,
@@ -35,29 +36,29 @@
       "Example food_pairings"
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "alcohol": 16,
-    "winery_id": 3911,
+    "alcohol": 9.5,
+    "winery_id": 768911,
     "winery_seo_name": "Example winery_seo_name",
     "region_id": 271,
-    "country_code": "nz",
+    "country_code": "fr",
     "requested_vintage": null,
-    "matchScore": null,
+    "matchScore": 2,
     "lwin": null,
     "lwin_canonical": null,
     "taste_profile": {
       "body": null,
-      "acidity": 4.82,
+      "acidity": 4.72,
       "tannins": null,
-      "sweetness": 0.99,
-      "fizziness": null,
-      "intensity": 2.01,
+      "sweetness": null,
+      "fizziness": 4.02,
+      "intensity": 3.04,
       "flavor_notes": [
-        "citrus",
-        "grapefruit"
+        "brioche",
+        "toast"
       ],
       "flavor_groups": [
         {
-          "group": "citrus_fruit",
+          "group": "non_oak",
           "keywords": [
             {
               "name": "Example name",
@@ -70,7 +71,7 @@
           ]
         },
         {
-          "group": "tropical_fruit",
+          "group": "tree_fruit",
           "keywords": [
             {
               "name": "Example name",

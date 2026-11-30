@@ -1,8 +1,8 @@
-# ROSSMANN.de Scraper
+# ROSSMANN Scraper
 
-Scrape ROSSMANN (rossmann.de) drugstore products: current + original strike-through price with discount, per-unit pricing (per 100ml/kg/piece), brand, stock and promo badges, plus full reviews with rating breakdown. Search by keyword, category or Angebote/online-only specials, or paste links.
+Scrape ROSSMANN (rossmann.de) drugstore products by keyword, category, special offers or URL. Extract current and original prices, discounts, unit prices, brands, stock, promo badges, full customer reviews and rating breakdowns. Supports Angebote and online-only deals.
 
-**[Open ROSSMANN.de Scraper on Apify](https://apify.com/abotapi/rossmann-de-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open ROSSMANN Scraper on Apify](https://apify.com/abotapi/rossmann-de-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

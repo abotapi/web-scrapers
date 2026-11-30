@@ -77,11 +77,11 @@ Full details on the [scraper page](https://apify.com/abotapi/bigw-marketplace-sc
 | `condition` | string |
 | `listingStatus` | string |
 | `url` | string |
-| `price` | float |
-| `wasPrice` | null |
+| `price` | integer |
+| `wasPrice` | integer |
 | `rrp` | null |
-| `saving` | null |
-| `savingsPercent` | null |
+| `saving` | integer |
+| `savingsPercent` | integer |
 | `isOnSpecial` | boolean |
 | `unitPrice` | null |
 | `pricePerUnitPrice` | null |
@@ -94,7 +94,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bigw-marketplace-sc
 | `onlineOnlyPromotion` | boolean |
 | `promotions` | list |
 | `paymentOptions` | object |
-| `rating` | float |
+| `rating` | null |
 | `description` | string |
 | `imageUrl` | string |
 | `images` | list |

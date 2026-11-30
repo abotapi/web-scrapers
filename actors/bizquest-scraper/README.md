@@ -64,10 +64,10 @@ Full details on the [scraper page](https://apify.com/abotapi/bizquest-scraper?ut
 | `image` | string |
 | `images` | list |
 | `askingPrice` | integer |
-| `cashFlow` | integer |
+| `cashFlow` | null |
 | `ebitda` | null |
 | `leaseRateDuration` | integer |
-| `leaseRatePerSquareFoot` | integer |
+| `leaseRatePerSquareFoot` | null |
 | `realEstateIncludedInAskingPrice` | boolean |
 | `financingTypeId` | integer |
 | `initialFee` | null |

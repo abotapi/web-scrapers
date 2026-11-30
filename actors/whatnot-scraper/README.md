@@ -1,6 +1,6 @@
 # Whatnot Scraper
 
-Scrape Whatnot live and upcoming shows, queued items and lots, and seller profiles. Search by keyword or URL, then filter by category, format, seller rating, and country. Extract ratings, followers, sold counts, and more.
+Scrape Whatnot live and upcoming shows, queued items, auction lots and seller profiles. Search by keyword or URL, with category, format, seller rating and country filters. Extract show details, seller ratings, followers, sold counts and item information.
 
 **[Open Whatnot Scraper on Apify](https://apify.com/abotapi/whatnot-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/whatnot-scraper?utm
 | `buyerMaxShippingCost` | null |
 | `currency` | null |
 | `thumbnailUrl` | string |
-| `trailerUrl` | string |
+| `trailerUrl` | null |
 | `searchMode` | string |
 | `searchQuery` | string |
 | `scrapedAt` | string |
@@ -92,7 +92,7 @@ Full details on the [scraper page](https://apify.com/abotapi/whatnot-scraper?utm
 | `sellerUrl` | string |
 | `sellerIsLive` | boolean |
 | `sellerIsVerified` | boolean |
-| `sellerIsPremierShop` | null |
+| `sellerIsPremierShop` | boolean |
 | `sellerFollowerCount` | integer |
 | `sellerSoldCount` | integer |
 | `sellerRating` | integer |

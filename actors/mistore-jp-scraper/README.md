@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/mistore-jp-scraper?
 | `originalPrice` | null |
 | `discountPercent` | null |
 | `availability` | string |
-| `stockNote` | null |
+| `stockNote` | string |
 | `images` | list |
 | `thumbnails` | list |
 | `videos` | list |

@@ -111,7 +111,7 @@ Full details on the [scraper page](https://apify.com/abotapi/stockx-market-data-
 | `salesLast12Months` | integer |
 | `averagePriceLast12Months` | integer |
 | `priceVolatility` | float |
-| `pricePremium` | integer |
+| `pricePremium` | float |
 | `annualRangeHigh` | integer |
 | `annualRangeLow` | integer |
 

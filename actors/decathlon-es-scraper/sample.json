@@ -1,43 +1,64 @@
 [
   {
-    "productId": "id79758121",
-    "supermodelId": "id70225112",
+    "productId": "8338075",
+    "supermodelId": "829043",
     "sku": "id96287451",
-    "name": "Example name",
-    "brand": "ADIDAS",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Example brand",
     "url": "https://www.decathlon.es/example/26444",
     "image": "https://contents.mediadecathlon.com/example/58193.jpg",
     "images": [
       "https://contents.mediadecathlon.com/example/47894.jpg"
     ],
-    "price": 66,
+    "price": 62.99,
     "currency": "EUR",
-    "originalPrice": 37,
+    "originalPrice": 67.89,
     "discountPercent": 10,
     "isOnSpecial": true,
-    "saleEndsAt": null,
+    "saleEndsAt": "2026-01-15T10:00:00Z",
     "availableSizes": [
-      "Example available sizes"
+      "47",
+      "58"
     ],
     "onlineAvailable": true,
     "inStock": true,
     "seller": {
       "name": "Example name",
-      "type": "THIRD_PARTY"
+      "type": "FIRST_PARTY"
     },
     "sports": [
-      "sportswear"
+      "Example sports"
     ],
     "nature": "Example nature",
-    "rating": 4.34,
-    "reviewCount": 7,
+    "rating": 4.27,
+    "reviewCount": 214,
     "reviews": {
-      "averageRating": 0,
-      "totalReviewCount": 0,
-      "recommendedCount": 0,
-      "percentageSatisfied": 0,
-      "ratingDistribution": {},
-      "items": []
+      "averageRating": 5.78,
+      "totalReviewCount": 759,
+      "recommendedCount": 818,
+      "percentageSatisfied": 82.39,
+      "ratingDistribution": {
+        "1": 5,
+        "2": 6,
+        "3": 3,
+        "4": 35,
+        "5": 403
+      },
+      "items": [
+        {
+          "rating": 3,
+          "title": "Example title",
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "author": "Example author",
+          "date": "2026-01-15T10:00:00Z",
+          "recommended": true,
+          "verifiedBuyer": true,
+          "reviewId": "id4534332",
+          "replies": [],
+          "usedSince": "Example used since",
+          "incentivized": true
+        }
+      ]
     },
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

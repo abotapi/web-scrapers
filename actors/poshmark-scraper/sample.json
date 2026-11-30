@@ -5,14 +5,14 @@
     "listingId": "id93785512",
     "url": "https://poshmark.com/example/71658",
     "title": "Example title",
-    "brand": "Lee",
-    "brandPath": "Lee",
+    "brand": "LONGCHAMP",
+    "brandPath": "Longchamp",
     "size": "OS",
     "sizeDisplay": "Example size display",
-    "condition": "nwt",
+    "condition": "uln",
     "conditionLabel": "Example condition label",
-    "price": 51,
-    "originalPrice": 97,
+    "price": 771,
+    "originalPrice": 0,
     "currency": "USD",
     "availability": "available",
     "soldAt": null,
@@ -25,16 +25,12 @@
     "category": "Handbags",
     "subcategory": "Totes",
     "colors": [
-      "Tan",
-      "Brown"
+      "Blue"
     ],
-    "styleTags": [
-      "Tote",
-      "Example style tags"
-    ],
+    "styleTags": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "likeCount": 5,
-    "commentCount": 0,
+    "likeCount": 59,
+    "commentCount": 4,
     "shareCount": 76,
     "offerCount": 0,
     "sellerUsername": "Example seller username",
@@ -48,6 +44,6 @@
     "poshPassEligible": false,
     "soldPrice": null,
     "status": "available",
-    "nwt": true
+    "nwt": false
   }
 ]

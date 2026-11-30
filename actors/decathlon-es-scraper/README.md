@@ -58,12 +58,12 @@ Full details on the [scraper page](https://apify.com/abotapi/decathlon-es-scrape
 | `url` | string |
 | `image` | string |
 | `images` | list |
-| `price` | integer |
+| `price` | float |
 | `currency` | string |
-| `originalPrice` | integer |
+| `originalPrice` | float |
 | `discountPercent` | integer |
 | `isOnSpecial` | boolean |
-| `saleEndsAt` | null |
+| `saleEndsAt` | string |
 | `availableSizes` | list |
 | `onlineAvailable` | boolean |
 | `inStock` | boolean |

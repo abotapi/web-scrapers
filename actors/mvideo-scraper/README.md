@@ -81,11 +81,11 @@ Full details on the [scraper page](https://apify.com/abotapi/mvideo-scraper?utm_
 | `availableOnlyInRetailStore` | boolean |
 | `showCase` | boolean |
 | `isPrepayment` | boolean |
-| `ratingStar` | float |
-| `ratingCount` | integer |
+| `ratingStar` | null |
+| `ratingCount` | null |
 | `weightKg` | float |
-| `sellerId` | null |
-| `sellerName` | null |
+| `sellerId` | string |
+| `sellerName` | string |
 | `certificates` | list |
 | `instructions` | list |
 | `videos` | list |

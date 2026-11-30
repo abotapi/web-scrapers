@@ -41,12 +41,12 @@
       }
     ],
     "averageDailyPrice": {
-      "amount": 40.38,
+      "amount": 41.1,
       "currency": "USD"
     },
-    "tripTotal": 306.41,
+    "tripTotal": 311.5,
     "currency": "USD",
-    "quotedDailyPrice": 78.39,
+    "quotedDailyPrice": 79.69,
     "quote": {
       "discountSavingsText": null,
       "includedLineItems": [
@@ -58,7 +58,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": 301.08,
+            "amount": 306.08,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -73,7 +73,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": -3.13,
+            "amount": -3.19,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -93,19 +93,19 @@
       ],
       "priceDisplayType": "TOTAL",
       "totalTripPrice": {
-        "amount": 296.91,
+        "amount": 301.84,
         "currencyCode": "USD"
       },
       "totalTripPriceBeforeDiscount": {
-        "amount": 301.08,
+        "amount": 306.08,
         "currencyCode": "USD"
       },
       "vehicleDailyPrice": {
-        "amount": 100.36,
+        "amount": 102.03,
         "currencyCode": "USD"
       },
       "vehicleDailyPriceAfterDiscount": {
-        "amount": 98.98,
+        "amount": 100.61,
         "currencyCode": "USD"
       },
       "pricingDisplay": {
@@ -160,7 +160,7 @@
     "searchVehicle": {
       "availability": null,
       "avgDailyPrice": {
-        "amount": 40.38,
+        "amount": 41.1,
         "currency": "USD"
       },
       "badges": [
@@ -291,9 +291,9 @@
       "dateRangeRate": {
         "appliedDiscountUnit": "DAILY",
         "days": 8,
-        "defaultAverageDailyPrice": 50,
+        "defaultAverageDailyPrice": 41.44,
         "defaultAverageDailyPriceWithCurrency": {
-          "amount": 95,
+          "amount": 47.09,
           "currencyCode": "USD"
         },
         "interval": {
@@ -308,7 +308,7 @@
             "localTime": "15:10"
           }
         },
-        "rentalPrice": 104.44,
+        "rentalPrice": 106.32,
         "rentalPriceBeforeDiscount": 171,
         "rentalPriceBeforeDiscountWithCurrency": {
           "amount": 275,
@@ -316,7 +316,7 @@
         },
         "rentalPriceDiscountPercentage": 3,
         "rentalPriceWithCurrency": {
-          "amount": 134.59,
+          "amount": 137.01,
           "currencyCode": "USD"
         }
       },
@@ -434,7 +434,7 @@
       },
       "minimumAgeInYearsToRent": 11,
       "numberOfFaqs": 0,
-      "numberOfFavorites": 38,
+      "numberOfFavorites": 218,
       "numberOfRentals": 97,
       "numberOfReviews": 94,
       "owner": {
@@ -464,15 +464,15 @@
       "rate": {
         "airportDeliveryFee": null,
         "airportDeliveryLocationsAndFees": [],
-        "averageDailyPrice": 28.71,
+        "averageDailyPrice": 29.23,
         "averageDailyPriceWithCurrency": {
-          "amount": 44.86,
+          "amount": 45.67,
           "currencyCode": "USD"
         },
         "customDeliveryDistance": null,
         "customDeliveryDistanceWithUnit": null,
         "customDeliveryFee": null,
-        "daily": 28.35,
+        "daily": 28.87,
         "dailyDistance": {
           "scalar": null,
           "unit": "MI",
@@ -676,9 +676,9 @@
     "reviews": [
       {
         "rating": 3,
-        "text": "Example text",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "date": "2026-01-15",
-        "time": "56:87",
+        "time": "28:04",
         "dateEpochMillis": 1082320090509,
         "autoPosted": false,
         "reviewer": {
@@ -693,7 +693,7 @@
     "reviewsStatus": "complete",
     "availability": null,
     "avgDailyPrice": {
-      "amount": 40.38,
+      "amount": 41.1,
       "currency": "USD"
     },
     "imageUrl": "https://images.turo.com/example/26496.jpg",

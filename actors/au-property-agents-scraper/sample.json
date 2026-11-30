@@ -25,7 +25,7 @@
     },
     "recentListings": [
       {
-        "id": "844275404",
+        "id": "714254139",
         "url": "https://www.realestate.com.au/example/68184",
         "status": "Sold",
         "address": {
@@ -42,16 +42,16 @@
         "dateSold": "2026-01-15"
       },
       {
-        "id": "097381983",
+        "id": "065724456",
         "url": "https://www.realestate.com.au/example/83466",
         "status": "Sold",
         "address": {
           "street": "Example street",
           "suburb": "Example suburb",
           "state": "NSW",
-          "postcode": "8167"
+          "postcode": "6038"
         },
-        "propertyType": "Townhouse",
+        "propertyType": "Apartment",
         "bedrooms": 7,
         "bathrooms": 8,
         "parkingSpaces": 8,
@@ -175,6 +175,18 @@
         "rating": 2,
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "reply": null,
+        "reviewerRole": "Example reviewer role",
+        "publishDate": "2026-01-15",
+        "listing": {
+          "propertyType": "Apartment",
+          "suburb": "Example suburb",
+          "state": "NSW"
+        }
+      },
+      {
+        "rating": 5,
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reply": "Example reply: mock text standing in for the real value. Same field and type, made-up content.",
         "reviewerRole": "Example reviewer role",
         "publishDate": "2026-01-15",
         "listing": {

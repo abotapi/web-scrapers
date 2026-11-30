@@ -2,29 +2,29 @@
   {
     "type": "activity",
     "source": "getyourguide.com",
-    "activityId": 4958708,
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "activityId": 458708,
+    "title": "Example title",
     "url": "https://www.getyourguide.com/example/97101",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "priceFrom": 19.2,
-    "originalPrice": 21.65,
+    "priceFrom": 58.57,
+    "originalPrice": null,
     "priceFromFormatted": "Example price from formatted",
-    "discountPercent": 19.99,
+    "discountPercent": 0,
     "priceCurrency": "USD",
     "priceUnit": "Example price unit",
-    "rating": 3.7,
-    "reviewCount": 6542,
+    "rating": 3.9,
+    "reviewCount": 78542,
     "duration": "Example duration",
     "durationText": "Example duration text",
-    "freeCancellation": false,
+    "freeCancellation": true,
     "skipTheLine": false,
     "mustBookOnline": false,
     "badges": [
+      "Example badges",
       "Example badges"
     ],
     "categories": [
-      "entryTicket",
-      "waterActivity"
+      "entryTicket"
     ],
     "highlights": [
       "Example highlights: mock text standing in for the real value. Same field and type, made-up content.",
@@ -39,7 +39,7 @@
       "https://cdn.getyourguide.com/example/3028.jpg",
       "https://cdn.getyourguide.com/example/80181.jpg"
     ],
-    "city": "Paris",
+    "city": "Chessy",
     "cityId": 87,
     "position": 1,
     "isBestseller": false,
@@ -47,7 +47,7 @@
     "bookedYesterdayText": "Example booked yesterday text",
     "audioGuide": null,
     "pickupAvailable": false,
-    "wheelchairAccessible": null,
+    "wheelchairAccessible": true,
     "privateGroup": false,
     "searchQuery": "paris",
     "scrapedAt": "2026-01-15T10:00:00Z"

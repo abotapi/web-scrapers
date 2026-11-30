@@ -46,12 +46,12 @@
     "artistLocation": null,
     "artistLinks": [
       {
-        "type": "itunes",
-        "url": "https://music.apple.com/example/84237"
+        "type": "twitter",
+        "url": "https://x.com/example/84237"
       },
       {
-        "type": "twitter",
-        "url": "https://x.com/example/74498"
+        "type": "itunes",
+        "url": "https://music.apple.com/example/74498"
       }
     ],
     "artistUpcomingEvents": null,

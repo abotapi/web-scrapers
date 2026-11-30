@@ -1,0 +1,22 @@
+[
+  {
+    "merchantId": "178290",
+    "merchantName": "Example merchant name",
+    "logoUrl": "https://resources.cdn-kaspi.kz/example/27914.jpg",
+    "phone": "+1 555 0100",
+    "joinedAt": "2026-01-15T10:00:00Z",
+    "rating": 5.44,
+    "ratingZonePercentage": 5.68,
+    "reviewsCount": 1067,
+    "salesCountRounded": 33225,
+    "tier": "TOP",
+    "cancelledPercentage": 0.73,
+    "returnedPercentage": 0.06,
+    "lateDeliveryPercentage": 0.04,
+    "shopInShop": "AVAILABLE",
+    "legalAddress": "Example legal address: mock text standing in for the real value. Same field and type, made-up content.",
+    "profileUrl": "https://kaspi.kz/example/12741",
+    "profileStatus": "ok",
+    "recordType": "merchant"
+  }
+]

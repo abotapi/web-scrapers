@@ -2,16 +2,16 @@
   {
     "recordId": "Example record id",
     "kind": "challenge",
-    "challengeId": "04700",
+    "challengeId": "55450",
     "name": "Example name",
     "shortName": "Example short name",
     "url": "https://www.strava.com/example/59711",
-    "slug": "november-flexibility-challenge-3994",
+    "slug": "something-beats-nothing-challenge-4645",
     "sport": "promoted",
-    "goal": 34598,
+    "goal": 398,
     "dimension": "moving_time",
     "sponsored": false,
-    "icon": "yoga",
+    "icon": "multi",
     "coverImageUrl": "https://dgalywyr863hv.cloudfront.net/example/67570.jpg",
     "coverTitleText": null,
     "logoUrl": "https://dgalywyr863hv.cloudfront.net/example/22267.jpg",
@@ -20,7 +20,7 @@
     "joined": false,
     "externalJoinUrl": null,
     "goalDescription": "Example goal description",
-    "rewardDescription": "Example reward description",
+    "rewardDescription": "Example reward description: mock text standing in for the real value. Same field and type, made-up content.",
     "dateStart": "2026-01-15",
     "dateEnd": "2026-01-15",
     "raw": {
@@ -28,9 +28,9 @@
       "url": "https://www.strava.com/example/59711",
       "name": "Example name",
       "sponsored": false,
-      "goal": 34598,
+      "goal": 398,
       "dimension": "moving_time",
-      "displayedIcon": "yoga",
+      "displayedIcon": "multi",
       "shortName": "Example short name",
       "coverImageUrl": "https://dgalywyr863hv.cloudfront.net/example/67570.jpg",
       "coverTitleText": "",
@@ -47,7 +47,7 @@
           ]
         },
         "rewardDescription": {
-          "title": "Example title",
+          "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
           "icons": [
             "Example icons"
           ]
@@ -61,7 +61,7 @@
       }
     },
     "subtitle": "Example subtitle: mock text standing in for the real value. Same field and type, made-up content.",
-    "activityType": "ride",
+    "activityType": "streak",
     "ended": false,
     "completed": false,
     "rewardButtonText": "Example reward button text",
@@ -83,7 +83,7 @@
       "Example qualifying activities",
       "Example qualifying activities"
     ],
-    "participantsCount": 330963,
+    "participantsCount": 6630963,
     "goalDescriptionDetail": "Example goal description detail"
   }
 ]

@@ -1,4 +1,4 @@
-"""Dan Murphy’s Scraper: minimal example. Docs: https://apify.com/abotapi/danmurphys-scraper
+"""Dan Murphy's Scraper: minimal example. Docs: https://apify.com/abotapi/danmurphys-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

@@ -88,7 +88,7 @@ Full details on the [scraper page](https://apify.com/abotapi/kleinanzeigen-de-sc
 | `isShop` | boolean |
 | `isTopAd` | boolean |
 | `isSold` | boolean |
-| `street` | null |
+| `street` | string |
 | `adStatus` | string |
 | `sellerSatisfaction` | string |
 | `sellerFriendliness` | string |

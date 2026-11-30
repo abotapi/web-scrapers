@@ -72,10 +72,10 @@ Full details on the [scraper page](https://apify.com/abotapi/irishjobs-ie?utm_so
 | `locationLat` | null |
 | `locationLng` | null |
 | `salaryRaw` | string |
-| `salaryMin` | null |
-| `salaryMax` | null |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
 | `salaryCurrency` | string |
-| `salaryPeriod` | null |
+| `salaryPeriod` | string |
 | `employmentType` | null |
 | `skills` | list |
 | `datePosted` | string |

@@ -1,13 +1,13 @@
 [
   {
-    "recordId": "15473630",
+    "recordId": "98958082",
     "rowType": "product",
-    "productId": "83264575",
+    "productId": "43030481",
     "url": "https://www.ssense.com/example/68156",
     "title": "Example title",
     "brand": "Example brand",
-    "brandId": "465",
-    "sku": "829650m424142",
+    "brandId": "901",
+    "sku": "888371m769491",
     "gender": "men",
     "categoryIds": [
       "7",
@@ -15,8 +15,8 @@
     ],
     "price": 685,
     "regularPrice": 433,
-    "onSale": false,
-    "discountPercent": null,
+    "onSale": true,
+    "discountPercent": 76,
     "currency": "USD",
     "inStock": true,
     "imageUrl": "https://res.cloudinary.com/example/28857.jpg",
@@ -29,12 +29,12 @@
     "sizes": [
       {
         "name": "Example name",
-        "sku": "119560m36762088",
+        "sku": "086883m51262987",
         "inStock": false
       },
       {
         "name": "Example name",
-        "sku": "320664m87916440",
+        "sku": "459916m02590290",
         "inStock": false
       }
     ],

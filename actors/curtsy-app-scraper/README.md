@@ -60,10 +60,10 @@ Full details on the [scraper page](https://apify.com/abotapi/curtsy-app-scraper?
 | `brand` | string |
 | `brandId` | string |
 | `price` | integer |
-| `retailPrice` | null |
+| `retailPrice` | integer |
 | `suggestedPrice` | integer |
-| `priceWithFees` | float |
-| `shippingPrice` | float |
+| `priceWithFees` | integer |
+| `shippingPrice` | integer |
 | `shippingCost` | float |
 | `size` | string |
 | `sizeCategory` | string |

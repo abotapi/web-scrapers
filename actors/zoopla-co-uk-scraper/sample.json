@@ -1,6 +1,6 @@
 [
   {
-    "listingId": "53551359",
+    "listingId": "99219312",
     "listingType": "sale",
     "channel": "for-sale",
     "url": "https://www.zoopla.co.uk/example/59283",
@@ -22,33 +22,43 @@
     ],
     "price": 168653,
     "priceLabel": "Example price label",
-    "priceQualifier": null,
+    "priceQualifier": "Example price qualifier",
     "currency": "GBP",
     "rentFrequencyLabel": null,
     "priceDrop": {
-      "firstPriceDate": "",
-      "lastPriceChangeDate": "",
-      "percentageChangeLabel": null,
-      "priceChangeLabel": null
+      "firstPriceDate": "Example first price date",
+      "lastPriceChangeDate": "Example last price change date",
+      "percentageChangeLabel": "9.2",
+      "priceChangeLabel": "Example price change label"
     },
     "bedrooms": 9,
     "bathrooms": 3,
     "receptionRooms": 5,
     "propertyType": "flat",
-    "sizeSqft": null,
-    "sizeSource": null,
+    "sizeSqft": 990,
+    "sizeSource": "structured_data",
     "publishedOn": "Example published on",
     "publishedOnLabel": "Example published on label",
     "availableFrom": null,
     "statusFlag": null,
     "underOffer": null,
-    "isPremium": false,
+    "isPremium": true,
     "featuredType": "weekly_featured",
-    "displayType": "standard",
+    "displayType": "premium_plus",
     "tags": [
+      "Example tags",
       "Example tags"
     ],
-    "highlights": [],
+    "highlights": [
+      {
+        "description": null,
+        "label": "Example label"
+      },
+      {
+        "description": null,
+        "label": "Example label"
+      }
+    ],
     "buyerIncentives": [],
     "latitude": null,
     "longitude": null,
@@ -58,6 +68,6 @@
       "https://lid.zoocdn.com/example/97334.jpg",
       "https://lid.zoocdn.com/example/68945.jpg"
     ],
-    "imageCount": 6
+    "imageCount": 87
   }
 ]

@@ -14,6 +14,7 @@ run = client.actor("abotapi/seek-companies-reviews-scraper").call(
     run_input={
         "mode": "companies",
         "region": "AU",
+        "keywords": "atlassian",
         "industry": "Mining, Resources & Energy",
         "maxReviewsPerCompany": 10,
         "reviewSort": "helpful",

@@ -19,14 +19,14 @@
     "inStock": true,
     "stockStatus": 6,
     "stockByWarehouse": {
-      "201main": 8,
+      "201main": 0,
       "301whse": 5,
       "401whse": 0,
-      "501whse": 7,
+      "501whse": 0,
       "601whse": 0,
       "701whse": 5,
-      "801whse": 7,
-      "ao-dc-gle": 7,
+      "801whse": 0,
+      "ao-dc-gle": 0,
       "ao-ql-cns": 0,
       "ao-ql-tsv": 0,
       "national": 3

@@ -12,8 +12,8 @@
     "currency": "AUD",
     "price": 9450,
     "priceCents": 668922,
-    "wasPrice": null,
-    "discountPercent": null,
+    "wasPrice": 4475,
+    "discountPercent": 66,
     "colorName": "Example color name",
     "colorNames": [
       "Example color names"
@@ -25,7 +25,7 @@
     "modelId": 5656,
     "size": null,
     "sizeStandard": null,
-    "likes": 8,
+    "likes": 17,
     "sold": false,
     "stock": false,
     "shouldBeGone": false,

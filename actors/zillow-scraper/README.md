@@ -1,6 +1,6 @@
 # Zillow Scraper
 
-Scrape zillow.com properties for sale, for rent and recently sold across the US: price, beds, baths, area, address, GPS, photos, home value and rent estimates. Optional property page read adds HOA fee, tax rate, MLS id, agent, brokerage and the fact sheet. 25 filters, or paste links.
+Scrape Zillow.com properties for sale, rent and recently sold across the US. Extract prices, beds, baths, area, GPS, photos, home values and rent estimates. Optional details include HOA fees, taxes, MLS IDs, agents, brokerages and property facts. Supports 25 filters and URLs.
 
 **[Open Zillow Scraper on Apify](https://apify.com/abotapi/zillow-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -82,7 +82,6 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `priceChange` | integer |
 | `priceChangeDate` | string |
 | `streetAddress` | string |
-| `unit` | string |
 | `city` | string |
 | `state` | string |
 | `zipCode` | string |
@@ -93,7 +92,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `livingArea` | integer |
-| `lotAreaValue` | integer |
+| `lotAreaValue` | float |
 | `lotAreaUnit` | string |
 | `daysOnZillow` | integer |
 | `brokerName` | string |
@@ -102,6 +101,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `isUndisclosedAddress` | boolean |
 | `has3dTour` | boolean |
 | `hasVideo` | boolean |
+| `openHouse` | string |
 | `heroImage` | string |
 | `photos` | list |
 | `cardType` | string |

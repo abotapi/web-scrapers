@@ -1,10 +1,10 @@
 [
   {
-    "postingId": "45396314",
-    "postingCode": "440155",
+    "postingId": "43383718",
+    "postingCode": "762797",
     "alphanumericKey": "id20353075",
     "url": "https://www.zonaprop.com.ar/example/56913",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "generatedTitle": "Example generated title",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "propertyType": "Departamentos",
@@ -12,11 +12,11 @@
     "operationType": "Venta",
     "status": "ONLINE",
     "postingType": "PROPERTY",
-    "premier": false,
+    "premier": true,
     "reserved": false,
     "isDuplicated": null,
     "price": 101229,
-    "priceFormatted": "685.417",
+    "priceFormatted": "106.968",
     "currency": "USD",
     "priceUsd": 994180,
     "priceArs": null,
@@ -25,7 +25,7 @@
         "operationType": "Venta",
         "operationTypeId": "5",
         "amount": 559285,
-        "formattedAmount": "313.843",
+        "formattedAmount": "693.468",
         "currency": "USD",
         "currencyId": "0"
       }
@@ -33,13 +33,13 @@
     "expenses": null,
     "expensesCurrency": null,
     "expensesFormatted": null,
-    "totalArea": 69,
+    "totalArea": 789,
     "coveredArea": 52,
     "rooms": 6,
     "bedrooms": 8,
     "bathrooms": 7,
     "garages": null,
-    "age": 5,
+    "age": null,
     "areaUnit": "Example area unit",
     "address": "Example address",
     "addressVisibility": "Example address visibility",
@@ -47,7 +47,7 @@
     "city": "Example city",
     "province": "Example province",
     "country": "Argentina",
-    "locationId": "v0-c-1608180",
+    "locationId": "v4-c-5666127",
     "locationName": "Example location name"
   }
 ]

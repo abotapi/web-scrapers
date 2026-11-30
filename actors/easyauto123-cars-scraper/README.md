@@ -83,7 +83,6 @@ Full details on the [scraper page](https://apify.com/abotapi/easyauto123-cars-sc
 | `vehicleTypes` | list |
 | `fuelConsumption` | string |
 | `carType` | string |
-| `banner` | string |
 | `status` | string |
 | `updatedAt` | string |
 | `primaryImage` | string |
@@ -100,6 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/easyauto123-cars-sc
 | `productCategory` | string |
 | `availableSince` | string |
 | `ancapRating` | string |
+| `co2Emission` | string |
 
 ---
 

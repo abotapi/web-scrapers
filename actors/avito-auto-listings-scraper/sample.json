@@ -1,6 +1,6 @@
 [
   {
-    "id": "9373561727",
+    "id": "8629365643",
     "url": "https://www.avito.ru/example/56190",
     "title": "Example title",
     "price": 5158333,
@@ -22,11 +22,11 @@
     "areaSqm": null,
     "floor": null,
     "totalFloors": null,
-    "postedDate": "Example posted date",
+    "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://20.img.avito.st/example/23086.jpg",
-      "https://30.img.avito.st/example/40490.jpg"
+      "https://c70.img.avito.st/example/23086.jpg",
+      "https://c90.img.avito.st/example/40490.jpg"
     ],
     "photoCount": 50,
     "badges": [
@@ -36,34 +36,15 @@
     "isVerified": false,
     "realtyBenefit": "",
     "sellerName": "Example seller name",
-    "sellerType": "Example seller type",
+    "sellerType": "",
     "sellerRating": null,
     "sellerReviewsCount": null,
-    "sellerSince": "Example seller since",
-    "viewsCount": 468,
-    "todayViews": 550,
-    "postedDateFull": "Example posted date full",
-    "attributes": {
-      "Год выпуска": "4682",
-      "Поколение": "Example поколение",
-      "Пробег": "Example пробег",
-      "История пробега": "Example история пробега",
-      "ПТС": "Example птс",
-      "Владельцев по ПТС": "4",
-      "Состояние": "Example состояние",
-      "Модификация": "Example модификация",
-      "Объём двигателя": "Example объём двигателя",
-      "Тип двигателя": "Example тип двигателя",
-      "Коробка передач": "Example коробка передач",
-      "Привод": "Example привод",
-      "Комплектация": "Example комплектация",
-      "Тип кузова": "Example тип кузова",
-      "Цвет": "Example цвет",
-      "Руль": "Example руль",
-      "VIN или номер кузова": "Example v i n или номер кузова",
-      "Обмен": "Example обмен"
-    },
-    "lat": 55.83,
-    "lng": 43.52
+    "sellerSince": "",
+    "viewsCount": null,
+    "todayViews": null,
+    "postedDateFull": "",
+    "attributes": {},
+    "lat": null,
+    "lng": null
   }
 ]

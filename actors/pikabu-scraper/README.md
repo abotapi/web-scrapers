@@ -52,12 +52,12 @@ Full details on the [scraper page](https://apify.com/abotapi/pikabu-scraper?utm_
 | `title` | string |
 | `url` | string |
 | `author` | object |
-| `community` | null |
+| `community` | object |
 | `tags` | list |
 | `tagUrls` | list |
 | `rating` | integer |
-| `pluses` | null |
-| `minuses` | null |
+| `pluses` | integer |
+| `minuses` | integer |
 | `commentsCount` | integer |
 | `createdAtHuman` | string |
 | `publishedAt` | string |
@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pikabu-scraper?utm_
 | `videos` | list |
 | `media` | object |
 | `detailFetched` | boolean |
-| `channel` | null |
+| `channel` | object |
 | `views` | integer |
 | `storyId` | string |
 | `searchUrl` | string |
@@ -84,8 +84,8 @@ Full details on the [scraper page](https://apify.com/abotapi/pikabu-scraper?utm_
 | `authorName` | string |
 | `authorLink` | string |
 | `authorAvatar` | string |
-| `communityName` | null |
-| `communityLink` | null |
+| `communityName` | string |
+| `communityLink` | string |
 
 ---
 

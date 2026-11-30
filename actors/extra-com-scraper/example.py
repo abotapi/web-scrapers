@@ -1,4 +1,4 @@
-"""Danawa Scraper: minimal example. Docs: https://apify.com/abotapi/extra-com-scraper
+"""eXtra Scraper: minimal example. Docs: https://apify.com/abotapi/extra-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

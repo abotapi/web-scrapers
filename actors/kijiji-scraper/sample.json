@@ -1,6 +1,6 @@
 [
   {
-    "id": "6019044280",
+    "id": "4262509472",
     "listingType": "StandardListing",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -22,15 +22,15 @@
     "locationName": "Example location name",
     "address": "Example address",
     "nearestIntersection": null,
-    "latitude": 48.09,
-    "longitude": -68.42,
-    "posterId": "8690275901",
+    "latitude": 48.15,
+    "longitude": -68.09,
+    "posterId": "7855774763",
     "posterRating": null,
     "posterVerified": false,
     "sellerType": "Example seller type",
     "posterInfo": {
       "__typename": "Example __typename",
-      "posterId": "8690275901",
+      "posterId": "7855774763",
       "sellerType": "Example seller type",
       "websiteUrl": null,
       "phoneNumber": "+1 555 0100",
@@ -50,29 +50,29 @@
       "isPromotionProvTopAd": null,
       "isPromotionTopAd": true
     },
-    "attr_phonecarrier": "+1 555 0100",
-    "attr_payment": "cashless",
-    "attr_phonebrand": "+1 555 0100",
-    "attr_fulfillment": "curbside",
     "attr_forsaleby": "delr",
+    "attr_phonecarrier": "+1 555 0100",
+    "attr_phonebrand": "+1 555 0100",
     "attr_srpLogoUrl": "https://media.kijiji.ca/example/68429.jpg",
     "attributesRaw": [
       {
         "__typename": "listingattributev9",
         "canonicalName": "Example canonical name",
         "canonicalValues": [
-          "unlck"
+          "delr"
         ]
       },
       {
         "__typename": "listingattributev8",
         "canonicalName": "Example canonical name",
         "canonicalValues": [
-          "cashless"
+          "unlck"
         ]
       }
     ],
     "street_address": "Example street_address",
-    "locality": "Example locality"
+    "locality": "Example locality",
+    "region": "ON",
+    "country": "CA"
   }
 ]

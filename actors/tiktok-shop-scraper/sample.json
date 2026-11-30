@@ -1,14 +1,14 @@
 [
   {
-    "productId": "8887932769483894503",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "productId": "8432961283606947388",
+    "title": "Example title",
     "url": "https://shop.tiktok.com/example/88621",
     "categoryPath": [],
-    "price": 4.29,
+    "price": 56,
     "currency": "USD",
-    "originalPrice": 7.39,
-    "discountPercent": 79,
-    "soldCount": 848,
+    "originalPrice": null,
+    "discountPercent": null,
+    "soldCount": 0,
     "rating": null,
     "reviewCount": 0,
     "ratingHistogram": null,
@@ -20,7 +20,7 @@
     "variations": [],
     "reviews": [],
     "searchMode": "search",
-    "shopId": "4829126375306965052",
+    "shopId": "3572716331784241810",
     "resultSource": "search",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

@@ -1,4 +1,4 @@
-"""Childcare AU Scraper: minimal example. Docs: https://apify.com/abotapi/careforkids-com-au-scraper
+"""Care for Kids Scraper: minimal example. Docs: https://apify.com/abotapi/careforkids-com-au-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

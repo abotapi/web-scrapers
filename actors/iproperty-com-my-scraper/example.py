@@ -1,4 +1,4 @@
-"""iProperty MY Scraper: minimal example. Docs: https://apify.com/abotapi/iproperty-com-my-scraper
+"""iProperty Malaysia Scraper: minimal example. Docs: https://apify.com/abotapi/iproperty-com-my-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

@@ -33,11 +33,11 @@
       "languageCode": "en",
       "jsonLd": [],
       "headers": {
-        "age": "4200",
+        "age": "98",
         "allow": "Example allow",
         "alt-svc": "Example alt-svc",
         "cf-cache-status": "HIT",
-        "cf-ray": "a34e96386f02c594-iad",
+        "cf-ray": "a25c3edadaf46dd3-iad",
         "connection": "Example connection",
         "content-encoding": "br",
         "content-type": "Example content-type",

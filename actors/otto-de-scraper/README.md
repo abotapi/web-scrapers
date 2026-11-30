@@ -60,7 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/otto-de-scraper?utm
 | `images` | list |
 | `price` | float |
 | `currency` | string |
-| `originalPrice` | integer |
+| `originalPrice` | float |
 | `discountPercent` | integer |
 | `isOnSpecial` | boolean |
 | `promoLabel` | string |

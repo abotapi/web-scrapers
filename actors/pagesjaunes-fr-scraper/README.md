@@ -53,7 +53,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pagesjaunes-fr-scra
 | `detailUrl` | string |
 | `activities` | list |
 | `address` | string |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
 | `phone` | string |
 | `description` | string |

@@ -1,12 +1,12 @@
 [
   {
     "recordType": "listing",
-    "listingId": "887115-238",
+    "listingId": "979469-66",
     "url": "https://www.hepsiemlak.com/example/84506",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "price": 4028640,
     "currency": "TRY",
-    "grossSqm": 11,
+    "grossSqm": 551,
     "rooms": 4,
     "bedrooms": 1,
     "propertyTypes": [
@@ -29,24 +29,24 @@
     "updatedDate": "2026-01-15T10:00:00Z",
     "listingUpdatedDate": "2026-01-15T10:00:00Z",
     "startDate": "2026-01-15T10:00:00Z",
-    "buildingAge": 1,
+    "buildingAge": 0,
     "floorName": "Example floor name",
     "images": [
       "https://hecdn01.hemlak.com/example/12139.jpg",
       "https://hecdn01.hemlak.com/example/36664.jpg"
     ],
     "imageCount": 79,
-    "latitude": 36.92,
-    "longitude": 28.37,
+    "latitude": 36.89,
+    "longitude": 28.34,
     "mapLocation": {
-      "lat": 30.77,
-      "lon": 36.39
+      "lat": 30.74,
+      "lon": 36.36
     },
     "roomCount": 7,
     "livingRoomCount": 4,
-    "roomPlan": "7+1",
+    "roomPlan": "8+7",
     "sellerType": "Example seller type",
-    "netAreaSqm": 10,
+    "netAreaSqm": 190,
     "owner": {
       "id": 5035965,
       "name": "Example name",

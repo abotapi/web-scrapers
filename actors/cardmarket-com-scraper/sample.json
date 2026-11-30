@@ -6,7 +6,7 @@
     "game": "Example game",
     "expansion": null,
     "rarity": null,
-    "fromPrice": null,
+    "fromPrice": 0.55,
     "imageUrl": null,
     "url": "https://www.cardmarket.com/example/69867",
     "sourceType": "search",
@@ -14,7 +14,63 @@
     "sourceUrl": "https://www.cardmarket.com/example/1126",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "position": 1,
-    "detailFetched": false,
-    "offers": []
+    "detailFetched": true,
+    "offers": [
+      {
+        "offerId": "6945619700",
+        "sellerComment": "Example seller comment",
+        "sellerName": "Example seller name",
+        "sellerUrl": "https://www.cardmarket.com/example/19960",
+        "salesCount": null,
+        "availableFromSeller": null,
+        "sellerCountry": null,
+        "condition": null,
+        "conditionCode": null,
+        "language": null,
+        "quantity": 5,
+        "price": 0.47
+      },
+      {
+        "offerId": "0114974193",
+        "sellerComment": "Example seller comment: mock text standing in for the real value. Same field and type, made-up content.",
+        "sellerName": "Example seller name",
+        "sellerUrl": "https://www.cardmarket.com/example/60300",
+        "salesCount": null,
+        "availableFromSeller": null,
+        "sellerCountry": null,
+        "condition": null,
+        "conditionCode": null,
+        "language": null,
+        "quantity": 9,
+        "price": 6
+      }
+    ],
+    "productId": "793301",
+    "availableCount": 2308,
+    "priceTrend": 3.06,
+    "avg30": 3.97,
+    "avg7": 3.18,
+    "avg1": 2.29,
+    "chart30d": [
+      {
+        "date": "96.70.7394",
+        "price": 2.59
+      },
+      {
+        "date": "80.35.7344",
+        "price": 4.4
+      }
+    ],
+    "chart14d": [
+      {
+        "date": "83.64.0360",
+        "price": 3.66
+      },
+      {
+        "date": "44.25.5632",
+        "price": 3.09
+      }
+    ],
+    "offersCount": 10
   }
 ]

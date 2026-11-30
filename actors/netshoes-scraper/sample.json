@@ -1,8 +1,8 @@
 [
   {
-    "sku": "fba-3500-689",
+    "sku": "fba-05xb-107",
     "variantSku": null,
-    "productCode": "fba-5122",
+    "productCode": "fba-86xb",
     "title": "Example title",
     "brand": "Adidas",
     "brandSlug": null,
@@ -10,15 +10,15 @@
     "productType": "Example product type",
     "genders": [],
     "categoryPath": [
-      "Basquete",
+      "Casual",
       "Example category path"
     ],
     "breadcrumb": [],
     "url": "https://www.netshoes.com.br/example/70008",
     "currency": "BRL",
-    "price": 504.99,
-    "originalPrice": 579.99,
-    "priceBeforePaymentDiscount": 509.99,
+    "price": 1211.99,
+    "originalPrice": 1391.99,
+    "priceBeforePaymentDiscount": 1223.99,
     "paymentMethod": null,
     "paymentMethodPrice": null,
     "discountAmount": null,
@@ -44,6 +44,6 @@
       "https://static.netshoes.com.br/example/312.jpg"
     ],
     "videos": [],
-    "rating": 4.87
+    "rating": 0
   }
 ]

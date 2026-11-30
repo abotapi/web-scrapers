@@ -79,8 +79,8 @@ Full details on the [scraper page](https://apify.com/abotapi/preply-scraper?utm_
 | `verifiedTutor` | boolean |
 | `isVolunteer` | boolean |
 | `attributes` | list |
-| `averageScore` | float |
-| `lessonRatingAverageScore` | float |
+| `averageScore` | integer |
+| `lessonRatingAverageScore` | integer |
 | `numberReviews` | integer |
 | `activeStudentsCount` | integer |
 | `totalLessons` | integer |
@@ -95,8 +95,8 @@ Full details on the [scraper page](https://apify.com/abotapi/preply-scraper?utm_
 | `priceTrial` | integer |
 | `seoPriceUsd` | integer |
 | `subjects` | list |
-| `subjectPopularityNudge` | object |
-| `topLessonsBadge` | string |
+| `subjectPopularityNudge` | null |
+| `topLessonsBadge` | null |
 
 ---
 

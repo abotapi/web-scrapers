@@ -72,24 +72,38 @@ Full details on the [scraper page](https://apify.com/abotapi/flightpoints-award-
 | `program` | string |
 | `programName` | string |
 | `airline` | string |
-| `alliance` | string |
-| `durationMinutes` | null |
+| `alliance` | null |
+| `fareClassLabel` | string |
+| `itineraryId` | string |
+| `departureTime` | string |
+| `arrivalTime` | string |
+| `durationMinutes` | integer |
 | `numStops` | integer |
+| `fareClass` | string |
+| `cabinClasses` | list |
+| `awardPoints` | integer |
+| `surcharge` | integer |
+| `roameScore` | integer |
+| `availableSeats` | integer |
+| `operatingAirlines` | list |
+| `flightNumberOrder` | list |
+| `equipmentTypes` | list |
+| `allAirports` | list |
+| `itineraryHash` | string |
+| `md5` | string |
+| `bookingUrl` | string |
+| `segments` | list |
 | `cabins` | object |
 | `lastSeen` | string |
 | `scrapedAt` | string |
 | `economy` | object |
-| `premiumEconomy` | object |
-| `business` | object |
+| `premiumEconomy` | null |
+| `business` | null |
 | `first` | null |
 | `stops` | integer |
 | `originName` | null |
 | `destinationName` | null |
 | `coordinates` | null |
-| `searchId` | null |
-| `flightId` | string |
-| `connections` | list |
-| `airlines` | list |
 
 ---
 

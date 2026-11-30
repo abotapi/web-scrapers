@@ -17,7 +17,7 @@
     "countryCode": "US",
     "countryFlagUrl": "https://static.preply.com/example/13042",
     "teachingType": "PROFESSIONAL",
-    "isSuperTutor": false,
+    "isSuperTutor": true,
     "isProfessionalTutor": true,
     "verifiedTutor": true,
     "isVolunteer": false,
@@ -28,20 +28,20 @@
         "description": "Example description"
       },
       {
-        "name": "speaks_shared_language_b0",
+        "name": "Example name",
         "title": "Example title",
-        "description": null
+        "description": "Example description"
       }
     ],
-    "averageScore": 4.44,
-    "lessonRatingAverageScore": 4.51,
+    "averageScore": 1,
+    "lessonRatingAverageScore": 8,
     "numberReviews": 80,
     "activeStudentsCount": 40,
-    "totalLessons": 9793,
-    "yearsOfExperience": 1,
-    "preplyTenureYears": 3,
-    "responseTime": 5.83,
-    "lessonsBookedLast48h": 69,
+    "totalLessons": 793,
+    "yearsOfExperience": 55,
+    "preplyTenureYears": 0,
+    "responseTime": 1.65,
+    "lessonsBookedLast48h": 6,
     "recentLeadsAmount": 2,
     "hasAvailability": true,
     "price": 33,
@@ -53,18 +53,14 @@
         "alias": "english",
         "name": "Example name",
         "languageCode": "en",
-        "topLessonsBadge": "TOP_5",
+        "topLessonsBadge": null,
         "retentionTier": null,
-        "retentionTypicalLessons": 69,
-        "popularityBookings": 15,
-        "popularityWindowHours": 27
+        "retentionTypicalLessons": null,
+        "popularityBookings": null,
+        "popularityWindowHours": null
       }
     ],
-    "subjectPopularityNudge": {
-      "alias": "english",
-      "numberOfRecentBookings": 42,
-      "windowHours": 99
-    },
-    "topLessonsBadge": "TOP_5"
+    "subjectPopularityNudge": null,
+    "topLessonsBadge": null
   }
 ]

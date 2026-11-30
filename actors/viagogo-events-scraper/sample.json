@@ -66,7 +66,6 @@
     "formattedDateWithoutYear": "Example formatted date without year",
     "notificationSignupLinkMessage": {
       "message": "Example message",
-      "disclaimer": "Example disclaimer: mock text standing in for the real value. Same field and type, made-up content.",
       "hasValue": true,
       "featureTrackingKey": ""
     },
@@ -84,7 +83,7 @@
     },
     "isFavorite": false,
     "aggregateFavorites": 0,
-    "userDistanceFromVenue": "4943581.1329",
+    "userDistanceFromVenue": "7868892.9271",
     "isRefetchedGlobalEvent": false,
     "eventMetadata": {
       "common": {

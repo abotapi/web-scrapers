@@ -1,15 +1,15 @@
 [
   {
-    "shopId": "j471830417",
+    "shopId": "j349413065",
     "name": "Example name",
     "displayName": "Example display name",
     "url": "https://www.hotpepper.jp/example/91397",
     "genre": "Example genre",
     "genreCode": "G001",
     "area": "Example area",
-    "areaCode": "Y046",
+    "areaCode": "Y055",
     "subArea": "Example sub area",
-    "subAreaCode": "X136",
+    "subAreaCode": "X160",
     "prefecture": "Example prefecture",
     "city": "Example city",
     "nearestStation": "Example nearest station",
@@ -26,22 +26,22 @@
     "cardAccepted": true,
     "smokingPolicy": "Example smoking policy",
     "dinnerBudget": "Example dinner budget",
-    "lunchBudget": "Example lunch budget",
+    "lunchBudget": null,
     "budgetDetail": "Example budget detail",
-    "access": "Example access: mock text standing in for the real value. Same field and type, made-up content.",
-    "accessFull": "Example access full: mock text standing in for the real value. Same field and type, made-up content.",
-    "latitude": 30.62,
-    "longitude": 129.89,
+    "access": "Example access",
+    "accessFull": "Example access full",
+    "latitude": 30.69,
+    "longitude": 129.92,
     "isPromoted": true,
     "couponTitle": "Example coupon title",
     "couponUrl": "https://www.hotpepper.jp/example/9460",
-    "rating": 5.67,
+    "rating": 4.28,
     "reviewCount": 121,
     "reviews": [
       {
         "date": "2026-01-15",
         "rating": 6,
-        "text": "Example text"
+        "text": null
       },
       {
         "date": "2026-01-15",
@@ -55,7 +55,7 @@
     "hours": "Example hours: mock text standing in for the real value. Same field and type, made-up content.",
     "closedDays": "Example closed days",
     "creditCards": "Example credit cards",
-    "eMoney": "Example e money: mock text standing in for the real value. Same field and type, made-up content.",
+    "eMoney": "Example e money",
     "qrPayments": "Example qr payments"
   }
 ]

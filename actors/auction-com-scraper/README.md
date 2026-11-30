@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~auction-com-scraper/run-s
 | `maxPages` | integer | Max pages per search |
 | `maxListings` | integer | Max listings |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -85,9 +91,9 @@ Full details on the [scraper page](https://apify.com/abotapi/auction-com-scraper
 | `propertyValuation` | null |
 | `startingBid` | integer |
 | `auctionType` | string |
-| `auctionStartDate` | null |
-| `auctionEndDate` | null |
-| `auctionVisibleStartDate` | null |
+| `auctionStartDate` | string |
+| `auctionEndDate` | string |
+| `auctionVisibleStartDate` | string |
 | `isOnline` | boolean |
 | `nosAmount` | null |
 | `estimatedValue` | null |

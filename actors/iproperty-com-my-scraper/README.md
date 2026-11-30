@@ -1,8 +1,8 @@
-# iProperty MY Scraper
+# iProperty Malaysia Scraper
 
 Scrape property listings from iProperty.com.my for sale or rent: price, PSF, bedrooms, bathrooms, floor area, tenure, property type, full address, agent (name, license, agency, contact numbers) and photo gallery. Search and URL modes, filters, 6 sort orders, and optional detail enrichment.
 
-**[Open iProperty MY Scraper on Apify](https://apify.com/abotapi/iproperty-com-my-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open iProperty Malaysia Scraper on Apify](https://apify.com/abotapi/iproperty-com-my-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

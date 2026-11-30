@@ -1,8 +1,8 @@
-# Housesigma Scraper
+# HouseSigma Scraper
 
-Scrape housesigma.com listings across Ontario, BC, and Alberta. Search by city or paste URLs to extract prices, addresses, photos, room dimensions, school scores, price history, HouseSigma estimates, and sold statistics.
+Scrape HouseSigma (housesigma.com) property listings across Ontario, BC and Alberta. Search by city or URL. Extract prices, addresses, photos, room dimensions, school scores, price history, HouseSigma home value estimates and sold statistics for real estate research and market analysis.
 
-**[Open Housesigma Scraper on Apify](https://apify.com/abotapi/housesigma-com?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open HouseSigma Scraper on Apify](https://apify.com/abotapi/housesigma-com?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -50,6 +50,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~housesigma-com/run-sync-g
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max pages per area |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -94,9 +100,9 @@ Full details on the [scraper page](https://apify.com/abotapi/housesigma-com?utm_
 | `dataSource` | string |
 | `photo` | string |
 | `listStatus` | object |
-| `taxAnnual` | integer |
+| `taxAnnual` | null |
 | `maintenanceFee` | null |
-| `crossStreet` | string |
+| `crossStreet` | null |
 | `openHouseDate` | null |
 | `assessment` | null |
 | `listingPriceChange` | null |

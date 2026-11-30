@@ -1,26 +1,26 @@
 [
   {
     "kind": "product",
-    "recordId": "plid20971541",
-    "plid": 45095744,
+    "recordId": "plid161638763",
+    "plid": 675095744,
     "url": "https://www.takealot.com/example/28507",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "subtitle": "Example subtitle: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": null,
-    "price": 6691,
-    "priceMax": null,
+    "brand": "Lenovo",
+    "price": 33691,
+    "priceMax": 76499,
     "prettyPrice": "Example pretty price",
-    "listingPrice": 6360,
+    "listingPrice": null,
     "savingPercent": 58,
     "currency": "ZAR",
-    "starRating": 4.39,
-    "reviewCount": 609,
+    "starRating": 0,
+    "reviewCount": 0,
     "ratingDistribution": {
-      "star5": 390,
-      "star4": 15,
-      "star3": 2,
-      "star2": 9,
-      "star1": 11
+      "star5": 0,
+      "star4": 0,
+      "star3": 0,
+      "star2": 0,
+      "star1": 0
     },
     "inStock": true,
     "stockStatus": "Example stock status",
@@ -30,7 +30,7 @@
       "DBN"
     ],
     "isPreorder": false,
-    "addToCartAvailable": true,
+    "addToCartAvailable": false,
     "isDeal": true,
     "badges": [
       "Example badges"
@@ -40,25 +40,39 @@
     "shippingMessage": "Example shipping message",
     "shippingCode": "takealotmore",
     "isPromotion": false,
-    "tsin": 43356928,
+    "tsin": 313356928,
     "productId": 923453272,
     "hasMoreColours": false,
     "promotionLabel": null,
     "slug": "id68645116",
     "estimatedDelivery": "Example estimated delivery",
-    "estimatedDeliveryType": "next_day",
+    "estimatedDeliveryType": "standard",
     "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
     "specs": {
+      "Brand": "Lenovo",
+      "By User": "Example by  user",
       "CPU Type": "Example c p u  type",
+      "CPU Speed": "Example c p u  speed",
+      "RAM Types": "DDR-5",
       "Is Backlit": "Example is  backlit",
       "Screen Size": "Example screen  size",
-      "Model": "tk-e701",
+      "Model": "Example model",
+      "Screen Types": "LED",
+      "Connector Type": "Example connector  type",
+      "Is Multi-Touch": "Example is  multi- touch",
       "Is Certified Pre-Owned": "Example is  certified  pre- owned",
+      "RAM Form Factor": "Example r a m  form  factor",
+      "Hard Drive Types": "Example hard  drive  types",
+      "USB Connectivity": "Example u s b  connectivity",
+      "Display Standard": "WUXGA",
       "Device Operating Systems": "Example device  operating  systems",
+      "Number of USB ports": "0",
       "Touchscreen Enabled ": "Example touchscreen  enabled",
-      "Device Storage Capacity": "Example device  storage  capacity"
+      "Number of HDMI Ports": "0",
+      "Device Storage Capacity": "Example device  storage  capacity",
+      "Computer Graphics Processor": "Example computer  graphics  processor"
     },
-    "boxContents": "Example box contents"
+    "boxContents": "Example box contents: mock text standing in for the real value. Same field and type, made-up content."
   }
 ]

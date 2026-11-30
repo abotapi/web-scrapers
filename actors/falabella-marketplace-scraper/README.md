@@ -58,8 +58,8 @@ Full details on the [scraper page](https://apify.com/abotapi/falabella-marketpla
 | `currency` | string |
 | `price` | integer |
 | `priceDisplay` | string |
-| `oldPrice` | null |
-| `discountPercent` | null |
+| `oldPrice` | integer |
+| `discountPercent` | integer |
 | `ratingAverage` | float |
 | `ratingCount` | integer |
 | `sellerId` | string |
@@ -72,7 +72,7 @@ Full details on the [scraper page](https://apify.com/abotapi/falabella-marketpla
 | `market` | string |
 | `marketHost` | string |
 | `offering_id` | string |
-| `discount_label` | null |
+| `discount_label` | string |
 | `badges` | list |
 | `promotions` | list |
 | `category_id` | string |
@@ -80,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/falabella-marketpla
 | `shipping_labels` | list |
 | `raw_product` | string |
 | `internet_price` | integer |
-| `normal_price` | null |
+| `normal_price` | integer |
 | `sourceType` | string |
 | `sourceId` | string |
 | `sourceUrl` | null |

@@ -51,7 +51,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cardmarket-com-scra
 | `game` | string |
 | `expansion` | null |
 | `rarity` | null |
-| `fromPrice` | null |
+| `fromPrice` | float |
 | `imageUrl` | null |
 | `url` | string |
 | `sourceType` | string |
@@ -61,6 +61,15 @@ Full details on the [scraper page](https://apify.com/abotapi/cardmarket-com-scra
 | `position` | integer |
 | `detailFetched` | boolean |
 | `offers` | list |
+| `productId` | string |
+| `availableCount` | integer |
+| `priceTrend` | float |
+| `avg30` | float |
+| `avg7` | float |
+| `avg1` | float |
+| `chart30d` | list |
+| `chart14d` | list |
+| `offersCount` | integer |
 
 ---
 

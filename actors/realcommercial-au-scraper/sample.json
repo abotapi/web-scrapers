@@ -1,45 +1,35 @@
 [
   {
-    "propertyId": "502647132",
+    "propertyId": "776492564",
     "url": "https://www.realcommercial.com.au/example/13642",
     "listingType": "for-sale",
     "propertyTypes": [
-      "Example property types"
+      "Example property types",
+      "Offices"
     ],
     "tenureType": "any",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "status": "New",
-    "daysActive": 0,
+    "daysActive": 6,
     "hasTour": false,
     "product": "enhanced",
     "address": {
       "street": "Example street",
       "suburb": "Example suburb",
       "state": "VIC",
-      "postcode": "8896",
+      "postcode": "8831",
       "full": "Example full"
     },
     "price": {
-      "display": "Example display",
-      "value": 353329,
-      "min": 468125,
-      "max": 996756,
-      "isRange": false
+      "display": "Example display"
     },
     "attributes": {
       "area": "Example area",
       "areaValue": 704,
-      "areaUnit": "Example area unit",
-      "listingAttributes": [
-        {
-          "id": "Example id",
-          "label": "Example label",
-          "value": "Example value"
-        }
-      ]
+      "areaUnit": "Example area unit"
     },
     "media": {
-      "imageCount": 95,
+      "imageCount": 5,
       "images": [
         {
           "url": "https://i1.au.reastatic.net/example/13642.jpg",
@@ -53,34 +43,34 @@
     },
     "agents": [
       {
-        "id": "8945702",
+        "id": "2022359",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/25208.jpg",
         "phone": {
-          "display": "0762627918",
-          "dial": "+40122688020"
+          "display": "3864300996",
+          "dial": "+08143015980"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/32363"
       },
       {
-        "id": "6306512",
+        "id": "2817991",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/2060.jpg",
         "phone": {
-          "display": "1122509251",
-          "dial": "+00746319282"
+          "display": "0325492481",
+          "dial": "+40099435556"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/55741"
       }
     ],
     "agency": {
-      "id": "XAPBAY",
+      "id": "ARYPFH",
       "name": "Example name",
       "logoUrl": "https://i1.au.reastatic.net/example/36817.jpg",
       "brandingColor": "Example branding color",
       "phone": {
-        "display": "10 3415 5640",
-        "dial": "+88067396655"
+        "display": "1577265885",
+        "dial": "+48310701736"
       },
       "address": "Example address"
     },
@@ -91,7 +81,7 @@
           {
             "id": "Example id",
             "title": "Example title",
-            "description": "Example description",
+            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
             "icon": {
               "name": "Example name",
               "backgroundColourToken": "backgroundPink",
@@ -101,7 +91,7 @@
           {
             "id": "Example id",
             "title": "Example title",
-            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+            "description": "Example description",
             "icon": {
               "name": "Example name",
               "backgroundColourToken": "backgroundBlue",
@@ -118,118 +108,8 @@
       "precision": "STREET",
       "zoomLevel": 73
     },
-    "latitude": -48.72,
-    "longitude": 156.91,
-    "detailFetched": true,
-    "scrapedAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "propertyId": "422520864",
-    "url": "https://www.realcommercial.com.au/example/24284",
-    "listingType": "for-sale",
-    "propertyTypes": [
-      "Example property types"
-    ],
-    "tenureType": "vacant",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "status": "New",
-    "daysActive": 0,
-    "hasTour": false,
-    "product": "basic",
-    "address": {
-      "street": "Example street",
-      "suburb": "Example suburb",
-      "state": "VIC",
-      "postcode": "5813",
-      "full": "Example full"
-    },
-    "price": {
-      "display": "Example display"
-    },
-    "attributes": {
-      "area": "Example area",
-      "areaValue": 306397,
-      "areaUnit": "Example area unit",
-      "listingAttributes": [
-        {
-          "id": "Example id",
-          "label": "Example label",
-          "value": "Example value"
-        }
-      ]
-    },
-    "media": {
-      "imageCount": 2,
-      "images": [
-        {
-          "url": "https://i1.au.reastatic.net/example/24284.jpg",
-          "alt": "Example alt"
-        },
-        {
-          "url": "https://i1.au.reastatic.net/example/12611.jpg",
-          "alt": "Example alt"
-        }
-      ]
-    },
-    "agents": [
-      {
-        "id": "0214310",
-        "name": "Example name",
-        "photoUrl": "https://i1.au.reastatic.net/example/49144.jpg",
-        "phone": {
-          "display": "8177010070",
-          "dial": "+44970632086"
-        },
-        "profileUrl": "https://www.realcommercial.com.au/example/36416"
-      },
-      {
-        "id": "3564507",
-        "name": "Example name",
-        "photoUrl": "https://i1.au.reastatic.net/example/34209.jpg",
-        "phone": {
-          "display": "3931 037 025",
-          "dial": "+04245066479"
-        },
-        "profileUrl": "https://www.realcommercial.com.au/example/86737"
-      }
-    ],
-    "agency": {
-      "id": "DCNRRV",
-      "name": "Example name",
-      "logoUrl": "https://i1.au.reastatic.net/example/53864.jpg",
-      "brandingColor": "Example branding color",
-      "phone": {
-        "display": "85 5870 6422",
-        "dial": "+17107863166"
-      },
-      "address": "Example address"
-    },
-    "nearbyPlaces": [
-      {
-        "name": "Example name",
-        "items": [
-          {
-            "id": "Example id",
-            "title": "Example title",
-            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-            "icon": {
-              "name": "Example name",
-              "backgroundColourToken": "backgroundPink",
-              "fillColourToken": "textPink"
-            }
-          }
-        ]
-      }
-    ],
-    "lastUpdatedAt": "Example last updated at",
-    "canonicalPath": "Example canonical path: mock text standing in for the real value. Same field and type, made-up content.",
-    "tenureTypeDisplay": "Example tenure type display",
-    "map": {
-      "precision": "STREET",
-      "zoomLevel": 95
-    },
-    "latitude": -32.39,
-    "longitude": 183.68,
+    "latitude": -48.44,
+    "longitude": 156.52,
     "detailFetched": true,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

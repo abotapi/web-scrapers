@@ -17,7 +17,7 @@
     "costText": "Example cost text",
     "rating": {
       "aggregate": 3.84,
-      "text": "4.4",
+      "text": "2.1",
       "subtitle": "Example subtitle",
       "votes": 41,
       "color": "1acd44"
@@ -29,7 +29,7 @@
         "subtitle": "DINING"
       },
       "DELIVERY": {
-        "rating": 4.41,
+        "rating": 4.31,
         "reviewCount": 1758,
         "subtitle": "DELIVERY"
       }

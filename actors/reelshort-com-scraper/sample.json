@@ -3,24 +3,24 @@
     "recordType": "title",
     "id": "id21445681",
     "bookId": "id32611825",
-    "transportId": "047747280765297052",
-    "chapterId": "yvknfuznoq",
+    "transportId": "474992541478677181",
+    "chapterId": "id68839423",
     "title": "Example title",
     "url": "https://www.reelshort.com/example/67234",
     "cover": "https://v-img.crazymaplestudios.com/example/7917.jpg",
     "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
     "themes": [
       "Example themes",
-      "Example themes"
+      "Example themes: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "tags": [
       {
         "name": "Example name",
-        "category": "6788"
+        "category": "1428"
       },
       {
         "name": "Example name",
-        "category": "1428"
+        "category": "9807"
       }
     ],
     "chapterCount": 82,
@@ -41,7 +41,7 @@
     "chapterDescription": "Example chapter description: mock text standing in for the real value. Same field and type, made-up content.",
     "durationSec": 205,
     "hasDub": false,
-    "firstChapterId": "yvknfuznoq",
+    "firstChapterId": "id59608003",
     "firstSerialNumber": 9,
     "videoUrl": "https://v-mps.crazymaplestudios.com/example/86952",
     "videoPic": "https://v-mps.crazymaplestudios.com/example/54206",
@@ -55,6 +55,12 @@
         "photo": "https://v-mps.crazymaplestudios.com/example/78263.jpg",
         "imdbUrl": "https://www.imdb.com/example/26055",
         "profileUrl": "https://www.reelshort.com/example/15562"
+      },
+      {
+        "name": "Example name",
+        "photo": "https://v-mps.crazymaplestudios.com/example/38353.jpg",
+        "imdbUrl": "https://www.imdb.com/example/2185",
+        "profileUrl": "https://www.reelshort.com/example/1422"
       }
     ],
     "hasCast": true,

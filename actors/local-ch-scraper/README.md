@@ -1,6 +1,6 @@
 # Local.ch Scraper
 
-Pull structured company data from local.ch, including name, address, GPS, phone, email, website, hours, ratings, social links, photos, and categories. Search by category and location or use URLs. Supports Deutsch, English, Français, and Italiano.
+Scrape Local.ch Swiss business listings by category, location or URL. Extract company names, addresses, GPS coordinates, phone numbers, emails, websites, opening hours, ratings, social links, photos and categories. Supports German, English, French and Italian.
 
 **[Open Local.ch Scraper on Apify](https://apify.com/abotapi/local-ch-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -52,6 +52,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~local-ch-scraper/run-sync
 | `facetFilters` | array | local.ch filters (cuisine, diets, amen |
 | `excludeRefusesAdvertising` | boolean | Exclude businesses that refuse adverti |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -65,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/local-ch-scraper?ut
 | --- | --- |
 | `id` | string |
 | `name` | string |
-| `subtitle` | null |
+| `subtitle` | string |
 | `language` | string |
 | `entryType` | string |
 | `schemaOrgType` | string |
@@ -83,9 +89,9 @@ Full details on the [scraper page](https://apify.com/abotapi/local-ch-scraper?ut
 | `phone` | string |
 | `phoneAlt` | null |
 | `mobile` | null |
-| `fax` | string |
+| `fax` | null |
 | `email` | string |
-| `emailAlt` | string |
+| `emailAlt` | null |
 | `website` | string |
 | `whatsapp` | null |
 | `facebook` | string |
@@ -96,7 +102,7 @@ Full details on the [scraper page](https://apify.com/abotapi/local-ch-scraper?ut
 | `pinterest` | null |
 | `youtube` | null |
 | `xing` | null |
-| `foursquare` | null |
+| `foursquare` | string |
 | `phones` | list |
 | `emails` | list |
 | `socialMediaUrls` | list |

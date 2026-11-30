@@ -1,6 +1,6 @@
 # Cars.com Scraper
 
-Scrape cars.com listings by make, ZIP and radius. 90+ fields per car: price, MSRP, monthly payment, mileage, VIN, deal rating, price drop, photos, dealer name, rating and location. Search and URL modes, 11 sort orders, price/year/mileage filters, optional CARFAX flags and dealer phone.
+Scrape Cars.com listings by make, ZIP, radius or URL. Extract 90+ fields including prices, MSRP, payments, mileage, VINs, deal ratings, price drops, photos and dealer details. Supports 11 sort orders, price/year/mileage filters, optional CARFAX flags and dealer phones.
 
 **[Open Cars.com Scraper on Apify](https://apify.com/abotapi/cars-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -79,9 +79,9 @@ Full details on the [scraper page](https://apify.com/abotapi/cars-com-scraper?ut
 | `cpoIndicator` | boolean |
 | `price` | integer |
 | `priceText` | string |
-| `msrp` | null |
+| `msrp` | integer |
 | `monthlyPayment` | string |
-| `price_drop` | string |
+| `price_drop` | null |
 | `deal_rating` | string |
 | `deal_badge_text` | string |
 | `price_vs_market` | string |

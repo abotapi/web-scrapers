@@ -1,8 +1,8 @@
-# Lidl.es Products Scraper
+# Lidl Spain Scraper
 
 Scrape Lidl.es grocery and non-food products across weekly offers, tools, home, garden, kitchen, fashion, kids, sport and more. Search by keyword, department or URL. Extract prices, was-prices, discounts, package formats, images, ratings and full shopper reviews.
 
-**[Open Lidl.es Products Scraper on Apify](https://apify.com/abotapi/lidl-es-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Lidl Spain Scraper on Apify](https://apify.com/abotapi/lidl-es-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

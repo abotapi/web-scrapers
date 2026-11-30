@@ -32,7 +32,6 @@
       "submitTenders": "Example submit tenders: mock text standing in for the real value. Same field and type, made-up content.",
       "municipalNotice": "Example municipal notice: mock text standing in for the real value. Same field and type, made-up content.",
       "noticeConditions": [
-        "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content.",
         "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content."
       ],
       "geo": "28.765406,-00.5087131",

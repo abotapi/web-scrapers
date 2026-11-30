@@ -83,12 +83,12 @@ Full details on the [scraper page](https://apify.com/abotapi/avito-auto-listings
 | `sellerRating` | null |
 | `sellerReviewsCount` | null |
 | `sellerSince` | string |
-| `viewsCount` | integer |
-| `todayViews` | integer |
+| `viewsCount` | null |
+| `todayViews` | null |
 | `postedDateFull` | string |
 | `attributes` | object |
-| `lat` | float |
-| `lng` | float |
+| `lat` | null |
+| `lng` | null |
 
 ---
 

@@ -1,8 +1,8 @@
-# Domclick RU Property Scraper
+# Domclick.ru Scraper
 
-Extract property listings from domclick.ru, one of Russia’s largest real estate portals. Search by city or use listing/search URLs. Returns 70+ fields including price, area, rooms, floor, address, GPS, metro info, photos, seller and agency details, developer data, discounts, and mortgage flags.
+Scrape Domclick.ru real estate listings across Russia by city or URL. Extract 70+ fields including prices, area, rooms, floors, addresses, GPS, metro details, photos, sellers, agencies, developers, discounts and mortgage options. Supports listing and search URLs.
 
-**[Open Domclick RU Property Scraper on Apify](https://apify.com/abotapi/domclick-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Domclick.ru Scraper on Apify](https://apify.com/abotapi/domclick-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -76,7 +76,7 @@ Full details on the [scraper page](https://apify.com/abotapi/domclick-scraper?ut
 | `squarePrice` | integer |
 | `monthlyPayment` | integer |
 | `currency` | string |
-| `area` | integer |
+| `area` | float |
 | `rooms` | integer |
 | `roomsOffered` | integer |
 | `floor` | integer |
@@ -86,23 +86,23 @@ Full details on the [scraper page](https://apify.com/abotapi/domclick-scraper?ut
 | `address` | string |
 | `latitude` | float |
 | `longitude` | float |
-| `nearestSubway` | string |
-| `subwayWalkMinutes` | integer |
-| `subways` | list |
+| `nearestSubway` | null |
+| `subwayWalkMinutes` | null |
+| `subways` | null |
 | `description` | string |
 | `photoCount` | integer |
 | `photos` | list |
 | `hasVideo` | boolean |
-| `complexId` | null |
-| `complexName` | null |
-| `complexSlug` | null |
-| `buildingReleased` | null |
-| `buildingEndYear` | null |
-| `buildingEndQuarter` | null |
+| `complexId` | integer |
+| `complexName` | string |
+| `complexSlug` | string |
+| `buildingReleased` | boolean |
+| `buildingEndYear` | integer |
+| `buildingEndQuarter` | integer |
 | `sellerName` | string |
-| `sellerCasId` | null |
-| `sellerExperience` | null |
-| `sellerPhotoUrl` | null |
+| `sellerCasId` | integer |
+| `sellerExperience` | integer |
+| `sellerPhotoUrl` | string |
 | `isAgent` | boolean |
 | `isAgency` | boolean |
 | `isSbolVerified` | boolean |

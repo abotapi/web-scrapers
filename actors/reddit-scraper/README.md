@@ -54,7 +54,7 @@ Full details on the [scraper page](https://apify.com/abotapi/reddit-scraper?utm_
 | `permalink` | string |
 | `url` | string |
 | `score` | integer |
-| `upvote_ratio` | float |
+| `upvote_ratio` | integer |
 | `num_comments` | integer |
 | `num_crossposts` | null |
 | `selftext` | string |

@@ -1,14 +1,14 @@
 [
   {
-    "id": "05892936",
-    "sku": "380311",
+    "id": "40077684",
+    "sku": "383454",
     "url": "https://www.currys.co.uk/example/51610",
     "title": "Example title",
     "brand": "JVC",
-    "price": 217.59,
-    "wasPrice": null,
-    "discount": null,
-    "discountPercent": null,
+    "price": 878,
+    "wasPrice": 102.19,
+    "discount": 8.46,
+    "discountPercent": 9.56,
     "currency": "GBP",
     "availabilityStatus": "InStock",
     "searchUrl": "https://www.currys.co.uk/example/1630",
@@ -17,8 +17,8 @@
       "Example categories",
       "Televisions"
     ],
-    "ean": "2666015728512",
-    "rating": 5.37,
+    "ean": "3252090512095",
+    "rating": 5.61,
     "reviewCount": 46,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "images": [
@@ -40,31 +40,96 @@
     "priceValidUntil": "2026-01-15",
     "carePlans": [
       {
-        "id": "03140",
+        "id": "34488",
         "name": "Example name",
-        "price": 1.92,
-        "currency": "GBP"
-      },
-      {
-        "id": "40917",
-        "name": "Example name",
-        "price": 85,
+        "price": 68,
         "currency": "GBP"
       }
     ],
     "financeOptions": [
       {
         "frequency": "monthly",
-        "amount": 5.5,
+        "amount": 4.18,
         "apr": 30.8,
         "installments": 75,
         "currency": "GBP"
       },
       {
         "frequency": "Example frequency",
-        "amount": 217.59,
+        "amount": 218,
         "apr": 0,
         "installments": 1,
+        "currency": "GBP"
+      }
+    ],
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "id": "56915101",
+    "sku": "411103",
+    "url": "https://www.currys.co.uk/example/41814",
+    "title": "Example title",
+    "brand": "LG",
+    "price": 721,
+    "wasPrice": null,
+    "discount": null,
+    "discountPercent": null,
+    "currency": "GBP",
+    "availabilityStatus": "InStock",
+    "searchUrl": "https://www.currys.co.uk/example/47781",
+    "imageUrl": "https://media.currys.biz/example/62126.jpg",
+    "categories": [
+      "Example categories",
+      "Televisions"
+    ],
+    "ean": "5293000008821",
+    "rating": 4.12,
+    "reviewCount": 20,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "images": [
+      "https://media.currys.biz/example/65398.jpg",
+      "https://media.currys.biz/example/58187.jpg"
+    ],
+    "specs": [
+      {
+        "group": "Example group",
+        "name": "Example name",
+        "value": "Example value"
+      },
+      {
+        "group": "Example group",
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ],
+    "priceValidUntil": "2026-01-15",
+    "carePlans": [
+      {
+        "id": "76106",
+        "name": "Example name",
+        "price": 2.5,
+        "currency": "GBP"
+      },
+      {
+        "id": "60695",
+        "name": "Example name",
+        "price": 46,
+        "currency": "GBP"
+      }
+    ],
+    "financeOptions": [
+      {
+        "frequency": "monthly",
+        "amount": 7.98,
+        "apr": 32.89,
+        "installments": 72,
+        "currency": "GBP"
+      },
+      {
+        "frequency": "Example frequency",
+        "amount": 980,
+        "apr": 0,
+        "installments": 9,
         "currency": "GBP"
       }
     ],

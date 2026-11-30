@@ -2,8 +2,8 @@
   {
     "kind": "product",
     "productId": "id43243861",
-    "parentSku": "058013521",
-    "sku": "274272686",
+    "parentSku": "692672715",
+    "sku": "046973137",
     "name": "Example name",
     "nameEnglish": "Example name english",
     "brand": "Prada",
@@ -12,7 +12,7 @@
     "market": "AE",
     "language": "en",
     "currency": "AED",
-    "price": 6140,
+    "price": 69140,
     "originalPrice": null,
     "discountPercent": null,
     "isOnSale": false,
@@ -24,36 +24,19 @@
     "variantCount": 9,
     "variants": [
       {
-        "variantSku": "056658600",
+        "variantSku": "608498067",
         "size": "Example size",
         "sizeCodeId": 475,
-        "variantPrice": 8485,
+        "variantPrice": 35485,
         "variantOriginalPrice": null,
         "variantInStock": true,
         "stockQuantity": 9,
         "isReturnable": true
       }
     ],
-    "sizeType": "colorOnlySimple",
-    "color": "Brown",
-    "colors": [
-      {
-        "productId": "id43243861",
-        "color": "Brandy",
-        "hex": "Example hex",
-        "url": "https://www.ounass.ae/example/77127",
-        "image": "https://ounass-ae.atgcdn.ae/example/89338.jpg",
-        "inStock": true
-      },
-      {
-        "productId": "id80582173",
-        "color": "Blue",
-        "hex": "Example hex",
-        "url": "https://www.ounass.ae/example/63255",
-        "image": "https://ounass-ae.atgcdn.ae/example/63103.jpg",
-        "inStock": true
-      }
-    ],
+    "sizeType": "Example size type",
+    "color": "Black",
+    "colors": [],
     "categoryPath": "Example category path",
     "division": "Example division",
     "group": "Example group",
@@ -68,7 +51,7 @@
     "isExclusive": false,
     "isClearance": false,
     "isPromotion": false,
-    "wishlistCount": 54,
+    "wishlistCount": 9,
     "image": "https://ounass-ae.atgcdn.ae/example/89338.jpg"
   }
 ]

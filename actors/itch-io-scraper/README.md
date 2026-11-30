@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/itch-io-scraper?utm
 | `developerUrl` | string |
 | `developerSlug` | string |
 | `developerId` | integer |
-| `shortText` | null |
+| `shortText` | string |
 | `coverImageUrl` | string |
 | `genre` | null |
 | `platforms` | list |
@@ -74,10 +74,10 @@ Full details on the [scraper page](https://apify.com/abotapi/itch-io-scraper?utm
 | `ratingCount` | null |
 | `scrapedAt` | string |
 | `sourceUrl` | string |
-| `priceUsd` | null |
-| `priceLabel` | null |
+| `priceUsd` | float |
+| `priceLabel` | string |
 | `isOnSale` | boolean |
-| `salePercent` | null |
+| `salePercent` | integer |
 | `recordId` | string |
 
 ---

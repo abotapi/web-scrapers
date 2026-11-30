@@ -69,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hotpepper-jp-scrape
 | `cardAccepted` | boolean |
 | `smokingPolicy` | string |
 | `dinnerBudget` | string |
-| `lunchBudget` | string |
+| `lunchBudget` | null |
 | `budgetDetail` | string |
 | `access` | string |
 | `accessFull` | string |

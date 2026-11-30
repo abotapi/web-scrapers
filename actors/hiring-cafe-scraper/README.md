@@ -48,6 +48,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hiring-cafe-scraper/run-s
 | `maxItems` | integer | Maximum jobs |
 | `fetchDetails` | boolean | Fetch full job descriptions |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -71,34 +77,26 @@ Full details on the [scraper page](https://apify.com/abotapi/hiring-cafe-scraper
 | `job_information` | object |
 | `v5_processed_job_data` | object |
 | `v5_processed_company_data` | object |
-| `_geoloc` | list |
 | `job_title` | string |
 | `employment_types` | list |
-| `role_type` | string |
-| `job_category` | string |
-| `seniority` | string |
 | `workplace_type` | string |
 | `location` | string |
-| `employer_type` | string |
 | `salary_currency` | string |
 | `posted_at` | string |
 | `company_name` | string |
-| `company_website` | string |
 | `company_tagline` | string |
-| `company_industry` | string |
-| `min_years_experience` | integer |
-| `education_required` | list |
-| `certifications` | list |
+| `salary_min` | integer |
+| `salary_max` | integer |
+| `salary_frequency` | string |
 | `technical_tools` | list |
-| `languages` | list |
-| `security_clearance` | string |
-| `benefits` | list |
-| `physical_requirements` | object |
-| `company_employees` | integer |
-| `company_founded` | integer |
-| `company_hq_country` | string |
+| `yearly_min_compensation` | integer |
+| `yearly_max_compensation` | integer |
 | `workplace_cities` | list |
 | `workplace_states` | list |
+| `workplace_countries` | list |
+| `core_job_title` | string |
+| `requirements_summary` | string |
+| `detailFetched` | boolean |
 
 ---
 

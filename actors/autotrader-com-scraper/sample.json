@@ -22,7 +22,7 @@
     "priceLabel": "Example price label",
     "dealIndicator": "Example deal indicator",
     "kbbFairPurchasePrice": 22722,
-    "kbbPriceDelta": 762,
+    "kbbPriceDelta": -762,
     "kbbPriceLow": 14560,
     "kbbPriceHigh": 85933,
     "isReducedPrice": false,

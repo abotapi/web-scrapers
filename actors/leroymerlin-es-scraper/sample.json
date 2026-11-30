@@ -16,7 +16,7 @@
     "sellerName": "Example seller name",
     "sellerType": "Example seller type",
     "offerType": "NEW",
-    "rating": 5.19,
+    "rating": 5.18,
     "totalOfferCount": 6,
     "sellersComposition": "6p_only",
     "sponsored": false,
@@ -54,7 +54,7 @@
     "reviewCount": 474,
     "inStock": true,
     "reviews": {
-      "averageRating": 5.69,
+      "averageRating": 5.68,
       "totalReviewCount": 684,
       "items": [
         {

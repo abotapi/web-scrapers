@@ -1,47 +1,51 @@
 [
   {
     "id": "Example id",
-    "marketId": "551.546223339",
-    "kind": "prop",
-    "marketType": "Example market type",
-    "marketName": "Example market name",
-    "marketStatus": "OPEN",
-    "numberOfRunners": 87,
-    "numberOfWinners": 6,
-    "bettingType": "ODDS",
-    "eventTypeId": 2546,
-    "sport": "Example sport",
-    "competition": "NFL",
-    "eventId": "79586899",
+    "eventId": "94390589",
     "matchup": "Example matchup",
+    "home": "Example home",
+    "away": "Example away",
+    "homeAbbr": "SF",
+    "awayAbbr": "SEA",
+    "homeLogo": "https://assets.sportsbook.fanduel.com/example/61172.jpg",
+    "awayLogo": "https://assets.sportsbook.fanduel.com/example/31551.jpg",
     "kickoffTime": "2026-01-15T10:00:00Z",
     "inplay": false,
-    "selections": [
-      {
-        "name": null,
-        "selectionId": 13681444,
-        "handicap": 0,
-        "status": "ACTIVE",
-        "side": null,
-        "odds": {
-          "decimal": 1.36,
-          "fractional": "29/246",
-          "american": -3542
+    "competitionId": 12890284,
+    "competition": "NFL",
+    "sport": "Example sport",
+    "moneyline": {
+      "marketId": "222.691598782",
+      "marketName": "Example market name",
+      "selections": [
+        {
+          "name": null,
+          "selectionId": 91444,
+          "handicap": 0,
+          "status": "ACTIVE",
+          "side": null,
+          "odds": {
+            "decimal": 2.35,
+            "fractional": "517/870",
+            "american": -842
+          }
+        },
+        {
+          "name": null,
+          "selectionId": 78292994,
+          "handicap": 0,
+          "status": "ACTIVE",
+          "side": null,
+          "odds": {
+            "decimal": 4,
+            "fractional": "695/479",
+            "american": 564
+          }
         }
-      },
-      {
-        "name": null,
-        "selectionId": 78292994,
-        "handicap": 0,
-        "status": "ACTIVE",
-        "side": null,
-        "odds": {
-          "decimal": 1.49,
-          "fractional": "559/423",
-          "american": -564
-        }
-      }
-    ],
+      ]
+    },
+    "spread": null,
+    "total": null,
     "oddsTimestamp": "2026-01-15T10:00:00Z",
     "url": "https://sportsbook.fanduel.com/example/87397",
     "detailFetched": false

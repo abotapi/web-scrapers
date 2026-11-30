@@ -7,7 +7,7 @@
     "adId": "4179272811",
     "title": "Example title",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionHtml": null,
     "categorySpecificDescription": "Example category specific description: mock text standing in for the real value. Same field and type, made-up content.",
     "category_specific_description": "Example category_specific_description: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.marktplaats.nl/example/24597",

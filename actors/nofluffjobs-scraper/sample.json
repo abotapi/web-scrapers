@@ -1,37 +1,49 @@
 [
   {
-    "id": "senior-manual-tester-rits-center-warszawa-1",
-    "reference": "8cnu3ifm",
-    "title": "Example title",
+    "id": "data-bi-architect-german-c8-ms-fabric-power-bi-snowflake-polcode-remote",
+    "reference": "VRKCAINI",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://nofluffjobs.com/example/49711",
     "region": "pl",
     "regions": [
       "pl"
     ],
     "companyName": "Example company name",
-    "companyLogo": "Example company logo: mock text standing in for the real value. Same field and type, made-up content.",
-    "category": "testing",
+    "companyLogo": "Example company logo",
+    "category": "Example category",
     "seniority": [
       "Example seniority"
     ],
     "technology": null,
-    "remote": false,
+    "remote": true,
     "fullyRemote": false,
     "remotePercent": 2,
     "cities": [
+      "Example cities",
       "Example cities"
     ],
     "locations": [
       {
+        "city": "Remote",
+        "street": null,
+        "postalCode": null,
+        "countryCode": null,
+        "country": null,
+        "province": null,
+        "latitude": null,
+        "longitude": null,
+        "url": "id3849711"
+      },
+      {
         "city": "Warszawa",
         "street": "Example street",
-        "postalCode": "",
+        "postalCode": "60-360",
         "countryCode": "POL",
         "country": "Poland",
         "province": null,
-        "latitude": 43.35,
-        "longitude": 19.95,
-        "url": "id3849711"
+        "latitude": 44.39,
+        "longitude": 25.18,
+        "url": "id82956092"
       }
     ],
     "salaryFrom": 38124,
@@ -52,11 +64,11 @@
     "posted": 8568058686996,
     "renewed": 7132295186925,
     "lastActivity": 1075966555016,
-    "onlineInterviewAvailable": false,
+    "onlineInterviewAvailable": true,
     "highlighted": false,
     "topInSearch": false,
-    "companySize": "973 - 206",
-    "companyVideo": "",
+    "companySize": "41 - 460",
+    "companyVideo": "https://www.youtube.com/example/6647",
     "companyProfileUrl": "https://nofluffjobs.com/example/11419",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "position": "",
@@ -68,14 +80,34 @@
       {
         "name": "Example name",
         "type": "main"
+      },
+      {
+        "name": "Example name",
+        "type": "main"
       }
     ],
-    "requirementsNice": [],
+    "requirementsNice": [
+      {
+        "name": "Example name",
+        "type": "main"
+      },
+      {
+        "name": "Example name",
+        "type": "main"
+      }
+    ],
     "requirementLanguages": [
-      "pl"
+      "pl",
+      "en"
     ],
     "requirementsDescription": "Example requirements description: mock text standing in for the real value. Same field and type, made-up content.",
-    "benefits": [],
-    "officePerks": []
+    "benefits": [
+      "Example benefits",
+      "Example benefits"
+    ],
+    "officePerks": [
+      "Example office perks",
+      "Example office perks"
+    ]
   }
 ]

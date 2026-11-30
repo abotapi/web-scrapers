@@ -82,9 +82,9 @@ Full details on the [scraper page](https://apify.com/abotapi/depop-scraper?utm_s
 | `isBoosted` | boolean |
 | `boostedAt` | string |
 | `isSold` | null |
-| `price` | integer |
+| `price` | float |
 | `totalPrice` | float |
-| `buyerFee` | float |
+| `buyerFee` | integer |
 | `tax` | integer |
 | `taxType` | string |
 | `shippingCost` | float |
@@ -95,8 +95,8 @@ Full details on the [scraper page](https://apify.com/abotapi/depop-scraper?utm_s
 | `priceType` | null |
 | `currency` | string |
 | `isReduced` | boolean |
-| `discountPercentage` | null |
-| `originalPriceBeforeDiscount` | null |
+| `discountPercentage` | integer |
+| `originalPriceBeforeDiscount` | integer |
 | `hasBuyerFee` | boolean |
 | `hasTax` | boolean |
 | `hasShippingPrice` | boolean |

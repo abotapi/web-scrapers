@@ -16,10 +16,10 @@
     "externalApplyUrl": null,
     "applyUrlIsExternal": false,
     "applyUrlDomain": "Example apply url domain",
-    "companyWebsiteUrl": "https://vertican.com/example/21375",
-    "companyWebsiteDomain": "vertican.com",
-    "companyLogoUrl": "https://wwr-pro.s3.amazonaws.com/example/69572.jpg",
-    "headquarters": "Example headquarters",
+    "companyWebsiteUrl": "https://oneimaging.com/example/21375",
+    "companyWebsiteDomain": "oneimaging.com",
+    "companyLogoUrl": null,
+    "headquarters": null,
     "locationText": "Example location text",
     "region": "Example region",
     "regionSlug": "Example region slug",
@@ -46,7 +46,7 @@
       "Example tags",
       "python"
     ],
-    "seniorityLevel": "Senior",
+    "seniorityLevel": null,
     "postedAt": "2026-01-15T10:00:00Z"
   }
 ]

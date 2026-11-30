@@ -31,10 +31,10 @@
     },
     "salary": {
       "rawText": "Example raw text",
-      "min": null,
-      "max": 16.27,
+      "min": 94205,
+      "max": 75818,
       "currency": "GBP",
-      "period": "hour"
+      "period": "year"
     },
     "workFromHome": null,
     "skills": [],

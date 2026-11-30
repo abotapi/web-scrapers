@@ -1,21 +1,21 @@
 [
   {
     "hotelId": "+1 555 0100",
-    "name": "Example name",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "starRating": 7,
-    "reviewScore": 11.56,
+    "reviewScore": 11.44,
     "reviewScoreLabel": "Example review score label",
-    "reviewCount": 839,
+    "reviewCount": 9839,
     "reviewTags": [
       "Example review tags",
       "Example review tags"
     ],
     "address": "Example address",
-    "lat": 43.57,
-    "lng": 152.38,
-    "priceCurrent": 25,
+    "lat": 43.36,
+    "lng": 152.34,
+    "priceCurrent": 925,
     "priceOriginal": 856,
-    "priceTotalWithTaxes": 33,
+    "priceTotalWithTaxes": 753,
     "discountPercent": 36,
     "discountLabel": "Example discount label",
     "currency": "USD",
@@ -43,12 +43,12 @@
     "nearbyPlaces": [
       {
         "name": "Example name",
-        "type": "scenic",
+        "type": "airport",
         "distance": "Example distance"
       },
       {
         "name": "Example name",
-        "type": "scenic",
+        "type": "station",
         "distance": "Example distance"
       }
     ],
@@ -58,16 +58,16 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "rooms": [
       {
-        "roomId": "3470669921",
+        "roomId": "7046993926",
         "roomName": "Example room name",
         "mealInfo": null,
         "cancelInfo": "Example cancel info",
         "guestCountInfo": "Example guest count info",
         "roomPrice": {
-          "current": 96,
+          "current": 726,
           "original": 776,
           "currency": "USD",
-          "taxesAndFeesTotal": 77
+          "taxesAndFeesTotal": 977
         },
         "roomPromotions": [
           "Example room promotions"
@@ -83,35 +83,35 @@
     "confirmInfo": null,
     "reviews": [
       {
-        "reviewId": "6316102437",
-        "reviewRatingOverall": 30,
+        "reviewId": "4301306989",
+        "reviewRatingOverall": 11.4,
         "reviewRatingLocation": 48,
         "reviewRatingFacility": 48,
-        "reviewRatingService": 44,
+        "reviewRatingService": 8,
         "reviewRatingRoom": 57,
-        "reviewCommentLevel": "Outstanding",
+        "reviewCommentLevel": "Amazing",
         "reviewContent": "Example review content: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewLanguage": "en",
-        "reviewTranslatedContent": null,
+        "reviewLanguage": "zh",
+        "reviewTranslatedContent": "Example review translated content: mock text standing in for the real value. Same field and type, made-up content.",
         "reviewCreateDate": "2026-01-15T10:00:00Z",
         "reviewCheckinDate": "2026-01-15T10:00:00Z",
-        "reviewTravelType": "Couple",
+        "reviewTravelType": "Family",
         "reviewRecommend": true,
         "reviewImages": [
           "https://ak-d.tripcdn.com/example/52246.jpg",
           "https://ak-d.tripcdn.com/example/48684.jpg"
         ],
         "reviewVideos": [],
-        "reviewerNickname": "Example reviewer nickname",
-        "reviewerRegion": "",
+        "reviewerNickname": "gaofeideying9445",
+        "reviewerRegion": "Example reviewer region",
         "reviewerAvatarUrl": "https://ak-d.tripcdn.com/example/43738.jpg",
         "reviewerLevel": "Example reviewer level",
-        "reviewUsefulCount": 2,
+        "reviewUsefulCount": 0,
         "reviewSourceName": "Example review source name",
         "reviewOwnerReply": null,
         "reviewHotelId": "+1 555 0100",
         "reviewRoomName": "Example review room name",
-        "reviewerCommentCount": 5,
+        "reviewerCommentCount": 95,
         "reviewSubScores": [
           {
             "name": "Example name",
@@ -124,18 +124,18 @@
         ],
         "reviewReplyContent": "Example review reply content: mock text standing in for the real value. Same field and type, made-up content.",
         "reviewReplyTranslatedContent": null,
-        "reviewReplyLanguage": "en",
+        "reviewReplyLanguage": "zh",
         "reviewReplyDate": "2026-01-15T10:00:00Z"
       }
     ],
     "reviewCount_pushed": 5,
-    "aggregateTotalReviewCount": 432,
+    "aggregateTotalReviewCount": 6732,
     "aggregateRatingBreakdown": {
-      "overall": 12.03,
-      "location": 6.88,
-      "facility": 6.79,
-      "service": 7.14,
-      "room": 7.87
+      "overall": 11.9,
+      "location": 7.1,
+      "facility": 6.64,
+      "service": 1,
+      "room": 7.79
     },
     "aggregateCommentTags": [
       "Example aggregate comment tags",

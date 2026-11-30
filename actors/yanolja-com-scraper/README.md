@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/yanolja-com-scraper
 | `ratingCountFromFd` | integer |
 | `priceRange` | string |
 | `lowestPriceKrw` | integer |
-| `overnightPriceKrw` | null |
+| `overnightPriceKrw` | integer |
 | `dayUsePriceKrw` | integer |
 | `overnightSoldOut` | boolean |
 | `dayUseSoldOut` | boolean |

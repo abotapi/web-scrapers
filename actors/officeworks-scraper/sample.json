@@ -18,7 +18,7 @@
     "categoryPath": "Example category path",
     "availableStates": [
       "NSW",
-      "QLD"
+      "VIC"
     ],
     "isAvailableInStore": true,
     "availableOnline": true,

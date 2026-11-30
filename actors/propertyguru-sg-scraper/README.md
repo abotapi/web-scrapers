@@ -62,6 +62,7 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-sg-scr
 | `address` | string |
 | `short_address` | string |
 | `listing_type` | string |
+| `property_type` | string |
 | `property_type_group` | string |
 | `property_type_text` | string |
 | `project_legacy_id` | integer |
@@ -69,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-sg-scr
 | `price_formatted` | string |
 | `currency` | string |
 | `price_psf` | string |
-| `price_label` | string |
+| `price_label` | null |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `floor_area` | integer |
@@ -96,7 +97,6 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-sg-scr
 | `image_count` | integer |
 | `url` | string |
 | `status` | string |
-| `description` | string |
 
 ---
 

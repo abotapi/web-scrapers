@@ -102,7 +102,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gasbuddy-com-scrape
 | `topSpotters` | list |
 | `priceTrend` | list |
 | `offers` | list |
-| `cardPaymentAvailable` | null |
+| `cardPaymentAvailable` | boolean |
 
 ---
 

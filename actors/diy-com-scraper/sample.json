@@ -1,0 +1,71 @@
+[
+  {
+    "kind": "product",
+    "ean": "3219385305826",
+    "sku": "7362584085702",
+    "seoId": "1113278_bq",
+    "name": "Example name",
+    "shortName": "Example short name",
+    "brand": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "features": [],
+    "infoBullets": [
+      "Example info bullets"
+    ],
+    "specifications": [
+      {
+        "name": "Example name",
+        "value": "Example value"
+      },
+      {
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ],
+    "price": 7.82,
+    "priceExVat": 5.28,
+    "originalPrice": null,
+    "saving": null,
+    "savingExVat": null,
+    "discountPercentage": null,
+    "currency": "GBP",
+    "vatRate": 44,
+    "unitOfMeasure": "Each",
+    "rating": 5.47,
+    "reviewCount": 21,
+    "image": "https://media.diy.com/example/28398.jpg",
+    "images": [
+      "https://media.diy.com/example/13251.jpg",
+      "https://media.diy.com/example/61574.jpg"
+    ],
+    "url": "https://www.diy.com/example/4976",
+    "category": "Hammers",
+    "categoryId": "diy6750023",
+    "categories": [
+      "Hammers"
+    ],
+    "categoryIds": [
+      "diy5853481"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Example name",
+        "url": "https://www.diy.com/example/4976"
+      },
+      {
+        "name": "Example name",
+        "url": "https://www.diy.com/example/308"
+      }
+    ],
+    "sellerName": "Example seller name",
+    "sellerId": null,
+    "offerId": null,
+    "isMarketplace": false,
+    "productStatus": "Available",
+    "purchasable": true,
+    "promotions": [],
+    "merchandisingTags": [],
+    "multiSku": false,
+    "multiSkuVariants": []
+  }
+]

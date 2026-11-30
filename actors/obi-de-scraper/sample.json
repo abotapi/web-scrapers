@@ -1,12 +1,12 @@
 [
   {
-    "productId": "6911557942208",
-    "sku": "9160278089491",
+    "productId": "4078189853436",
+    "sku": "1572102905967",
     "name": "Example name",
-    "brand": "Einhell",
-    "category": "Example category",
+    "brand": "Sonstige",
+    "category": "Ventilatoren",
     "url": "https://www.obi.de/example/12202",
-    "price": 107.06,
+    "price": 19.34,
     "currency": "EUR",
     "originalPrice": null,
     "originalPriceType": null,
@@ -15,8 +15,8 @@
     "isOnSpecial": false,
     "unitPrice": null,
     "unitPriceUnit": null,
-    "rating": 4.13,
-    "reviewCount": 14,
+    "rating": 3.76,
+    "reviewCount": 5,
     "onlineAvailable": true,
     "inStock": true,
     "onlineAvailabilityStatus": "BESTELLBAR",
@@ -27,12 +27,12 @@
       "https://bilder.obi.de/example/82418.jpg"
     ],
     "reviews": {
-      "averageRating": 4.61,
-      "totalReviewCount": 42,
+      "averageRating": 4.2,
+      "totalReviewCount": 6,
       "ratingDistribution": [
         {
           "rating": 8,
-          "count": 58
+          "count": 4
         },
         {
           "rating": 2,

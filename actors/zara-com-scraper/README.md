@@ -80,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zara-com-scraper?ut
 | `extraInfo` | object |
 | `relatedProducts` | list |
 | `firstVisibleDate` | null |
-| `price` | integer |
+| `price` | float |
 | `oldPrice` | null |
 | `originalPrice` | null |
 | `discountPercent` | null |

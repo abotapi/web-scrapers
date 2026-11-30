@@ -99,7 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/netshoes-scraper?ut
 | `featuredImage` | string |
 | `images` | list |
 | `videos` | list |
-| `rating` | float |
+| `rating` | integer |
 
 ---
 

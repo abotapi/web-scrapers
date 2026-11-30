@@ -11,7 +11,7 @@
     ],
     "category": "Example category",
     "url": "https://www.mediamarkt.de/example/33732",
-    "rating": 5.12,
+    "rating": 5.13,
     "reviewCount": 38,
     "isMarketplace": false,
     "price": 637,
@@ -37,17 +37,17 @@
     "imageUrl": "https://assets.mmsrg.com/example/98166.jpg",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "reviews": {
-      "averageRating": 3.9,
+      "averageRating": 3.91,
       "totalReviewCount": 63,
       "items": [
         {
-          "id": "6951421605",
+          "id": "9251009659",
           "rating": 3,
           "title": "Example title",
           "text": "Example text",
           "date": "2026-01-15T10:00:00Z",
           "isVerifiedPurchaser": true,
-          "reviewerName": "Example reviewer name",
+          "reviewerName": "sani060",
           "syndicationSource": null
         }
       ]

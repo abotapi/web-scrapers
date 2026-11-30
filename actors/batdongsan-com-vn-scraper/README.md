@@ -62,12 +62,12 @@ Full details on the [scraper page](https://apify.com/abotapi/batdongsan-com-vn-s
 | `priceValue` | integer |
 | `priceUnit` | string |
 | `pricePerM2` | integer |
-| `area` | float |
+| `area` | integer |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `direction` | string |
-| `balconyDirection` | string |
-| `furniture` | string |
+| `direction` | null |
+| `balconyDirection` | null |
+| `furniture` | null |
 | `locationText` | string |
 | `city` | string |
 | `district` | string |

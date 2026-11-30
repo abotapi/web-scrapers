@@ -1,6 +1,6 @@
 [
   {
-    "id": "6145909369",
+    "id": "4211952647",
     "url": "https://domclick.ru/example/67312",
     "offerType": "flat",
     "dealType": "sale",
@@ -10,33 +10,19 @@
     "squarePrice": 147254,
     "monthlyPayment": 660126,
     "currency": "RUB",
-    "area": 49,
-    "rooms": 1,
+    "area": 20.93,
+    "rooms": 0,
     "roomsOffered": 0,
     "floor": 8,
     "totalFloors": 74,
     "buildYear": 2393,
     "isApartment": false,
     "address": "Example address",
-    "latitude": 61.71,
-    "longitude": 29.39,
-    "nearestSubway": "Example nearest subway",
-    "subwayWalkMinutes": 27,
-    "subways": [
-      {
-        "name": "Example name",
-        "lineColors": [
-          "Example line colors"
-        ],
-        "walkMinutes": 94,
-        "distanceKind": 1,
-        "isUnderConstruction": false,
-        "readyInYear": null,
-        "distanceKm": null,
-        "lineName": null,
-        "transportMinutes": null
-      }
-    ],
+    "latitude": 61.64,
+    "longitude": 29.53,
+    "nearestSubway": null,
+    "subwayWalkMinutes": null,
+    "subways": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoCount": 80,
     "photos": [
@@ -44,18 +30,18 @@
       "https://img.dmclk.ru/example/77914.jpg"
     ],
     "hasVideo": false,
-    "complexId": null,
-    "complexName": null,
-    "complexSlug": null,
-    "buildingReleased": null,
-    "buildingEndYear": null,
-    "buildingEndQuarter": null,
+    "complexId": 682447,
+    "complexName": "Example complex name",
+    "complexSlug": "id79037736",
+    "buildingReleased": true,
+    "buildingEndYear": 4871,
+    "buildingEndQuarter": 4,
     "sellerName": "Example seller name",
-    "sellerCasId": null,
-    "sellerExperience": null,
-    "sellerPhotoUrl": null,
-    "isAgent": false,
-    "isAgency": false,
-    "isSbolVerified": true
+    "sellerCasId": 79938872,
+    "sellerExperience": 78,
+    "sellerPhotoUrl": "https://img.dmclk.ru/example/71620.jpg",
+    "isAgent": true,
+    "isAgency": true,
+    "isSbolVerified": false
   }
 ]

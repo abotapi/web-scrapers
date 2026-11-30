@@ -58,7 +58,6 @@ Full details on the [scraper page](https://apify.com/abotapi/walgreens-com?utm_s
 | `articleId` | string |
 | `hairToolType` | string |
 | `size` | list |
-| `toothPasteAttribute` | string |
 | `storeInv` | string |
 | `fulfillerType` | string |
 | `webExclusive` | string |
@@ -95,6 +94,7 @@ Full details on the [scraper page](https://apify.com/abotapi/walgreens-com?utm_s
 | `temperatureCode` | list |
 | `gtin` | string |
 | `shipToStoreInd` | string |
+| `oddEnabled` | boolean |
 
 ---
 

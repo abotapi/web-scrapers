@@ -1,38 +1,32 @@
 [
   {
-    "productId": "383218342",
-    "variationId": "5195554780",
-    "articleNumber": "92410637",
+    "productId": "cs7mgy7pm",
+    "variationId": "s2wh890tikul",
+    "articleNumber": "s6wh671t",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Example brand",
+    "brand": "HOMAVO",
     "url": "https://www.otto.de/example/92532",
     "image": "https://i.otto.de/example/68309.jpg",
     "images": [
       "https://i.otto.de/example/38997.jpg",
       "https://i.otto.de/example/27128.jpg"
     ],
-    "price": 729.59,
+    "price": 767.99,
     "currency": "EUR",
-    "originalPrice": 947,
+    "originalPrice": 1462.99,
     "discountPercent": 54,
     "isOnSpecial": true,
     "promoLabel": "Example promo label",
     "availability": "AVAILABLE",
     "availabilityText": "Example availability text",
     "rating": 4.54,
-    "reviewCount": 409,
+    "reviewCount": 49,
     "variants": [
       {
-        "variationId": "7459785622",
-        "color": "beige",
-        "hexCode": "cdc1bc",
-        "selected": false
-      },
-      {
-        "variationId": "7606569673",
-        "color": "olive",
-        "hexCode": "313c76",
-        "selected": false
+        "variationId": "s2wh890tikul",
+        "color": "unknown",
+        "hexCode": null,
+        "selected": true
       }
     ],
     "category": null,
@@ -46,29 +40,14 @@
     "returnPolicy": null,
     "reviews": {
       "averageRating": 3.24,
-      "reviewCount": 409,
-      "items": [
-        {
-          "reviewId": "id19181106",
-          "rating": 5,
-          "verifiedPurchase": null,
-          "author": null,
-          "location": null,
-          "date": null,
-          "title": null,
-          "body": null,
-          "helpfulVotes": null,
-          "helpfulVotesTotal": null,
-          "variantPurchased": null,
-          "seller": null
-        }
-      ]
+      "reviewCount": 49,
+      "items": []
     },
     "link": "https://www.otto.de/example/1439",
     "priceCurrency": "EUR",
     "aggregateRating": {
       "ratingValue": 5.67,
-      "reviewCount": 409
+      "reviewCount": 49
     }
   }
 ]

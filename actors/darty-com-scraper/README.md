@@ -58,14 +58,14 @@ Full details on the [scraper page](https://apify.com/abotapi/darty-com-scraper?u
 | `name` | string |
 | `brand` | string |
 | `category` | string |
-| `price` | float |
+| `price` | integer |
 | `currency` | string |
-| `originalPrice` | float |
+| `originalPrice` | integer |
 | `discountAmount` | integer |
 | `discountPercent` | integer |
 | `isOnSpecial` | boolean |
 | `promoLabel` | string |
-| `rating` | null |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `inStock` | boolean |
 | `condition` | string |

@@ -1,7 +1,7 @@
 [
   {
-    "id": "9831906336",
-    "sku": "796295",
+    "id": "2076499138",
+    "sku": "5947320",
     "title": "Example title",
     "variantLabel": "",
     "url": "https://www.douglas.de/example/85272",
@@ -9,18 +9,18 @@
       "name": "Example name",
       "code": null
     },
-    "brandLine": "Libre",
+    "brandLine": "Paradoxe",
     "productFamily": "Example product family",
     "productType": "PRODUCT",
     "isMarketplace": false,
     "breadcrumbs": [],
     "price": {
-      "current": 81.57,
-      "original": 100.79,
+      "current": 61.47,
+      "original": 66,
       "currency": "EUR",
       "formattedCurrent": null,
       "formattedOriginal": null,
-      "discountPercent": 3.15
+      "discountPercent": 27.67
     },
     "unitPrice": {
       "amount": 9591,
@@ -28,9 +28,9 @@
       "unit": "Example unit"
     },
     "isOnSpecial": true,
-    "wasPrice": 94.39,
-    "savingsAmount": 3.53,
-    "savingsPercent": 4.83,
+    "wasPrice": 28,
+    "savingsAmount": 33.65,
+    "savingsPercent": 42.29,
     "promoLabel": "Example promo label",
     "availability": {
       "code": "AVAILABLE",
@@ -59,11 +59,10 @@
     "reviewSummary": "",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "currency": "EUR",
-    "recommendedRetailPrice": 966,
-    "lowestPrice30d": 79.4,
+    "recommendedRetailPrice": null,
+    "lowestPrice30d": null,
     "basePriceUnit": "Example base price unit",
     "flags": [
-      "Example flags",
       "refillable"
     ],
     "contentAmount": 62

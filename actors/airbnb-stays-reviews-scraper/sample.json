@@ -1,19 +1,19 @@
 [
   {
     "kind": "listing",
-    "listingId": "6600021345955664971",
+    "listingId": "3411883356072431259",
     "url": "https://www.airbnb.com/example/99513",
     "title": "Example title",
     "categoryLabel": "Example category label",
     "stayCategory": "Example stay category",
     "locationLabel": "Example location label",
-    "subtitle": "Example subtitle: mock text standing in for the real value. Same field and type, made-up content.",
+    "subtitle": "Example subtitle",
     "badges": [
-      "Superhost"
+      "Example badges"
     ],
     "isGuestFavorite": null,
-    "latitude": 31.14,
-    "longitude": 97.74,
+    "latitude": 43.5,
+    "longitude": 1.68,
     "checkIn": "2026-01-15",
     "checkOut": "2026-01-15",
     "adults": 5,
@@ -24,18 +24,18 @@
     "imagesCount": 6,
     "thumbnail": "https://a0.muscache.com/example/84786.jpg",
     "coordinates": {
-      "latitude": 31.14,
-      "longitude": 97.74
+      "latitude": 43.5,
+      "longitude": 1.68
     },
     "detailLoaded": false,
     "reviewsFetched": 0,
-    "rating": 3.66,
-    "reviewsCount": 75,
+    "rating": 3.54,
+    "reviewsCount": 6555,
     "priceLabel": "Example price label",
     "priceTotal": 314,
-    "priceOriginalTotal": 431,
-    "pricePerNight": 37.98,
-    "pricePerNightListed": 59.11,
+    "priceOriginalTotal": null,
+    "pricePerNight": 184,
+    "pricePerNightListed": 162.41,
     "priceCurrency": "USD",
     "priceCurrencyRequested": "USD",
     "priceQualifier": "Example price qualifier",
@@ -44,70 +44,8 @@
     "beds": null,
     "bathrooms": null,
     "cardHighlights": [
-      "Example card highlights",
       "Example card highlights"
     ],
-    "locale": "en",
-    "changeType": "UPDATED",
-    "changedFields": [
-      "subtitle"
-    ],
-    "firstSeenAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "kind": "listing",
-    "listingId": "05274226",
-    "url": "https://www.airbnb.com/example/56708",
-    "title": "Example title",
-    "categoryLabel": "Example category label",
-    "stayCategory": "Example stay category",
-    "locationLabel": "Example location label",
-    "subtitle": "Example subtitle: mock text standing in for the real value. Same field and type, made-up content.",
-    "badges": [
-      "Example badges"
-    ],
-    "isGuestFavorite": true,
-    "latitude": 33.94,
-    "longitude": 150.7,
-    "checkIn": "2026-01-15",
-    "checkOut": "2026-01-15",
-    "adults": 8,
-    "images": [
-      "https://a0.muscache.com/example/31395.jpg",
-      "https://a0.muscache.com/example/14945.jpg"
-    ],
-    "imagesCount": 2,
-    "thumbnail": "https://a0.muscache.com/example/41556.jpg",
-    "coordinates": {
-      "latitude": 33.94,
-      "longitude": 150.7
-    },
-    "detailLoaded": false,
-    "reviewsFetched": 0,
-    "rating": 5.56,
-    "reviewsCount": 2007,
-    "priceLabel": "Example price label",
-    "priceTotal": 3268,
-    "priceOriginalTotal": null,
-    "pricePerNight": 248.46,
-    "pricePerNightListed": 274.11,
-    "priceCurrency": "USD",
-    "priceCurrencyRequested": "USD",
-    "priceQualifier": "Example price qualifier",
-    "nights": 6,
-    "bedrooms": 8,
-    "beds": 8,
-    "bathrooms": 3,
-    "cardHighlights": [
-      "Example card highlights",
-      "Example card highlights"
-    ],
-    "locale": "en",
-    "changeType": "UPDATED",
-    "changedFields": [
-      "Example changed fields",
-      "Example changed fields"
-    ],
-    "firstSeenAt": "2026-01-15T10:00:00Z"
+    "locale": "en"
   }
 ]

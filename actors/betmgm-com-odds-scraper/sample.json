@@ -5,9 +5,9 @@
     "resultId": null,
     "venue": null,
     "neutralSite": null,
-    "eventId": "19078958",
-    "matchId": "49954115",
-    "game_id": "66215893",
+    "eventId": "65671442",
+    "matchId": "90313684",
+    "game_id": "00784550",
     "event": "Example event",
     "homeTeam": "Example home team",
     "awayTeam": "Example away team",
@@ -17,7 +17,7 @@
     "awayTeamId": 5409899,
     "homeScore": 15,
     "awayScore": 88,
-    "score": "86-85",
+    "score": "85-68",
     "periods": [
       {
         "period": 4,
@@ -35,7 +35,7 @@
     "result": null,
     "winner": null,
     "stats": {
-      "totalMarketsCount": 3,
+      "totalMarketsCount": 57,
       "priceBoostCount": 0,
       "playerStats": null
     },

@@ -2,7 +2,7 @@
   {
     "recordType": "place",
     "id": "65232193538238391",
-    "fullId": "19783824015393690_d5riq06495g32747476g8870sdpeib27g8g0g4i1g9i9g988wpqt721a2jg3303879gjijgjsdwquv0c544aa22aj2h5hjj18",
+    "fullId": "06227424263609869_aavnej8427g34719076g641cgqtnah49g4g4g2i5g3i4g015wpqt760b4jg9971828gjijgjlcmfuv1c4b72a61aj5h3hjj74",
     "name": "Example name",
     "fullName": "Example full name",
     "shortName": "Example short name",
@@ -73,10 +73,10 @@
     "authorPhotoUrl": "https://i2.photo.2gis.com/example/77002.jpg",
     "authorReviewsCount": 23,
     "likesCount": 0,
-    "commentsCount": 0,
+    "commentsCount": 5,
     "isVerified": false,
     "isHidden": false,
-    "hasOfficialAnswer": false,
+    "hasOfficialAnswer": true,
     "provider": "Example provider",
     "source": null,
     "photos": [
@@ -84,8 +84,8 @@
       "https://cachizer2.2gis.com/example/78381.jpg"
     ],
     "photoCount": 9,
-    "officialAnswerText": null,
-    "officialAnswerDate": null,
-    "officialAnswerOrg": null
+    "officialAnswerText": "Example official answer text: mock text standing in for the real value. Same field and type, made-up content.",
+    "officialAnswerDate": "2026-01-15T10:00:00Z",
+    "officialAnswerOrg": "Example official answer org"
   }
 ]

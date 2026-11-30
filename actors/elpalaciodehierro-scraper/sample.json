@@ -1,0 +1,103 @@
+[
+  {
+    "productId": "56347313",
+    "variantId": "11233197",
+    "name": "Example name",
+    "brand": "Nautica",
+    "url": "https://www.elpalaciodehierro.com/example/79184",
+    "price": 847.79,
+    "listPrice": 8573,
+    "discountPercent": 30,
+    "currency": "MXN",
+    "priceMin": 881.37,
+    "priceMax": 847.79,
+    "inStock": true,
+    "stockStatus": "IN_STOCK",
+    "stockQuantity": 77,
+    "gtin": null,
+    "sizes": [
+      "CH",
+      "M"
+    ],
+    "colors": [
+      "AZUL"
+    ],
+    "variants": [
+      {
+        "variantId": "63542100",
+        "size": "CH",
+        "size2": null,
+        "color": "AZUL",
+        "gtin": null,
+        "price": 847.79,
+        "listPrice": 8573,
+        "stockStatus": "IN_STOCK",
+        "available": true,
+        "url": "https://www.elpalaciodehierro.com/example/79184"
+      },
+      {
+        "variantId": "91256459",
+        "size": "M",
+        "size2": null,
+        "color": "AZUL",
+        "gtin": null,
+        "price": 747.07,
+        "listPrice": 6916,
+        "stockStatus": "IN_STOCK",
+        "available": true,
+        "url": "https://www.elpalaciodehierro.com/example/56467"
+      }
+    ],
+    "gender": "Hombre",
+    "material": "Example material",
+    "fit": "Example fit",
+    "collection": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "division": "CABALLEROS",
+    "department": "Example department",
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "categoryIds": [
+      "294108",
+      "195"
+    ],
+    "categoryPaths": [
+      {
+        "id": "303833",
+        "name": "Example name",
+        "path": [
+          "HOMBRE",
+          "Example path"
+        ]
+      },
+      {
+        "id": "089",
+        "name": "Example name",
+        "path": [
+          "Example path"
+        ]
+      }
+    ],
+    "badges": [
+      "Example badges"
+    ],
+    "promotions": [
+      "Example promotions"
+    ],
+    "isOutlet": false,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "isPreorder": false,
+    "backorderAllowed": false,
+    "productType": "master",
+    "imageUrl": "https://www.elpalaciodehierro.com/example/94299.jpg",
+    "images": [
+      "https://www.elpalaciodehierro.com/example/90530.jpg",
+      "https://www.elpalaciodehierro.com/example/94383.jpg"
+    ],
+    "rating": null
+  }
+]

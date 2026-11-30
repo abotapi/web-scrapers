@@ -87,7 +87,7 @@ Full details on the [scraper page](https://apify.com/abotapi/drom-auto-listings-
 | `carState` | list |
 | `region` | string |
 | `category` | string |
-| `engineVolume` | integer |
+| `engineVolume` | float |
 | `powerHp` | integer |
 | `photos` | list |
 | `photoCount` | integer |

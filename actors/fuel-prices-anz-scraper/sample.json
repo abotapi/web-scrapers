@@ -20,13 +20,13 @@
         "relevant": true
       },
       "PremDSL": {
-        "price": 294.82,
+        "price": 293.69,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
       },
       "U91": {
-        "price": 214.02,
+        "price": 202.72,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
@@ -69,7 +69,7 @@
     "postalCode": "1332",
     "latitude": -37.98,
     "longitude": 184.43,
-    "u91Price": 183.72,
+    "u91Price": 174.02,
     "e10Price": null,
     "u95Price": 169.09,
     "u98Price": null,

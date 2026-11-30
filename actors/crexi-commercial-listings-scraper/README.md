@@ -61,8 +61,8 @@ Full details on the [scraper page](https://apify.com/abotapi/crexi-commercial-li
 | `url` | string |
 | `property_url` | string |
 | `detailPageUrl` | string |
-| `askingPrice` | null |
-| `price` | null |
+| `askingPrice` | integer |
+| `price` | integer |
 | `types` | list |
 | `property_type` | string |
 | `status` | string |

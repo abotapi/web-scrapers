@@ -58,20 +58,20 @@ Full details on the [scraper page](https://apify.com/abotapi/s1jobs-com-scraper?
 | `source` | string |
 | `jobSource` | string |
 | `job_source` | string |
-| `jobSourceCategory` | null |
+| `jobSourceCategory` | string |
 | `this_job_from` | string |
 | `sourceSearchUrl` | string |
 | `scrapedAt` | string |
 | `jobId` | string |
 | `id` | string |
-| `company_id` | string |
-| `companyId` | string |
+| `company_id` | integer |
+| `companyId` | integer |
 | `vacancyId` | string |
 | `vacancy_id` | string |
 | `vacancyUuid` | string |
-| `jobReference` | null |
+| `jobReference` | string |
 | `talentPoolId` | null |
-| `companyUrn` | null |
+| `companyUrn` | string |
 | `url` | string |
 | `jobUrl` | string |
 | `listingUrl` | string |
@@ -90,8 +90,8 @@ Full details on the [scraper page](https://apify.com/abotapi/s1jobs-com-scraper?
 | `company_profile_url` | string |
 | `companyAccreditations` | list |
 | `accreditations` | list |
-| `companyConfidential` | null |
-| `companyType` | null |
+| `companyConfidential` | integer |
+| `companyType` | string |
 | `companyInsights` | list |
 | `isPublicSector` | boolean |
 

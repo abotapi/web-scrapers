@@ -1,22 +1,22 @@
 [
   {
     "id": "id72413698",
-    "propertyId": "0701636",
+    "propertyId": "0809424",
     "unitId": "2",
     "url": "https://www.furnishedfinder.com/example/97082",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "propertyType": "Example property type",
-    "propertyTypeClass": "room",
+    "name": "Example name",
+    "propertyType": "House",
+    "propertyTypeClass": "entire_unit",
     "bedroomCount": 9,
     "bathroomCount": 8,
-    "bathroomType": "Example bathroom type",
+    "bathroomType": null,
     "totalSleeps": 9,
     "laundryType": "IN_UNIT",
     "priceFormatted": "Example price formatted",
-    "priceValue": 1300.86,
+    "priceValue": 1998,
     "priceCurrency": "USD",
-    "latitude": 33.03,
-    "longitude": -99.22,
+    "latitude": 32.99,
+    "longitude": -99.2,
     "city": "Houston",
     "state": "TX",
     "encodedLocationName": "Example encoded location name",
@@ -37,14 +37,25 @@
     "landlordName": "Example landlord name",
     "pricingFrequency": "Example pricing frequency",
     "otherUnits": [],
-    "nearbyHospitals": [],
+    "nearbyHospitals": [
+      {
+        "name": "Example name",
+        "type": "hospital",
+        "distance": "Example distance"
+      },
+      {
+        "name": "Example name",
+        "type": "hospital",
+        "distance": "Example distance"
+      }
+    ],
     "neighborhoodDescription": "Example neighborhood description: mock text standing in for the real value. Same field and type, made-up content.",
     "spaceDescription": "Example space description: mock text standing in for the real value. Same field and type, made-up content.",
-    "squareFootage": 0,
+    "squareFootage": 3009,
     "avgRating": 0,
     "totalReviewCount": 0,
     "reviews": null,
-    "utilitiesIncluded": false,
+    "utilitiesIncluded": true,
     "minimumStayDays": 41
   }
 ]

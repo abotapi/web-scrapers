@@ -70,8 +70,8 @@ Full details on the [scraper page](https://apify.com/abotapi/domain-com-au-scrap
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `parkingSpaces` | integer |
-| `landSize` | integer |
-| `landSizeUnit` | string |
+| `landSize` | null |
+| `landSizeUnit` | null |
 | `buildingSize` | integer |
 | `buildingSizeUnit` | string |
 | `propertyType` | string |
@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/domain-com-au-scrap
 | `saleMethod` | null |
 | `isAuction` | boolean |
 | `status` | string |
-| `inspection` | object |
+| `inspection` | null |
 | `firstListedDate` | string |
 | `lastSoldDate` | null |
 | `soldDate` | null |

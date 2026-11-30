@@ -1,8 +1,8 @@
-# DotProperty & Lamudi Real Estate Scraper
+# Philippines Property Scraper
 
-Scrape Philippines property listings from dotproperty.com.ph and lamudi.com.ph with exact map-pin coordinates, price, beds, baths, areas, facilities, full photo galleries, and agent contact details. Covers houses, condos, apartments, townhouses, villas, land, offices and commercial units, for.
+Scrape Philippine property listings from DotProperty.com.ph and Lamudi.com.ph. Extract prices, beds, baths, floor areas, exact GPS coordinates, facilities, photos and agent contacts. Covers houses, condos, apartments, villas, land, offices and commercial properties.
 
-**[Open DotProperty & Lamudi Real Estate Scraper on Apify](https://apify.com/abotapi/dotproperty-com-ph-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Philippines Property Scraper on Apify](https://apify.com/abotapi/dotproperty-com-ph-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -57,17 +57,15 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `url` | string |
 | `source` | string |
 | `price` | integer |
-| `price_per_sqm` | integer |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `usable_area_sqm` | integer |
 | `agent_name` | string |
 | `agent_verified` | boolean |
 | `latitude` | float |
 | `longitude` | float |
 | `agent_phone` | string |
 | `title` | string |
-| `land_area_sqm` | integer |
+| `floor` | integer |
 | `facilities` | list |
 | `images` | list |
 | `image_count` | integer |
@@ -88,7 +86,6 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `region` | string |
 | `city` | string |
 | `area` | string |
-| `agent_location` | string |
 | `location_source` | string |
 | `scraped_at` | string |
 

@@ -1,8 +1,8 @@
 [
   {
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "propertyId": "07757727",
-    "mlsNumber": "w41796708",
+    "propertyId": "78013879",
+    "mlsNumber": "n77408752",
     "url": "https://www.realtor.ca/example/2424",
     "listingType": "buy",
     "propertyType": "condo",
@@ -16,19 +16,18 @@
     "urlFr": "https://www.realtor.ca/example/11269",
     "photosUpdatedAt": "Example photos updated at",
     "amenitiesNearby": [
-      "Example amenities nearby",
       "Example amenities nearby"
     ],
     "address": {
       "full": "Example full: mock text standing in for the real value. Same field and type, made-up content.",
       "street": "Example street",
-      "city": "Mississauga",
+      "city": "Markham",
       "province": "Example province",
-      "postalCode": "l9a9a5"
+      "postalCode": "l1r2r0"
     },
     "coordinates": {
-      "latitude": 54.49,
-      "longitude": -62.11
+      "latitude": 54.82,
+      "longitude": -61.9
     },
     "price": {
       "display": "Example display",
@@ -36,11 +35,9 @@
       "shortValue": "Example short value"
     },
     "features": {
-      "bedrooms": 6,
       "bathrooms": 9,
-      "parkingSpaces": 3,
       "parkingType": "Example parking type",
-      "buildingSize": "Example building size"
+      "landSize": "Example land size"
     },
     "propertyFeatures": [
       "Example property features",
@@ -58,7 +55,7 @@
     "agents": [
       {
         "name": "Example name",
-        "id": "4394899",
+        "id": "1456446",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "organizationType": "Firm",
@@ -68,24 +65,9 @@
         "profileUrl": "https://www.realtor.ca/example/94295",
         "organization": "Example organization",
         "organizationLogo": "https://cdn.realtor.ca/example/63960.jpg",
-        "organizationId": "470461",
+        "organizationId": "586325",
         "organizationDesignation": "Example organization designation",
-        "organizationPhone": "+1 555 0100"
-      },
-      {
-        "name": "Example name",
-        "id": "4125978",
-        "firstName": "Example first name",
-        "lastName": "Example last name",
-        "organizationType": "Firm",
-        "organizationUrl": "https://www.realtor.ca/example/54748",
-        "phone": "+1 555 0100",
-        "position": "Example position",
-        "profileUrl": "https://www.realtor.ca/example/58336",
-        "organization": "Example organization",
-        "organizationLogo": "https://cdn.realtor.ca/example/88728.jpg",
-        "organizationId": "613721",
-        "organizationDesignation": "Example organization designation",
+        "organizationWebsite": "Example organization website",
         "organizationPhone": "+1 555 0100"
       }
     ]

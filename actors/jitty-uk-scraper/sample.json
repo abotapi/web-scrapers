@@ -1,15 +1,14 @@
 [
   {
-    "id": "9o4iok1jfsncsdbtotgz",
+    "id": "Example id",
     "title": "Example title",
     "price": "Example price",
     "price_numeric": 572083,
     "currency": "GBP",
     "bedrooms": 2,
     "bathrooms": 5,
-    "property_type": "Terraced",
+    "property_type": "Flat",
     "tags": [
-      "Example tags",
       "Undo"
     ],
     "images": [
@@ -19,20 +18,21 @@
     "image_count": 89,
     "url": "https://jitty.com/example/66643",
     "address": "Example address",
-    "latitude": 45.4,
+    "latitude": 45.33,
     "longitude": -0.0,
     "location_source": "detail_page",
     "ownership": "Example ownership",
     "living_spaces": 8,
-    "property_type_detail": "Terraced",
+    "property_type_detail": "Flat",
     "epc_current_score": 68,
     "epc_current_rating": "Example epc_current_rating",
     "epc_potential_score": 18,
     "epc_potential_rating": "Example epc_potential_rating",
+    "lease_years_remaining": 224,
     "estate_agent": "Example estate_agent"
   },
   {
-    "id": "tqxdxh7ixyqn0cfpht2b",
+    "id": "wkjkik2lnjdhqikfbzky",
     "title": "Example title",
     "price": "Example price",
     "price_numeric": 584164,
@@ -41,18 +41,18 @@
     "bathrooms": 8,
     "property_type": "Flat",
     "tags": [
-      "Contemporary",
+      "Example tags",
       "Example tags"
     ],
     "images": [
       "https://jitty-cdn.com/example/19213.jpg",
       "https://jitty-cdn.com/example/29077.jpg"
     ],
-    "image_count": 22,
+    "image_count": 4,
     "url": "https://jitty.com/example/61158",
     "address": "Example address",
-    "latitude": 53.64,
-    "longitude": -0.01,
+    "latitude": 53.61,
+    "longitude": -0.22,
     "location_source": "detail_page",
     "ownership": "Example ownership",
     "living_spaces": 8,
@@ -61,10 +61,6 @@
     "epc_current_rating": "Example epc_current_rating",
     "epc_potential_score": 95,
     "epc_potential_rating": "Example epc_potential_rating",
-    "estate_agent": "Example estate_agent",
-    "features": [
-      "Example features",
-      "Example features"
-    ]
+    "estate_agent": "Example estate_agent"
   }
 ]

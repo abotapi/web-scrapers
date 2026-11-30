@@ -63,7 +63,7 @@ Full details on the [scraper page](https://apify.com/abotapi/dienmayxanh-scraper
 | `discount` | string |
 | `savings` | integer |
 | `isOnSpecial` | boolean |
-| `promoGift` | string |
+| `promoGift` | null |
 | `installmentOffer` | string |
 | `currency` | string |
 | `imageUrl` | string |
