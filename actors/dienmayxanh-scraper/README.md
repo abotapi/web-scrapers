@@ -63,11 +63,11 @@ Full details on the [scraper page](https://apify.com/abotapi/dienmayxanh-scraper
 | `discount` | string |
 | `savings` | integer |
 | `isOnSpecial` | boolean |
-| `promoGift` | null |
-| `installmentOffer` | string |
+| `promoGift` | string |
+| `installmentOffer` | null |
 | `currency` | string |
 | `imageUrl` | string |
-| `label` | string |
+| `label` | null |
 | `searchMode` | string |
 | `source` | string |
 

@@ -41,6 +41,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hepsiemlak-com-scraper/ru
 | `maxPages` | integer | Max pages per source |
 | `maxItemsPerSource` | integer | Max items per location or link |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

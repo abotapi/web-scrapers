@@ -38,6 +38,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~beauty-hotpepper-jp-scrap
 | `maxPages` | integer | Max list pages per search |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -72,8 +78,8 @@ Full details on the [scraper page](https://apify.com/abotapi/beauty-hotpepper-jp
 | `couponCount` | integer |
 | `coupons` | list |
 | `latestReview` | object |
-| `reviews` | null |
-| `reviewsDelivered` | null |
+| `reviews` | list |
+| `reviewsDelivered` | integer |
 | `genderPercentages` | object |
 | `agePercentages` | object |
 | `phone` | string |

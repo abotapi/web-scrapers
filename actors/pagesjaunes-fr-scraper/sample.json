@@ -1,18 +1,18 @@
 [
   {
-    "clientId": "16852098",
+    "clientId": "11229520",
     "name": "Example name",
     "detailUrl": "https://www.pagesjaunes.fr/example/86621",
     "activities": [
       "plombiers"
     ],
     "address": "Example address",
-    "rating": 5.83,
+    "rating": 4.59,
     "reviewCount": 85,
     "phone": "+1 555 0100",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "paymentAccepted": "Example payment accepted: mock text standing in for the real value. Same field and type, made-up content.",
-    "businessType": "Example business type",
+    "paymentAccepted": "Example payment accepted",
+    "businessType": "Example business type: mock text standing in for the real value. Same field and type, made-up content.",
     "fullAddress": {
       "street": "Example street",
       "locality": "Example locality",
@@ -26,7 +26,7 @@
     "imageUrl": "https://www.pagesjaunes.fr/example/97384.jpg",
     "reviews": [
       {
-        "author": "Example author",
+        "author": "id60720448",
         "rating": 1,
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "date": "2026-01-15"
@@ -42,9 +42,9 @@
     ],
     "products": [
       "Example products",
-      "Example products"
+      "chape"
     ],
-    "website": "https://www.atelieralbert-plombier-paris17.fr/example/96652",
+    "website": "http://www.sdr-serrurerie.fr/example/96652",
     "photos": [
       "https://www.pagesjaunes.fr/example/82501.jpg",
       "https://www.pagesjaunes.fr/example/6767.jpg"

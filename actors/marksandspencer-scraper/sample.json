@@ -4,7 +4,7 @@
     "id": "p97062462",
     "productId": "p78959688",
     "productExternalId": "p13557554",
-    "listingId": "60140999",
+    "listingId": "73646030",
     "url": "https://www.marksandspencer.com/example/98453",
     "productUrl": "https://www.marksandspencer.com/example/99922",
     "title": "Example title",
@@ -19,14 +19,14 @@
         "amount": 22
       },
       "currency": "GBP",
-      "previousPrice": 81,
+      "previousPrice": null,
       "product": {
         "currencyCode": "GBP"
       },
       "minimum": 29,
       "maximum": 96
     },
-    "previousPrice": 81,
+    "previousPrice": null,
     "unitPrice": null,
     "currency": "GBP",
     "averageRating": 0,
@@ -45,20 +45,20 @@
     ],
     "variants": [
       {
-        "id": "26924377",
+        "id": "05756325",
         "assets": [
           {
             "type": "ALTERNATIVE",
-            "assetId": "sd_73_t89_7600_bj_x_ec_6"
+            "assetId": "sd_79_t05_9726_we_x_ec_5"
           },
           {
             "type": "ALTERNATIVE",
-            "assetId": "sd_29_t85_3552_bj_x_ec_2"
+            "assetId": "sd_27_t47_2785_we_x_ec_4"
           }
         ],
         "skus": [
           {
-            "id": "48596374780",
+            "id": "12398553644",
             "inventory": {
               "quantity": 44,
               "quantityOnHand": 94,
@@ -74,16 +74,11 @@
             "price": {
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 45,
-              "mfPartnumber": "67714164",
-              "offerText": "Example offer text",
-              "previousPrice": 81,
+              "mfPartnumber": "66346263",
+              "offerText": "",
+              "previousPrice": 0,
               "unitPrice": "",
               "promotions": [
-                {
-                  "name": "Example name",
-                  "description": "Example description",
-                  "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content."
-                },
                 {
                   "name": "Example name",
                   "description": "Example description",
@@ -93,10 +88,10 @@
             }
           },
           {
-            "id": "37542208075",
+            "id": "23407251164",
             "inventory": {
-              "quantity": 93,
-              "quantityOnHand": 94,
+              "quantity": 543,
+              "quantityOnHand": 184,
               "quantityAdvised": 0
             },
             "size": {
@@ -109,16 +104,11 @@
             "price": {
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 40,
-              "mfPartnumber": "72914419",
-              "offerText": "Example offer text",
-              "previousPrice": 57,
+              "mfPartnumber": "53870696",
+              "offerText": "",
+              "previousPrice": 0,
               "unitPrice": "",
               "promotions": [
-                {
-                  "name": "Example name",
-                  "description": "Example description",
-                  "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content."
-                },
                 {
                   "name": "Example name",
                   "description": "Example description",
@@ -130,7 +120,7 @@
         ],
         "colour": "Example colour",
         "colourSwatchImageUrl": "https://assets.digitalcontent.marksandspencer.app/example/33829.jpg",
-        "colourSwatchAssetId": "sd_41_t47_8673_bj_x_ec_40",
+        "colourSwatchAssetId": "sd_43_t04_5772_we_x_ec_26",
         "exactColourForBeauty": "Example exact colour for beauty",
         "colourSequenceNumber": "",
         "modelDetails": {
@@ -158,8 +148,8 @@
           {
             "id": "15133824655",
             "inventory": {
-              "quantity": 93,
-              "quantityOnHand": 94,
+              "quantity": 3,
+              "quantityOnHand": 4,
               "quantityAdvised": 0
             },
             "size": {
@@ -173,15 +163,10 @@
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 40,
               "mfPartnumber": "30185893",
-              "offerText": "Example offer text",
-              "previousPrice": 57,
+              "offerText": "",
+              "previousPrice": 0,
               "unitPrice": "",
               "promotions": [
-                {
-                  "name": "Example name",
-                  "description": "Example description",
-                  "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content."
-                },
                 {
                   "name": "Example name",
                   "description": "Example description",
@@ -193,8 +178,8 @@
           {
             "id": "90738564905",
             "inventory": {
-              "quantity": 735,
-              "quantityOnHand": 571,
+              "quantity": 6,
+              "quantityOnHand": 4,
               "quantityAdvised": 0
             },
             "size": {
@@ -208,15 +193,10 @@
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 77,
               "mfPartnumber": "39869522",
-              "offerText": "Example offer text",
-              "previousPrice": 55,
+              "offerText": "",
+              "previousPrice": 0,
               "unitPrice": "",
               "promotions": [
-                {
-                  "name": "Example name",
-                  "description": "Example description",
-                  "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content."
-                },
                 {
                   "name": "Example name",
                   "description": "Example description",
@@ -243,7 +223,7 @@
     ],
     "fetchedDetails": true,
     "listingData": {
-      "id": "26924377",
+      "id": "05756325",
       "productExternalId": "p13557554",
       "strokeId": "Example stroke id",
       "brand": "Autograph",
@@ -255,46 +235,46 @@
       "variants": [
         {
           "colour": "Example colour",
-          "skuId": "47284685913",
-          "upc": "64627895",
+          "skuId": "55782514034",
+          "upc": "04747268",
           "size": "Example size",
           "servingSize": null,
-          "partNumber": "32502060583",
+          "partNumber": "44753161447",
           "price": 82,
           "mediaAssets": [
             {
-              "assetId": "sd_73_t89_7600_bj_x_ec_6",
+              "assetId": "sd_79_t05_9726_we_x_ec_5",
               "isLandscapeImage": false,
               "type": "Alternative"
             },
             {
-              "assetId": "sd_29_t85_3552_bj_x_ec_2",
+              "assetId": "sd_27_t47_2785_we_x_ec_4",
               "isLandscapeImage": false,
               "type": "Alternative"
             }
           ],
           "swatchAsset": {
-            "assetId": "sd_76_t51_3164_bj_x_ec_59",
+            "assetId": "sd_19_t37_9638_we_x_ec_13",
             "isLandscapeImage": false,
             "type": "Fabric"
           }
         },
         {
           "colour": "CONKER",
-          "skuId": "63928699137",
-          "upc": "44202390",
+          "skuId": "76103885933",
+          "upc": "59461128",
           "size": "Example size",
           "servingSize": null,
-          "partNumber": "27118121716",
+          "partNumber": "16316466584",
           "price": 47,
           "mediaAssets": [
             {
-              "assetId": "sd_92_t31_9795_bj_x_ec_9",
+              "assetId": "sd_03_t30_6237_we_x_ec_3",
               "isLandscapeImage": false,
               "type": "Alternative"
             },
             {
-              "assetId": "sd_34_t90_6476_bj_x_ec_2",
+              "assetId": "sd_08_t68_0987_we_x_ec_0",
               "isLandscapeImage": false,
               "type": "Alternative"
             }
@@ -316,7 +296,7 @@
           "amount": 22
         },
         "currency": "GBP",
-        "previousPrice": 81
+        "previousPrice": null
       },
       "dietaryInformation": [],
       "isRanged": false,

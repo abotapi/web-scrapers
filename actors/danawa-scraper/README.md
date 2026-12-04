@@ -76,7 +76,7 @@ Full details on the [scraper page](https://apify.com/abotapi/danawa-scraper?utm_
 | `wishlistCount` | integer |
 | `reviewCount` | integer |
 | `commentCount` | integer |
-| `rating` | float |
+| `rating` | integer |
 | `makeDate` | string |
 | `inputDate` | string |
 | `priceModifyDate` | string |

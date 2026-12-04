@@ -51,8 +51,8 @@ Full details on the [scraper page](https://apify.com/abotapi/youtube-transcript-
 | `videoId` | string |
 | `videoUrl` | string |
 | `videoTitle` | string |
-| `channelName` | string |
-| `channelUrl` | string |
+| `channelName` | null |
+| `channelUrl` | null |
 | `durationSeconds` | integer |
 | `source` | string |
 | `sourceType` | string |

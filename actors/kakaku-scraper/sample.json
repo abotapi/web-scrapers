@@ -87,7 +87,7 @@
     ],
     "shops": [
       {
-        "shop_id": "2092",
+        "shop_id": "9520",
         "shop_name": "Example shop_name",
         "shop_url": "https://kakaku.com/example/3217",
         "price_yen": 511934,
@@ -102,7 +102,7 @@
         "rank": 7
       },
       {
-        "shop_id": "2537",
+        "shop_id": "83591",
         "shop_name": "Example shop_name",
         "shop_url": "https://kakaku.com/example/47967",
         "price_yen": 549220,

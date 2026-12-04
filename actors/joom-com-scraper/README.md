@@ -60,8 +60,8 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `imageUrl` | string |
 | `imageUrls` | list |
 | `inStock` | boolean |
-| `averageRating` | float |
-| `reviewCountText` | string |
+| `averageRating` | null |
+| `reviewCountText` | null |
 | `isAd` | boolean |
 | `storeId` | string |
 | `position` | integer |
@@ -76,17 +76,17 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `shippingCurrency` | string |
 | `category` | string |
 | `storeName` | string |
-| `storeRating` | float |
+| `storeRating` | null |
 | `reviewCount` | integer |
 | `ratingDistribution` | object |
 | `variantsCount` | integer |
 | `variantSizes` | list |
 | `variantColors` | list |
-| `variantMinPrice` | null |
-| `variantMaxPrice` | null |
+| `variantMinPrice` | integer |
+| `variantMaxPrice` | integer |
 | `inventoryTotal` | integer |
-| `deliveryMinDays` | null |
-| `deliveryMaxDays` | null |
+| `deliveryMinDays` | integer |
+| `deliveryMaxDays` | integer |
 
 ---
 

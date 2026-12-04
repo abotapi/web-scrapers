@@ -96,14 +96,14 @@ Full details on the [scraper page](https://apify.com/abotapi/trademe-co-nz-scrap
 | `photoUrls` | list |
 | `listedDate` | string |
 | `closesDate` | string |
-| `isFeatured` | boolean |
+| `isFeatured` | null |
 | `sponsored` | null |
 | `sellerType` | string |
 | `memberId` | string |
 | `scrapedAt` | string |
 | `price` | integer |
-| `oldPrice` | null |
-| `percentageOff` | null |
+| `oldPrice` | float |
+| `percentageOff` | integer |
 | `categoryPath` | string |
 | `location` | string |
 | `primaryImage` | string |

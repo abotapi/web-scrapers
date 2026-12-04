@@ -11,13 +11,13 @@
     "originalPrice": 5842227,
     "discountPercent": 94,
     "discount": "Example discount",
-    "savings": 532098,
+    "savings": 7732098,
     "isOnSpecial": true,
-    "promoGift": null,
-    "installmentOffer": "Example installment offer",
+    "promoGift": "Example promo gift",
+    "installmentOffer": null,
     "currency": "VND",
     "imageUrl": "https://cdnv2.tgdd.vn/example/13514.jpg",
-    "label": "Example label",
+    "label": null,
     "searchMode": "search",
     "source": "dienmayxanh.com"
   }

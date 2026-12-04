@@ -12,18 +12,16 @@
       "openGraph": {},
       "jsonLd": [],
       "headers": {
-        "age": "6640",
+        "age": "14190",
         "allow": "Example allow",
         "alt-svc": "Example alt-svc",
         "cf-cache-status": "HIT",
-        "cf-ray": "a79c0ffeb151c068-iad",
+        "cf-ray": "a769cc8cdc08fe4b-sin",
         "content-encoding": "br",
         "content-type": "Example content-type",
         "date": "Example date",
         "last-modified": "Example last-modified",
-        "priority": "Example priority",
-        "server": "cloudflare",
-        "server-timing": "Example server-timing"
+        "server": "cloudflare"
       }
     },
     "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",

@@ -61,12 +61,12 @@ Full details on the [scraper page](https://apify.com/abotapi/emag-com-scraper?ut
 | `categoryId` | string |
 | `category` | string |
 | `categoryTrail` | string |
-| `price` | float |
+| `price` | integer |
 | `priceText` | string |
 | `currency` | string |
-| `originalPrice` | null |
+| `originalPrice` | integer |
 | `onSale` | boolean |
-| `discountPercent` | null |
+| `discountPercent` | float |
 | `brand` | null |
 | `imageUrl` | string |
 | `hasGenius` | boolean |

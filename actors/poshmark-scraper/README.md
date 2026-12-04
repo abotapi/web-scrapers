@@ -78,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/poshmark-scraper?ut
 | `category` | string |
 | `subcategory` | string |
 | `colors` | list |
-| `styleTags` | null |
+| `styleTags` | list |
 | `description` | string |
 | `likeCount` | integer |
 | `commentCount` | integer |

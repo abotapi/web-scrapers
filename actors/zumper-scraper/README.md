@@ -79,8 +79,8 @@ Full details on the [scraper page](https://apify.com/abotapi/zumper-scraper?utm_
 | `minSquareFeet` | integer |
 | `maxSquareFeet` | integer |
 | `floorplanCount` | integer |
-| `dateAvailable` | string |
-| `minLeaseDays` | null |
+| `dateAvailable` | null |
+| `minLeaseDays` | integer |
 | `maxLeaseDays` | null |
 | `listedOn` | string |
 | `modifiedOn` | string |

@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/sportsbook-odds-scr
 | `isLive` | boolean |
 | `oddsHome` | float |
 | `oddsDraw` | float |
-| `oddsAway` | float |
+| `oddsAway` | integer |
 | `totals` | list |
 | `markets` | list |
 | `url` | string |

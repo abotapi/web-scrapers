@@ -1,10 +1,10 @@
 [
   {
-    "productId": "892766",
-    "ean": "6399872177943",
-    "sku": "9355740845835",
+    "productId": "657195",
+    "ean": "4946629115232",
+    "sku": "4091944980051",
     "name": "Example name",
-    "brand": "NIVEA",
+    "brand": "Example brand",
     "url": "https://www.rossmann.de/example/30416",
     "price": null,
     "currency": null,
@@ -14,15 +14,22 @@
     "discountPercent": null,
     "promotionLabel": null,
     "isOnSpecial": false,
-    "badges": [],
-    "disruptors": [],
+    "badges": [
+      "Example badges"
+    ],
+    "disruptors": [
+      {
+        "type": "ADVERTISING",
+        "text": "Example text"
+      }
+    ],
     "unitPrice": null,
     "unitPriceCurrency": null,
     "unitPriceUnit": null,
     "unitPriceBasisSize": null,
     "packagingAmount": null,
     "packagingUnit": null,
-    "rating": 4.98,
+    "rating": 4.72,
     "reviewCount": 621,
     "isRateable": true,
     "image": "https://www.rossmann.de/example/18638.jpg",
@@ -34,14 +41,20 @@
     "maxOrderAmount": null,
     "orderIncrement": null,
     "variants": [],
-    "legalNotes": [],
+    "legalNotes": [
+      {
+        "type": "WARNING_NOTES",
+        "name": "Example name",
+        "popupText": "Example popup text"
+      }
+    ],
     "reviews": {
-      "averageRating": 5.03,
+      "averageRating": 4.76,
       "totalReviewCount": 905,
       "ratingDistribution": [
         {
           "rating": 2,
-          "count": 94
+          "count": 994
         },
         {
           "rating": 8,
@@ -53,7 +66,7 @@
           "rating": 2,
           "title": "Example title",
           "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-          "author": "id74271722",
+          "author": "Example author",
           "date": "2026-01-15T10:00:00Z",
           "isRecommended": null
         }

@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/olx-scraper?utm_sou
 | `lastRefreshTime` | string |
 | `validToTime` | string |
 | `displayDate` | null |
-| `price` | float |
+| `price` | integer |
 | `priceCurrency` | string |
 | `priceDisplay` | string |
 | `priceNegotiable` | boolean |
@@ -92,7 +92,7 @@ Full details on the [scraper page](https://apify.com/abotapi/olx-scraper?utm_sou
 | `sellerName` | string |
 | `sellerType` | string |
 | `sellerTag` | null |
-| `sellerLogo` | string |
+| `sellerLogo` | null |
 | `sellerCreatedAt` | string |
 | `sellerLastLogin` | string |
 | `sellerOtherAdsEnabled` | boolean |

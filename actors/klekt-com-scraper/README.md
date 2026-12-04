@@ -1,8 +1,8 @@
-# KLEKT Scraper
+# SSF Shop Scraper
 
-Scrape KLEKT (klekt.com) sneaker and streetwear resale listings. Browse products using catalogue filters and extract product names, brands, prices, availability and listing details. Ideal for resale price monitoring, competitor analysis and sneaker market research.
+Scrape SSF SHOP (ssfshop.com) Korean fashion brands including BEANPOLE, 8 SECONDS, KUHO and more. Search by keyword, category, brand or URL. Extract prices, discounts, sizes, stock, low-stock counts, images, ratings and member reviews. Export to JSON, CSV, Excel or API.
 
-**[Open KLEKT Scraper on Apify](https://apify.com/abotapi/klekt-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open SSF Shop Scraper on Apify](https://apify.com/abotapi/klekt-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,35 +17,29 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~klekt-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "browse", "strategy": "trending", "maxItems": 10, "maxPages": 1, "maxReviewsPerProduct": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "urls", "searchTerms": ["니트"], "sortBy": "relevance", "urls": ["https://www.ssfshop.com/New-In/list?dspCtgryNo=SFMA41A14", "https://www.ssfshop.com/8seconds/main?dspCtgryNo=&brandShopNo=BDMA07A01&brndShopId=8SBSS", "https://www.ssfshop.com/search/result?keyword=%EB%82%A8%EB%B0%94%EC%A7%80", "https://www.ssfshop.com/8-seconds/GM0025062354402/good"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | Scrape mode |
-| `productUrls` | array | Product URLs |
-| `strategy` | string | Catalogue section |
-| `brand` | string | Brand |
-| `brandLine` | string | Brand line / model family |
-| `productCategory` | string | Product category |
-| `sizeCategory` | string | Size category |
-| `sizeMetric` | string | Size system (needed for Size) |
-| `size` | string | Size (needs Size system) |
-| `boxCondition` | string | Box condition |
-| `listingType` | string | Listing type (Used section only) |
-| `availability` | string | Availability |
-| `priceFrom` | integer | Minimum price (EUR) |
-| `priceTo` | integer | Maximum price (EUR) |
+| `mode` * | string | Mode |
+| `searchTerms` | array | Keywords |
+| `sortBy` | string | Sort |
+| `urls` | array | Links (any mix) |
 | `fetchDetails` | boolean | Fetch product details |
+| `fetchReviews` | boolean | Fetch member reviews |
+| `maxReviews` | integer | Max reviews per product |
 | `maxItems` | integer | Max items |
-| `maxPages` | integer | Max catalogue pages (Browse mode) |
-| `maxReviewsPerProduct` | integer | Max reviews per product |
+| `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
-| `changeScope` | string | What counts as a change (incremental m |
-| `compactUpdates` | boolean | Compact update rows (incremental mode  |
-| `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -57,29 +51,43 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 
 | Field | Type |
 | --- | --- |
-| `id` | string |
-| `type` | string |
-| `name` | string |
-| `slug` | string |
+| `recordId` | string |
+| `productId` | string |
 | `url` | string |
-| `size` | string |
-| `boxCondition` | string |
-| `condition` | string |
-| `priceCurrency` | string |
-| `imageUrl` | string |
-| `likesCount` | integer |
+| `title` | string |
 | `brand` | string |
-| `sku` | string |
+| `brandName` | string |
+| `brandId` | string |
+| `designGroupNo` | string |
+| `price` | integer |
+| `wasPrice` | integer |
+| `discountPercent` | integer |
+| `currency` | string |
+| `rating` | null |
+| `reviewCount` | null |
+| `likeCount` | integer |
+| `soldOutCard` | boolean |
+| `imageUrl` | string |
+| `hoverImageUrl` | string |
+| `imageUrls` | list |
+| `color` | string |
+| `colors` | list |
+| `sizes` | list |
+| `sizesUnavailable` | list |
+| `options` | list |
 | `description` | string |
-| `availability` | string |
-| `seller` | string |
-| `images` | list |
-| `model` | string |
-| `colorway` | string |
-| `releaseDate` | string |
-| `priceAmount` | float |
-| `detailScraped` | boolean |
+| `descriptionImages` | list |
+| `membersOnly` | boolean |
+| `soldOut` | boolean |
+| `reviewsAverage` | null |
+| `reviewsCount` | null |
 | `reviews` | list |
+| `sourceKind` | string |
+| `sourceLabel` | string |
+| `position` | integer |
+| `listName` | string |
+| `detailFetched` | boolean |
+| `scrapedAt` | string |
 
 ---
 

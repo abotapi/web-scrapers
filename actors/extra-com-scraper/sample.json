@@ -1,14 +1,14 @@
 [
   {
-    "productCode": "449470313",
-    "sku": "981913366",
-    "mpn": "oled01c88la",
-    "modelNumber": "oled49c12la",
+    "productCode": "490658031",
+    "sku": "524690930",
+    "mpn": "oled93c81la",
+    "modelNumber": "oled79c44la",
     "barCode": [
-      "8160548886402",
-      "2766503268766"
+      "3066213566699",
+      "0073317499667"
     ],
-    "gtin": "0464149570863",
+    "gtin": "8246811249127",
     "url": "https://www.extra.com/example/52497",
     "urlEn": "https://www.extra.com/example/10165",
     "urlAr": "https://www.extra.com/example/92499",
@@ -55,8 +55,8 @@
     "price": 2244,
     "wasPrice": 14969,
     "currency": "SAR",
-    "discountPercentage": 60,
-    "installmentAmount": 374.63,
+    "discountPercentage": 43.5,
+    "installmentAmount": 553.05,
     "cashbackValue": null,
     "availability": "Example availability",
     "inStockFlag": true,

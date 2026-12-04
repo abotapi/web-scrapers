@@ -64,6 +64,7 @@ Full details on the [scraper page](https://apify.com/abotapi/google-maps-scraper
 | `address` | string |
 | `street` | string |
 | `phone` | string |
+| `website` | string |
 | `totalScore` | float |
 | `reviewsCount` | integer |
 | `priceLevel` | string |

@@ -60,12 +60,12 @@
       "Example categories"
     ],
     "categoryIds": [
-      "294108",
-      "195"
+      "7663538451",
+      "768287"
     ],
     "categoryPaths": [
       {
-        "id": "303833",
+        "id": "5109409537",
         "name": "Example name",
         "path": [
           "HOMBRE",
@@ -73,9 +73,10 @@
         ]
       },
       {
-        "id": "089",
+        "id": "881946",
         "name": "Example name",
         "path": [
+          "Example path",
           "Example path"
         ]
       }

@@ -1,8 +1,8 @@
 [
   {
     "id": "Example id",
-    "itemId": "60691115081",
-    "shopId": "3784475349",
+    "itemId": "39137984908",
+    "shopId": "4966970760",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "translatedName": "Example translated name: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://shopeekh.com/example/44372",
@@ -10,7 +10,7 @@
     "originalPrice": 42499,
     "discountPercent": 62,
     "currency": "KHR",
-    "rating": 4.58,
+    "rating": 4.62,
     "ratingCount": 297,
     "ratingDistribution": [
       602,
@@ -25,7 +25,7 @@
         "name": "Example name",
         "options": [
           "Example options",
-          "Example options"
+          "KEM"
         ],
         "images": [
           "id9333654",
@@ -37,8 +37,8 @@
       {
         "name": "Example name",
         "options": [
-          "Example options",
-          "Example options"
+          "90",
+          "32"
         ],
         "images": null,
         "properties": null,
@@ -55,10 +55,10 @@
         "formats": [
           {
             "format": 7425930,
-            "defn": "V640P",
+            "defn": "V720P",
             "profile": "MP4",
             "path": "Example path: mock text standing in for the real value. Same field and type, made-up content.",
-            "url": "https://down-ws-kh.vod.susercontent.com/example/44372",
+            "url": "https://down-tx-kh.vod.susercontent.com/example/44372",
             "width": 432,
             "height": 9151
           }
@@ -70,7 +70,7 @@
           "path": null,
           "url": "https://mms.vod.susercontent.com/example/44372",
           "width": 432,
-          "height": 9151
+          "height": 151
         },
         "mms_data": "Example mms_data: mock text standing in for the real value. Same field and type, made-up content."
       }
@@ -86,7 +86,7 @@
     ],
     "brand": null,
     "inStock": true,
-    "likes": 944,
+    "likes": 8,
     "isVerifiedSeller": false,
     "collectionId": "83941399",
     "collectionName": null,
@@ -125,11 +125,11 @@
       "is_preview": false,
       "label_ids": [
         124356759045055,
-        205307561
+        7307561
       ],
       "catid": 567927,
       "shopee_verified": false,
-      "liked_count": 890,
+      "liked_count": 8,
       "item_type": 0,
       "reference_item_id": null,
       "shop_data": {
@@ -149,7 +149,7 @@
       },
       "overlay_images": null,
       "item_rating": {
-        "rating_star": 6.17,
+        "rating_star": 6.23,
         "rating_count": [
           748,
           6
@@ -169,10 +169,10 @@
           "formats": [
             {
               "format": 7425930,
-              "defn": "V640P",
+              "defn": "V720P",
               "profile": "MP4",
               "path": "Example path: mock text standing in for the real value. Same field and type, made-up content.",
-              "url": "https://down-ws-kh.vod.susercontent.com/example/44372",
+              "url": "https://down-tx-kh.vod.susercontent.com/example/44372",
               "width": 432,
               "height": 9151
             }
@@ -184,7 +184,7 @@
             "path": null,
             "url": "https://mms.vod.susercontent.com/example/44372",
             "width": 432,
-            "height": 9151
+            "height": 151
           },
           "mms_data": "Example mms_data: mock text standing in for the real value. Same field and type, made-up content."
         }
@@ -194,7 +194,7 @@
           "name": "Example name",
           "options": [
             "Example options",
-            "Example options"
+            "KEM"
           ],
           "images": [
             "id9333654",
@@ -206,8 +206,8 @@
         {
           "name": "Example name",
           "options": [
-            "Example options",
-            "Example options"
+            "90",
+            "32"
           ],
           "images": null,
           "properties": null,
@@ -216,7 +216,7 @@
       ],
       "can_use_bundle_deal": false,
       "price_stock": null,
-      "transparent_background_image": null,
+      "transparent_background_image": "id37209854",
       "historical_lowest_price": null,
       "virtual_sku_info": null,
       "real_sku_info_list": null,
@@ -302,14 +302,14 @@
         "name": "Example name",
         "options": [
           "Example options",
-          "Example options"
+          "KEM"
         ]
       },
       {
         "name": "Example name",
         "options": [
-          "Example options",
-          "Example options"
+          "90",
+          "32"
         ]
       }
     ]

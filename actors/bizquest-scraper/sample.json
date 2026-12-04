@@ -28,6 +28,12 @@
         "titleShort": "Example title short",
         "link": "Example link",
         "linkCount": 0
+      },
+      {
+        "title": "Example title",
+        "titleShort": "FL",
+        "link": "Example link",
+        "linkCount": 0
       }
     ],
     "category": "Example category",
@@ -36,12 +42,12 @@
     "isFranchise": false,
     "categoryDetails": null,
     "brokerName": "Example broker name",
-    "brokerCompany": null,
+    "brokerCompany": "Example broker company",
     "brokerPhone": "+1 555 0100",
-    "tpnPhone": null,
+    "tpnPhone": "+1 555 0100",
     "tpnPhoneExt": null,
-    "brokerPhoto": null,
-    "brokerProfileUrl": null,
+    "brokerPhoto": "https://images.bizquest.com/example/16997.jpg",
+    "brokerProfileUrl": "Example broker profile url",
     "brokerCertifications": null,
     "contactInfo": {
       "contactInfoPersonId": 9835645,
@@ -49,12 +55,12 @@
       "contactPhoneNumber": {
         "telephone": "+1 555 0100",
         "phoneCountryCode": null,
-        "tpnPhone": null,
-        "tpnPhoneExt": null
+        "tpnPhone": "+1 555 0100",
+        "tpnPhoneExt": ""
       },
-      "contactPhoto": null,
-      "brokerCompany": null,
-      "brokerProfileUrl": null
+      "contactPhoto": "https://images.bizquest.com/example/21529.jpg",
+      "brokerCompany": "Example broker company",
+      "brokerProfileUrl": "Example broker profile url"
     },
     "hotProperty": false,
     "recentlyAdded": false,

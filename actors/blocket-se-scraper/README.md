@@ -52,6 +52,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~blocket-se-scraper/run-sy
 | `changeScope` | string | What counts as a change (recurring upd |
 | `compactUpdates` | boolean | Short rows for updated ads (recurring  |
 | `expireAfterMissedScans` | integer | Missed scans before an ad is marked go |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -100,8 +106,8 @@ Full details on the [scraper page](https://apify.com/abotapi/blocket-se-scraper?
 | `registrationClass` | string |
 | `registrationDate` | string |
 | `inspectionLast` | string |
-| `inspectionNext` | string |
-| `previousOwners` | null |
+| `inspectionNext` | null |
+| `previousOwners` | integer |
 | `salesForm` | string |
 
 ---

@@ -50,6 +50,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sutochno-ru-scraper/run-s
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact updates (incremental mode only |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -91,15 +97,15 @@ Full details on the [scraper page](https://apify.com/abotapi/sutochno-ru-scraper
 | `countBeds` | integer |
 | `guests` | integer |
 | `isChildrenAllowed` | boolean |
-| `partyAllowed` | null |
+| `partyAllowed` | boolean |
 | `forCouple` | boolean |
 | `ownerId` | integer |
 | `metroStations` | list |
 | `hotSale` | boolean |
 | `externalReviews` | list |
-| `wifi` | null |
+| `wifi` | boolean |
 | `parking` | null |
-| `airConditioning` | boolean |
+| `airConditioning` | null |
 | `washmachine` | boolean |
 
 ---

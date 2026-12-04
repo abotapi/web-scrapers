@@ -80,13 +80,8 @@ Full details on the [scraper page](https://apify.com/abotapi/jitty-uk-scraper?ut
 | `longitude` | float |
 | `location_source` | string |
 | `ownership` | string |
-| `living_spaces` | integer |
 | `property_type_detail` | string |
-| `epc_current_score` | integer |
-| `epc_current_rating` | string |
-| `epc_potential_score` | integer |
-| `epc_potential_rating` | string |
-| `lease_years_remaining` | integer |
+| `council_tax_band` | string |
 | `estate_agent` | string |
 
 ---

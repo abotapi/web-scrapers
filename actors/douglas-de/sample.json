@@ -15,12 +15,12 @@
     "isMarketplace": false,
     "breadcrumbs": [],
     "price": {
-      "current": 61.47,
+      "current": 55.11,
       "original": 66,
       "currency": "EUR",
       "formattedCurrent": null,
       "formattedOriginal": null,
-      "discountPercent": 27.67
+      "discountPercent": 33.4
     },
     "unitPrice": {
       "amount": 9591,
@@ -29,8 +29,8 @@
     },
     "isOnSpecial": true,
     "wasPrice": 28,
-    "savingsAmount": 33.65,
-    "savingsPercent": 42.29,
+    "savingsAmount": 40.61,
+    "savingsPercent": 51.05,
     "promoLabel": "Example promo label",
     "availability": {
       "code": "AVAILABLE",

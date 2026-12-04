@@ -69,11 +69,11 @@ Full details on the [scraper page](https://apify.com/abotapi/immowelt-de-scraper
 | `keyFacts` | list |
 | `pricePerSqm` | string |
 | `rooms` | integer |
-| `livingSpace` | integer |
+| `livingSpace` | float |
 | `plotArea` | null |
 | `floor` | string |
 | `constructionYear` | null |
-| `energyClass` | null |
+| `energyClass` | string |
 | `energyValue` | null |
 | `country` | string |
 | `city` | string |
@@ -89,8 +89,8 @@ Full details on the [scraper page](https://apify.com/abotapi/immowelt-de-scraper
 | `agentPhones` | list |
 | `agentWebsite` | string |
 | `agentProfileUrl` | string |
-| `agentRating` | float |
-| `agentReviews` | integer |
+| `agentRating` | null |
+| `agentReviews` | null |
 | `agentAddress` | string |
 | `imageCount` | integer |
 | `images` | list |

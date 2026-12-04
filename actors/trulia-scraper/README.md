@@ -73,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/trulia-scraper?utm_
 | `formattedLocation` | string |
 | `latitude` | float |
 | `longitude` | float |
-| `bedrooms` | null |
+| `bedrooms` | integer |
 | `bedroomsFormatted` | string |
 | `bathrooms` | integer |
 | `bathroomsFormatted` | string |

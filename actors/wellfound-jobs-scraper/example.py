@@ -14,7 +14,7 @@ run = client.actor("abotapi/wellfound-jobs-scraper").call(
     run_input={
         "mode": "search",
         "locations": ["san-francisco"],
-        "keywords": ["python"],
+        "keywords": ["engineer"],
         "experienceLevel": "any",
         "sortBy": "default",
         "maxItems": 10,

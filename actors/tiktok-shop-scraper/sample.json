@@ -1,16 +1,19 @@
 [
   {
-    "productId": "8432961283606947388",
-    "title": "Example title",
+    "productId": "3703507044954620747",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://shop.tiktok.com/example/88621",
-    "categoryPath": [],
-    "price": 56,
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "price": 7.73,
     "currency": "USD",
-    "originalPrice": null,
-    "discountPercent": null,
-    "soldCount": 0,
-    "rating": null,
-    "reviewCount": 0,
+    "originalPrice": 10.8,
+    "discountPercent": 79,
+    "soldCount": 848,
+    "rating": 5.92,
+    "reviewCount": 37,
     "ratingHistogram": null,
     "images": [
       "https://p16-oec-general-useast5.ttcdn-us.com/example/22144.jpg"
@@ -18,10 +21,45 @@
     "shopName": "Example shop name",
     "description": null,
     "variations": [],
-    "reviews": [],
-    "searchMode": "search",
-    "shopId": "3572716331784241810",
-    "resultSource": "search",
-    "scrapedAt": "2026-01-15T10:00:00Z"
+    "searchMode": "browse",
+    "shopId": "9502891488713089732",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "changeType": "UPDATED",
+    "changedFields": [
+      "Example changed fields",
+      "Example changed fields"
+    ],
+    "firstSeenAt": "2026-01-15T10:00:00Z",
+    "lastSeenAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "productId": "9490743749678982720",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://shop.tiktok.com/example/27704",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "price": 66,
+    "currency": "USD",
+    "originalPrice": null,
+    "discountPercent": null,
+    "soldCount": 2280,
+    "rating": 5.4,
+    "reviewCount": 3459,
+    "ratingHistogram": null,
+    "images": [
+      "https://p16-oec-general-useast5.ttcdn-us.com/example/38896.jpg"
+    ],
+    "shopName": "Example shop name",
+    "description": null,
+    "variations": [],
+    "searchMode": "browse",
+    "shopId": "1415639150673885797",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "changeType": "NEW",
+    "changedFields": [],
+    "firstSeenAt": "2026-01-15T10:00:00Z",
+    "lastSeenAt": "2026-01-15T10:00:00Z"
   }
 ]

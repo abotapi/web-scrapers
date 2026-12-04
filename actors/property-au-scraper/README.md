@@ -63,6 +63,7 @@ Full details on the [scraper page](https://apify.com/abotapi/property-au-scraper
 | `longitude` | float |
 | `listing_type` | string |
 | `listing_status` | string |
+| `property_type` | string |
 | `features` | object |
 | `description` | string |
 | `timeline` | list |
@@ -78,6 +79,10 @@ Full details on the [scraper page](https://apify.com/abotapi/property-au-scraper
 | `rea_url` | string |
 | `breadcrumbs` | list |
 | `status` | string |
+| `bedrooms` | integer |
+| `bathrooms` | integer |
+| `carSpaces` | integer |
+| `propertyType` | string |
 | `councilArea` | string |
 | `url` | string |
 | `image` | string |

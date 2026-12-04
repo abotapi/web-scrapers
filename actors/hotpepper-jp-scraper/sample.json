@@ -1,15 +1,15 @@
 [
   {
-    "shopId": "j349413065",
+    "shopId": "j449021867",
     "name": "Example name",
     "displayName": "Example display name",
     "url": "https://www.hotpepper.jp/example/91397",
     "genre": "Example genre",
     "genreCode": "G001",
     "area": "Example area",
-    "areaCode": "Y055",
+    "areaCode": "Y015",
     "subArea": "Example sub area",
-    "subAreaCode": "X160",
+    "subAreaCode": "X045",
     "prefecture": "Example prefecture",
     "city": "Example city",
     "nearestStation": "Example nearest station",
@@ -26,22 +26,22 @@
     "cardAccepted": true,
     "smokingPolicy": "Example smoking policy",
     "dinnerBudget": "Example dinner budget",
-    "lunchBudget": null,
+    "lunchBudget": "Example lunch budget",
     "budgetDetail": "Example budget detail",
     "access": "Example access",
     "accessFull": "Example access full",
-    "latitude": 30.69,
-    "longitude": 129.92,
+    "latitude": 30.71,
+    "longitude": 129.99,
     "isPromoted": true,
     "couponTitle": "Example coupon title",
     "couponUrl": "https://www.hotpepper.jp/example/9460",
-    "rating": 4.28,
+    "rating": 5.29,
     "reviewCount": 121,
     "reviews": [
       {
         "date": "2026-01-15",
         "rating": 6,
-        "text": null
+        "text": "Example text"
       },
       {
         "date": "2026-01-15",

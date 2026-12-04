@@ -1,12 +1,12 @@
 [
   {
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "propertyId": "78013879",
-    "mlsNumber": "n77408752",
+    "propertyId": "93385631",
+    "mlsNumber": "w03326657",
     "url": "https://www.realtor.ca/example/2424",
     "listingType": "buy",
-    "propertyType": "condo",
-    "buildingType": "Apartment",
+    "propertyType": "house",
+    "buildingType": "House",
     "ownershipType": "Example ownership type",
     "dateListed": "+1 555 0100",
     "timeOnRealtor": "Example time on realtor",
@@ -15,19 +15,16 @@
     "uploadedBy": "12",
     "urlFr": "https://www.realtor.ca/example/11269",
     "photosUpdatedAt": "Example photos updated at",
-    "amenitiesNearby": [
-      "Example amenities nearby"
-    ],
     "address": {
-      "full": "Example full: mock text standing in for the real value. Same field and type, made-up content.",
+      "full": "Example full",
       "street": "Example street",
-      "city": "Markham",
+      "city": "Toronto",
       "province": "Example province",
-      "postalCode": "l1r2r0"
+      "postalCode": "m1w6r5"
     },
     "coordinates": {
-      "latitude": 54.82,
-      "longitude": -61.9
+      "latitude": 54.5,
+      "longitude": -62.05
     },
     "price": {
       "display": "Example display",
@@ -35,9 +32,14 @@
       "shortValue": "Example short value"
     },
     "features": {
+      "bedrooms": 6,
       "bathrooms": 9,
+      "parkingSpaces": 3,
       "parkingType": "Example parking type",
-      "landSize": "Example land size"
+      "landSize": "Example land size",
+      "buildingSize": "Example building size",
+      "stories": 1.4,
+      "landFrontage": "Example land frontage"
     },
     "propertyFeatures": [
       "Example property features",
@@ -55,7 +57,7 @@
     "agents": [
       {
         "name": "Example name",
-        "id": "1456446",
+        "id": "3601488",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "organizationType": "Firm",
@@ -65,10 +67,35 @@
         "profileUrl": "https://www.realtor.ca/example/94295",
         "organization": "Example organization",
         "organizationLogo": "https://cdn.realtor.ca/example/63960.jpg",
-        "organizationId": "586325",
+        "organizationId": "391927",
         "organizationDesignation": "Example organization designation",
-        "organizationWebsite": "Example organization website",
         "organizationPhone": "+1 555 0100"
+      },
+      {
+        "name": "Example name",
+        "id": "5434126",
+        "firstName": "Example first name",
+        "lastName": "Example last name",
+        "organizationType": "Firm",
+        "organizationUrl": "https://www.realtor.ca/example/54748",
+        "phone": "+1 555 0100",
+        "position": "Example position",
+        "profileUrl": "https://www.realtor.ca/example/58336",
+        "organization": "Example organization",
+        "organizationLogo": "https://cdn.realtor.ca/example/88728.jpg",
+        "organizationId": "760753",
+        "organizationDesignation": "Example organization designation",
+        "organizationPhone": "+1 555 0100"
+      }
+    ],
+    "openHouse": [
+      {
+        "startTime": "Example start time",
+        "endTime": "Example end time"
+      },
+      {
+        "startTime": "Example start time",
+        "endTime": "Example end time"
       }
     ]
   }

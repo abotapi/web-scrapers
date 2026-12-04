@@ -11,7 +11,7 @@
     "goldPoints": 637,
     "goldPointRatePercent": 64,
     "availability": "Example availability",
-    "inStock": true,
+    "inStock": false,
     "deliveryMessage": "Example delivery message",
     "deliveryBadge": "Example delivery badge",
     "rating": 4.32,

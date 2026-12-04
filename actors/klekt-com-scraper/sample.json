@@ -1,30 +1,124 @@
 [
   {
-    "id": "id10570263",
-    "type": "catalog_listing",
-    "name": "Example name",
-    "slug": "id23763237",
-    "url": "https://klekt.com/example/99354",
-    "size": "Example size",
-    "boxCondition": "good",
-    "condition": "Example condition",
-    "priceCurrency": "EUR",
-    "imageUrl": "https://d18c7ngui3z54j.cloudfront.net/example/43001.jpg",
-    "likesCount": 531,
-    "brand": "Yeezy",
-    "sku": "hq6710",
-    "description": "Example description",
-    "availability": "Example availability",
-    "seller": "Example seller",
-    "images": [
-      "https://d18c7ngui3z54j.cloudfront.net/example/91929.jpg",
-      "https://d18c7ngui3z54j.cloudfront.net/example/62789.jpg"
+    "recordId": "Example record id",
+    "productId": "gm7187796692986",
+    "url": "https://www.ssfshop.com/example/99354",
+    "title": "Example title",
+    "brand": "Theory",
+    "brandName": "Example brand name",
+    "brandId": "TF",
+    "designGroupNo": "tf4423s75",
+    "price": 5038959,
+    "wasPrice": 9586082,
+    "discountPercent": 3,
+    "currency": "KRW",
+    "rating": null,
+    "reviewCount": null,
+    "likeCount": 21,
+    "soldOutCard": false,
+    "imageUrl": "https://img.ssfshop.com/example/43001.jpg",
+    "hoverImageUrl": "https://img.ssfshop.com/example/81350.jpg",
+    "imageUrls": [
+      "https://img.ssfshop.com/example/79676.jpg",
+      "https://img.ssfshop.com/example/98800.jpg"
     ],
-    "model": "872",
-    "colorway": "Example colorway",
-    "releaseDate": "2026-01-15",
-    "priceAmount": 89.57,
-    "detailScraped": true,
-    "reviews": []
+    "color": "Example color",
+    "colors": [],
+    "sizes": [
+      "Example sizes",
+      "Example sizes"
+    ],
+    "sizesUnavailable": [],
+    "options": [
+      {
+        "size": "Example size",
+        "status": null,
+        "itemNo": "it167019745378039",
+        "lowStockCount": null
+      },
+      {
+        "size": "Example size",
+        "status": null,
+        "itemNo": "it695372249407833",
+        "lowStockCount": null
+      }
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionImages": [
+      "https://img.ssfshop.com/example/92551.jpg",
+      "https://img.ssfshop.com/example/46857.jpg"
+    ],
+    "membersOnly": false,
+    "soldOut": false,
+    "reviewsAverage": null,
+    "reviewsCount": null,
+    "reviews": [],
+    "sourceKind": "listing",
+    "sourceLabel": "https://www.ssfshop.com/example/64616",
+    "position": 7,
+    "listName": "https://www.ssfshop.com/example/59",
+    "detailFetched": true,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "recordId": "Example record id",
+    "productId": "gm6360333108426",
+    "url": "https://www.ssfshop.com/example/51757",
+    "title": "Example title",
+    "brand": "Theory",
+    "brandName": "Example brand name",
+    "brandId": "TF",
+    "designGroupNo": "tf8206s01",
+    "price": 783456,
+    "wasPrice": 848082,
+    "discountPercent": 4,
+    "currency": "KRW",
+    "rating": null,
+    "reviewCount": null,
+    "likeCount": 49,
+    "soldOutCard": false,
+    "imageUrl": "https://img.ssfshop.com/example/91305.jpg",
+    "hoverImageUrl": "https://img.ssfshop.com/example/23449.jpg",
+    "imageUrls": [
+      "https://img.ssfshop.com/example/67993.jpg",
+      "https://img.ssfshop.com/example/32507.jpg"
+    ],
+    "color": "Example color",
+    "colors": [],
+    "sizes": [
+      "Example sizes",
+      "S"
+    ],
+    "sizesUnavailable": [],
+    "options": [
+      {
+        "size": "Example size",
+        "status": null,
+        "itemNo": "it937591678756976",
+        "lowStockCount": null
+      },
+      {
+        "size": "S",
+        "status": null,
+        "itemNo": "it526508722802602",
+        "lowStockCount": null
+      }
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionImages": [
+      "https://img.ssfshop.com/example/35311.jpg",
+      "https://img.ssfshop.com/example/41696.jpg"
+    ],
+    "membersOnly": false,
+    "soldOut": false,
+    "reviewsAverage": null,
+    "reviewsCount": null,
+    "reviews": [],
+    "sourceKind": "listing",
+    "sourceLabel": "https://www.ssfshop.com/example/73499",
+    "position": 8,
+    "listName": "https://www.ssfshop.com/example/95584",
+    "detailFetched": true,
+    "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

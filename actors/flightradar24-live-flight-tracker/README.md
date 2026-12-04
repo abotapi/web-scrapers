@@ -94,7 +94,7 @@ Full details on the [scraper page](https://apify.com/abotapi/flightradar24-live-
 | `destinationTerminal` | null |
 | `destinationGate` | null |
 | `latitude` | float |
-| `longitude` | integer |
+| `longitude` | float |
 | `altitudeFt` | integer |
 | `groundSpeedKts` | integer |
 | `verticalSpeedFpm` | integer |

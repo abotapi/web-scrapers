@@ -1,6 +1,6 @@
 [
   {
-    "listingId": "642971",
+    "listingId": "404692",
     "title": "Example title",
     "subtitle": "Example subtitle",
     "address": "Example address",
@@ -8,25 +8,25 @@
     "price_display": "Example price_display",
     "price_values": [
       45752214,
-      85167512
+      895167512
     ],
     "currency": "INR",
     "area_value": 2946,
     "area_unit": "sq.ft",
     "latitude": 18.95,
-    "longitude": 76.47,
+    "longitude": 76.46,
     "features": [
       "Example features",
       "Example features"
     ],
     "bhk_configs": [
       {
-        "id": "8036254",
+        "id": "2462211",
         "price_display": "Example price_display",
         "label": "Example label"
       },
       {
-        "id": "9200755",
+        "id": "9417622",
         "price_display": "Example price_display",
         "label": "Example label"
       }
@@ -54,7 +54,7 @@
     "updatedAt": "2026-01-15T10:00:00Z",
     "isMostContacted": true,
     "projectName": "Example project name",
-    "projectId": "955126",
+    "projectId": "138162",
     "city": "Mumbai",
     "cityId": "id60910169",
     "locality": "andheri_west",
@@ -62,7 +62,6 @@
     "isReraVerified": true,
     "coverImageUrl": "https://is1-2.housingcdn.com/example/62495.jpg",
     "pricePerArea": "Example price per area",
-    "configurations": "Example configurations",
-    "bedrooms": 9
+    "configurations": "Example configurations"
   }
 ]

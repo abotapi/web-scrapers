@@ -34,6 +34,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cottonon-com-scraper/run-
 | `maxReviews` | integer | Max reviews per product |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -54,7 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cottonon-com-scrape
 | `brandId` | string |
 | `color` | string |
 | `price` | float |
-| `wasPrice` | float |
+| `wasPrice` | null |
 | `discountPercent` | null |
 | `currency` | string |
 | `categories` | list |

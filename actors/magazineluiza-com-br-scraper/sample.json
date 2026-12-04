@@ -1,21 +1,21 @@
 [
   {
-    "productId": "443941490",
-    "sku": "734639860",
+    "productId": "338715581",
+    "sku": "919246166",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Samsung",
-    "brandSlug": "samsung",
+    "brand": "ASUS",
+    "brandSlug": "asus",
     "url": "https://www.magazineluiza.com.br/example/25720",
     "image": "https://a-static.mlcdn.com.br/example/82093.jpg",
     "price": 1725,
     "listPrice": 6086,
-    "discountPercent": 29,
+    "discountPercent": 35.94,
     "currency": "BRL",
-    "cashPrice": 3757.36,
+    "cashPrice": 3130.96,
     "cashPaymentMethod": "Example cash payment method",
     "cashDiscountPercent": 16,
     "installmentCount": 22,
-    "installmentAmount": 464.27,
+    "installmentAmount": 386.87,
     "installmentTotal": 8848,
     "installmentTerms": "Example installment terms",
     "installmentInterestFree": null,
@@ -23,11 +23,11 @@
     "sellerName": "Example seller name",
     "soldByMagalu": true,
     "available": true,
-    "rating": 4.44,
-    "reviewCount": 89,
+    "rating": 4.35,
+    "reviewCount": 719,
     "categoryId": "IN",
     "category": "Example category",
-    "subcategoryId": "NSBO",
+    "subcategoryId": "NASS",
     "subcategory": "Example subcategory",
     "sponsored": true,
     "isBuyBox": false,
@@ -35,13 +35,11 @@
     "maxCheckoutQuantity": null,
     "promoStartDate": null,
     "promoEndDate": null,
-    "coupon": null,
-    "badges": [
-      {
-        "imageUrl": "https://assets.mlcdn.com.br/example/17714.jpg",
-        "text": "id69135731"
-      }
-    ],
+    "coupon": {
+      "discountType": "absolute",
+      "discountValue": 609
+    },
+    "badges": [],
     "tags": [
       "is_magalu_indica"
     ],

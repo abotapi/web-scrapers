@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/local-ch-scraper?ut
 | --- | --- |
 | `id` | string |
 | `name` | string |
-| `subtitle` | string |
+| `subtitle` | null |
 | `language` | string |
 | `entryType` | string |
 | `schemaOrgType` | string |
@@ -94,7 +94,7 @@ Full details on the [scraper page](https://apify.com/abotapi/local-ch-scraper?ut
 | `emailAlt` | null |
 | `website` | string |
 | `whatsapp` | null |
-| `facebook` | string |
+| `facebook` | null |
 | `instagram` | string |
 | `linkedin` | null |
 | `twitter` | null |
@@ -102,7 +102,7 @@ Full details on the [scraper page](https://apify.com/abotapi/local-ch-scraper?ut
 | `pinterest` | null |
 | `youtube` | null |
 | `xing` | null |
-| `foursquare` | string |
+| `foursquare` | null |
 | `phones` | list |
 | `emails` | list |
 | `socialMediaUrls` | list |

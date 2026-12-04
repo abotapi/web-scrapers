@@ -1,36 +1,36 @@
 [
   {
-    "id": "92151664",
+    "id": "70437919",
     "name": "Example name",
     "url": "https://www.zomato.com/example/58440",
     "cuisines": [
       "Example cuisines",
       "Example cuisines"
     ],
-    "cuisineString": "Example cuisine string",
+    "cuisineString": "Example cuisine string: mock text standing in for the real value. Same field and type, made-up content.",
     "locality": {
       "name": "Example name",
-      "address": "Example address",
+      "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
       "localityUrl": "Example locality url"
     },
     "costForTwoText": "Example cost for two text",
     "costText": "Example cost text",
     "rating": {
-      "aggregate": 3.84,
-      "text": "2.1",
+      "aggregate": 6,
+      "text": "5.8",
       "subtitle": "Example subtitle",
-      "votes": 41,
-      "color": "1acd44"
+      "votes": 4181,
+      "color": "2ba375"
     },
     "ratingsByVertical": {
       "DINING": {
-        "rating": 3.14,
-        "reviewCount": 48,
+        "rating": 8,
+        "reviewCount": 1758,
         "subtitle": "DINING"
       },
       "DELIVERY": {
         "rating": 4.31,
-        "reviewCount": 1758,
+        "reviewCount": null,
         "subtitle": "DELIVERY"
       }
     },
@@ -60,16 +60,17 @@
     "isPermanentlyClosed": false,
     "isTemporarilyClosed": false,
     "isOpeningSoon": 0,
-    "address": "Example address",
+    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
     "city": "Example city",
     "cityId": 5,
     "country": "India",
     "zipcode": "",
-    "latitude": 25.2,
-    "longitude": 54.82,
+    "latitude": 25.19,
+    "longitude": 54.83,
     "mapImageUrl": "https://maps.zomato.com/example/64868.jpg",
     "isDarkKitchen": false,
     "phones": [
+      "+1 555 0100",
       "+1 555 0100"
     ],
     "chainName": "Example chain name",

@@ -1,127 +1,39 @@
 [
   {
-    "id": "Example id",
-    "board_token": "Example board_token",
-    "source": "hiring_cafe_pin",
-    "source_and_board_token": "",
-    "apply_url": "",
-    "objectID": "Example object i d",
-    "requisition_id": "Example requisition_id",
+    "id": "successfactors___ns7cloud___l2hhcm06___20222",
+    "board_token": "ns1cloud_l9hhcm81",
+    "source": "successfactors",
+    "source_and_board_token": "successfactors_ns5cloud_l1hhcm39",
+    "apply_url": "https://career-hcm20.ns2cloud.com/example/60602",
+    "objectID": "successfactors___ns7cloud___l7hhcm62___17754",
+    "requisition_id": "id50241345",
     "job_url": "https://hiringcafe.com/example/86267",
     "is_expired": false,
     "job_information": {
-      "title": "Example title",
-      "description": "Example description"
-    },
-    "v5_processed_job_data": {
-      "formatted_workplace_location": "Example formatted_workplace_location",
-      "workplace_cities": [
-        "Example workplace_cities"
-      ],
-      "workplace_countries": [
-        "US"
-      ],
-      "workplace_states": [
-        "Example workplace_states"
-      ],
-      "workplace_type": "On-Site",
-      "commitment": [
-        "Example commitment"
-      ],
-      "listed_compensation_frequency": "yearly",
-      "listed_compensation_currency": "USD",
-      "yearly_min_compensation": 263002,
-      "yearly_max_compensation": 665146,
-      "requirements_summary": "Example requirements_summary: mock text standing in for the real value. Same field and type, made-up content.",
-      "estimated_publish_date": "2026-01-15T10:00:00Z",
-      "company_name": "Example company_name",
-      "company_tagline": "Example company_tagline: mock text standing in for the real value. Same field and type, made-up content.",
-      "core_job_title": "Example core_job_title",
-      "technical_tools": [
-        "Example technical_tools",
-        "Example technical_tools"
-      ]
-    },
-    "v5_processed_company_data": {
-      "status": "VALID_COMPANY",
-      "name": "Example name",
-      "homepage_uri": "Example homepage_uri",
-      "tagline": "Example tagline: mock text standing in for the real value. Same field and type, made-up content."
-    },
-    "job_title": "Example job_title",
-    "employment_types": [
-      "Example employment_types"
-    ],
-    "workplace_type": "On-Site",
-    "location": "Example location",
-    "salary_currency": "USD",
-    "posted_at": "2026-01-15T10:00:00Z",
-    "company_name": "Example company_name",
-    "company_tagline": "Example company_tagline: mock text standing in for the real value. Same field and type, made-up content.",
-    "salary_min": 482444,
-    "salary_max": 761447,
-    "salary_frequency": "yearly",
-    "technical_tools": [
-      "Example technical_tools",
-      "Example technical_tools"
-    ],
-    "yearly_min_compensation": 263002,
-    "yearly_max_compensation": 665146,
-    "workplace_cities": [
-      "Example workplace_cities"
-    ],
-    "workplace_states": [
-      "Example workplace_states"
-    ],
-    "workplace_countries": [
-      "US"
-    ],
-    "core_job_title": "Example core_job_title",
-    "requirements_summary": "Example requirements_summary: mock text standing in for the real value. Same field and type, made-up content.",
-    "detailFetched": false
-  },
-  {
-    "id": "id78394847",
-    "board_token": "id82744306",
-    "source": "paylocity",
-    "source_and_board_token": "",
-    "apply_url": "https://recruiting.paylocity.com/example/30836",
-    "objectID": "id96159871",
-    "requisition_id": "id40712308",
-    "job_url": "https://hiringcafe.com/example/62585",
-    "is_expired": false,
-    "job_information": {
-      "savedFromUsers": [
-        "o6cussmrkpxhjmcrpqcbuykxtgx0",
-        "ijrdx322vzr9sjq319ugezphbrv7"
-      ],
-      "num_views": 864,
+      "num_views": 6,
+      "job_title_raw": "Example job_title_raw",
       "viewedByUsers": [
-        "bwniywazgzaatcyo69mfwekwrjz5",
-        "asuscb6lfodxpevomw5w4d18grd1"
+        "lweau108y4nuhohtzklcz1huxev5",
+        "z1gpslilykdgpmbfnmvrpv3usui1"
       ],
-      "num_applies": 617,
-      "num_saves": 9,
+      "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "title": "Example title",
-      "appliedFromUsers": [
-        "bwniywazgzaatcyo39mfwekwrjz3",
-        "asuscb4lfodxpevomw3w4d78grd9"
-      ],
       "hiddenFromUsers": [
-        "f9oofgvttbsyf5ycp1wojs70jlr2",
-        "8xtwh5qy2ehqpvxm9th2ynk1qdd8"
+        "zwiwqnrgtqcwquwolhcrnb2vaqd1",
+        "but2iodqiivvudosxwgiiiamc7b2"
       ]
     },
     "v5_processed_job_data": {
       "security_clearance": "Example security_clearance",
       "masters_degree_requirement": "Example masters_degree_requirement",
       "bi-weekly_min_compensation": null,
-      "oral_communication_level": "Medium",
+      "oral_communication_level": "High",
       "workplace_physical_environment": "Example workplace_physical_environment",
       "hourly_max_compensation": null,
       "overnight_work": "Example overnight_work",
       "is_driver_license_required": false,
       "boundless_workplace_states": [],
+      "number_of_workplace_states": 1,
       "retirement_plan": false,
       "workplace_continents": [
         "Example workplace_continents"
@@ -133,22 +45,24 @@
       "is_compensation_transparent": false,
       "land_travel_requirement": "Example land_travel_requirement",
       "is_high_school_required": true,
+      "number_of_workplace_continents": 1,
       "company_name": "Example company_name",
       "workplace_cities": [
         "Example workplace_cities"
       ],
       "401k_matching": false,
       "cognitive_demand": "Example cognitive_demand",
+      "estimated_publish_date_millis": 4126487622697,
       "fair_chance": false,
       "associates_degree_requirement": "Example associates_degree_requirement",
+      "number_of_workplace_counties": 2,
       "core_job_title": "Example core_job_title",
       "weekend_availability_required": false,
       "monthly_max_compensation": null,
       "doctorate_degree_requirement": "Example doctorate_degree_requirement",
-      "company_website": null,
-      "licenses_or_certifications": [
-        "Example licenses_or_certifications"
-      ],
+      "company_website": "Example company_website",
+      "licenses_or_certifications": [],
+      "number_of_workplace_countries": 9,
       "evening_shift_work": "Example evening_shift_work",
       "visa_sponsorship": false,
       "daily_max_compensation": null,
@@ -158,29 +72,22 @@
       "role_activities": [
         "Example role_activities",
         "Example role_activities"
-      ],
-      "holiday_availability_required": false,
-      "role_type": "Example role_type",
-      "physical_position": "Example physical_position",
-      "listed_compensation_currency": "USD",
-      "four_day_work_week": false
+      ]
     },
     "v5_processed_company_data": {
-      "latest_funding_investors": [
-        "Example latest_funding_investors"
-      ],
+      "latest_funding_investors": null,
       "homepage_uri": "Example homepage_uri",
       "parent_company": null,
-      "latest_funding_year": 3052,
-      "latest_funding_type": "Example latest_funding_type",
-      "stock_exchange": null,
-      "stock_symbol": null,
-      "nb_employees": 572,
-      "year_founded": 2642,
-      "external_id": "lfv4uoi",
+      "latest_funding_year": 5165,
+      "latest_funding_type": "IPO",
+      "stock_exchange": "NYSE",
+      "stock_symbol": "LHX",
+      "nb_employees": 41897,
+      "year_founded": 5364,
+      "external_id": "_snnwp6",
       "org_classification": "direct_employer",
       "board_classification": "direct_employer",
-      "org_entity_id": "id8555166",
+      "org_entity_id": "id27961776",
       "hq_country": "US",
       "enriched_at": "2026-01-15T10:00:00Z",
       "activities": [
@@ -191,17 +98,19 @@
         "Example industries",
         "Example industries"
       ],
-      "latest_funding_amount": 51178853,
+      "latest_funding_amount": null,
       "name": "Example name",
       "tagline": "Example tagline: mock text standing in for the real value. Same field and type, made-up content.",
-      "organization_type": "Private",
-      "subsidiaries": null,
+      "organization_type": "Public",
+      "subsidiaries": [
+        "Example subsidiaries"
+      ],
       "status": "VALID_COMPANY"
     },
     "_geoloc": [
       {
-        "lon": -103.9,
-        "lat": 33.89
+        "lon": -73.35,
+        "lat": 28.93
       }
     ],
     "job_title": "Example job_title",
@@ -209,7 +118,7 @@
       "Example employment_types"
     ],
     "role_type": "Example role_type",
-    "job_category": "Example job_category",
+    "job_category": "Engineering",
     "seniority": "Example seniority",
     "workplace_type": "Onsite",
     "location": "Example location",
@@ -217,15 +126,13 @@
     "salary_currency": "USD",
     "posted_at": "2026-01-15T10:00:00Z",
     "company_name": "Example company_name",
+    "company_website": "Example company_website",
     "company_tagline": "Example company_tagline: mock text standing in for the real value. Same field and type, made-up content.",
     "company_industry": "Example company_industry",
-    "min_years_experience": 3,
+    "min_years_experience": 64,
     "education_required": [
       "bachelors",
       "Example education_required"
-    ],
-    "certifications": [
-      "Example certifications"
     ],
     "technical_tools": [
       "Example technical_tools",
@@ -245,16 +152,18 @@
       "air_travel": "Example air_travel",
       "land_travel": "Example land_travel"
     },
-    "company_employees": 770,
-    "company_founded": 8110,
+    "company_employees": 77397,
+    "company_founded": 3979,
     "company_hq_country": "US",
     "company_funding": {
-      "latest_funding_type": "Example latest_funding_type",
-      "latest_funding_amount": 51178853,
-      "latest_funding_year": 3052
+      "latest_funding_type": "IPO",
+      "latest_funding_year": 5165
     },
-    "views_on_site": 899,
-    "applies_on_site": 645,
+    "company_stock": {
+      "stock_symbol": "LHX",
+      "stock_exchange": "NYSE"
+    },
+    "views_on_site": 5,
     "workplace_cities": [
       "Example workplace_cities"
     ]

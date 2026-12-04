@@ -1,58 +1,47 @@
 [
   {
-    "object_id": "Example object_id",
+    "object_id": "-macwm_sqral1haeqjy2",
     "name": "Example name",
     "slug": "id29006055",
     "url": "https://www.planity.com/example/96178",
-    "description": "Example description",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "type": "Example type",
     "main_type": "hair_care",
     "types": "hair_care",
     "pl_categories": [
       "hair_care",
-      "yofo"
+      "axjm"
     ],
-    "phone": null,
-    "phone_number": null,
+    "phone": "+1 555 0100",
+    "phone_number": "+1 555 0100",
     "address": {
       "country": "France",
       "locality": "Example locality",
-      "postalCode": "32213",
+      "postalCode": "42770",
       "street": "Example street"
     },
     "street": "Example street",
     "city": "Paris",
-    "postal_code": "89822",
-    "postalCode": "32213",
+    "postal_code": "56175",
+    "postalCode": "42770",
     "country_code": "FR",
-    "latitude": 40.55,
-    "longitude": 1.77,
+    "latitude": 40.56,
+    "longitude": 1.76,
     "location": {
-      "lat": 47.88,
-      "lng": 2.76
+      "lat": 47.89,
+      "lng": 2.75
     },
     "geoloc": {
-      "lat": 47.88,
-      "lng": 2.76
+      "lat": 47.89,
+      "lng": 2.75
     },
     "language": "fr",
     "opening_hours": "Example opening_hours: mock text standing in for the real value. Same field and type, made-up content.",
     "pictures": [
       {
         "acceptedId": "id89426459",
-        "id": "Example id",
-        "origin": "pro",
-        "thumbs": {
-          "d_main": {
-            "crop": {
-              "h": 9440,
-              "w": 1980,
-              "x": 0,
-              "y": 90
-            },
-            "t": "Example t"
-          }
-        }
+        "id": "id50946541",
+        "origin": "pro"
       },
       {
         "acceptedId": "id29877537",
@@ -61,19 +50,19 @@
         "thumbs": {
           "d_main": {
             "crop": {
-              "h": 395,
-              "w": 210,
+              "h": 3095,
+              "w": 6510,
               "x": 0,
-              "y": 82
+              "y": 0
             },
             "t": "Example t"
           }
         }
       }
     ],
-    "rating": 4.41,
-    "ratingAverage": 3.91,
-    "global_rating": 5.29,
+    "rating": 4.43,
+    "ratingAverage": 3.93,
+    "global_rating": 5.32,
     "global_average": 5,
     "ratings_count": 859,
     "ratingCount": 478,
@@ -83,7 +72,7 @@
         "author": {
           "userPseudo": ""
         },
-        "id": "Example id: mock text standing in for the real value. Same field and type, made-up content.",
+        "id": "-ntdp6b7iaqyihffkntt",
         "itemReviewed": "Example item reviewed",
         "ratedAt": 1692401048522,
         "reviewRating": 1,
@@ -94,21 +83,21 @@
         "author": {
           "userPseudo": ""
         },
-        "id": "Example id: mock text standing in for the real value. Same field and type, made-up content.",
+        "id": "-ntncdohxb73jlm9xwpx",
         "itemReviewed": "Example item reviewed",
         "ratedAt": 6934231941020,
         "reviewRating": 2,
-        "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewBody": "Example review body",
         "reviewAnswer": "Example review answer"
       }
     ],
-    "place_id": "Example place_id",
+    "place_id": "wcc",
     "parent_place_id": "Example parent_place_id",
     "pl_status": 6,
     "_pl_status": 0,
-    "campaign_sms_sender": null,
+    "campaign_sms_sender": "PLANITY",
     "has_availabilities": 6,
-    "has_cm": false,
+    "has_cm": true,
     "has_pos": 1
   }
 ]

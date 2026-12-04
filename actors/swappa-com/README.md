@@ -78,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/swappa-com?utm_sour
 | `salesHistoryTo` | string |
 | `soldPriceMin` | integer |
 | `soldPriceMax` | integer |
-| `soldPriceAvg` | float |
+| `soldPriceAvg` | integer |
 | `priceTrend` | list |
 | `priceTrendFrom` | string |
 | `priceTrendTo` | string |

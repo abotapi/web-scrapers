@@ -117,14 +117,20 @@
     "registerDatasetMonth": "0670-63",
     "registerDatasetAgeDays": 6,
     "liveRegister": {
-      "outcome": "unavailable",
+      "outcome": "checked",
       "checkedAt": "2026-01-15T10:00:00Z",
-      "agreesWithDataset": null,
+      "agreesWithDataset": true,
       "differences": [],
-      "name": null,
-      "status": null,
-      "registrationStatus": null,
-      "currentLicensees": []
+      "name": "Example name",
+      "status": "current",
+      "registrationStatus": "Registered",
+      "currentLicensees": [
+        {
+          "licenseeName": "Example licensee name",
+          "afslNumber": "987560",
+          "startDate": "2026-01-15"
+        }
+      ]
     },
     "sources": [
       "far",
@@ -133,16 +139,11 @@
     "sourceStatus": {
       "far": "matched",
       "adviserratings": "matched",
-      "farLive": "unavailable",
+      "farLive": "checked",
       "faaa": "matched",
       "adviserdirectory": "skipped"
     },
-    "sourcesUnavailable": [
-      {
-        "source": "farLive",
-        "reason": "id89650071"
-      }
-    ],
+    "sourcesUnavailable": [],
     "profileMatches": {
       "confirmed": [
         {

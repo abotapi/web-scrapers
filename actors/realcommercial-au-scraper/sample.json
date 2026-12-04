@@ -1,35 +1,44 @@
 [
   {
-    "propertyId": "776492564",
+    "propertyId": "829029592",
     "url": "https://www.realcommercial.com.au/example/13642",
     "listingType": "for-sale",
     "propertyTypes": [
-      "Example property types",
       "Offices"
     ],
-    "tenureType": "any",
+    "tenureType": "vacant",
+    "title": "Example title",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "highlights": [
+      "Example highlights",
+      "Example highlights"
+    ],
     "status": "New",
     "daysActive": 6,
     "hasTour": false,
-    "product": "enhanced",
+    "product": "eliteplus",
     "address": {
       "street": "Example street",
       "suburb": "Example suburb",
       "state": "VIC",
-      "postcode": "8831",
+      "postcode": "9699",
       "full": "Example full"
     },
     "price": {
-      "display": "Example display"
+      "display": "Example display",
+      "value": 353329,
+      "min": 468125,
+      "max": 996756,
+      "isRange": false
     },
     "attributes": {
       "area": "Example area",
       "areaValue": 704,
-      "areaUnit": "Example area unit"
+      "areaUnit": "Example area unit",
+      "carSpaces": 6
     },
     "media": {
-      "imageCount": 5,
+      "imageCount": 95,
       "images": [
         {
           "url": "https://i1.au.reastatic.net/example/13642.jpg",
@@ -43,37 +52,63 @@
     },
     "agents": [
       {
-        "id": "2022359",
+        "id": "5384150",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/25208.jpg",
         "phone": {
-          "display": "3864300996",
-          "dial": "+08143015980"
+          "display": "1139596344",
+          "dial": "+77961105143"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/32363"
       },
       {
-        "id": "2817991",
+        "id": "4476349",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/2060.jpg",
         "phone": {
-          "display": "0325492481",
-          "dial": "+40099435556"
+          "display": "5750627553",
+          "dial": "+59103498977"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/55741"
       }
     ],
     "agency": {
-      "id": "ARYPFH",
-      "name": "Example name",
+      "id": "UDWGOR",
+      "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
       "logoUrl": "https://i1.au.reastatic.net/example/36817.jpg",
       "brandingColor": "Example branding color",
       "phone": {
-        "display": "1577265885",
-        "dial": "+48310701736"
+        "display": "55 6126 3656",
+        "dial": "+52449166751"
       },
       "address": "Example address"
     },
+    "tours": [
+      {
+        "type": "AgentPromo",
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "enquireButtonLabel": "Example enquire button label",
+        "templatedBackgroundUrl": "https://i1.au.reastatic.net{options}/example/76885.jpg",
+        "branding": {
+          "agencyId": "UDWGOR",
+          "agencyName": "Example agency name: mock text standing in for the real value. Same field and type, made-up content.",
+          "brandColor": "Example brand color",
+          "templatedLogoUrl": "https://i1.au.reastatic.net{options}/example/39871.jpg"
+        },
+        "agents": [
+          {
+            "id": "7362094",
+            "name": "Example name",
+            "templatedAvatarUrl": "https://i1.au.reastatic.net{options}/example/36276.jpg"
+          },
+          {
+            "id": "8420352",
+            "name": "Example name",
+            "templatedAvatarUrl": "https://i1.au.reastatic.net{options}/example/54170.jpg"
+          }
+        ]
+      }
+    ],
     "nearbyPlaces": [
       {
         "name": "Example name",
@@ -91,7 +126,7 @@
           {
             "id": "Example id",
             "title": "Example title",
-            "description": "Example description",
+            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
             "icon": {
               "name": "Example name",
               "backgroundColourToken": "backgroundBlue",
@@ -103,13 +138,13 @@
     ],
     "lastUpdatedAt": "Example last updated at",
     "canonicalPath": "Example canonical path: mock text standing in for the real value. Same field and type, made-up content.",
-    "tenureTypeDisplay": "Any",
+    "tenureTypeDisplay": "Example tenure type display",
     "map": {
       "precision": "STREET",
       "zoomLevel": 73
     },
-    "latitude": -48.44,
-    "longitude": 156.52,
+    "latitude": -48.9,
+    "longitude": 156.6,
     "detailFetched": true,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

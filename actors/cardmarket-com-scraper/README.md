@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cardmarket-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "game": "Pokemon", "searchStrings": ["Blastoise ex"], "maxItems": 10, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "game": "Pokemon", "searchStrings": ["Blastoise ex"], "minCondition": "any", "language": "any", "sellerCountry": "any", "maxResults": 10, "maxItems": 10, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -28,8 +28,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cardmarket-com-scraper/ru
 | `game` | string | Game |
 | `searchStrings` | array | Search strings |
 | `urls` | array | Cardmarket links |
+| `productUrl` | string | Product URL (alias) |
+| `productUrls` | array | Product URLs (alias) |
+| `minCondition` | string | Minimum condition |
+| `language` | string | Offer language |
+| `minPrice` | number | Minimum price (EUR) |
+| `maxPrice` | number | Maximum price (EUR) |
+| `sellerCountry` | string | Seller country |
+| `sellerSort` | string | Offer sort |
 | `fetchDetails` | boolean | Fetch price guide per card |
 | `maxOffers` | integer | Max offers per card |
+| `maxResults` | integer | Max results (alias) |
 | `fetchSellerFeedback` | boolean | Fetch seller feedback |
 | `maxFeedback` | integer | Max feedback entries per seller |
 | `maxItems` | integer | Max items |
@@ -52,7 +61,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cardmarket-com-scra
 | `expansion` | null |
 | `rarity` | null |
 | `fromPrice` | float |
-| `imageUrl` | null |
+| `imageUrl` | string |
 | `url` | string |
 | `sourceType` | string |
 | `sourceTitle` | string |
@@ -70,6 +79,12 @@ Full details on the [scraper page](https://apify.com/abotapi/cardmarket-com-scra
 | `chart30d` | list |
 | `chart14d` | list |
 | `offersCount` | integer |
+| `cardName` | string |
+| `setName` | null |
+| `currency` | string |
+| `price1dChangePct` | float |
+| `price7dVs30dChangePct` | float |
+| `rawPriceEur` | float |
 
 ---
 

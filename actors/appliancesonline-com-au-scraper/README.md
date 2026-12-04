@@ -41,6 +41,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~appliancesonline-com-au-s
 | `questionsCap` | integer | Max questions per product |
 | `maxItems` | integer | Max products |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -66,12 +72,12 @@ Full details on the [scraper page](https://apify.com/abotapi/appliancesonline-co
 | `inStock` | boolean |
 | `stockStatus` | integer |
 | `stockByWarehouse` | object |
-| `available` | boolean |
+| `available` | null |
 | `featured` | boolean |
 | `featuredLabel` | null |
 | `ribbonType` | null |
 | `popularity` | integer |
-| `badges` | list |
+| `badges` | null |
 | `isGreenProduct` | boolean |
 | `carePlans` | list |
 | `associatedFreeProducts` | null |
@@ -80,16 +86,16 @@ Full details on the [scraper page](https://apify.com/abotapi/appliancesonline-co
 | `images` | list |
 | `media` | list |
 | `dimensions` | null |
-| `specs` | object |
+| `specs` | null |
 | `keySpecs` | null |
 | `attr` | object |
-| `warrantyNote` | string |
+| `warrantyNote` | null |
 | `modelNumber` | null |
 | `manufacturerNumber` | null |
 | `origin` | string |
-| `energyCalculatorEnabled` | boolean |
-| `features` | list |
-| `manuals` | list |
+| `energyCalculatorEnabled` | null |
+| `features` | null |
+| `manuals` | null |
 | `delivery` | null |
 | `questions` | null |
 

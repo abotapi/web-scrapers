@@ -18,16 +18,16 @@
     "department": "COMMUNICATIONS",
     "productGroup": "Example product group",
     "collectionHandles": [
-      "Example collection handles",
+      "id47770508",
       "Example collection handles"
     ],
     "collectionHierarchy": null,
     "currency": "AUD",
     "price": 5394,
-    "priceExGst": 1937.44,
-    "taxGst": 172.48,
+    "priceExGst": 2011.98,
+    "taxGst": 179.11,
     "wasPrice": null,
-    "saveAmount": 0,
+    "saveAmount": -143,
     "cashbackAmount": 0,
     "coreTicketPrice": 3435,
     "perksPrice": null,
@@ -37,7 +37,7 @@
     "deliveryStatus": "InStock",
     "clickNCollectStatus": "InStock",
     "inStockStoreCount": 428,
-    "rating": 5.09,
+    "rating": 5.1,
     "reviewCount": 60,
     "releaseDate": "2026-01-15T10:00:00Z",
     "publishedAt": "2026-01-15T10:00:00Z",
@@ -49,7 +49,6 @@
     ],
     "onPromotion": false,
     "promoTags": [
-      "Example promo tags",
       "Example promo tags"
     ]
   }

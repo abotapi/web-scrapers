@@ -5,12 +5,12 @@
     "authors": [],
     "url": "https://www.thalia.de/example/13829",
     "image": "https://images.thalia.media/example/49144.jpg",
-    "price": 3.59,
+    "price": 4.31,
     "currency": "EUR",
-    "originalPrice": 6.77,
-    "discountAmount": 6,
-    "discountPercent": 20.04,
-    "isOnSpecial": true,
+    "originalPrice": null,
+    "discountAmount": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
     "badges": [
       "Example badges"
     ],

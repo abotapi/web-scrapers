@@ -38,6 +38,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fashionnova-com-scraper/r
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -74,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/fashionnova-com-scr
 | `variantCount` | integer |
 | `inStockVariantCount` | integer |
 | `sizesAvailable` | list |
-| `sizesUnavailable` | null |
+| `sizesUnavailable` | list |
 | `variants` | list |
 | `imageUrl` | string |
 | `imageUrls` | list |

@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~americanas-com-br-scraper
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max result pages per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

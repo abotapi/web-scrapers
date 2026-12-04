@@ -12,6 +12,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 
 run = client.actor("abotapi/samsclub-scraper").call(
     run_input={
+        "market": "us",
         "mode": "search",
         "queries": ["coffee"],
         "slugKeywords": ["paper towels"],

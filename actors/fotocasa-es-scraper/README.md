@@ -53,6 +53,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fotocasa-es-scraper/run-s
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED/EXPIRED rows (incremen |
 | `expireAfterMissedScans` | integer | Expire after N missed scans (increment |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

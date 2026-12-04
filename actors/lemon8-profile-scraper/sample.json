@@ -38,15 +38,12 @@
       "statistics": {
         "savedCount": "4892",
         "likesCount": "1311",
-        "commentsCount": "65",
-        "viewsCount": "180643"
+        "commentsCount": "02",
+        "viewsCount": "018147"
       },
       "galleryImages": [],
       "searchQuery": null,
-      "relatedTopics": [
-        "Example related topics",
-        "Example related topics"
-      ],
+      "relatedTopics": [],
       "isVideo": true,
       "videoData": {
         "posterUrl": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/67775.jpg",
@@ -98,8 +95,8 @@
       }
     ],
     "commentStats": {
-      "totalComments": 8,
-      "totalReplies": 0
+      "totalComments": 80,
+      "totalReplies": 4
     },
     "groupId": "4447674820496660505",
     "url": "https://www.lemon8-app.com/example/17952",

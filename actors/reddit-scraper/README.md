@@ -50,7 +50,7 @@ Full details on the [scraper page](https://apify.com/abotapi/reddit-scraper?utm_
 | `author` | string |
 | `subreddit` | string |
 | `created_utc` | string |
-| `edited_utc` | null |
+| `edited_utc` | string |
 | `permalink` | string |
 | `url` | string |
 | `score` | integer |
@@ -61,7 +61,7 @@ Full details on the [scraper page](https://apify.com/abotapi/reddit-scraper?utm_
 | `post_type` | string |
 | `is_nsfw` | boolean |
 | `is_spoiler` | boolean |
-| `flair` | string |
+| `flair` | null |
 | `total_awards` | integer |
 | `has_media` | boolean |
 | `domain` | string |

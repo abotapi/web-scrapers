@@ -17,17 +17,17 @@
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 722,
-        "listingId": "lamr63367",
+        "listingId": "lamw30333",
         "listingUrl": "https://swappa.com/example/75805"
       },
       {
         "soldDateLabel": "+1 555 0100",
         "soldDate": "2026-01-15",
-        "condition": "Fair",
+        "condition": "Good",
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 400,
-        "listingId": "lamr40852",
+        "listingId": "lamu24785",
         "listingUrl": "https://swappa.com/example/79425"
       }
     ],
@@ -36,7 +36,7 @@
     "salesHistoryTo": "2026-01-15",
     "soldPriceMin": 984,
     "soldPriceMax": 188,
-    "soldPriceAvg": 388.23,
+    "soldPriceAvg": 473,
     "priceTrend": [
       {
         "storage": "Example storage",

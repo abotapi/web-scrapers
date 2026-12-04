@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/domain-com-au-scrap
 | `saleMethod` | null |
 | `isAuction` | boolean |
 | `status` | string |
-| `inspection` | null |
+| `inspection` | object |
 | `firstListedDate` | string |
 | `lastSoldDate` | null |
 | `soldDate` | null |

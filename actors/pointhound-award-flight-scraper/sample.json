@@ -2,8 +2,8 @@
   {
     "recordId": "Example record id",
     "kind": "offer",
-    "offerId": "Example offer id",
-    "searchId": "avl_twwuclwkk2",
+    "offerId": "off_t1kyq37vq7",
+    "searchId": "avl_i87rjkjqvz",
     "originCode": "JFK",
     "originName": "Example origin name",
     "destinationCode": "LHR",
@@ -16,33 +16,33 @@
     "totalDurationMin": 234,
     "totalStops": 8,
     "flightNumbers": "Example flight numbers",
-    "airlines": "Example airlines",
+    "airlines": "AA",
     "points": 98649,
     "bestPricePoints": 55037,
     "pointsPerPerson": 37982,
-    "taxesUsd": "831.6",
+    "taxesUsd": "24.0",
     "taxesCurrency": "USD",
     "seatsRemaining": 8,
     "sourceUpdatedAt": "2026-01-15T10:00:00Z",
     "sourceCreatedAt": "2026-01-15T10:00:00Z",
     "loyaltyProgram": "Example loyalty program",
-    "programIdentifier": "flyingblue",
-    "bookUrl": "https://wwws.airfrance.us/example/63411",
+    "programIdentifier": "alaska",
+    "bookUrl": "https://www.alaskaair.com/example/63411",
     "transferInstructions": [
       {
-        "earnProgramId": "Example earn program id",
+        "earnProgramId": "pep_okaeoffkq8",
         "earnProgramName": "Example earn program name",
-        "transferRatio": "8",
-        "totalTransferRatio": "4",
+        "transferRatio": "7.770",
+        "totalTransferRatio": "7.304",
         "bonusTransferRatio": null,
         "bonusDateEnd": null,
-        "transferTime": "instant"
+        "transferTime": "id58197222"
       },
       {
-        "earnProgramId": "pep_okaeoffkq5",
+        "earnProgramId": "pep_a5ue4m5jmz",
         "earnProgramName": "Example earn program name",
-        "transferRatio": "7.158",
-        "totalTransferRatio": "0.189",
+        "transferRatio": "8",
+        "totalTransferRatio": "2",
         "bonusTransferRatio": null,
         "bonusDateEnd": null,
         "transferTime": "id78307998"
@@ -51,8 +51,8 @@
     "segments": [
       {
         "order": 0,
-        "flightNumber": "KL644",
-        "airlineCode": "KL",
+        "flightNumber": "aa2823",
+        "airlineCode": "AA",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",
         "cabin": "economy",
@@ -69,19 +69,19 @@
         },
         "originCode": "JFK",
         "destination": {
-          "iataCode": "AMS",
+          "iataCode": "RDU",
           "name": "Example name",
-          "city": "Amsterdam",
+          "city": "Example city",
           "timezone": "Example timezone",
           "regionName": null,
           "availabilityName": "Example availability name"
         },
-        "destinationCode": "AMS"
+        "destinationCode": "RDU"
       },
       {
         "order": 8,
-        "flightNumber": "kl2371",
-        "airlineCode": "KL",
+        "flightNumber": "AA174",
+        "airlineCode": "AA",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",
         "cabin": "economy",
@@ -89,14 +89,14 @@
         "arrivesAt": "2026-01-15T10:00:00Z",
         "durationMin": null,
         "origin": {
-          "iataCode": "AMS",
+          "iataCode": "RDU",
           "name": "Example name",
-          "city": "Amsterdam",
+          "city": "Example city",
           "timezone": "Example timezone",
           "regionName": null,
           "availabilityName": "Example availability name"
         },
-        "originCode": "AMS",
+        "originCode": "RDU",
         "destination": {
           "iataCode": "LHR",
           "name": "Example name",

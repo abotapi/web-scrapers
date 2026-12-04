@@ -1,60 +1,58 @@
 [
   {
-    "itemId": "73575440",
-    "sku": "chr171527",
-    "variantId": "209857242",
+    "itemId": "67112734",
+    "sku": "viv26866",
+    "variantId": "592570726",
     "name": "Example name",
     "url": "https://www.therealreal.com/example/56356",
     "designer": "Example designer",
-    "designerId": "228",
+    "designerId": "2426",
     "artist": null,
     "itemClass": [
       "Example item class",
       "Example item class"
     ],
     "category": "Example category",
-    "condition": "Excellent",
+    "condition": "Good",
     "conditionNote": null,
-    "color": "Burgundy",
+    "color": "Red",
     "gender": "Women",
     "primaryMaterial": "Example primary material",
     "attributes": {
       "Color": [
-        "Burgundy"
+        "Red",
+        "Example color"
       ],
       "Condition": [
-        "Excellent"
+        "Good"
       ],
       "Gender": [
         "Women"
-      ],
-      "Handbag Style": [
-        "Example handbag  style"
       ],
       "Primary Material": [
         "Example primary  material"
       ]
     },
-    "retailPrice": null,
-    "listPrice": 3681,
-    "originalPrice": 8752,
+    "retailPrice": 848,
+    "listPrice": 268.9,
+    "originalPrice": 652,
     "currency": "USD",
-    "discountPct": 0,
-    "vsRetailPct": null,
-    "isOnSale": false,
+    "discountPct": 3,
+    "vsRetailPct": 28.99,
+    "isOnSale": true,
     "availability": "HOLD",
     "isSold": true,
     "quantity": "0",
-    "obsessionCount": 19,
+    "obsessionCount": 109,
     "isEditorsPick": null,
-    "badge": null,
+    "badge": "Example badge",
     "images": [
       "https://product-images.therealreal.com/example/6328.jpg",
       "https://product-images.therealreal.com/example/94094.jpg"
     ],
     "imageCount": 7,
     "sourceUrl": "https://www.therealreal.com/example/53544",
-    "slug": "Example slug",
+    "slug": "id84546633",
     "taxons": null,
     "valuationReportUrl": null,
     "measurementGuide": null,

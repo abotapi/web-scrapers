@@ -1,7 +1,7 @@
 [
   {
-    "id": "64237203",
-    "zpid": "69529754",
+    "id": "10575266",
+    "zpid": "89145325",
     "url": "https://www.zillow.com/example/11909",
     "listingType": "FOR_SALE",
     "homeStatus": "FOR_SALE",
@@ -12,29 +12,26 @@
     "formattedPrice": "Example formatted price",
     "currency": "USD",
     "taxAssessedValue": 433118,
-    "priceChange": -24483,
-    "priceChangeDate": "2026-01-15T10:00:00Z",
     "streetAddress": "Example street address",
     "city": "Austin",
     "state": "TX",
-    "zipCode": "74977",
+    "zipCode": "38435",
     "country": "USA",
     "address": "Example address",
-    "latitude": 24.21,
-    "longitude": -108.31,
+    "latitude": 24.19,
+    "longitude": -108.48,
     "bedrooms": 2,
     "bathrooms": 8,
     "livingArea": 8422,
-    "lotAreaValue": 7661.99,
-    "lotAreaUnit": "sqft",
-    "daysOnZillow": 618,
+    "lotAreaValue": 0.38,
+    "lotAreaUnit": "acres",
+    "daysOnZillow": 6,
     "brokerName": "Example broker name",
     "isZillowOwned": false,
     "isNewConstruction": false,
     "isUndisclosedAddress": false,
     "has3dTour": true,
     "hasVideo": false,
-    "openHouse": "Example open house",
     "heroImage": "https://photos.zillowstatic.com/example/81692.jpg",
     "photos": [
       "https://photos.zillowstatic.com/example/25432.jpg",
@@ -42,6 +39,11 @@
     ],
     "cardType": "home",
     "isValid": true,
-    "hasImage": true
+    "hasImage": true,
+    "marketingTagline": "Showcase",
+    "listingSubType": {
+      "isFSBA": true
+    },
+    "sourceSearchUrl": "https://www.zillow.com/example/77685"
   }
 ]

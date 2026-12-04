@@ -4,16 +4,22 @@
     "recordId": "Example record id",
     "messageId": 425385035,
     "url": "https://stocktwits.com/example/43725",
-    "body": "Example body",
+    "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
     "createdAt": "2026-01-15T10:00:00Z",
     "sentiment": "Example sentiment",
     "likes": 0,
     "repliesCount": 0,
     "reshares": 0,
     "cashtags": [
-      "AAPL"
+      "AAPL",
+      "COST"
     ],
     "symbols": [
+      {
+        "symbol": "COST",
+        "title": "Example title",
+        "exchange": "NASDAQ"
+      },
       {
         "symbol": "AAPL",
         "title": "Example title",
@@ -21,7 +27,7 @@
       }
     ],
     "mentionedUsers": [],
-    "authorUsername": "batcave68",
+    "authorUsername": "predictionflo1",
     "authorName": "Example author name",
     "authorFollowers": 17,
     "authorIdentity": "Example author identity",
@@ -29,7 +35,7 @@
     "sourceLabel": {
       "id": 2761,
       "title": "Example title",
-      "url": "http://www.stocktwits.com/example/43725"
+      "url": "https://stocktwits.com/example/43725"
     },
     "likeCount": 0,
     "replyCount": 0,
@@ -40,7 +46,7 @@
     "userName": "Example user name",
     "userAvatarUrl": "https://avatars.stocktwits.com/example/28914.jpg",
     "userFollowers": 53,
-    "userFollowing": 41,
+    "userFollowing": 5,
     "userIdeas": 5654,
     "userOfficial": false,
     "userJoinDate": "2026-01-15",

@@ -1,11 +1,11 @@
 [
   {
-    "listingId": "99219312",
+    "listingId": "20815032",
     "listingType": "sale",
     "channel": "for-sale",
     "url": "https://www.zoopla.co.uk/example/59283",
     "title": "Example title",
-    "address": "Example address",
+    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
     "summaryDescription": "Example summary description: mock text standing in for the real value. Same field and type, made-up content.",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "thumbnail": "https://lid.zoocdn.com/example/41323.jpg",
@@ -22,43 +22,33 @@
     ],
     "price": 168653,
     "priceLabel": "Example price label",
-    "priceQualifier": "Example price qualifier",
+    "priceQualifier": null,
     "currency": "GBP",
     "rentFrequencyLabel": null,
     "priceDrop": {
-      "firstPriceDate": "Example first price date",
-      "lastPriceChangeDate": "Example last price change date",
-      "percentageChangeLabel": "9.2",
-      "priceChangeLabel": "Example price change label"
+      "firstPriceDate": "",
+      "lastPriceChangeDate": "",
+      "percentageChangeLabel": null,
+      "priceChangeLabel": null
     },
     "bedrooms": 9,
     "bathrooms": 3,
     "receptionRooms": 5,
     "propertyType": "flat",
-    "sizeSqft": 990,
-    "sizeSource": "structured_data",
+    "sizeSqft": null,
+    "sizeSource": null,
     "publishedOn": "Example published on",
     "publishedOnLabel": "Example published on label",
     "availableFrom": null,
     "statusFlag": null,
     "underOffer": null,
-    "isPremium": true,
+    "isPremium": false,
     "featuredType": "weekly_featured",
-    "displayType": "premium_plus",
+    "displayType": "standard",
     "tags": [
-      "Example tags",
       "Example tags"
     ],
-    "highlights": [
-      {
-        "description": null,
-        "label": "Example label"
-      },
-      {
-        "description": null,
-        "label": "Example label"
-      }
-    ],
+    "highlights": [],
     "buyerIncentives": [],
     "latitude": null,
     "longitude": null,
@@ -68,6 +58,6 @@
       "https://lid.zoocdn.com/example/97334.jpg",
       "https://lid.zoocdn.com/example/68945.jpg"
     ],
-    "imageCount": 87
+    "imageCount": 6
   }
 ]

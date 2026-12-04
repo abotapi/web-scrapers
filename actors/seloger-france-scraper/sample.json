@@ -1,7 +1,7 @@
 [
   {
-    "id": "68gwz7nnhufd",
-    "legacy_id": "686146231",
+    "id": "23c5lxsvchgl",
+    "legacy_id": "893669459",
     "title": "Example title",
     "headline": "Example headline",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -14,13 +14,13 @@
     "property_type_label": "Appartement",
     "rooms": 9,
     "bedrooms": 7,
-    "area_m2": 95.46,
+    "area_m2": 195.01,
     "floor": "Example floor",
     "city": "Example city",
     "zipcode": "61054",
     "district": "Example district",
     "region": "Ile-de-France",
-    "building_state": "WELL_KEPT",
+    "building_state": "REFURBISHED",
     "key_facts": [
       "Example key_facts",
       "Example key_facts"
@@ -29,23 +29,24 @@
       "Example agency_legal_info",
       "Example agency_legal_info"
     ],
-    "agency_website": "http://www.consultants-immobilier.com/example/72228",
+    "agency_website": "https://www.fredelion.com/example/72228",
     "country": "FRA",
     "transport": [
-      "Example transport",
       "Example transport"
     ],
     "energy_class": "Example energy_class",
     "agent_name": "Example agent_name",
     "agent_phone": "+1 555 0100",
     "agent_address": "Example agent_address",
-    "is_exclusive": true,
     "has_3d_visit": true,
     "is_new": true,
     "publisher_type": "AGENCY",
     "images": [
       "https://cdnihddipa.cloudimg.io/example/97918.jpg",
       "https://cdnihddipa.cloudimg.io/example/44130.jpg"
+    ],
+    "floorplans": [
+      "https://cdnihddipa.cloudimg.io/example/94827.jpg"
     ],
     "image_count": 44,
     "url": "https://www.bellesdemeures.com/example/82834",

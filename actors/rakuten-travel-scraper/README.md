@@ -49,6 +49,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rakuten-travel-scraper/ru
 | `rooms` | integer | Rooms |
 | `includeSoldOut` | boolean | Keep sold-out entries |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,19 +76,19 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-travel-scra
 | `minPriceYen` | integer |
 | `minPriceTaxIncludedYen` | integer |
 | `catchcopy` | string |
-| `access` | string |
+| `access` | null |
 | `thumbnailUrl` | string |
 | `position` | integer |
 | `plansUrl` | string |
 | `searchSource` | string |
 | `areaMiddle` | string |
 | `areaSmall` | string |
-| `address` | string |
+| `address` | null |
 | `phoneNumber` | null |
 | `faxNumber` | null |
 | `checkInTime` | null |
 | `checkOutTime` | null |
-| `parking` | string |
+| `parking` | null |
 | `totalRooms` | null |
 | `facilities` | list |
 | `roomAmenities` | list |

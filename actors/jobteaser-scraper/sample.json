@@ -113,7 +113,7 @@
       "direct_apply": false,
       "type": "Example type",
       "channel_code": "Example channel_code",
-      "message_type": null,
+      "message_type": "Example message_type",
       "internal_type": "Example internal_type",
       "external_url": "https://careers.societegenerale.com/example/88869",
       "external_id": "35875m9t",

@@ -63,7 +63,7 @@ Full details on the [scraper page](https://apify.com/abotapi/myworkdayjobs-scrap
 | `postingInternalId` | string |
 | `jobPostingId` | string |
 | `jobPostingSiteId` | string |
-| `questionnaireId` | null |
+| `questionnaireId` | string |
 | `title` | string |
 | `jobUrl` | string |
 | `externalPath` | string |

@@ -1,7 +1,7 @@
 [
   {
-    "id": "72135",
-    "slug": "id51498168",
+    "id": "97085",
+    "slug": "Example slug",
     "title": "Example title",
     "cover": "https://cdn.example.com/example/92908.jpg",
     "url": "https://www.shorttv.live/example/66310",
@@ -23,14 +23,14 @@
       },
       {
         "name": "Example name",
-        "slug": "supernatural",
-        "id": "332268"
+        "slug": "Example slug",
+        "id": "714361"
       }
     ],
     "category": {
       "name": "Example name",
       "slug": "Example slug",
-      "id": "054062"
+      "id": "926030"
     },
     "creator": "Example creator",
     "episodeList": [

@@ -50,6 +50,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pap-fr-scraper/run-sync-g
 | `maxListings` | integer | Max total listings |
 | `fetchDetails` | boolean | Visit each listing's detail page |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,9 +76,9 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `priceCurrency` | string |
 | `priceDisplay` | string |
 | `rooms` | integer |
-| `livingSpace` | float |
+| `livingSpace` | integer |
 | `bedrooms` | integer |
-| `floor` | null |
+| `floor` | integer |
 | `hoaChargesYearly` | null |
 | `propertyTaxYearly` | null |
 | `heatingType` | string |
@@ -87,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `latitude` | float |
 | `longitude` | float |
 | `energyClass` | string |
-| `ghgClass` | string |
+| `ghgClass` | null |
 | `isActive` | boolean |
 | `reference` | string |
 | `sellerPhone` | string |
@@ -98,7 +104,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `isExclusive` | boolean |
 | `isFeatured` | boolean |
 | `hasVirtualTour` | boolean |
-| `virtualTourUrl` | null |
+| `virtualTourUrl` | string |
 | `phones` | list |
 | `hasEmail` | boolean |
 

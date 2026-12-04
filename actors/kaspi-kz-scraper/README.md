@@ -1,6 +1,6 @@
 # Kaspi.kz Scraper
 
-Scrape Kaspi.kz marketplace products by keyword or URL. Extract product listings, seller offers, prices, delivery options, bonus rewards, instalment pricing, ratings and customer reviews. Supports searching and product links for price comparison and market research.
+Scrape Kaspi.kz marketplace products by keyword or URL. Extract product listings, seller offers, prices, delivery options, bonus rewards, instalment pricing, ratings and customer reviews. Supports search and product links for price comparison and market research.
 
 **[Open Kaspi.kz Scraper on Apify](https://apify.com/abotapi/kaspi-kz-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -59,24 +59,46 @@ Full details on the [scraper page](https://apify.com/abotapi/kaspi-kz-scraper?ut
 
 | Field | Type |
 | --- | --- |
-| `merchantId` | string |
-| `merchantName` | string |
-| `logoUrl` | string |
-| `phone` | string |
-| `joinedAt` | string |
+| `kind` | string |
+| `id` | string |
+| `productId` | string |
+| `title` | string |
+| `name` | string |
+| `brand` | string |
+| `isBrandOfficialPartner` | boolean |
+| `brandOfficialPartner` | boolean |
+| `category` | string |
+| `categoryCode` | string |
+| `categoryId` | string |
+| `categoryPath` | list |
+| `breadcrumbs` | list |
+| `price` | integer |
+| `salePrice` | integer |
+| `originalPrice` | null |
+| `priceFormatted` | string |
+| `priceMinusBonus` | integer |
+| `priceWithBonus` | integer |
+| `bonusAmount` | integer |
+| `bonusKzt` | integer |
+| `currency` | string |
+| `creditMonthlyPrice` | integer |
+| `monthlyInstallmentAmount` | integer |
+| `monthlyInstallment` | object |
+| `installmentMonths` | integer |
+| `loanAvailable` | boolean |
+| `inStock` | boolean |
+| `stockCount` | integer |
+| `deliveryDuration` | string |
+| `city` | string |
+| `cityId` | string |
+| `cityName` | string |
+| `image` | string |
+| `images` | list |
+| `galleryImages` | list |
 | `rating` | float |
-| `ratingZonePercentage` | float |
+| `avgRating` | float |
+| `reviewsQuantity` | integer |
 | `reviewsCount` | integer |
-| `salesCountRounded` | integer |
-| `tier` | string |
-| `cancelledPercentage` | float |
-| `returnedPercentage` | float |
-| `lateDeliveryPercentage` | float |
-| `shopInShop` | string |
-| `legalAddress` | string |
-| `profileUrl` | string |
-| `profileStatus` | string |
-| `recordType` | string |
 
 ---
 

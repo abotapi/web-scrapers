@@ -8,6 +8,7 @@
     "address": "Example address",
     "street": "Example street",
     "phone": "+1 555 0100",
+    "website": "https://www.louvre.fr/example/16368",
     "totalScore": 4.61,
     "reviewsCount": 808737,
     "priceLevel": "Example price level",
@@ -23,21 +24,26 @@
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "publishedAtDate": "2026-01-15T10:00:00Z",
         "isLocalGuide": false,
-        "reviewId": "ci7dqulrqunvzenodhljrjlvt0pknlfsodbkbfpyvfhkbe3xoxvjmdlnuku2uu0wrrab"
+        "reviewId": "ci8dqulrqunvzenodhljrjlvt37zegjgowlymdftu3u8bmqxy2rvblpgvdnob8qxrrab"
       }
     ]
   },
   {
-    "placeId": "Example place id",
+    "placeId": "chijr9so-lrywokrx1xeja1rcha",
     "title": "Example title",
     "url": "https://www.google.com/example/14370",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "categoryName": "Example category name",
     "address": "Example address",
     "street": "Example street",
+    "city": "Example city",
+    "state": "NY",
+    "postalCode": "91024",
+    "countryCode": "US",
     "phone": "+1 555 0100",
-    "totalScore": 4.09,
-    "reviewsCount": 9233,
+    "website": "https://carminesnyc.com/example/27988",
+    "totalScore": 4.0,
+    "reviewsCount": 63233,
     "plusCode": "Example plus code",
     "imageUrls": [
       "https://lh3.googleusercontent.com/example/88529.jpg",
@@ -53,12 +59,6 @@
         "hours": "Example hours"
       }
     ],
-    "orderLinks": [
-      {
-        "platform": "Example platform: mock text standing in for the real value. Same field and type, made-up content.",
-        "url": "Example url: mock text standing in for the real value. Same field and type, made-up content."
-      }
-    ],
     "searchString": "restaurants",
     "rank": 8,
     "isAdvertisement": false,
@@ -69,7 +69,8 @@
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "publishedAtDate": "2026-01-15T10:00:00Z",
         "isLocalGuide": false,
-        "reviewId": "ci3dqulrqunvzenodhljrjlvt300t3permhivepvy4rnmk7yzhbpvgrxu2zwm7mwrrab"
+        "responseFromOwnerText": "Example response from owner text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewId": "ci0dqulrqunvzenodhljrjlvt607d5rgb7lublkzuwxkwgnttkzka727vdfwmfpyyxab"
       }
     ]
   }

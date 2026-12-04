@@ -254,7 +254,7 @@
     ],
     "nearbyMetro": [
       {
-        "id": "stop__new_york-mta-nyc-subwaya60s",
+        "id": "stop__new_york-mta-nyc-subwaya15n",
         "name": "Example name",
         "distance": "Example distance",
         "distanceValue": 785.65,
@@ -266,7 +266,7 @@
         "lineColor": "Example line color"
       },
       {
-        "id": "stop__new_york-mta-nyc-subwaya97n",
+        "id": "stop__new_york-mta-nyc-subwaya18s",
         "name": "Example name",
         "distance": "Example distance",
         "distanceValue": 679.65,

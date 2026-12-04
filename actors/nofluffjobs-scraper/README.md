@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/nofluffjobs-scraper
 | `companyLogo` | string |
 | `category` | string |
 | `seniority` | list |
-| `technology` | null |
+| `technology` | string |
 | `remote` | boolean |
 | `fullyRemote` | boolean |
 | `remotePercent` | integer |

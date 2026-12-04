@@ -56,6 +56,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~zoopla-co-uk-scraper/run-
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max pages per place and channel |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -80,7 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zoopla-co-uk-scrape
 | `roomsCount` | list |
 | `price` | integer |
 | `priceLabel` | string |
-| `priceQualifier` | string |
+| `priceQualifier` | null |
 | `currency` | string |
 | `rentFrequencyLabel` | null |
 | `priceDrop` | object |
@@ -88,8 +94,8 @@ Full details on the [scraper page](https://apify.com/abotapi/zoopla-co-uk-scrape
 | `bathrooms` | integer |
 | `receptionRooms` | integer |
 | `propertyType` | string |
-| `sizeSqft` | integer |
-| `sizeSource` | string |
+| `sizeSqft` | null |
+| `sizeSource` | null |
 | `publishedOn` | string |
 | `publishedOnLabel` | string |
 | `availableFrom` | null |

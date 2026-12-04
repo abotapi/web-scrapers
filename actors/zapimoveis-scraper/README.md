@@ -82,10 +82,10 @@ Full details on the [scraper page](https://apify.com/abotapi/zapimoveis-scraper?
 | `unit_types` | list |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `suites` | null |
+| `suites` | integer |
 | `parking_spaces` | integer |
 | `usable_area` | integer |
-| `total_area` | null |
+| `total_area` | integer |
 | `city` | string |
 | `state_code` | string |
 | `neighborhood` | string |
@@ -96,8 +96,8 @@ Full details on the [scraper page](https://apify.com/abotapi/zapimoveis-scraper?
 | `monthly_condo_fee` | integer |
 | `iptu` | null |
 | `seller_name` | string |
-| `seller_tier` | null |
-| `seller_license_number` | null |
+| `seller_tier` | string |
+| `seller_license_number` | string |
 | `seller_legacy_zap_id` | integer |
 | `phones` | list |
 | `whatsapp` | string |

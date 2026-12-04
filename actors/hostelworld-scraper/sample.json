@@ -6,24 +6,23 @@
     "propertyUrl": "https://www.hostelworld.com/example/21082",
     "propertyType": "HOSTEL",
     "address": "Example address",
-    "city": "Berlin",
-    "country": "Germany",
+    "city": "Salzburg",
+    "country": "Austria",
     "continent": "Example continent",
-    "avgRating": 6.7,
-    "numberReviews": 6764,
-    "cityCenterDistanceKm": 1.06,
-    "latitude": "55.1475423",
-    "longitude": "87.7096767",
+    "avgRating": 6.29,
+    "numberReviews": 96764,
+    "cityCenterDistanceKm": 0.77,
+    "latitude": 35.86,
+    "longitude": 11.09,
     "hasAvailability": true,
     "isNew": false,
     "intro": "Example intro: mock text standing in for the real value. Same field and type, made-up content.",
-    "sharedMinPrice": 11.81,
-    "privateMinPrice": 22.04,
+    "sharedMinPrice": 19.44,
+    "privateMinPrice": 36.76,
     "currency": "EUR",
-    "sustainability": null,
+    "sustainability": [],
     "badges": [
-      "Example badges",
-      "hoscar"
+      "Example badges"
     ],
     "imageUrls": [
       "https://a.hwstatic.com/example/24385.jpg",
@@ -31,37 +30,57 @@
     ],
     "totalImagesCount": 16,
     "sourceMode": "search",
-    "sourceQuery": "Berlin",
+    "sourceQuery": "Salzburg",
     "sourceUrl": "https://www.hostelworld.com/example/1360",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "hostelworldSays": null,
-    "addressFull": "Example address full",
-    "directions": "Example directions: mock text standing in for the real value. Same field and type, made-up content.",
-    "checkInFrom": 0,
-    "checkInUntil": 25,
-    "latestCheckOut": "70:61",
-    "depositPercentage": 42,
-    "freeCancellation": {
-      "isAvailable": true,
-      "daysInAdvance": 75
-    },
-    "cancellationPolicy": {
-      "depositOnly": {
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-        "numberOfDays": "97"
-      },
-      "nonRefundable": {
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
-      },
-      "freeCancellation": {
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
-      }
-    },
-    "cancellationPoliciesRaw": null,
-    "paymentMethods": [
-      "Example payment methods",
-      "JCB"
-    ]
+    "reviewsSummary": null,
+    "reviewsCount": null,
+    "reviews": null,
+    "changeType": "EXPIRED",
+    "changedFields": [],
+    "firstSeenAt": "2026-01-15T10:00:00Z",
+    "lastSeenAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "type": "property",
+    "propertyId": 56728,
+    "propertyName": "Example property name",
+    "propertyUrl": "https://www.hostelworld.com/example/31320",
+    "propertyType": "HOSTEL",
+    "address": "Example address",
+    "city": "Salzburg",
+    "country": "Austria",
+    "continent": "Example continent",
+    "avgRating": 10.53,
+    "numberReviews": 5269,
+    "cityCenterDistanceKm": 1.96,
+    "latitude": 48.29,
+    "longitude": 9.8,
+    "hasAvailability": true,
+    "isNew": false,
+    "intro": "Example intro: mock text standing in for the real value. Same field and type, made-up content.",
+    "sharedMinPrice": 62,
+    "privateMinPrice": 20.05,
+    "currency": "EUR",
+    "sustainability": [],
+    "badges": [
+      "Example badges"
+    ],
+    "imageUrls": [
+      "https://a.hwstatic.com/example/42483.jpg",
+      "https://a.hwstatic.com/example/15386.jpg"
+    ],
+    "totalImagesCount": 79,
+    "sourceMode": "search",
+    "sourceQuery": "Salzburg",
+    "sourceUrl": "https://www.hostelworld.com/example/65038",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "reviewsSummary": null,
+    "reviewsCount": null,
+    "reviews": null,
+    "changeType": "EXPIRED",
+    "changedFields": [],
+    "firstSeenAt": "2026-01-15T10:00:00Z",
+    "lastSeenAt": "2026-01-15T10:00:00Z"
   }
 ]

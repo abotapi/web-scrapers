@@ -99,11 +99,11 @@ Full details on the [scraper page](https://apify.com/abotapi/sainsburys-co-uk-sc
 | `is_mhra` | boolean |
 | `not_for_eu` | boolean |
 | `ingredients` | null |
-| `nutrition` | object |
-| `dietary_info` | string |
-| `storage` | string |
-| `origin` | string |
-| `manufacturer` | string |
+| `nutrition` | null |
+| `dietary_info` | null |
+| `storage` | null |
+| `origin` | null |
+| `manufacturer` | null |
 
 ---
 

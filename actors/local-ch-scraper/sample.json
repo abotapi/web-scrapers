@@ -1,8 +1,8 @@
 [
   {
-    "id": "rq3bkt4ygspiaoych4ywla",
+    "id": "yavfe8qykrxhfkspygpqyg",
     "name": "Example name",
-    "subtitle": "Example subtitle",
+    "subtitle": null,
     "language": "de",
     "entryType": "BUSINESS",
     "schemaOrgType": "LocalBusiness",
@@ -23,9 +23,9 @@
     "fax": null,
     "email": "user15@example.com",
     "emailAlt": null,
-    "website": "http://churrasco.ch/example/56312",
+    "website": "https://www.oldfashionbar.ch/example/56312",
     "whatsapp": null,
-    "facebook": "https://www.facebook.com/example/64446",
+    "facebook": null,
     "instagram": "https://www.instagram.com/example/95196",
     "linkedin": null,
     "twitter": null,
@@ -33,7 +33,7 @@
     "pinterest": null,
     "youtube": null,
     "xing": null,
-    "foursquare": "https://foursquare.com/example/78111",
+    "foursquare": null,
     "phones": [
       "+1 555 0100"
     ],
@@ -41,8 +41,7 @@
       "user34@example.com"
     ],
     "socialMediaUrls": [
-      "https://www.instagram.com/example/56370",
-      "https://www.facebook.com/example/31411"
+      "https://www.instagram.com/example/56370"
     ],
     "refusesAdvertising": false,
     "poBoxZipCode": null,

@@ -1,8 +1,8 @@
 [
   {
-    "sku": "fba-05xb-107",
+    "sku": "fb5-7000-488",
     "variantSku": null,
-    "productCode": "fba-86xb",
+    "productCode": "fb7-0209",
     "title": "Example title",
     "brand": "Adidas",
     "brandSlug": null,
@@ -16,34 +16,64 @@
     "breadcrumb": [],
     "url": "https://www.netshoes.com.br/example/70008",
     "currency": "BRL",
-    "price": 1211.99,
-    "originalPrice": 1391.99,
-    "priceBeforePaymentDiscount": 1223.99,
+    "price": 232.29,
+    "originalPrice": 405.99,
+    "priceBeforePaymentDiscount": 234.59,
     "paymentMethod": null,
     "paymentMethodPrice": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "onSale": false,
-    "installments": null,
+    "discountAmount": 955,
+    "discountPercent": 90,
+    "onSale": true,
+    "installments": {
+      "count": 3,
+      "amountEach": null,
+      "total": null,
+      "interestFree": null
+    },
     "installmentPlans": [],
     "sellerName": null,
     "soldByStore": null,
     "inStock": true,
-    "sizes": [],
+    "sizes": [
+      "17",
+      "91"
+    ],
     "sizesInStock": null,
     "variants": null,
     "color": null,
-    "colorVariants": [],
+    "colorVariants": [
+      {
+        "sku": "fb7-3836-901",
+        "colorName": null,
+        "url": "https://www.netshoes.com.br/example/70008",
+        "image": "https://static.netshoes.com.br/example/30195.jpg",
+        "available": null,
+        "price": null,
+        "originalPrice": null
+      },
+      {
+        "sku": "fb4-2210-188",
+        "colorName": null,
+        "url": "https://www.netshoes.com.br/example/29077",
+        "image": "https://static.netshoes.com.br/example/60955.jpg",
+        "available": null,
+        "price": null,
+        "originalPrice": null
+      }
+    ],
     "freeShipping": null,
-    "fastFulfilment": false,
+    "fastFulfilment": true,
     "additionalDeliveryDays": null,
     "preSale": null,
-    "badges": [],
+    "badges": [
+      "NetsGO"
+    ],
     "featuredImage": "https://static.netshoes.com.br/example/86384.jpg",
     "images": [
-      "https://static.netshoes.com.br/example/312.jpg"
+      "https://static.netshoes.com.br/example/312.jpg",
+      "https://static.netshoes.com.br/example/67091.jpg"
     ],
     "videos": [],
-    "rating": 0
+    "rating": 4.86
   }
 ]

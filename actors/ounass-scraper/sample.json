@@ -2,12 +2,12 @@
   {
     "kind": "product",
     "productId": "id43243861",
-    "parentSku": "692672715",
-    "sku": "046973137",
+    "parentSku": "240042805",
+    "sku": "708390886",
     "name": "Example name",
     "nameEnglish": "Example name english",
-    "brand": "Prada",
-    "brandEnglish": "Prada",
+    "brand": "Example brand",
+    "brandEnglish": "Example brand english",
     "url": "https://www.ounass.ae/example/77127",
     "market": "AE",
     "language": "en",
@@ -24,18 +24,18 @@
     "variantCount": 9,
     "variants": [
       {
-        "variantSku": "608498067",
+        "variantSku": "641803059",
         "size": "Example size",
         "sizeCodeId": 475,
         "variantPrice": 35485,
         "variantOriginalPrice": null,
         "variantInStock": true,
         "stockQuantity": 9,
-        "isReturnable": true
+        "isReturnable": false
       }
     ],
     "sizeType": "Example size type",
-    "color": "Black",
+    "color": "Brown",
     "colors": [],
     "categoryPath": "Example category path",
     "division": "Example division",

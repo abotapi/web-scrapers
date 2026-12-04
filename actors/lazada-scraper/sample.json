@@ -1,10 +1,10 @@
 [
   {
     "type": "product",
-    "id": "1102649823",
+    "id": "43509993411",
     "url": "https://www.lazada.sg/example/92738",
     "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
-    "productId": "8339785628",
+    "productId": "74481724091",
     "productUrl": "https://www.lazada.sg/example/55938",
     "sourceUrl": "https://www.lazada.sg/example/37926",
     "seedType": "query",
@@ -14,44 +14,47 @@
     "currentPrice": 317,
     "originalPrice": 996,
     "discountText": "Example discount text",
-    "discountPct": 42,
+    "discountPct": 6,
     "isOnSpecial": true,
-    "discountAmount": 261,
+    "discountAmount": 81,
     "promoLabel": "Example promo label",
-    "specialsCategory": "campaign",
-    "ratingScore": 1,
-    "reviewCount": 58,
+    "specialsCategory": "lazmall",
+    "ratingScore": 4.53,
+    "reviewCount": 328,
     "itemSold": "Example item sold",
     "inStock": true,
     "isSponsored": false,
     "freeShipping": true,
     "sellerName": "Example seller name",
-    "sellerId": "165223597",
+    "sellerId": "4245442783",
     "sellerLocation": "Example seller location",
     "brandName": "Example brand name",
-    "brandId": "1955",
+    "brandId": "135153431",
     "primaryImage": "https://sg-live-01.slatic.net/example/63179.jpg",
-    "skuId": "244366118259",
+    "skuId": "469348869839",
     "language": "en",
     "canonicalUrl": "https://www.lazada.sg/example/8052",
     "enrichmentStatus": "listing-only",
     "stockStatus": "in_stock",
+    "badges": [
+      "Example badges"
+    ],
     "raw": {
       "serp": {
-        "itemId": "3647538980",
-        "skuId": "244366118259",
+        "itemId": "51046018130",
+        "skuId": "469348869839",
         "productUrl": "https://www.lazada.sg/example/55938",
         "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
         "currentPrice": 317,
         "originalPrice": 996,
         "discountText": "Example discount text",
-        "ratingScore": 1,
-        "reviewCount": 58,
+        "ratingScore": 4.53,
+        "reviewCount": 328,
         "itemSold": "Example item sold",
         "sellerName": "Example seller name",
-        "sellerId": "165223597",
+        "sellerId": "4245442783",
         "brandName": "Example brand name",
-        "brandId": "1955",
+        "brandId": "135153431",
         "sellerLocation": "Example seller location",
         "primaryImage": "https://sg-live-01.slatic.net/example/63179.jpg",
         "isSponsored": false,
@@ -59,8 +62,8 @@
         "inStock": true,
         "raw": {
           "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-          "nid": "3899722858",
-          "itemId": "3647538980",
+          "nid": "55331128324",
+          "itemId": "51046018130",
           "icons": [
             {
               "domClass": "48378",
@@ -70,11 +73,12 @@
               "bizType": "Freeshipping"
             },
             {
-              "domClass": "140771",
-              "type": "img",
-              "group": "4",
+              "domClass": "99677",
+              "text": "Example text",
+              "type": "text",
+              "group": "6",
               "showType": "8",
-              "bizType": "campaign"
+              "bizType": "flashsale"
             }
           ],
           "image": "https://sg-live-01.slatic.net/example/99447.jpg",
@@ -82,39 +86,69 @@
           "originalPriceShow": "",
           "priceShow": "Example price show",
           "discount": "Example discount",
-          "ratingScore": "3.6",
-          "review": "96",
+          "ratingScore": "1.006087088325728",
+          "review": "820",
           "location": "Example location",
           "thumbs": [
             {
               "image": "https://sg-live-01.slatic.net/example/99447.jpg",
-              "sku": "5363252521_sgamz",
-              "skuId": "244366118259",
+              "sku": "54034998435_sgamz",
+              "skuId": "233005806715",
+              "itemUrl": "Example item url",
+              "querystring": ""
+            },
+            {
+              "image": "https://sg-live-01.slatic.net/example/278.jpg",
+              "sku": "58437485368_sgamz",
+              "skuId": "617673098079",
               "itemUrl": "Example item url",
               "querystring": ""
             }
           ],
           "sellerName": "Example seller name",
-          "sellerId": "165223597",
+          "sellerId": "4245442783",
           "brandName": "Example brand name",
-          "brandId": "1955",
-          "cheapest_sku": "0283163464_sgamz-128555962567",
-          "skuId": "244366118259",
-          "sku": "5363252521_sgamz",
+          "brandId": "135153431",
+          "cheapest_sku": "51198053724_sgamz-438446167313",
+          "skuId": "469348869839",
+          "sku": "54034998435_sgamz",
           "categories": [
             85,
             99
           ],
-          "price": "868",
+          "price": "581",
           "restrictedAge": 0,
           "inStock": true,
-          "originalPrice": "609",
+          "originalPrice": "867",
           "clickTrace": "Example click trace: mock text standing in for the real value. Same field and type, made-up content.",
           "itemSoldCntShow": "Example item sold cnt show",
+          "recommendTips": {
+            "icon": {
+              "imgUrl": "https://img.lazcdn.com/example/5391.jpg",
+              "width": 66,
+              "height": 69
+            },
+            "recommendId": 8,
+            "clickIcon": {
+              "imgUrl": "https://img.lazcdn.com/example/5391.jpg",
+              "width": 3,
+              "height": 6
+            },
+            "clickUrl": "https://pages.lazada.sg/example/31408",
+            "showType": "1",
+            "traceInfo": "Example trace info: mock text standing in for the real value. Same field and type, made-up content.",
+            "bgColor": "Example bg color",
+            "recommendText": "Example recommend text",
+            "recommendTextColor": "Example recommend text color",
+            "recommendTextFont": "Example recommend text font",
+            "wfMarginLeft": "1",
+            "wfMarginRight": "6",
+            "wfMarginBottom": "4"
+          },
           "longImageDisplayable": false,
           "skus": [
             {
-              "id": "8788266037_sgamz-981274578009"
+              "id": "53175827412_sgamz-889799657289"
             }
           ],
           "promotionId": "",
@@ -126,8 +160,7 @@
           "gridTitleLine": "4",
           "isFission": "1",
           "isBadgeAutoScroll": false,
-          "showCart": false,
-          "showBackIcon": false
+          "showCart": false
         }
       }
     },

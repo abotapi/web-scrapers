@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lazada-scraper?utm_
 | `discountAmount` | integer |
 | `promoLabel` | string |
 | `specialsCategory` | string |
-| `ratingScore` | integer |
+| `ratingScore` | float |
 | `reviewCount` | integer |
 | `itemSold` | string |
 | `inStock` | boolean |
@@ -91,6 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lazada-scraper?utm_
 | `canonicalUrl` | string |
 | `enrichmentStatus` | string |
 | `stockStatus` | string |
+| `badges` | list |
 | `raw` | object |
 | `fetchedAt` | string |
 

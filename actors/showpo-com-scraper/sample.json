@@ -1,11 +1,11 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "78202365366869",
-    "url": "https://showpo.com/example/37663",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "productId": "34378072169796",
+    "url": "https://www.showpo.com/example/37663",
+    "title": "Example title",
     "brand": "Example brand",
-    "color": "Example color",
+    "color": "Olive",
     "attributes": [
       {
         "name": "Example name",
@@ -16,14 +16,14 @@
         "value": "Example value"
       }
     ],
-    "price": 127.21,
-    "listPrice": 158.14,
-    "compareAtPrice": 131.55,
-    "onSale": true,
-    "discountPercent": 60,
-    "currency": "USD",
+    "price": 80.75,
+    "listPrice": 90.34,
+    "compareAtPrice": null,
+    "onSale": false,
+    "discountPercent": 0,
+    "currency": "EUR",
     "availableForSale": true,
-    "inventoryLevel": 598,
+    "inventoryLevel": 58,
     "gtin": null,
     "condition": null,
     "categories": [
@@ -36,8 +36,8 @@
       "https://cdn.shopify.com/example/17404.jpg",
       "https://cdn.shopify.com/example/34758.jpg"
     ],
-    "ratingValue": 0,
-    "reviewCount": 0,
+    "ratingValue": null,
+    "reviewCount": null,
     "sizesAvailable": [
       "Example sizes available",
       "Example sizes available"
@@ -50,8 +50,8 @@
     "seoDescription": null,
     "canonicalUrl": null,
     "collections": [
-      "sale",
-      "clothes"
+      "Example collections",
+      "dresses"
     ],
     "options": [
       {
@@ -61,56 +61,45 @@
     ],
     "variants": [
       {
-        "variantId": "96692030966729",
+        "variantId": "29822633060162",
         "title": "Example title",
-        "sku": "sd27935742-090",
+        "sku": "sd05234001-306",
         "size": "Example size",
-        "price": 127.21,
-        "compareAtPrice": 131.55,
-        "onSale": true,
+        "price": 80.75,
+        "compareAtPrice": 75.15,
+        "onSale": false,
         "availableForSale": true,
         "quantityAvailable": 73,
         "restockLabel": "Example restock label: mock text standing in for the real value. Same field and type, made-up content.",
         "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
       },
       {
-        "variantId": "75772051855546",
+        "variantId": "09783709521890",
         "title": "Example title",
-        "sku": "sd94627986-050",
+        "sku": "sd09744735-834",
         "size": "Example size",
-        "price": 112.1,
-        "compareAtPrice": 104.96,
-        "onSale": true,
+        "price": 71.16,
+        "compareAtPrice": 59.96,
+        "onSale": false,
         "availableForSale": true,
-        "quantityAvailable": 8,
-        "restockLabel": null,
+        "quantityAvailable": 71,
+        "restockLabel": "Example restock label: mock text standing in for the real value. Same field and type, made-up content.",
         "imageUrl": "https://cdn.shopify.com/example/49999.jpg"
       }
     ],
     "swatches": [
       {
-        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
+        "handle": "Example handle",
         "image": "https://cdn.shopify.com/example/87340.jpg",
-        "pdpColor": "Example pdp color",
-        "plpSwatchColor": "Example plp swatch color"
-      },
-      {
-        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
-        "image": "https://cdn.shopify.com/example/68273.jpg",
-        "pdpColor": "Red",
+        "pdpColor": "Olive",
         "plpSwatchColor": "Example plp swatch color"
       }
     ],
     "colorways": [
       {
-        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
-        "color": "Example color",
+        "handle": "Example handle",
+        "color": "Olive",
         "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
-      },
-      {
-        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
-        "color": "Red",
-        "imageUrl": "https://cdn.shopify.com/example/49999.jpg"
       }
     ],
     "tags": [
@@ -119,6 +108,6 @@
     ],
     "sizingGuide": null,
     "restockLabel": null,
-    "sizeInformation": "Example size information"
+    "sizeInformation": null
   }
 ]

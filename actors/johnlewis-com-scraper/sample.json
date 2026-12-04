@@ -28,14 +28,6 @@
     "reductionHistory": [],
     "promotions": [
       {
-        "title": "Example title",
-        "type": "promotional",
-        "description": null,
-        "group": "Example group",
-        "category": null,
-        "promotionType": "Example promotion type"
-      },
-      {
         "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
         "type": "promotional",
         "description": null,
@@ -46,7 +38,7 @@
     ],
     "messaging": [
       {
-        "title": "Example title",
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
         "type": "promotional",
         "description": null,
         "group": "Example group",
@@ -54,12 +46,12 @@
         "promotionType": "Example promotion type"
       },
       {
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "type": "promotional",
+        "title": "Example title",
+        "type": "additional",
         "description": null,
-        "group": "Example group",
+        "group": null,
         "category": null,
-        "promotionType": "Example promotion type"
+        "promotionType": null
       }
     ],
     "outOfStock": false,

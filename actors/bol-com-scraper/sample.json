@@ -1,8 +1,8 @@
 [
   {
-    "productId": "9156276803836819",
-    "product_id": "4317826074003238",
-    "id": "2516273665369714",
+    "productId": "0157045246828438",
+    "product_id": "5897550122924025",
+    "id": "5972574815811366",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.bol.com/example/1503",
     "sourceUrl": "https://www.bol.com/example/69845",
@@ -30,21 +30,22 @@
     "price_currency": "EUR",
     "discount_percentage": null,
     "priceRange": {
-      "min": 545,
+      "min": 665.76,
       "max": 773
     },
     "buyBoxPriceRange": {
-      "min": 545,
+      "min": 665.76,
       "max": 773
     },
     "alternative_prices": [
-      640
+      640,
+      553.63
     ],
     "isOnSpecial": true,
     "originalPrice": 701,
-    "savingsAmount": 258,
+    "savingsAmount": 78,
     "savingsPercent": null,
-    "promoLabel": "Example promo label",
+    "promoLabel": null,
     "specialsCategory": null,
     "condition": "new",
     "availability": "Example availability",
@@ -59,6 +60,6 @@
     "isbn13": null,
     "image": null,
     "images": null,
-    "rating": 2.74
+    "rating": 3.1
   }
 ]

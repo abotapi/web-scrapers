@@ -1,13 +1,13 @@
 [
   {
     "recordType": "listing",
-    "adId": "54534720",
-    "id": "82335300",
+    "adId": "13572666",
+    "id": "66878943",
     "url": "https://www.tori.fi/example/29977",
     "canonicalUrl": "https://www.tori.fi/example/39707",
     "title": "Example title",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 173,
+    "price": 6473,
     "currency": "EUR",
     "tradeType": "Example trade type",
     "adType": 90,
@@ -22,14 +22,14 @@
       }
     ],
     "sellerType": "Example seller type",
-    "condition": "Kohtalainen",
+    "condition": "Example condition",
     "organisationName": null,
-    "brand": null,
+    "brand": "Helkama",
     "location": "Example location",
-    "postalCode": "73297",
+    "postalCode": "45046",
     "postalName": "Example postal name",
-    "lat": 70.33,
-    "lng": 19.83,
+    "lat": 68.2,
+    "lng": 19.3,
     "coordinateAccuracy": 3,
     "publishedAt": "2026-01-15T10:00:00Z",
     "editedAt": "2026-01-15T10:00:00Z",
@@ -43,13 +43,13 @@
         "url": "https://img.tori.net/example/29977.jpg",
         "width": 3346,
         "height": 7443,
-        "description": null
+        "description": "Example description"
       },
       {
         "url": "https://img.tori.net/example/59443.jpg",
-        "width": 4512,
-        "height": 4070,
-        "description": null
+        "width": 912,
+        "height": 470,
+        "description": "Example description"
       }
     ],
     "categoryId": 531,
@@ -65,10 +65,10 @@
         "valueId": 3
       },
       {
-        "id": "bike_frame_size",
+        "id": "bikes_brand",
         "label": "Example label",
         "value": "Example value",
-        "valueId": 9969
+        "valueId": 969
       }
     ],
     "isInactive": false,
@@ -76,7 +76,7 @@
     "sellerPaysShipping": false,
     "eligibleForShipping": true,
     "isWebstore": false,
-    "ownerId": 8541626598,
+    "ownerId": 441626598,
     "availability": "Example availability",
     "shop": null,
     "matchCount": 62347

@@ -45,7 +45,7 @@
         "cashPrice": null,
         "cashPostedAt": null,
         "cashReportedBy": null,
-        "creditPrice": 2.33,
+        "creditPrice": 2.3,
         "creditPostedAt": "2026-01-15T10:00:00Z",
         "creditReportedBy": "Example credit reported by",
         "formattedPrice": "Example formatted price",
@@ -56,7 +56,7 @@
           "contributor": null
         },
         "credit": {
-          "price": 2.87,
+          "price": 2.83,
           "reportedAt": "2026-01-15T10:00:00Z",
           "contributor": "Example contributor"
         }
@@ -68,7 +68,7 @@
         "cashPrice": null,
         "cashPostedAt": null,
         "cashReportedBy": null,
-        "creditPrice": 4.37,
+        "creditPrice": 4.32,
         "creditPostedAt": "2026-01-15T10:00:00Z",
         "creditReportedBy": "Example credit reported by",
         "formattedPrice": "Example formatted price",
@@ -79,13 +79,13 @@
           "contributor": null
         },
         "credit": {
-          "price": 3.49,
+          "price": 3.45,
           "reportedAt": "2026-01-15T10:00:00Z",
           "contributor": "Example contributor"
         }
       }
     ],
-    "lowestPrice": 2.39,
+    "lowestPrice": 2.36,
     "lowestPriceFuelType": "regular",
     "lastPriceReportedAt": "2026-01-15T10:00:00Z",
     "lastPriceReportedBy": "Example last price reported by",
@@ -111,21 +111,21 @@
       {
         "areaName": "Example area name",
         "country": "US",
-        "todayAverage": 3.04,
-        "todayLow": 3.38,
+        "todayAverage": 2.96,
+        "todayLow": 3.35,
         "direction": "falling"
       },
       {
         "areaName": "Example area name",
         "country": "US",
-        "todayAverage": 2,
-        "todayLow": 1.7,
+        "todayAverage": 2.93,
+        "todayLow": 1.75,
         "direction": "falling"
       }
     ],
     "offers": [
       {
-        "offerId": "h023964-11-23-51-1-4-1-9-4-h0ey73yvdoak0wew7wryf5p",
+        "offerId": "h736142-39-74-68-4-2-4-5-7-hbrtjgypt7wvdkyic4yfnbp",
         "name": "Example name",
         "details": "gasbuddy",
         "discount": "Example discount",
@@ -205,7 +205,7 @@
         "cashPrice": null,
         "cashPostedAt": null,
         "cashReportedBy": null,
-        "creditPrice": 2.51,
+        "creditPrice": 2.48,
         "creditPostedAt": "2026-01-15T10:00:00Z",
         "creditReportedBy": "Example credit reported by",
         "formattedPrice": "Example formatted price",
@@ -216,7 +216,7 @@
           "contributor": null
         },
         "credit": {
-          "price": 2.3,
+          "price": 2.27,
           "reportedAt": "2026-01-15T10:00:00Z",
           "contributor": "Example contributor"
         }
@@ -228,7 +228,7 @@
         "cashPrice": null,
         "cashPostedAt": null,
         "cashReportedBy": null,
-        "creditPrice": 2.41,
+        "creditPrice": 2.38,
         "creditPostedAt": "2026-01-15T10:00:00Z",
         "creditReportedBy": "Example credit reported by",
         "formattedPrice": "Example formatted price",
@@ -239,13 +239,13 @@
           "contributor": null
         },
         "credit": {
-          "price": 2.58,
+          "price": 2.55,
           "reportedAt": "2026-01-15T10:00:00Z",
           "contributor": "Example contributor"
         }
       }
     ],
-    "lowestPrice": 2.75,
+    "lowestPrice": 2.71,
     "lowestPriceFuelType": "regular",
     "lastPriceReportedAt": "2026-01-15T10:00:00Z",
     "lastPriceReportedBy": "Example last price reported by",
@@ -271,21 +271,21 @@
       {
         "areaName": "Example area name",
         "country": "US",
-        "todayAverage": 3.34,
-        "todayLow": 2.43,
+        "todayAverage": 3.25,
+        "todayLow": 2.41,
         "direction": "falling"
       },
       {
         "areaName": "Example area name",
         "country": "US",
-        "todayAverage": 8,
-        "todayLow": 2.87,
+        "todayAverage": 2.48,
+        "todayLow": 2.96,
         "direction": "falling"
       }
     ],
     "offers": [
       {
-        "offerId": "h707793-89-67-74-2-1-2-8-9-h4nx33c3jum5eawpuo8a1nb",
+        "offerId": "h705557-46-04-82-5-4-4-1-2-hbcyzqacbumsawfsn8x2lon",
         "name": "Example name",
         "details": "gasbuddy",
         "discount": "Example discount",

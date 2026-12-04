@@ -80,12 +80,12 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `isClearance` | boolean |
 | `isOnSpecial` | boolean |
 | `isNew` | boolean |
-| `promoLabel` | string |
+| `promoLabel` | null |
 | `wasPrice` | null |
 | `savingsAmount` | null |
 | `savingsPercent` | null |
-| `rating` | null |
-| `reviewCount` | null |
+| `rating` | float |
+| `reviewCount` | integer |
 | `imageUrl` | string |
 | `images` | list |
 | `searchMode` | string |

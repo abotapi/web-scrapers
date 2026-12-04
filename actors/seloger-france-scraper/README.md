@@ -81,11 +81,11 @@ Full details on the [scraper page](https://apify.com/abotapi/seloger-france-scra
 | `agent_name` | string |
 | `agent_phone` | string |
 | `agent_address` | string |
-| `is_exclusive` | boolean |
 | `has_3d_visit` | boolean |
 | `is_new` | boolean |
 | `publisher_type` | string |
 | `images` | list |
+| `floorplans` | list |
 | `image_count` | integer |
 | `url` | string |
 | `portal` | string |

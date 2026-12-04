@@ -1,6 +1,6 @@
 [
   {
-    "id": "73101529",
+    "id": "98251401",
     "address": "Example address",
     "suburb": "SOUTHBANK",
     "state": "VIC",
@@ -9,7 +9,12 @@
     "longitude": 162.36,
     "listing_type": "buy",
     "listing_status": "Example listing_status",
+    "property_type": "unit",
     "features": {
+      "bedrooms": 6,
+      "bathrooms": 1,
+      "car_spaces": 7,
+      "floor_area": "Example floor_area",
       "mobile_coverage": "+1 555 0100"
     },
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -27,18 +32,18 @@
     ],
     "value_estimates": {
       "sale": {
-        "value": 694696,
+        "value": 4294696,
         "display": "Example display",
-        "confidence": "HIGH",
+        "confidence": "MEDIUM",
         "range_min": 876032,
-        "range_max": 309929
+        "range_max": 7509929
       },
       "rental": {
-        "value": 796,
+        "value": 1696,
         "display": "Example display",
         "confidence": "HIGH",
         "range_min": 332,
-        "range_max": 329
+        "range_max": 3929
       }
     },
     "schools": {
@@ -64,7 +69,7 @@
         {
           "name": "Example name",
           "is_zoned": true,
-          "grades": "8-9",
+          "grades": "prep-37",
           "sector": "Example sector",
           "students": 645,
           "distance": "Example distance"
@@ -72,7 +77,7 @@
         {
           "name": "Example name",
           "is_zoned": true,
-          "grades": "prep-37",
+          "grades": "0-9",
           "sector": "Example sector",
           "students": 540,
           "distance": "Example distance"
@@ -103,8 +108,7 @@
         "https://i2.au.reastatic.net/example/61367.jpg"
       ],
       "counts": {
-        "images": 38,
-        "floorplans": 8
+        "images": 38
       }
     },
     "property_url": "https://www.property.com.au/example/25556",
@@ -120,6 +124,10 @@
       }
     ],
     "status": "success",
+    "bedrooms": 6,
+    "bathrooms": 1,
+    "carSpaces": 7,
+    "propertyType": "unit",
     "councilArea": "Example council area",
     "url": "https://www.property.com.au/example/44146",
     "image": "https://i2.au.reastatic.net/example/19718.jpg",
@@ -128,13 +136,13 @@
     "scraped_at": "2026-01-15T10:00:00Z"
   },
   {
-    "id": "07611868",
+    "id": "97764490",
     "address": "Example address",
     "suburb": "SOUTHBANK",
     "state": "VIC",
     "postcode": "4617",
     "latitude": -35.56,
-    "longitude": 165.26,
+    "longitude": 165.25,
     "listing_type": "buy",
     "listing_status": "Example listing_status",
     "property_type": "unit",
@@ -143,6 +151,7 @@
     "features": {
       "bedrooms": 9,
       "bathrooms": 8,
+      "floor_area": "Example floor_area",
       "mobile_coverage": "+1 555 0100"
     },
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -156,8 +165,9 @@
         "details": "Example details"
       },
       {
-        "event": "Example event",
+        "event": "leased",
         "year": 9049,
+        "date": "Example date",
         "details": "Example details"
       }
     ],
@@ -218,7 +228,7 @@
     "planning_overlays": {
       "bushfire": false,
       "flood": true,
-      "heritage": true
+      "heritage": false
     },
     "land_description": "Example land_description: mock text standing in for the real value. Same field and type, made-up content.",
     "council": "Example council",

@@ -1,8 +1,8 @@
 [
   {
-    "id": "97106818",
+    "id": "77157719",
     "listingUrl": "https://www.realestate.co.nz/example/96179",
-    "listingNo": "526835",
+    "listingNo": "427559",
     "address": {
       "full": "Example full",
       "displayAddress": "Example display address",
@@ -16,7 +16,7 @@
     },
     "price": {
       "display": "Example display",
-      "value": 196120,
+      "value": 3796120,
       "currency": "NZD",
       "priceType": "fixed",
       "priceCode": 3
@@ -29,6 +29,11 @@
       "garages": 1,
       "carparks": 0,
       "livingAreas": 0,
+      "landSizeInSqm": 887,
+      "landSize": {
+        "value": 820,
+        "unit": "sqm"
+      },
       "landAreaUnit": "SQM",
       "parking": 3,
       "storeys": 0,
@@ -57,7 +62,7 @@
     ],
     "agents": [
       {
-        "id": "686265",
+        "id": "151277",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "name": "Example name",
@@ -69,7 +74,7 @@
       }
     ],
     "office": {
-      "id": "07147",
+      "id": "16278",
       "name": "Example name",
       "colloquialName": "Example colloquial name",
       "phone": "+1 555 0100",
@@ -81,7 +86,7 @@
     },
     "offices": [
       {
-        "id": "07147",
+        "id": "16278",
         "name": "Example name",
         "colloquialName": "Example colloquial name",
         "phone": "+1 555 0100",
@@ -93,8 +98,8 @@
       }
     ],
     "location": {
-      "lat": -30.88,
-      "lon": 134.55
+      "lat": -30.9,
+      "lon": 134.53
     },
     "schools": [
       {
@@ -116,7 +121,7 @@
     "createdDate": "2026-01-15T10:00:00Z",
     "isFeatured": false,
     "isShowcased": false,
-    "isNewConstruction": true,
+    "isNewConstruction": false,
     "isMortgageeSale": false,
     "isCoastalWaterfront": false,
     "maxTenants": 0,

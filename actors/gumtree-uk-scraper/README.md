@@ -88,9 +88,9 @@ Full details on the [scraper page](https://apify.com/abotapi/gumtree-uk-scraper?
 | `proAccount` | boolean |
 | `attributes` | list |
 | `description` | string |
-| `latitude` | float |
-| `longitude` | float |
-| `postcode` | string |
+| `latitude` | integer |
+| `longitude` | integer |
+| `postcode` | null |
 | `area` | string |
 | `subArea` | string |
 | `address` | string |

@@ -31,6 +31,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~udio-com-scraper/run-sync
 | `playlistIds` | array | Playlist addresses |
 | `maxItems` | integer | Maximum tracks |
 | `proxyConfiguration` | object | Connection |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

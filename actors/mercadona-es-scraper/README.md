@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~mercadona-es-scraper/run-
 | `maxPages` | integer | Max categories per search |
 | `maxItems` | integer | Max products total |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -59,13 +65,13 @@ Full details on the [scraper page](https://apify.com/abotapi/mercadona-es-scrape
 | `category` | string |
 | `url` | string |
 | `image` | string |
-| `price` | float |
+| `price` | integer |
 | `currency` | string |
 | `previousPrice` | float |
 | `discountAmount` | float |
 | `discountPercent` | float |
 | `isOnSpecial` | boolean |
-| `unitPrice` | float |
+| `unitPrice` | integer |
 | `unitPriceFormat` | string |
 | `packageSize` | integer |
 | `packageSizeFormat` | string |

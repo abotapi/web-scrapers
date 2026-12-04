@@ -24,9 +24,9 @@
     "startTime": "2026-01-15T10:00:00Z",
     "endTime": "2026-01-15T10:00:00Z",
     "endTimeStatus": "SOON",
-    "leftTime": 233.59,
+    "leftTime": 65.14,
     "status": "open",
-    "itemCondition": "used34",
+    "itemCondition": "NEW",
     "conditionName": "Example condition name",
     "isFixedPrice": true,
     "isFleamarketItem": false,
@@ -42,7 +42,7 @@
       "weight": null
     },
     "isWorldwideDelivery": false,
-    "prefectureCode": "44",
+    "prefectureCode": "28",
     "categoryId": 5916221691,
     "categoryName": "Example category name",
     "categoryPath": [

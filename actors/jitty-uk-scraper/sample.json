@@ -1,6 +1,6 @@
 [
   {
-    "id": "Example id",
+    "id": "8ifzh7jfmdknlbgkazpp",
     "title": "Example title",
     "price": "Example price",
     "price_numeric": 572083,
@@ -9,7 +9,8 @@
     "bathrooms": 5,
     "property_type": "Flat",
     "tags": [
-      "Undo"
+      "Fireplace",
+      "Example tags"
     ],
     "images": [
       "https://jitty-cdn.com/example/21091.jpg",
@@ -18,28 +19,22 @@
     "image_count": 89,
     "url": "https://jitty.com/example/66643",
     "address": "Example address",
-    "latitude": 45.33,
-    "longitude": -0.0,
+    "latitude": 45.31,
+    "longitude": -0.21,
     "location_source": "detail_page",
     "ownership": "Example ownership",
-    "living_spaces": 8,
     "property_type_detail": "Flat",
-    "epc_current_score": 68,
-    "epc_current_rating": "Example epc_current_rating",
-    "epc_potential_score": 18,
-    "epc_potential_rating": "Example epc_potential_rating",
-    "lease_years_remaining": 224,
+    "council_tax_band": "Example council_tax_band",
     "estate_agent": "Example estate_agent"
   },
   {
-    "id": "wkjkik2lnjdhqikfbzky",
+    "id": "sq36acqloxqtwgj0mrj9",
     "title": "Example title",
     "price": "Example price",
     "price_numeric": 584164,
     "currency": "GBP",
     "bedrooms": 6,
-    "bathrooms": 8,
-    "property_type": "Flat",
+    "property_type": "Terraced",
     "tags": [
       "Example tags",
       "Example tags"
@@ -48,19 +43,15 @@
       "https://jitty-cdn.com/example/19213.jpg",
       "https://jitty-cdn.com/example/29077.jpg"
     ],
-    "image_count": 4,
+    "image_count": 22,
     "url": "https://jitty.com/example/61158",
     "address": "Example address",
-    "latitude": 53.61,
-    "longitude": -0.22,
+    "latitude": 53.58,
+    "longitude": 0.24,
     "location_source": "detail_page",
     "ownership": "Example ownership",
-    "living_spaces": 8,
-    "property_type_detail": "Flat",
-    "epc_current_score": 36,
-    "epc_current_rating": "Example epc_current_rating",
-    "epc_potential_score": 95,
-    "epc_potential_rating": "Example epc_potential_rating",
+    "property_type_detail": "Example property_type_detail",
+    "council_tax_band": "Example council_tax_band",
     "estate_agent": "Example estate_agent"
   }
 ]

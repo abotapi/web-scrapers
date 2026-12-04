@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobs-nhs-uk-scraper/run-s
 | `maxItems` | integer | Max items (alias of Max listings) |
 | `proxy` | object | Proxy configuration |
 | `fetchDetails` | boolean | Fetch detail pages (richer data) |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

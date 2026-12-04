@@ -1,6 +1,6 @@
 [
   {
-    "id": "8629365643",
+    "id": "1629723525",
     "url": "https://www.avito.ru/example/56190",
     "title": "Example title",
     "price": 5158333,
@@ -25,10 +25,58 @@
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://c70.img.avito.st/example/23086.jpg",
-      "https://c90.img.avito.st/example/40490.jpg"
+      "https://c60.img.avito.st/example/23086.jpg",
+      "https://b00.img.avito.st/example/40490.jpg"
     ],
     "photoCount": 50,
+    "badges": [
+      "Example badges",
+      "Example badges"
+    ],
+    "isVerified": false,
+    "realtyBenefit": "",
+    "sellerName": "Example seller name",
+    "sellerType": "",
+    "sellerRating": null,
+    "sellerReviewsCount": null,
+    "sellerSince": "",
+    "viewsCount": null,
+    "todayViews": null,
+    "postedDateFull": "",
+    "attributes": {},
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "7097198545",
+    "url": "https://www.avito.ru/example/88617",
+    "title": "Example title",
+    "price": 4775428,
+    "currency": "RUB",
+    "priceText": "Example price text",
+    "availability": "limited",
+    "category": "avtomobili",
+    "subcategory": "s_probegom",
+    "region": "moskva",
+    "city": "moskva",
+    "address": "Example address",
+    "street": "",
+    "house": "",
+    "developmentName": "",
+    "metro": "",
+    "metroId": null,
+    "metroDistanceMin": null,
+    "rooms": null,
+    "areaSqm": null,
+    "floor": null,
+    "totalFloors": null,
+    "postedDate": "",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "photoUrls": [
+      "https://30.img.avito.st/example/22066.jpg",
+      "https://30.img.avito.st/example/54330.jpg"
+    ],
+    "photoCount": 72,
     "badges": [
       "Example badges",
       "Example badges"

@@ -77,6 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-my-scr
 | `state` | string |
 | `region` | string |
 | `city` | string |
+| `nearby_mrt` | string |
 | `badges` | list |
 | `posted_date` | string |
 | `posted_unix` | integer |
@@ -90,11 +91,10 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-my-scr
 | `headline` | string |
 | `latitude` | float |
 | `longitude` | float |
+| `nearby_mrts` | list |
 | `nearby_schools` | list |
 | `facilities` | list |
 | `amenities` | list |
-| `images_full` | list |
-| `property_type_text` | string |
 
 ---
 

@@ -39,6 +39,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~asos-com-scraper/run-sync
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -61,9 +67,9 @@ Full details on the [scraper page](https://apify.com/abotapi/asos-com-scraper?ut
 | `colourWayId` | string |
 | `price` | float |
 | `priceText` | string |
-| `originalPrice` | float |
-| `onSale` | boolean |
-| `discountPercent` | integer |
+| `originalPrice` | null |
+| `onSale` | null |
+| `discountPercent` | null |
 | `currency` | string |
 | `isNew` | boolean |
 | `isSellingFast` | boolean |

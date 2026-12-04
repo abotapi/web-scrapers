@@ -3,9 +3,9 @@
     "id": "7561",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.kkday.com/example/61733",
-    "minPrice": 17.65,
-    "maxPrice": 54.68,
-    "officialPrice": 30.72,
+    "minPrice": 17.72,
+    "maxPrice": 54.89,
+    "officialPrice": 30.83,
     "currency": "USD",
     "discountPercent": 46.23,
     "ratingStar": 5.16,
@@ -29,12 +29,12 @@
     ],
     "priceTiers": [
       {
-        "price": 16.95,
+        "price": 17.02,
         "currency": "USD",
         "name": "Example name"
       },
       {
-        "price": 22.68,
+        "price": 22.77,
         "currency": "USD",
         "name": "Example name: mock text standing in for the real value. Same field and type, made-up content."
       }

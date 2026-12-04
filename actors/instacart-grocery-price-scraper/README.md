@@ -69,7 +69,6 @@ Full details on the [scraper page](https://apify.com/abotapi/instacart-grocery-p
 | `onSale` | boolean |
 | `available` | boolean |
 | `stockLevel` | string |
-| `stockLevelLabel` | string |
 | `image` | string |
 | `dietaryAttributes` | string |
 | `tags` | list |

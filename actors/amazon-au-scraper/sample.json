@@ -58,7 +58,7 @@
     ],
     "thumbnailImage": "https://m.media-amazon.com/example/523.jpg",
     "sponsored": false,
-    "promoLabel": "Example promo label",
+    "promoLabel": null,
     "searchMode": "search",
     "originalAsin": "b41b0yp4ky",
     "loadedCountryCode": "AU",

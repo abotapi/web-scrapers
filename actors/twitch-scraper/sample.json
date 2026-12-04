@@ -18,7 +18,7 @@
     "isExtensionsDeveloper": false,
     "chanlets": null,
     "followersCount": 97977722,
-    "isLive": false,
+    "isLive": true,
     "broadcastTitle": "Example broadcast title",
     "broadcastLanguage": "EN",
     "broadcastGameName": "Example broadcast game name",
@@ -41,15 +41,25 @@
     "scrapedAt": "2026-01-15T10:00:00Z",
     "channelId": "88235306",
     "profileImageURL": "https://static-cdn.jtvnw.net/example/84900.jpg",
-    "stream": null,
+    "stream": {
+      "id": "765370518461",
+      "title": "Example title",
+      "type": "live",
+      "viewersCount": 2749,
+      "createdAt": "2026-01-15T10:00:00Z",
+      "language": "EN",
+      "gameName": "Example game name",
+      "gameSlug": "Example game slug",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/example/12214.jpg"
+    },
     "latestVideo": {
-      "id": "8993734424",
+      "id": "6676066788",
       "title": "Example title",
       "url": "https://www.twitch.tv/example/83490",
-      "viewCount": 196539,
-      "lengthSeconds": 30912,
+      "viewCount": 69,
+      "lengthSeconds": 3912,
       "createdAt": "2026-01-15T10:00:00Z",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/example/12214.jpg"
+      "thumbnailUrl": "https://vod-secure.twitch.tv/example/12214.jpg"
     },
     "topClip": {
       "id": "6501146401",
@@ -68,6 +78,11 @@
       "endAt": "2026-01-15T10:00:00Z",
       "categories": null
     },
-    "keyword": null
+    "keyword": null,
+    "streamId": "231490807337",
+    "title": "Example title",
+    "viewersCount": 2749,
+    "streamStartedAt": "2026-01-15T10:00:00Z",
+    "streamLanguage": "EN"
   }
 ]

@@ -77,11 +77,11 @@ Full details on the [scraper page](https://apify.com/abotapi/apartments-com-scra
 | `leaseOptions` | string |
 | `neighborhood` | string |
 | `managementCompany` | string |
-| `rentSpecial` | null |
+| `rentSpecial` | string |
 | `verified` | boolean |
 | `petsAllowed` | boolean |
-| `rating` | integer |
-| `reviewCount` | integer |
+| `rating` | null |
+| `reviewCount` | null |
 | `amenities` | list |
 | `floorplans` | list |
 | `units` | list |

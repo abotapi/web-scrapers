@@ -66,8 +66,8 @@ Full details on the [scraper page](https://apify.com/abotapi/werk-nl-scraper?utm
 | `referenceNumber` | integer |
 | `url` | string |
 | `key` | string |
-| `externalReferenceId` | null |
-| `employerInternalVacatureId` | null |
+| `externalReferenceId` | string |
+| `employerInternalVacatureId` | string |
 | `internalReferenceNumber` | null |
 | `source` | string |
 | `title` | string |

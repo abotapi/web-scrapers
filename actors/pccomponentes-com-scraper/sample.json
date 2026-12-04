@@ -1,45 +1,55 @@
 [
   {
-    "productId": "40563653",
-    "articleId": "90830189",
+    "productId": "22861572",
+    "articleId": "97131968",
     "objectId": "Example object id",
     "condition": null,
-    "conditionType": "refurbished",
-    "availability": null,
-    "availabilityLocations": null,
+    "conditionType": "new",
+    "availability": "IN_STOCK",
+    "availabilityLocations": [
+      "MADRID",
+      "BARCELONA"
+    ],
     "seller": "Example seller",
-    "mpn": "Example mpn",
+    "mpn": "alu-i18927-2233-418-wh",
     "specs": {
       "Sistema Operativo": "Example sistema  operativo",
       "Tipo de Portátil": "Example tipo de  portátil",
-      "Almacenamiento SSD": "Example almacenamiento  s s d",
-      "Memoria Ram": "Example memoria  ram"
+      "Procesador": "Example procesador",
+      "Idioma del Teclado": "Example idioma del  teclado"
     },
-    "sku": "Example sku",
+    "sku": "alu-i69109-4950-140-wh",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Asus",
+    "brand": "Alurin",
     "category": "Example category",
     "url": "https://www.pccomponentes.com/example/58970",
-    "price": 579.85,
+    "price": 529,
     "currency": "EUR",
-    "originalPrice": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "isOnSpecial": false,
+    "originalPrice": 744.14,
+    "discountAmount": 148.79,
+    "discountPercent": 50,
+    "isOnSpecial": true,
     "image": "https://thumb.pccomponentes.com/example/34671.jpg",
-    "rating": 3.68,
+    "rating": 3.59,
     "reviewCount": 181,
-    "onlineAvailable": false,
+    "onlineAvailable": true,
     "freeShipping": true,
-    "priceOld": null,
-    "discount": null,
+    "priceOld": 516.59,
+    "discount": 44,
     "query": "portatil",
     "scraped_at": "2026-01-15T10:00:00Z",
     "reviews": {
-      "averageRating": null,
-      "ratingCount": 0,
-      "totalReviewCount": 0,
-      "items": []
+      "averageRating": 4.81,
+      "ratingCount": 667,
+      "totalReviewCount": 655,
+      "items": [
+        {
+          "rating": 8,
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "author": "bea0762",
+          "date": "2026-01-15T10:00:00Z"
+        }
+      ]
     }
   }
 ]

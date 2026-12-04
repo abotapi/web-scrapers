@@ -1,6 +1,6 @@
 [
   {
-    "id": "4161333281",
+    "id": "1039517210",
     "url": "https://www.avito.ru/example/88105",
     "title": "Example title",
     "price": 52276895,
@@ -19,16 +19,64 @@
     "metroId": 9774,
     "metroDistanceMin": 63,
     "rooms": 1,
-    "areaSqm": 66.92,
+    "areaSqm": 36.11,
     "floor": 6,
-    "totalFloors": 82,
+    "totalFloors": 1,
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://20.img.avito.st/example/77449.jpg",
-      "https://90.img.avito.st/example/77267.jpg"
+      "https://60.img.avito.st/example/77449.jpg",
+      "https://b10.img.avito.st/example/77267.jpg"
     ],
     "photoCount": 66,
+    "badges": [
+      "Example badges",
+      "Example badges"
+    ],
+    "isVerified": true,
+    "realtyBenefit": "Example realty benefit",
+    "sellerName": "Example seller name",
+    "sellerType": "",
+    "sellerRating": null,
+    "sellerReviewsCount": null,
+    "sellerSince": "",
+    "viewsCount": null,
+    "todayViews": null,
+    "postedDateFull": "",
+    "attributes": {},
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "3615669826",
+    "url": "https://www.avito.ru/example/16290",
+    "title": "Example title",
+    "price": 25519666,
+    "currency": "RUB",
+    "priceText": "Example price text",
+    "availability": "limited",
+    "category": "kvartiry",
+    "subcategory": "prodam",
+    "region": "moskva",
+    "city": "moskva",
+    "address": "Example address",
+    "street": "",
+    "house": "",
+    "developmentName": "Example development name",
+    "metro": "Example metro",
+    "metroId": 2458,
+    "metroDistanceMin": 58,
+    "rooms": 9,
+    "areaSqm": 101.24,
+    "floor": 1,
+    "totalFloors": 79,
+    "postedDate": "",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "photoUrls": [
+      "https://b20.img.avito.st/example/40109.jpg",
+      "https://c90.img.avito.st/example/45591.jpg"
+    ],
+    "photoCount": 71,
     "badges": [
       "Example badges",
       "Example badges"

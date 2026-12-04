@@ -9,11 +9,11 @@
     "category": "Example category",
     "price": 1362,
     "currency": "EUR",
-    "originalPrice": 1955,
-    "discountAmount": 614,
-    "discountPercent": 40,
-    "isOnSpecial": true,
-    "promoLabel": "Example promo label",
+    "originalPrice": null,
+    "discountAmount": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
+    "promoLabel": null,
     "rating": 1,
     "reviewCount": 9,
     "inStock": true,
@@ -42,74 +42,6 @@
           "level": "Example level",
           "postedDate": "15/16/7604",
           "purchaseDate": "75/39/2974",
-          "purchaseStore": "Example purchase store"
-        },
-        {
-          "rating": 8,
-          "title": "Example title",
-          "body": "Example body",
-          "author": "Example author",
-          "level": "Example level",
-          "postedDate": "86/94/5373",
-          "purchaseDate": "03/10/5104",
-          "purchaseStore": "Example purchase store"
-        }
-      ]
-    }
-  },
-  {
-    "productId": "5346950",
-    "ean": null,
-    "url": "https://www.darty.com/example/16574",
-    "image": "https://image.darty.com/example/64211.jpg",
-    "name": "Example name",
-    "brand": "Lg",
-    "category": "Example category",
-    "price": 5097,
-    "currency": "EUR",
-    "originalPrice": 8860,
-    "discountAmount": 361,
-    "discountPercent": 29,
-    "isOnSpecial": true,
-    "promoLabel": "Example promo label",
-    "rating": 5.08,
-    "reviewCount": 4,
-    "inStock": true,
-    "condition": "new",
-    "seller": "Example seller",
-    "reviews": {
-      "averageRating": 3.29,
-      "totalReviewCount": 6,
-      "recommendPercent": 24,
-      "criteria": [
-        {
-          "name": "Example name",
-          "score": 4.66
-        },
-        {
-          "name": "Example name",
-          "score": 5.06
-        }
-      ],
-      "items": [
-        {
-          "rating": 9,
-          "title": "Example title",
-          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-          "author": "Example author",
-          "level": "Example level",
-          "postedDate": "68/85/1061",
-          "purchaseDate": "61/22/6867",
-          "purchaseStore": "Example purchase store"
-        },
-        {
-          "rating": 1,
-          "title": "Example title",
-          "body": "Example body",
-          "author": "Example author",
-          "level": "Example level",
-          "postedDate": "27/55/2628",
-          "purchaseDate": "29/72/0163",
           "purchaseStore": "Example purchase store"
         }
       ]

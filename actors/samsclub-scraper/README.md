@@ -1,6 +1,6 @@
 # Sam's Club Scraper
 
-Scrape Sam's Club (samsclub.com) products by keyword, catalogue, category or URL. Extract prices, original prices, unit prices, ratings, stock availability, variants, images, specifications and customer reviews. Supports scheduled price change tracking.
+Scrape Sam's Club products across US (samsclub.com) and Mexico (sams.com.mx) stores. Search by keyword, category or URL. Extract prices, discounts, unit prices, stock, ratings, images, specifications, variants and customer reviews. Export to JSON, CSV, Excel or API.
 
 **[Open Sam's Club Scraper on Apify](https://apify.com/abotapi/samsclub-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -17,25 +17,32 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~samsclub-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["coffee"], "slugKeywords": ["paper towels"], "categoryKeywords": ["paper towels"], "sortBy": "relevance", "maxReviewsPerProduct": 10, "reviewSort": "relevance", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"market": "us", "mode": "search", "queries": ["coffee"], "slugKeywords": ["paper towels"], "categoryKeywords": ["paper towels"], "sortBy": "relevance", "maxReviewsPerProduct": 10, "reviewSort": "relevance", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
+| `market` | string | Store |
 | `mode` * | string | Mode |
 | `queries` | array | Search keywords |
 | `slugKeywords` | array | Words in the product name |
 | `categoryKeywords` | array | Words in the category name |
 | `maxCategories` | integer | Max categories |
 | `urls` | array | Sam's Club links |
+| `searchTerms` | array | Search keywords (Mexico) |
+| `departments` | array | Departments (Mexico) |
+| `brands` | array | Brands (Mexico, optional) |
+| `maxItemsPerSearch` | integer | Max items per keyword, department or l |
 | `sortBy` | string | Sort by |
 | `minPrice` | number | Minimum price |
 | `maxPrice` | number | Maximum price |
 | `onSaleOnly` | boolean | Only discounted products |
 | `minRating` | number | Minimum rating |
 | `skipSponsored` | boolean | Skip sponsored products |
+| `onlyOffers` | boolean | Only products on offer (Mexico) |
+| `inStockOnly` | boolean | Only products in stock (Mexico) |
 | `fetchDetails` | boolean | Read each product's page |
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
@@ -49,6 +56,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~samsclub-scraper/run-sync
 | `watchStock` | boolean | Count stock changes (incremental mode  |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/we-work-remotely-jo
 | `companyWebsiteUrl` | string |
 | `companyWebsiteDomain` | string |
 | `companyLogoUrl` | null |
-| `headquarters` | null |
+| `headquarters` | string |
 | `locationText` | string |
 | `region` | string |
 | `regionSlug` | string |
@@ -90,7 +90,7 @@ Full details on the [scraper page](https://apify.com/abotapi/we-work-remotely-jo
 | `skillsCount` | integer |
 | `technologies` | list |
 | `tags` | list |
-| `seniorityLevel` | null |
+| `seniorityLevel` | string |
 | `postedAt` | string |
 
 ---

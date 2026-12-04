@@ -67,6 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gap-us-shopping-scr
 | `url` | string |
 | `currency` | string |
 | `price` | float |
+| `priceMax` | float |
 | `regularPrice` | float |
 | `discountPercent` | integer |
 | `discountAmount` | float |
@@ -82,6 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gap-us-shopping-scr
 | `excludedFromPromotion` | boolean |
 | `productType` | string |
 | `promoFlags` | list |
+| `badges` | list |
 | `imageUrl` | string |
 | `sourceLabel` | string |
 | `position` | integer |

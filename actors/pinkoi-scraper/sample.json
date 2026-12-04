@@ -1,11 +1,11 @@
 [
   {
     "kind": "product",
-    "product_id": "aqfhcn5t",
+    "product_id": "gpgxxv6a",
     "url": "https://www.pinkoi.com/example/14167",
     "title": "Example title",
-    "short_description": "Example short_description",
-    "shop_id": "Example shop_id",
+    "short_description": "Example short_description: mock text standing in for the real value. Same field and type, made-up content.",
+    "shop_id": "hengbag",
     "shop_name": "Example shop_name",
     "image_url": "https://cdn01.pinkoi.com/example/84764.jpg",
     "currency": "TWD",
@@ -18,23 +18,20 @@
     "min_price": 3878,
     "max_price": 6336,
     "origin_price": 7329,
-    "origin_currency": "JPY",
+    "origin_currency": "TWD",
     "origin_currency_symbol": "Example origin_currency_symbol",
     "original_min_price": 1480,
     "original_max_price": 5264,
     "on_sale": true,
     "discount": 42,
     "discount_percent": 65,
-    "discount_transformed": 107.38,
+    "discount_transformed": 107.39,
     "discount_original": 0,
     "discount_ended": 4909387131,
     "discount_ends_at": "2026-01-15T10:00:00Z",
     "available_variation": null,
     "free_shipping": false,
-    "free_shipping_geo": [
-      "MO",
-      "JP"
-    ],
+    "free_shipping_geo": [],
     "category_id": 2,
     "subcategory_id": 501,
     "classification": [
@@ -42,19 +39,8 @@
       "id39158168"
     ],
     "characteristic": [],
-    "feature_badges": [
-      {
-        "type": "readytobuy",
-        "type_class": "readytobuy",
-        "text": "Example text"
-      }
-    ],
+    "feature_badges": [],
     "promo_badges": [
-      {
-        "type": "free_shipping",
-        "type_class": "free-shipping",
-        "text": "Example text"
-      },
       {
         "type": "discount",
         "type_class": "discount",
@@ -62,8 +48,8 @@
       }
     ],
     "promo_badge": {
-      "type": "free_shipping",
-      "type_class": "free-shipping",
+      "type": "discount",
+      "type_class": "discount",
       "text": "Example text"
     },
     "status_badges": []

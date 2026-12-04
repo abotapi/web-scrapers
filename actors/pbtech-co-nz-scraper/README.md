@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pbtech-co-nz-scrape
 | `reviewCount` | integer |
 | `rating` | integer |
 | `specifications` | object |
-| `promotion` | string |
+| `promotion` | null |
 | `imageUrl` | string |
 | `discountPercent` | null |
 | `searchMode` | string |

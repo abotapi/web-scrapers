@@ -82,6 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `images` | list |
 | `imageCount` | integer |
 | `mainImage` | string |
+| `teaserAttributes` | list |
 | `advertiserInfo` | object |
 | `rawAttributes` | list |
 | `attr_LOCATION` | string |
@@ -91,7 +92,6 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `attr_CHANGED_String` | string |
 | `attr_categorytreeattributeids` | string |
 | `attr_POSTCODE` | string |
-| `attr_STATE` | string |
 
 ---
 

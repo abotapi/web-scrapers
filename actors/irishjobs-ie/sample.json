@@ -1,8 +1,8 @@
 [
   {
-    "jobId": "762307247",
+    "jobId": "560541000",
     "jobUrl": "https://www.irishjobs.ie/example/43121",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "description": null,
     "employerName": "Example employer name",
     "employerUrl": "https://www.irishjobs.ie/example/92569",
@@ -19,7 +19,7 @@
     "salaryMin": 76170,
     "salaryMax": 38438,
     "salaryCurrency": "EUR",
-    "salaryPeriod": "year",
+    "salaryPeriod": "hour",
     "employmentType": null,
     "skills": [],
     "datePosted": "2026-01-15T10:00:00Z",

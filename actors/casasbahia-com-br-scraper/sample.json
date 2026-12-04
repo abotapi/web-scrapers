@@ -1,10 +1,10 @@
 [
   {
-    "productId": "9584274067",
-    "productGroupId": "95529975",
+    "productId": "1867352",
+    "productGroupId": "276277",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Hq",
-    "brandId": "135217",
+    "brand": "Electrolux",
+    "brandId": "056",
     "url": "https://www.casasbahia.com.br/example/22374",
     "categoryName": "Example category name",
     "categoryPath": [
@@ -15,38 +15,38 @@
       "95",
       "96"
     ],
-    "price": 1668.85,
-    "originalPrice": 1445.21,
+    "price": 2579.87,
+    "originalPrice": 2729.14,
     "discountPercent": 82,
-    "discountAmount": 575.92,
-    "listPrice": 1267.81,
+    "discountAmount": 1393,
+    "listPrice": 1959.9,
     "currency": "BRL",
     "onSale": true,
-    "cashPrice": 3344,
-    "cashPriceLabel": "Example cash price label",
-    "cashDiscountPercent": 7,
-    "hasPixDiscount": true,
-    "hasBoletoDiscount": true,
+    "cashPrice": null,
+    "cashPriceLabel": null,
+    "cashDiscountPercent": null,
+    "hasPixDiscount": false,
+    "hasBoletoDiscount": false,
     "installmentText": "Example installment text",
-    "installmentCount": 59,
-    "installmentValue": 113.2,
+    "installmentCount": 5,
+    "installmentValue": 2099.89,
     "installmentInterestFree": true,
     "installmentOptions": [
       {
         "type": "Bandeira",
         "count": 4,
-        "installmentValue": 7155,
+        "installmentValue": 2099.89,
         "monthlyInterest": 0,
-        "totalPrice": 8744,
+        "totalPrice": 1479.93,
         "interestFree": true,
         "label": "Example label"
       },
       {
         "type": "Bandeira",
         "count": 8,
-        "installmentValue": 679.18,
+        "installmentValue": 1049.95,
         "monthlyInterest": 0,
-        "totalPrice": 944.39,
+        "totalPrice": 1459.93,
         "interestFree": true,
         "label": "Example label"
       }
@@ -60,90 +60,16 @@
     "pickupInStore": false,
     "deliveryEstimate": null,
     "shippingCost": null,
-    "sellerId": "25939",
+    "sellerId": "14123",
     "sellerName": "Example seller name",
     "sellerCount": 3,
     "offerCount": 3,
-    "minOfferPrice": 7485,
-    "maxOfferPrice": 1539.48,
+    "minOfferPrice": 1499.93,
+    "maxOfferPrice": 2379.88,
     "image": "https://imgs.casasbahia.com.br/example/2221.jpg",
     "images": [
       "https://imgs.casasbahia.com.br/example/71618.jpg",
       "https://imgs.casasbahia.com.br/example/57288.jpg"
-    ],
-    "videos": []
-  },
-  {
-    "productId": "4870824",
-    "productGroupId": "727924",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Electrolux",
-    "brandId": "631",
-    "url": "https://www.casasbahia.com.br/example/16890",
-    "categoryName": "Example category name",
-    "categoryPath": [
-      "Example category path",
-      "Example category path"
-    ],
-    "categoryIds": [
-      "52",
-      "04"
-    ],
-    "price": 1719.91,
-    "originalPrice": 4373.62,
-    "discountPercent": 14,
-    "discountAmount": 3790,
-    "listPrice": 2279.89,
-    "currency": "BRL",
-    "onSale": true,
-    "cashPrice": 2108.89,
-    "cashPriceLabel": "Example cash price label",
-    "cashDiscountPercent": 3,
-    "hasPixDiscount": true,
-    "hasBoletoDiscount": true,
-    "installmentText": "Example installment text",
-    "installmentCount": 52,
-    "installmentValue": 198.33,
-    "installmentInterestFree": true,
-    "installmentOptions": [
-      {
-        "type": "Bandeira",
-        "count": 7,
-        "installmentValue": 2260.88,
-        "monthlyInterest": 0,
-        "totalPrice": 2374.88,
-        "interestFree": true,
-        "label": "Example label"
-      },
-      {
-        "type": "Bandeira",
-        "count": 7,
-        "installmentValue": 1159.94,
-        "monthlyInterest": 0,
-        "totalPrice": 2339.88,
-        "interestFree": true,
-        "label": "Example label"
-      }
-    ],
-    "inStock": true,
-    "availability": {
-      "national": true,
-      "regional": false,
-      "commercial": true
-    },
-    "pickupInStore": false,
-    "deliveryEstimate": null,
-    "shippingCost": null,
-    "sellerId": "73049",
-    "sellerName": "Example seller name",
-    "sellerCount": 4,
-    "offerCount": 3,
-    "minOfferPrice": 1595.92,
-    "maxOfferPrice": 1799.91,
-    "image": "https://imgs.casasbahia.com.br/example/7027.jpg",
-    "images": [
-      "https://imgs.casasbahia.com.br/example/82622.jpg",
-      "https://imgs.casasbahia.com.br/example/28712.jpg"
     ],
     "videos": []
   }

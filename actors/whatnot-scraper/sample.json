@@ -11,8 +11,8 @@
     "isScheduled": false,
     "startTime": "2026-01-15T10:00:00Z",
     "endTime": null,
-    "activeViewers": 173,
-    "watchlistUsers": 149,
+    "activeViewers": 83,
+    "watchlistUsers": 59,
     "isHiddenBySeller": false,
     "categories": [
       "Example categories"
@@ -21,8 +21,8 @@
       "pokemon_cards"
     ],
     "tags": [
-      "Example tags",
-      "Vintage"
+      "Vintage",
+      "Example tags"
     ],
     "showLabels": [],
     "isFreeShippingEnabled": null,
@@ -33,16 +33,16 @@
     "searchMode": "search",
     "searchQuery": "charizard",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "sellerId": "457573",
+    "sellerId": "10733809",
     "sellerUsername": "Example seller username",
     "sellerUrl": "https://www.whatnot.com/example/13597",
     "sellerIsLive": true,
     "sellerIsVerified": false,
-    "sellerIsPremierShop": true,
-    "sellerFollowerCount": 982565,
-    "sellerSoldCount": 368050,
+    "sellerIsPremierShop": false,
+    "sellerFollowerCount": 1565,
+    "sellerSoldCount": 98050,
     "sellerRating": 7,
-    "sellerReviewCount": 95228,
+    "sellerReviewCount": 5228,
     "sellerProfileImageUrl": "https://images.whatnot.com/example/93692.jpg"
   }
 ]

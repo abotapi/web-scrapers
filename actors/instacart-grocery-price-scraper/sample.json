@@ -10,8 +10,7 @@
     "pricingUnit": "Example pricing unit",
     "onSale": false,
     "available": true,
-    "stockLevel": "highlyInStock",
-    "stockLevelLabel": "Example stock level label",
+    "stockLevel": "inStock",
     "image": "https://d2lnr5mha7bycj.cloudfront.net/example/56613.jpg",
     "dietaryAttributes": "Example dietary attributes",
     "tags": [

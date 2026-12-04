@@ -1,26 +1,31 @@
 [
   {
-    "productId": "94171263",
+    "productId": "85937958",
     "name": "Example name",
     "brand": "Mango",
     "section": "Example section",
-    "collection": "oi1858",
-    "model": "PINA",
-    "category": "Example category",
+    "collection": "pv6172",
+    "model": "NEKO",
+    "category": "Punto",
     "families": [
       {
-        "id": "48",
+        "id": "35",
+        "label": "Example label",
+        "labelEn": "Example label en"
+      },
+      {
+        "id": "00",
         "label": "Example label",
         "labelEn": "Example label en"
       }
     ],
     "url": "https://shop.mango.com/example/60151",
-    "defaultColorId": "20",
+    "defaultColorId": "91",
     "colors": [
       {
-        "id": "13",
+        "id": "48",
         "label": "Example label",
-        "rgb": "37,46,43",
+        "rgb": "27,76,49",
         "sizes": [
           {
             "id": "48",
@@ -35,23 +40,59 @@
         ],
         "images": [
           {
-            "code": "096",
+            "code": "O1",
             "url": "https://media.mango.com/example/60151.jpg",
             "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
           },
           {
-            "code": "684",
+            "code": "Example code",
             "url": "https://media.mango.com/example/7020.jpg",
             "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
           }
         ],
-        "price": 35.27,
+        "price": 37.79,
         "currency": "EUR",
-        "originalPrice": 39.99,
-        "discountAmount": 43,
-        "discountPercent": 59,
-        "isOnSpecial": true,
-        "promoLabel": "Example promo label"
+        "originalPrice": null,
+        "discountAmount": null,
+        "discountPercent": null,
+        "isOnSpecial": false,
+        "promoLabel": null
+      },
+      {
+        "id": "99",
+        "label": "Example label",
+        "rgb": "16,58,45",
+        "sizes": [
+          {
+            "id": "83",
+            "label": "XS",
+            "plusSize": false
+          },
+          {
+            "id": "39",
+            "label": "Example label",
+            "plusSize": false
+          }
+        ],
+        "images": [
+          {
+            "code": "Example code",
+            "url": "https://media.mango.com/example/7020.jpg",
+            "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+          },
+          {
+            "code": "O1",
+            "url": "https://media.mango.com/example/16832.jpg",
+            "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+          }
+        ],
+        "price": 38.69,
+        "currency": "EUR",
+        "originalPrice": null,
+        "discountAmount": null,
+        "discountPercent": null,
+        "isOnSpecial": false,
+        "promoLabel": null
       }
     ],
     "reviews": {
@@ -59,33 +100,33 @@
       "totalReviewCount": 0,
       "items": []
     },
-    "price": 35.27,
+    "price": 37.79,
     "currency": "EUR",
-    "originalPrice": 39.99,
-    "discountAmount": 43,
-    "discountPercent": 59,
-    "isOnSpecial": true,
-    "promoLabel": "Example promo label",
+    "originalPrice": null,
+    "discountAmount": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
+    "promoLabel": null,
     "image": "https://media.mango.com/example/2553.jpg",
     "site": "mango",
-    "isSale": true,
-    "color": "Vino",
+    "isSale": false,
+    "color": "Granate",
     "rating": null,
     "ratingCount": 0,
     "sizes": [
-      "XXS",
-      "XS"
+      "XS",
+      "S"
     ],
     "galleryImages": [
       "https://media.mango.com/example/52937.jpg",
       "https://media.mango.com/example/71417.jpg"
     ],
     "details": {
-      "productId": "94171263",
-      "colorId": "47",
-      "discountPercent": 59,
+      "productId": "85937958",
+      "colorId": "34",
+      "discountPercent": null,
       "gender": "Women",
-      "subcategory": "fiesta"
+      "subcategory": "Example subcategory"
     },
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

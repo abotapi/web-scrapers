@@ -1,19 +1,19 @@
 [
   {
-    "objectID": "995370",
-    "cin": "263832",
-    "sku_id": "88402",
+    "objectID": "872815",
+    "cin": "742760",
+    "sku_id": "11200",
     "name": "Example name",
     "brand": "ASDA",
     "packSize": "Example pack size",
     "sizeDesc": null,
-    "imageId": "25020062",
+    "imageId": "89517450",
     "imageUrl": "https://ui.assets-asda.com/example/41062.jpg",
-    "flavour": "Example flavour",
+    "flavour": "SEMI",
     "countryOfOrigin": [
       "Example country of origin"
     ],
-    "keywords": "cravendale",
+    "keywords": null,
     "status": "A",
     "displayOnline": true,
     "salesType": "Each",
@@ -29,8 +29,8 @@
     "alcoholType": null,
     "lifestyles": null,
     "additives": null,
-    "avgRating": 4.74,
-    "ratingCount": 491,
+    "avgRating": 4.54,
+    "ratingCount": 4091,
     "icons": [
       {
         "id": "11580802",
@@ -72,7 +72,7 @@
       "NoCeleryincludingceleriac": true,
       "LowSugar": false,
       "LowSaturatedFat": false,
-      "LowSalt": true,
+      "LowSalt": false,
       "LowFat": false,
       "HighFibre": false,
       "Kosher": false
@@ -88,6 +88,6 @@
     ],
     "priceZone": "EN",
     "currency": "GBP",
-    "price": 1.22
+    "price": 1.65
   }
 ]

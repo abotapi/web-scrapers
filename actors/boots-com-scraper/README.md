@@ -1,8 +1,8 @@
-# Boots Scraper
+# Boots UK Scraper
 
-Scrape Boots (boots.com) products: current and regular prices, savings, price per unit, stock and basket availability, ratings, promotions, variants, categories and attributes. Search by keyword, category or brand, or paste search, category and product links.
+Scrape Boots (boots.com) products by keyword, category, brand or URL. Extract current and regular prices, discounts, unit prices, stock and basket availability, ratings, promotions, variants, categories and product attributes. Supports search, category and product URLs.
 
-**[Open Boots Scraper on Apify](https://apify.com/abotapi/boots-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Boots UK Scraper on Apify](https://apify.com/abotapi/boots-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -71,11 +71,11 @@ Full details on the [scraper page](https://apify.com/abotapi/boots-com-scraper?u
 | `currency` | string |
 | `price_current` | integer |
 | `price_regular` | integer |
-| `price_saving` | integer |
+| `price_saving` | null |
 | `price_per_unit` | string |
 | `size` | string |
-| `rating_average` | null |
-| `rating_count` | null |
+| `rating_average` | integer |
+| `rating_count` | integer |
 | `in_stock` | boolean |
 | `can_add_to_basket` | boolean |
 | `stock_message` | string |

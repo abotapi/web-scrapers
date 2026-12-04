@@ -13,6 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/subito-it-scraper").call(
     run_input={
         "category": "marketplace",
+        "searchQuery": "bici",
         "sellerType": "any",
         "sort": "datedesc",
         "adType": "s",

@@ -1,6 +1,6 @@
 [
   {
-    "id": "03423735",
+    "id": "25097784",
     "url": "https://www.seek.com.au/example/2155",
     "jobLink": "https://www.seek.com.au/example/10066",
     "applyLink": "https://www.seek.com.au/example/90096",
@@ -16,33 +16,30 @@
     ],
     "bulletPoints": [
       "Example bullet points",
-      "Example bullet points"
+      "Example bullet points: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "companyName": "Example company name",
-    "companyId": "218881",
+    "companyId": "753918576413745",
     "companyUrl": "https://au.seek.com/example/89226",
     "companyNameSlug": "id2464305",
-    "companyProfileId": 884,
+    "companyProfileId": 617384,
     "companyOverview": "Example company overview: mock text standing in for the real value. Same field and type, made-up content.",
     "companyIndustry": "Example company industry",
     "companySize": "Example company size",
-    "companyWebsite": "https://www.austin.org.au/example/29772",
+    "companyWebsite": "http://kitchencentre.com.au/example/29772",
     "companySpecialities": [
       "Example company specialities",
       "Example company specialities"
     ],
     "companyPrimaryLocation": "Example company primary location",
     "companyLogo": "https://image-service-cdn.seek.com.au/example/68877.jpg",
-    "companyCoverImage": "https://image-service-cdn.seek.com.au/example/34700.jpg",
-    "companyRating": 2.92,
-    "companyReviewCount": 94,
-    "companySalaryRating": 85,
-    "companyPerks": [
-      "Example company perks",
-      "Example company perks"
-    ],
+    "companyCoverImage": null,
+    "companyRating": null,
+    "companyReviewCount": null,
+    "companySalaryRating": null,
+    "companyPerks": [],
     "companyAwards": [],
-    "advertiserId": "10037965",
+    "advertiserId": "01224626",
     "advertiserName": "Example advertiser name",
     "locationLabel": "Example location label",
     "locationSeoHierarchy": [
@@ -52,23 +49,23 @@
     "countryCode": "AU",
     "classifications": [
       {
-        "id": "4723",
+        "id": "4429",
         "label": "Example label",
-        "subId": "5194",
+        "subId": "2386",
         "subLabel": "Example sub label"
       }
     ],
     "classificationInfo": {
       "classification": "Example classification",
       "subClassification": "Example sub classification",
-      "classificationId": "3787",
-      "subClassificationId": "8816"
+      "classificationId": "1412",
+      "subClassificationId": "6666"
     },
     "workTypes": [
       "Example work types"
     ],
     "workTypeIds": [
-      "497"
+      "926"
     ],
     "workArrangements": [
       {

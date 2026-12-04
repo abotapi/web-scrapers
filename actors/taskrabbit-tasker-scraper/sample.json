@@ -14,7 +14,7 @@
     "averageRating": 1,
     "reviewsCount": 250,
     "tasksCount": 694,
-    "elite": true,
+    "elite": false,
     "bio": "Example bio: mock text standing in for the real value. Same field and type, made-up content.",
     "imageUrl": "https://res.cloudinary.com/example/31328.jpg",
     "source": "profile",
@@ -59,7 +59,7 @@
     "dataType": "tasker",
     "taskerId": "66872253",
     "name": "Example name",
-    "isElite": true,
+    "isElite": false,
     "profileUrl": "https://www.taskrabbit.com/example/81832",
     "location": "Example location",
     "service": "Example service"

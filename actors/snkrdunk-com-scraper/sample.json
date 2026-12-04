@@ -1,7 +1,7 @@
 [
   {
-    "productId": "52272788",
-    "styleCode": "iu6940-539",
+    "productId": "62939694",
+    "styleCode": "980249-327",
     "name": "Example name",
     "url": "https://snkrdunk.com/example/15658",
     "image": "https://cdn.snkrdunk.com/example/24389.jpg",
@@ -29,8 +29,8 @@
     "modelId": "air-force",
     "modelName": "Example model name",
     "modelNameLocal": "Example model name local",
-    "productCatalogId": "0103288",
-    "regularPriceJpy": 17998,
+    "productCatalogId": "3567085",
+    "regularPriceJpy": 0,
     "releaseDate": "",
     "imageUrl": "https://cdn.snkrdunk.com/example/6531.jpg",
     "minSize": "Example min size",
@@ -40,57 +40,6 @@
       "Example available sizes"
     ],
     "availableSizeCount": 86,
-    "accessories": "",
-    "appraisalPoints": [
-      "Example appraisal points",
-      "Example appraisal points"
-    ],
-    "labels": [
-      "Example labels",
-      "Example labels"
-    ]
-  },
-  {
-    "productId": "38746718",
-    "styleCode": "io6528-320",
-    "name": "Example name",
-    "url": "https://snkrdunk.com/example/2818",
-    "image": "https://cdn.snkrdunk.com/example/18536.jpg",
-    "price": 0,
-    "priceCurrency": "JPY",
-    "priceCurrencySymbol": "Example price currency symbol",
-    "priceSuffix": "Example price suffix",
-    "condition": "S",
-    "isNew": false,
-    "isUsed": false,
-    "isSold": false,
-    "productType": "Example product type",
-    "productTypeGB": "sneaker",
-    "productTypeJP": "ns",
-    "brand": "nike",
-    "category": "9",
-    "displaySize": "",
-    "searchKeyword": "Example search keyword",
-    "searchRank": 9,
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "nameJa": "Example name ja",
-    "nameLocal": "Example name local",
-    "brandName": "Example brand name",
-    "brandNameLocal": "Example brand name local",
-    "modelId": "air-force",
-    "modelName": "Example model name",
-    "modelNameLocal": "Example model name local",
-    "productCatalogId": "4521223",
-    "regularPriceJpy": 86971,
-    "releaseDate": "",
-    "imageUrl": "https://cdn.snkrdunk.com/example/97819.jpg",
-    "minSize": "Example min size",
-    "maxSize": "Example max size",
-    "availableSizes": [
-      "Example available sizes",
-      "Example available sizes"
-    ],
-    "availableSizeCount": 51,
     "accessories": "",
     "appraisalPoints": [
       "Example appraisal points",

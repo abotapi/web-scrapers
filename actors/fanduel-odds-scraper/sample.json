@@ -1,50 +1,50 @@
 [
   {
     "id": "Example id",
-    "eventId": "94390589",
+    "eventId": "49853646",
     "matchup": "Example matchup",
     "home": "Example home",
     "away": "Example away",
-    "homeAbbr": "SF",
-    "awayAbbr": "SEA",
+    "homeAbbr": "UTAH",
+    "awayAbbr": "TTU",
     "homeLogo": "https://assets.sportsbook.fanduel.com/example/61172.jpg",
     "awayLogo": "https://assets.sportsbook.fanduel.com/example/31551.jpg",
     "kickoffTime": "2026-01-15T10:00:00Z",
     "inplay": false,
     "competitionId": 12890284,
-    "competition": "NFL",
+    "competition": "Example competition",
     "sport": "Example sport",
-    "moneyline": {
-      "marketId": "222.691598782",
+    "moneyline": null,
+    "spread": {
+      "marketId": "672.696625483",
       "marketName": "Example market name",
       "selections": [
         {
           "name": null,
-          "selectionId": 91444,
-          "handicap": 0,
+          "selectionId": 181444,
+          "handicap": 2.05,
           "status": "ACTIVE",
           "side": null,
           "odds": {
-            "decimal": 2.35,
-            "fractional": "517/870",
+            "decimal": 2.48,
+            "fractional": "794/904",
             "american": -842
           }
         },
         {
           "name": null,
-          "selectionId": 78292994,
-          "handicap": 0,
+          "selectionId": 892994,
+          "handicap": -2.35,
           "status": "ACTIVE",
           "side": null,
           "odds": {
-            "decimal": 4,
-            "fractional": "695/479",
-            "american": 564
+            "decimal": 2.37,
+            "fractional": "876/587",
+            "american": -564
           }
         }
       ]
     },
-    "spread": null,
     "total": null,
     "oddsTimestamp": "2026-01-15T10:00:00Z",
     "url": "https://sportsbook.fanduel.com/example/87397",

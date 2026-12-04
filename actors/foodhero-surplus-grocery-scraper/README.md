@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/foodhero-surplus-gr
 | `offerId` | string |
 | `url` | string |
 | `productName` | string |
-| `productBrand` | string |
+| `productBrand` | null |
 | `productDescription` | string |
 | `productSize` | string |
 | `productImageUrl` | string |

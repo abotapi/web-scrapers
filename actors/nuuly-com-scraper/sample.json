@@ -3,14 +3,14 @@
     "recordId": "Example record id",
     "url": "https://www.nuuly.com/example/63076",
     "productSlug": "Example product slug",
-    "styleNumber": "658810930",
+    "styleNumber": "6988006966680",
     "skuId": null,
     "title": "Example title",
-    "brand": "Example brand",
+    "brand": "Anthropologie",
     "vendorBrands": [
-      "Example vendor brands"
+      "Anthropologie"
     ],
-    "colorCode": "480",
+    "colorCode": "897",
     "colorName": "Example color name",
     "retailPrice": 169,
     "salePrice": 985,
@@ -20,38 +20,44 @@
     "availabilityStatus": "IN_STOCK",
     "isVintage": false,
     "previouslyRented": null,
-    "ratingAverage": 4.28,
-    "ratingCount": 10,
+    "ratingAverage": 5.42,
+    "ratingCount": 190,
     "ratingHistogram": {
       "1": 8,
       "2": 2,
-      "3": 6,
-      "4": 6,
-      "5": 4
+      "3": 33,
+      "4": 33,
+      "5": 22
     },
-    "fitRatingAverage": 4.77,
+    "fitRatingAverage": 4,
     "sizeDisplayName": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "additionalDescription": "Example additional description: mock text standing in for the real value. Same field and type, made-up content.",
-    "fabricCare": "Example fabric care",
+    "fabricCare": "Example fabric care: mock text standing in for the real value. Same field and type, made-up content.",
     "modelNotes": null,
     "colors": [
       {
-        "code": "537",
+        "code": "331",
         "name": "Example name",
         "hex": "Example hex",
         "imageUrl": "https://s7d2.scene7.com/example/40329.jpg"
+      },
+      {
+        "code": "724",
+        "name": "Example name",
+        "hex": "Example hex",
+        "imageUrl": "https://s7d2.scene7.com/example/52619.jpg"
       }
     ],
     "sizes": [
       {
-        "size": "XS",
+        "size": "XXS",
         "group": "Example group",
         "available": true,
-        "inventory": 0
+        "inventory": 7
       },
       {
-        "size": "S",
+        "size": "XS",
         "group": "Example group",
         "available": true,
         "inventory": 2
@@ -80,15 +86,15 @@
         "reviewFitRating": 1,
         "reviewTitle": "Example review title",
         "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewDate": "2004-25-41 29:04:82.688+75",
+        "reviewDate": "1608-30-01 22:43:83.487+47",
         "reviewType": null,
         "reviewPhotos": []
       }
     ],
-    "reviewsTotal": 48,
+    "reviewsTotal": 948,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "choiceId": "id20266934",
-    "merchandiseClass": "4944",
-    "brandSlug": "free-people"
+    "merchandiseClass": "6448",
+    "brandSlug": "anthropologie"
   }
 ]

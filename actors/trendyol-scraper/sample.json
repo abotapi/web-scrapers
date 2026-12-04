@@ -1,8 +1,8 @@
 [
   {
     "kind": "product",
-    "contentId": 4238961128,
-    "id": 2458319825,
+    "contentId": 638961128,
+    "id": 658319825,
     "groupId": 802589059,
     "url": "https://www.trendyol.com/example/52714",
     "name": "Example name",
@@ -13,20 +13,20 @@
       "name": "Example name"
     },
     "price": {
-      "current": 986524,
-      "original": 524223,
+      "current": 81376.36,
+      "original": 80510.66,
       "recommendedRetail": null,
       "discountPercent": 0,
       "currency": "TRY"
     },
     "rating": {
-      "score": 4.11,
-      "totalRatings": 55,
-      "totalComments": 72,
+      "score": 3.98,
+      "totalRatings": 775,
+      "totalComments": 702,
       "breakdown": null
     },
     "seller": {
-      "id": 419825,
+      "id": 425,
       "name": "Example name"
     },
     "image": "https://cdn.dsmcdn.com/example/21479.jpg",
@@ -36,17 +36,17 @@
     ],
     "stock": null,
     "inStock": true,
-    "boutiqueId": 25,
-    "campaignId": 85,
+    "boutiqueId": 736495,
+    "campaignId": 421555,
     "listingId": "id41061362",
     "itemNumber": 5685868933,
     "variantValue": "Example variant value",
     "variantId": "Example variant id",
-    "freeCargo": true,
-    "fastDelivery": true,
-    "officialSeller": false,
+    "freeCargo": false,
+    "fastDelivery": false,
+    "officialSeller": true,
     "sameDayShipping": false,
-    "rushDelivery": true,
+    "rushDelivery": false,
     "hasCoupon": false,
     "hasCodePromo": false,
     "hasFlashSale": false,
@@ -57,22 +57,11 @@
     "stripBadge": null,
     "promotions": [],
     "stamps": {},
-    "badges": [
-      {
-        "type": "FREE_CARGO",
-        "title": "Example title",
-        "icon": "https://cdn.dsmcdn.com/example/20256.jpg",
-        "color": "Example color"
-      }
-    ],
+    "badges": [],
     "socialProof": [
       {
         "key": "Example key",
         "value": "Example value"
-      },
-      {
-        "key": "Example key",
-        "value": "610+"
       }
     ],
     "reviews": null

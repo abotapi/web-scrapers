@@ -3,14 +3,15 @@
     "id": "Example id: mock text standing in for the real value. Same field and type, made-up content.",
     "listingId": "Example listing id: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://australia.businessesforsale.com/example/50752",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "listingClass": "business",
     "labels": [
+      "Example labels",
       "Example labels"
     ],
     "searchCountry": "global",
     "locationText": "Example location text",
-    "locationDetail": null,
+    "locationDetail": "Example location detail: mock text standing in for the real value. Same field and type, made-up content.",
     "country": null,
     "region": null,
     "locality": null,
@@ -19,14 +20,14 @@
     "priceCurrency": "AUD",
     "businessFunction": null,
     "revenueDisplay": "Example revenue display",
-    "revenueValue": null,
+    "revenueValue": 8604531,
     "cashFlowDisplay": "Example cash flow display",
-    "cashFlowValue": null,
+    "cashFlowValue": 953320,
     "tenure": null,
     "sizeSqFt": null,
-    "tradingHours": null,
-    "employees": null,
-    "yearsEstablished": null,
+    "tradingHours": "Example trading hours: mock text standing in for the real value. Same field and type, made-up content.",
+    "employees": "Example employees",
+    "yearsEstablished": "8684",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "categories": [
       {
@@ -46,7 +47,12 @@
     "details": {
       "Asking Price": "Example asking  price",
       "Turnover": "Example turnover",
-      "Net Profit": "Example net  profit"
+      "Net Profit": "Example net  profit",
+      "Location": "Example location: mock text standing in for the real value. Same field and type, made-up content.",
+      "Expansion Potential": "Example expansion  potential: mock text standing in for the real value. Same field and type, made-up content.",
+      "Trading hours": "Example trading hours: mock text standing in for the real value. Same field and type, made-up content.",
+      "Employees": "Example employees",
+      "Years established": "4422"
     },
     "seller": null,
     "thumbnail": "https://www.businessesforsale.com/example/58278.jpg",
@@ -55,8 +61,8 @@
       "https://australia.businessesforsale.com/example/58826.jpg",
       "https://australia.businessesforsale.com/example/31861.jpg"
     ],
-    "location": "Example location",
-    "status": null,
+    "location": "Example location: mock text standing in for the real value. Same field and type, made-up content.",
+    "status": "New",
     "ebitda": null,
     "ffne": null,
     "inventoryValue": null,

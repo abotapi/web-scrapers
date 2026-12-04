@@ -37,6 +37,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~dealroom-co-scraper/run-s
 | `maxPages` | integer | Max pages |
 | `pageSize` | integer | Page size |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

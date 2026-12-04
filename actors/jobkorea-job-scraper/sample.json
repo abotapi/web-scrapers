@@ -1,8 +1,8 @@
 [
   {
-    "id": "27141299",
-    "legacyJobNo": "31851310",
-    "jobHubId": "1rst11xpe625t",
+    "id": "90689061",
+    "legacyJobNo": "52670236",
+    "jobHubId": "9s9j2ccc4sp2p",
     "url": "https://www.jobkorea.co.kr/example/74138",
     "title": "Example title",
     "statusType": "POSTING",
@@ -16,11 +16,11 @@
     "closeOnHire": false,
     "vacancy": "3",
     "workFields": [
-      "DBA"
+      "Example work fields"
     ],
     "jobClassificationCodes": [
-      "8901739753",
-      "5866629729"
+      "9622127053",
+      "2903893013"
     ],
     "industryCodes": [
       "7569078919"

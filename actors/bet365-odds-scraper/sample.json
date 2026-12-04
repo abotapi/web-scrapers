@@ -4,32 +4,87 @@
     "home": "Example home",
     "away": "Example away",
     "matchup": "Example matchup",
-    "status": "57:29",
+    "status": "Example status",
     "prices": [
       {
+        "label": "9",
         "handicap": null,
-        "displayPrice": "0/3",
-        "decimalPrice": 1.05,
-        "label": "9"
+        "displayPrice": "35/3",
+        "decimalPrice": 2.38,
+        "suspended": false,
+        "selectionId": "301571577"
       },
       {
+        "label": "Example label",
         "handicap": null,
-        "displayPrice": "9/2",
-        "decimalPrice": 4.81,
-        "label": "Example label"
+        "displayPrice": "70/1",
+        "decimalPrice": 4.07,
+        "suspended": false,
+        "selectionId": "737154376"
       }
     ],
-    "hasLiveMedia": true,
-    "sport": "popular",
-    "url": "https://www.bet365.com/example/70674",
-    "oddsTimestamp": "2026-01-15T10:00:00Z",
-    "competition": "Example competition",
-    "inPlay": true,
+    "hasLiveMedia": false,
+    "sport": "soccer",
     "resultOdds": {
-      "home": 1.18,
-      "draw": 5.58,
+      "home": 2.69,
+      "draw": 4.71,
       "away": 9
     },
-    "score": "1-2"
+    "fixtureId": "711613676",
+    "sportId": "B1",
+    "competition": "Example competition",
+    "competitionId": "2",
+    "leagueCode": "Example league code",
+    "round": null,
+    "homeTeamId": "541743",
+    "awayTeamId": "167007",
+    "inPlay": false,
+    "startTime": "2026-01-15T10:00:00Z",
+    "url": "https://www.bet365.com/example/70674",
+    "oddsTimestamp": "2026-01-15T10:00:00Z"
+  },
+  {
+    "id": "Example id",
+    "home": "Example home",
+    "away": "Example away",
+    "matchup": "Example matchup",
+    "status": "Example status",
+    "prices": [
+      {
+        "label": "8",
+        "handicap": null,
+        "displayPrice": "0/4",
+        "decimalPrice": 1.63,
+        "suspended": false,
+        "selectionId": "675101604"
+      },
+      {
+        "label": "Example label",
+        "handicap": null,
+        "displayPrice": "03/4",
+        "decimalPrice": 5.38,
+        "suspended": false,
+        "selectionId": "396166729"
+      }
+    ],
+    "hasLiveMedia": false,
+    "sport": "soccer",
+    "resultOdds": {
+      "home": 1.73,
+      "draw": 3.74,
+      "away": 3.52
+    },
+    "fixtureId": "062499518",
+    "sportId": "B1",
+    "competition": "Example competition",
+    "competitionId": "0",
+    "leagueCode": "Example league code",
+    "round": null,
+    "homeTeamId": "762792",
+    "awayTeamId": "151635",
+    "inPlay": false,
+    "startTime": "2026-01-15T10:00:00Z",
+    "url": "https://www.bet365.com/example/38137",
+    "oddsTimestamp": "2026-01-15T10:00:00Z"
   }
 ]

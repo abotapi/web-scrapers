@@ -1,51 +1,206 @@
 [
   {
     "kind": "listing",
-    "listingId": "3411883356072431259",
+    "listingId": "2593950651493205317",
     "url": "https://www.airbnb.com/example/99513",
+    "detailLoaded": true,
+    "reviewsFetched": 0,
+    "priceCurrencyRequested": "USD",
+    "checkIn": null,
+    "checkOut": null,
+    "adults": 5,
     "title": "Example title",
-    "categoryLabel": "Example category label",
-    "stayCategory": "Example stay category",
-    "locationLabel": "Example location label",
-    "subtitle": "Example subtitle",
-    "badges": [
-      "Example badges"
-    ],
-    "isGuestFavorite": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
     "latitude": 43.5,
     "longitude": 1.68,
-    "checkIn": "2026-01-15",
-    "checkOut": "2026-01-15",
-    "adults": 5,
-    "images": [
-      "https://a0.muscache.com/example/33719.jpg",
-      "https://a0.muscache.com/example/69680.jpg"
-    ],
-    "imagesCount": 6,
-    "thumbnail": "https://a0.muscache.com/example/84786.jpg",
     "coordinates": {
       "latitude": 43.5,
       "longitude": 1.68
     },
-    "detailLoaded": false,
-    "reviewsFetched": 0,
-    "rating": 3.54,
-    "reviewsCount": 6555,
-    "priceLabel": "Example price label",
-    "priceTotal": 314,
-    "priceOriginalTotal": null,
-    "pricePerNight": 184,
-    "pricePerNightListed": 162.41,
-    "priceCurrency": "USD",
-    "priceCurrencyRequested": "USD",
-    "priceQualifier": "Example price qualifier",
-    "nights": 5,
-    "bedrooms": null,
-    "beds": null,
-    "bathrooms": null,
-    "cardHighlights": [
-      "Example card highlights"
+    "locationDescriptions": null,
+    "locationSubtitle": null,
+    "city": null,
+    "region": null,
+    "country": null,
+    "locationIsVerified": false,
+    "highlights": [
+      {
+        "title": "Example title",
+        "subtitle": "Example subtitle: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      {
+        "title": "Example title",
+        "subtitle": "Example subtitle: mock text standing in for the real value. Same field and type, made-up content."
+      }
     ],
-    "locale": "en"
+    "sleepingArrangements": null,
+    "hostName": null,
+    "hostId": null,
+    "hostIsSuperhost": null,
+    "hostIsVerified": null,
+    "hostRating": null,
+    "hostReviewsCount": null,
+    "hostYearsHosting": null,
+    "hostResponseRate": null,
+    "hostResponseTime": null,
+    "hostProfileImageUrl": null,
+    "hostAbout": null,
+    "hostHighlights": null,
+    "coHosts": null,
+    "coHostNames": null,
+    "amenityGroups": [
+      {
+        "group": "Example group",
+        "amenities": [
+          {
+            "title": "Example title",
+            "available": true,
+            "note": "Example note: mock text standing in for the real value. Same field and type, made-up content."
+          }
+        ]
+      },
+      {
+        "group": "Example group",
+        "amenities": [
+          {
+            "title": "Example title",
+            "available": true,
+            "note": "Example note: mock text standing in for the real value. Same field and type, made-up content."
+          },
+          {
+            "title": "Example title",
+            "available": true,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "amenities": [
+      "Example amenities",
+      "Example amenities"
+    ],
+    "amenitiesCount": 96
+  },
+  {
+    "kind": "listing",
+    "listingId": "54985260",
+    "url": "https://www.airbnb.com/example/56708",
+    "detailLoaded": true,
+    "reviewsFetched": 0,
+    "priceCurrencyRequested": "USD",
+    "checkIn": null,
+    "checkOut": null,
+    "adults": 8,
+    "title": "Example title",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
+    "latitude": 47.39,
+    "longitude": 2.62,
+    "coordinates": {
+      "latitude": 47.39,
+      "longitude": 2.62
+    },
+    "locationDescriptions": [
+      {
+        "title": "Example title",
+        "content": {
+          "__typename": "Example __typename",
+          "recommendedNumberOfLines": 2,
+          "htmlText": "Example html text",
+          "readMoreButton": {
+            "__typename": "Example __typename",
+            "title": "Example title",
+            "loggingEventData": {
+              "__typename": "Example __typename",
+              "loggingId": "Example logging id",
+              "experiments": [],
+              "eventData": null,
+              "eventDataSchemaName": null,
+              "section": "location",
+              "component": "Example component"
+            },
+            "action": null
+          }
+        }
+      },
+      {
+        "title": "Example title",
+        "content": {
+          "__typename": "Example __typename",
+          "recommendedNumberOfLines": 5,
+          "htmlText": "Example html text: mock text standing in for the real value. Same field and type, made-up content.",
+          "readMoreButton": {
+            "__typename": "Example __typename",
+            "title": "Example title",
+            "loggingEventData": {
+              "__typename": "Example __typename",
+              "loggingId": "Example logging id",
+              "experiments": [],
+              "eventData": null,
+              "eventDataSchemaName": null,
+              "section": "location",
+              "component": "Example component"
+            },
+            "action": null
+          }
+        }
+      }
+    ],
+    "locationSubtitle": "Example location subtitle",
+    "city": "Paris",
+    "region": "Example region",
+    "country": "France",
+    "locationIsVerified": true,
+    "highlights": null,
+    "sleepingArrangements": null,
+    "hostName": "Example host name",
+    "hostId": "70648544",
+    "hostIsSuperhost": true,
+    "hostIsVerified": true,
+    "hostRating": 4.66,
+    "hostReviewsCount": 164,
+    "hostYearsHosting": 83,
+    "hostResponseRate": "Example host response rate",
+    "hostResponseTime": "Example host response time",
+    "hostProfileImageUrl": "https://a0.muscache.com/example/5061.jpg",
+    "hostAbout": null,
+    "hostHighlights": [
+      "Example host highlights"
+    ],
+    "coHosts": null,
+    "coHostNames": null,
+    "amenityGroups": [
+      {
+        "group": "Example group",
+        "amenities": [
+          {
+            "title": "Example title",
+            "available": true,
+            "note": null
+          }
+        ]
+      },
+      {
+        "group": "Example group",
+        "amenities": [
+          {
+            "title": "Example title",
+            "available": true,
+            "note": null
+          },
+          {
+            "title": "Example title",
+            "available": true,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "amenities": [
+      "Example amenities",
+      "Example amenities"
+    ],
+    "amenitiesCount": 95
   }
 ]

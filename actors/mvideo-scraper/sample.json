@@ -1,13 +1,13 @@
 [
   {
     "kind": "product",
-    "productId": "528018225",
+    "productId": "716276151",
     "url": "https://www.mvideo.ru/example/6201",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "name": "Example name",
     "nameTranslit": "id17076864",
     "brandName": "Example brand name",
-    "brandId": "6936",
-    "modelName": "Example model name",
+    "brandId": "9124",
+    "modelName": "h41m83gux",
     "categoryId": "1229",
     "categoryName": "Example category name",
     "categoryPath": [
@@ -42,14 +42,14 @@
         "properties": [
           {
             "name": "Example name",
-            "value": "80",
-            "measure": "Example measure",
+            "value": "M90",
+            "measure": null,
             "description": null
           },
           {
             "name": "Example name",
-            "value": "63",
-            "measure": "Example measure",
+            "value": "h67m32gux",
+            "measure": null,
             "description": null
           }
         ]
@@ -63,7 +63,7 @@
       },
       {
         "name": "Example name",
-        "value": "80",
+        "value": "73",
         "measure": "Example measure"
       }
     ],
@@ -83,16 +83,20 @@
     "availableOnlyInRetailStore": false,
     "showCase": false,
     "isPrepayment": false,
-    "ratingStar": null,
-    "ratingCount": null,
-    "weightKg": 13.2,
-    "sellerId": "k245010574",
-    "sellerName": "Example seller name",
-    "certificates": [],
-    "instructions": [],
+    "ratingStar": 1,
+    "ratingCount": 2,
+    "weightKg": 32.5,
+    "sellerId": null,
+    "sellerName": null,
+    "certificates": [
+      "https://img.mvideo.ru/example/26172.jpg"
+    ],
+    "instructions": [
+      "https://img.mvideo.ru/example/68322.jpg"
+    ],
     "videos": [],
     "currency": "RUB",
-    "basePrice": 95156,
+    "basePrice": 545156,
     "salePrice": 22505,
     "basePromoPrice": 19357
   }

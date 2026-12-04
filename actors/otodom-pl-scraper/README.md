@@ -68,9 +68,9 @@ Full details on the [scraper page](https://apify.com/abotapi/otodom-pl-scraper?u
 | `estate` | string |
 | `priceTotal` | integer |
 | `priceCurrency` | string |
-| `pricePerSquareMeter` | float |
-| `rentPrice` | integer |
-| `rentAdditional` | integer |
+| `pricePerSquareMeter` | integer |
+| `rentPrice` | null |
+| `rentAdditional` | null |
 | `deposit` | null |
 | `areaInSquareMeters` | float |
 | `rooms` | integer |
@@ -86,10 +86,10 @@ Full details on the [scraper page](https://apify.com/abotapi/otodom-pl-scraper?u
 | `extras` | list |
 | `images` | list |
 | `dateModified` | string |
-| `agencyUrl` | null |
+| `agencyUrl` | string |
 | `agencyLicenseNumber` | null |
 | `subdistrict` | null |
-| `windowsType` | string |
+| `windowsType` | null |
 | `city` | string |
 | `province` | string |
 | `district` | string |
@@ -97,7 +97,7 @@ Full details on the [scraper page](https://apify.com/abotapi/otodom-pl-scraper?u
 | `postalCode` | null |
 | `latitude` | float |
 | `longitude` | float |
-| `agencyName` | null |
+| `agencyName` | string |
 | `advertiserType` | string |
 | `contactName` | string |
 | `phone` | null |

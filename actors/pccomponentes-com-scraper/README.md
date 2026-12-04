@@ -43,6 +43,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pccomponentes-com-scraper
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -59,8 +65,8 @@ Full details on the [scraper page](https://apify.com/abotapi/pccomponentes-com-s
 | `objectId` | string |
 | `condition` | null |
 | `conditionType` | string |
-| `availability` | null |
-| `availabilityLocations` | null |
+| `availability` | string |
+| `availabilityLocations` | list |
 | `seller` | string |
 | `mpn` | string |
 | `specs` | object |
@@ -69,19 +75,19 @@ Full details on the [scraper page](https://apify.com/abotapi/pccomponentes-com-s
 | `brand` | string |
 | `category` | string |
 | `url` | string |
-| `price` | float |
+| `price` | integer |
 | `currency` | string |
-| `originalPrice` | null |
-| `discountAmount` | null |
-| `discountPercent` | null |
+| `originalPrice` | float |
+| `discountAmount` | float |
+| `discountPercent` | integer |
 | `isOnSpecial` | boolean |
 | `image` | string |
 | `rating` | float |
 | `reviewCount` | integer |
 | `onlineAvailable` | boolean |
 | `freeShipping` | boolean |
-| `priceOld` | null |
-| `discount` | null |
+| `priceOld` | float |
+| `discount` | integer |
 | `query` | string |
 | `scraped_at` | string |
 | `reviews` | object |

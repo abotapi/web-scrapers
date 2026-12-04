@@ -86,9 +86,9 @@ Full details on the [scraper page](https://apify.com/abotapi/domclick-scraper?ut
 | `address` | string |
 | `latitude` | float |
 | `longitude` | float |
-| `nearestSubway` | null |
-| `subwayWalkMinutes` | null |
-| `subways` | null |
+| `nearestSubway` | string |
+| `subwayWalkMinutes` | integer |
+| `subways` | list |
 | `description` | string |
 | `photoCount` | integer |
 | `photos` | list |

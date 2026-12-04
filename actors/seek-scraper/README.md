@@ -96,10 +96,10 @@ Full details on the [scraper page](https://apify.com/abotapi/seek-scraper?utm_so
 | `companySpecialities` | list |
 | `companyPrimaryLocation` | string |
 | `companyLogo` | string |
-| `companyCoverImage` | string |
-| `companyRating` | float |
-| `companyReviewCount` | integer |
-| `companySalaryRating` | integer |
+| `companyCoverImage` | null |
+| `companyRating` | null |
+| `companyReviewCount` | null |
+| `companySalaryRating` | null |
 | `companyPerks` | list |
 | `companyAwards` | list |
 | `advertiserId` | string |

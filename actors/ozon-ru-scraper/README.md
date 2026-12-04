@@ -73,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ozon-ru-scraper?utm
 | `description` | null |
 | `specs` | list |
 | `hashtags` | list |
-| `ratingBreakdown` | null |
+| `ratingBreakdown` | object |
 | `variants` | list |
 | `categoryPath` | string |
 | `sellerName` | string |

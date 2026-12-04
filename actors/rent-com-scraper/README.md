@@ -39,6 +39,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rent-com-scraper/run-sync
 | `maxListings` | integer | Max listings (total) |
 | `fetchDetails` | boolean | Fetch detail pages (richer data, slowe |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -82,8 +88,8 @@ Full details on the [scraper page](https://apify.com/abotapi/rent-com-scraper?ut
 | `phoneText` | string |
 | `phoneSem` | string |
 | `phoneSemText` | string |
-| `specialOffer` | null |
-| `specialOfferCategory` | null |
+| `specialOffer` | string |
+| `specialOfferCategory` | string |
 | `deals` | list |
 | `categoryBadges` | list |
 | `dealTypes` | list |

@@ -1,36 +1,36 @@
 [
   {
-    "sku": "mbpm8f74tb",
+    "sku": "hpd77s8pa",
     "name": "Example name",
     "title": "Example title",
-    "brand": "Apple",
+    "brand": "HP",
     "url": "https://www.officeworks.com.au/example/56788",
-    "seoPath": "Example seo path: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 5138,
+    "seoPath": "Example seo path",
+    "price": 638,
     "currency": "AUD",
-    "gtin": "999370506728",
-    "manufacturerPartNumber": "mhwv5x-a",
+    "gtin": "818243624060",
+    "manufacturerPartNumber": "d25s1pa",
     "productType": "STANDARD",
-    "colour": "Black",
+    "colour": "Silver",
     "multipackSize": null,
     "unitsPerPack": 7,
     "category": "Example category",
-    "categoryPath": "Example category path",
+    "categoryPath": "boxing-day-deals",
     "availableStates": [
       "NSW",
-      "TAS"
+      "VIC"
     ],
     "isAvailableInStore": true,
     "availableOnline": true,
     "isClearance": false,
     "isOnSpecial": false,
-    "isNew": true,
-    "promoLabel": "Example promo label",
+    "isNew": false,
+    "promoLabel": null,
     "wasPrice": null,
     "savingsAmount": null,
     "savingsPercent": null,
-    "rating": null,
-    "reviewCount": null,
+    "rating": 2.67,
+    "reviewCount": 55,
     "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/68553.jpg",
     "images": [
       "https://s3-ap-southeast-2.amazonaws.com/example/79160.jpg",
@@ -44,39 +44,33 @@
     "published": true,
     "variants": [
       {
-        "sku": "mbpm5f82ts",
+        "sku": "hpd5fe4pa",
         "url": "https://www.officeworks.com.au/example/56788",
         "attributes": {
-          "Capacity": "Example capacity",
-          "Colour": "Silver"
+          "Variation": "38-core"
         },
         "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/68553.jpg"
       },
       {
-        "sku": "mbpm7f81ts",
+        "sku": "hpd44s8pa",
         "url": "https://www.officeworks.com.au/example/83672",
         "attributes": {
-          "Capacity": "Example capacity",
-          "Colour": "Silver"
+          "Variation": "Example variation"
         },
         "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/52104.jpg"
       }
     ],
     "variantAxes": {
-      "Colour": [
-        "Silver",
-        "Example colour"
-      ],
-      "Capacity": [
-        "Example capacity",
-        "Example capacity"
+      "Variation": [
+        "38-core",
+        "Example variation"
       ]
     },
     "variantCount": 4,
     "categoryHierarchy": [
       [
         "Technology",
-        "Laptops"
+        "Example category hierarchy"
       ],
       [
         "Technology",

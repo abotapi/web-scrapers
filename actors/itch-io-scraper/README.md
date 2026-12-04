@@ -68,16 +68,16 @@ Full details on the [scraper page](https://apify.com/abotapi/itch-io-scraper?utm
 | `developerId` | integer |
 | `shortText` | string |
 | `coverImageUrl` | string |
-| `genre` | null |
+| `genre` | string |
 | `platforms` | list |
 | `rating` | null |
 | `ratingCount` | null |
 | `scrapedAt` | string |
 | `sourceUrl` | string |
-| `priceUsd` | float |
-| `priceLabel` | string |
+| `priceUsd` | null |
+| `priceLabel` | null |
 | `isOnSale` | boolean |
-| `salePercent` | integer |
+| `salePercent` | null |
 | `recordId` | string |
 
 ---

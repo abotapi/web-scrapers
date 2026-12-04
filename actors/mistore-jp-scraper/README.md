@@ -44,6 +44,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~mistore-jp-scraper/run-sy
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact updated rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -76,12 +82,12 @@ Full details on the [scraper page](https://apify.com/abotapi/mistore-jp-scraper?
 | `digitalProduct` | null |
 | `brandCode` | string |
 | `brandUrl` | string |
-| `sku` | string |
+| `sku` | null |
 | `description` | string |
 | `originalPrice` | null |
 | `discountPercent` | null |
-| `availability` | string |
-| `stockNote` | string |
+| `availability` | null |
+| `stockNote` | null |
 | `images` | list |
 | `thumbnails` | list |
 | `videos` | list |

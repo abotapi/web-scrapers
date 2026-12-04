@@ -7,21 +7,20 @@
     "slug": "Example slug",
     "name": "Example name",
     "telephones": [
-      "+1 555 0100",
       "+1 555 0100"
     ],
     "firstName": "Example first name",
     "lastName": "Example last name",
     "freeConsultation": false,
-    "topRated": false,
+    "topRated": true,
     "profileImage": "https://justatic.com/example/28498.jpg",
     "servingLocationText": null,
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "jobTitle": "Example job title: mock text standing in for the real value. Same field and type, made-up content.",
+    "jobTitle": "Example job title",
     "jobTitles": [
-      "Example job titles: mock text standing in for the real value. Same field and type, made-up content."
+      "Example job titles"
     ],
-    "yearsOfExperience": 42,
+    "yearsOfExperience": 6,
     "headerFacts": [],
     "primaryPhone": "+1 555 0100",
     "emailContactUrl": "https://lawyers.justia.com/example/20217",
@@ -31,11 +30,11 @@
       "Example badges"
     ],
     "claimedProfile": true,
-    "offersVideoConferencing": false,
+    "offersVideoConferencing": true,
     "connectPro": false,
     "liiPlatinum": false,
     "hasSocialMedia": true,
-    "biography": null,
+    "biography": "Example biography: mock text standing in for the real value. Same field and type, made-up content.",
     "practiceAreas": [
       {
         "area": "Example area",
@@ -52,9 +51,15 @@
         ]
       }
     ],
-    "additionalPracticeAreas": null,
-    "videoConferencing": null,
+    "additionalPracticeAreas": [
+      "Example additional practice areas"
+    ],
+    "videoConferencing": [
+      "Example video conferencing",
+      "Example video conferencing"
+    ],
     "fees": [
+      "Example fees",
       "Example fees"
     ],
     "contingentFees": false,
@@ -62,26 +67,40 @@
       {
         "name": "Example name",
         "organization": null,
-        "idNumber": null,
-        "since": "6324"
+        "idNumber": "316939",
+        "since": "6028"
       },
       {
         "name": "Example name",
         "organization": null,
         "idNumber": null,
-        "since": null
+        "since": "4390"
       }
     ],
     "languages": [
       {
         "language": "English",
-        "modalities": [
-          "Example modalities",
-          "Example modalities"
-        ]
+        "modalities": null
+      },
+      {
+        "language": "Armenian",
+        "modalities": null
       }
     ],
-    "experience": null,
+    "experience": [
+      {
+        "role": "Example role",
+        "organization": "Example organization",
+        "startDate": null,
+        "endDate": null
+      },
+      {
+        "role": "Example role",
+        "organization": "Example organization",
+        "startDate": "6912",
+        "endDate": "8580"
+      }
+    ],
     "education": [
       {
         "school": "Example school",
@@ -96,15 +115,20 @@
         "degree": "Example degree",
         "field": null,
         "startDate": null,
-        "endDate": null,
+        "endDate": "9403",
         "honors": null
       }
     ],
     "awards": [
       {
         "title": "Example title",
-        "organization": "Example organization",
-        "year": null
+        "organization": "Example organization: mock text standing in for the real value. Same field and type, made-up content.",
+        "year": "5297"
+      },
+      {
+        "title": "Example title",
+        "organization": "Example organization: mock text standing in for the real value. Same field and type, made-up content.",
+        "year": "6222"
       }
     ],
     "associations": [
@@ -117,6 +141,12 @@
         "role": "Example role"
       }
     ],
-    "speakingEngagements": null
+    "speakingEngagements": [
+      {
+        "title": "Example title",
+        "date": "Example date",
+        "description": null
+      }
+    ]
   }
 ]

@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~wellfound-jobs-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": ["san-francisco"], "keywords": ["python"], "experienceLevel": "any", "sortBy": "default", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
+  -d '{"mode": "search", "locations": ["san-francisco"], "keywords": ["engineer"], "experienceLevel": "any", "sortBy": "default", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
 ```
 
 ## Inputs
@@ -62,7 +62,7 @@ Full details on the [scraper page](https://apify.com/abotapi/wellfound-jobs-scra
 | `jobUrl` | string |
 | `jobSlug` | string |
 | `jobTitle` | string |
-| `descriptionText` | string |
+| `descriptionText` | null |
 | `descriptionLength` | integer |
 | `jobType` | string |
 | `primaryRoleTitle` | string |
@@ -75,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/wellfound-jobs-scra
 | `locations` | list |
 | `acceptedRemoteLocations` | list |
 | `remote` | boolean |
-| `remoteKind` | string |
+| `remoteKind` | null |
 | `yearsExperienceMin` | null |
 | `yearsExperienceMax` | null |
 | `postedAtUnix` | integer |

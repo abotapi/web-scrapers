@@ -4,18 +4,18 @@
     "url": "https://www.autoscout24.com/example/51185",
     "title": "Example title",
     "make": "Volkswagen",
-    "model": "Polo",
-    "modelGroup": "Polo",
+    "model": "Example model",
+    "modelGroup": "Passat",
     "variant": "Example variant",
     "modelVersion": "Example model version",
     "year": 9581,
-    "firstRegistration": "49/6276",
+    "firstRegistration": "96/0846",
     "bodyType": "",
-    "transmission": "Manual",
+    "transmission": "Automatic",
     "fuel": "Diesel",
     "engineDisplacement": "Example engine displacement",
     "powerKw": 54,
-    "powerHp": 70,
+    "powerHp": 160,
     "mileageKm": 350846,
     "mileageDisplay": "Example mileage display",
     "price": 4404,
@@ -27,29 +27,29 @@
     "vehicleType": "Car",
     "isDeliverable": null,
     "country": "NL",
-    "city": "AMERSFOORT",
+    "city": "ZAANDAM",
     "zip": "Example zip",
     "street": "Example street",
     "sellerType": "Example seller type",
-    "sellerId": "71600010",
+    "sellerId": "79827664",
     "companyName": "Example company name",
     "contactName": "Example contact name",
     "phones": [
       {
         "phoneType": "+1 555 0100",
-        "formattedNumber": "+31 (5)779 - 833677",
-        "callTo": "+25248308884"
+        "formattedNumber": "+13 (3)555 - 900632",
+        "callTo": "+15669453363"
       },
       {
         "phoneType": "+1 555 0100",
-        "formattedNumber": "+92 (9)6 - 65317905",
-        "callTo": "+01999439958"
+        "formattedNumber": "+45 (9)9 - 89370795",
+        "callTo": "+60525594211"
       }
     ],
     "ratingsCount": null,
     "ratingsStars": null,
     "whatsappNumber": "",
-    "dealerLogoUrl": "https://prod.pictures.autoscout24.net/example/92938.jpg",
+    "dealerLogoUrl": "",
     "dealerInfoPageUrl": "https://www.autoscout24.com/example/90138"
   }
 ]

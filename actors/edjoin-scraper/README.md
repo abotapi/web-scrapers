@@ -71,11 +71,11 @@ Full details on the [scraper page](https://apify.com/abotapi/edjoin-scraper?utm_
 | `beginningSalary` | null |
 | `endingSalary` | null |
 | `salaryType` | string |
-| `payRangeFrom` | string |
-| `payRangeTo` | string |
-| `payRangeUnit` | string |
-| `singleRate` | null |
-| `singleRateUnit` | null |
+| `payRangeFrom` | null |
+| `payRangeTo` | null |
+| `payRangeUnit` | null |
+| `singleRate` | string |
+| `singleRateUnit` | string |
 | `employmentType` | string |
 | `numberOpenings` | integer |
 | `onlineApp` | boolean |

@@ -1,7 +1,7 @@
 [
   {
     "recordType": "title",
-    "id": "0413953943609362084",
+    "id": "6022360609357177685",
     "slug": "Example slug",
     "title": "Example title",
     "titleRaw": "Example title raw",
@@ -13,20 +13,20 @@
     "genres": [
       {
         "name": "Example name",
-        "id": "0450519165444482847"
+        "id": "1787621186667609797"
       },
       {
         "name": "Example name",
-        "id": "1851267969824337880"
+        "id": "5338287437065347179"
       }
     ],
     "genreIds": [
-      "1441024403286086117",
-      "9218478783599562562"
+      "2509240711786202332",
+      "8996522649667880307"
     ],
     "episodes": 46,
     "language": "en",
-    "libraryId": "6561402404243826393",
+    "libraryId": "8730147609161846150",
     "isDelisted": false,
     "releaseDate": null,
     "mode": "CATALOG",

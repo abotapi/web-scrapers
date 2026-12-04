@@ -9,13 +9,13 @@
       "id": "id87274198",
       "name": "Example name",
       "slug": "Example slug",
-      "url": "https://www.loungelovers.com.au/example/31042",
+      "url": "https://www.nickscali.com.au/example/31042",
       "isManaged": true
     },
     "contact": {
-      "email": "user82@example.com",
-      "website": "https://www.loungelovers.com.au/example/52865",
-      "phone": "+1 555 0100"
+      "email": null,
+      "website": "https://www.nickscali.com.au/example/52865",
+      "phone": null
     },
     "categories": [
       {
@@ -33,15 +33,15 @@
     ],
     "locations": [],
     "statistics": {
-      "rating": 4.75,
+      "rating": 4.46,
       "numberOfReviews": 85286,
-      "numberOfQuestions": 21,
+      "numberOfQuestions": 471,
       "ratingDistribution": [
-        265,
-        72
+        2965,
+        252
       ],
       "numberOfLeaves": 8,
-      "numberOfReviewsLastYear": 581
+      "numberOfReviewsLastYear": 7781
     },
     "isDiscontinued": false,
     "featuredReview": {
@@ -51,15 +51,14 @@
       "rating": 4,
       "submittedAt": "2026-01-15T10:00:00Z",
       "authorName": "Example author name",
-      "authorLocation": "Example author location",
+      "authorLocation": null,
       "hasVerifiedPurchase": false
     },
     "highlightedReviews": [],
     "logoUrl": "https://cdn.productreview.com.au/example/365.jpg",
     "pictureUrl": "https://cdn.productreview.com.au/example/63716",
     "pictures": [
-      "https://cdn.productreview.com.au/example/40844",
-      "https://cdn.productreview.com.au/example/10683"
+      "https://cdn.productreview.com.au/example/40844"
     ],
     "createdAt": "2026-01-15T10:00:00Z",
     "fullName": "Example full name",
@@ -74,13 +73,16 @@
         "Example pros: mock text standing in for the real value. Same field and type, made-up content.",
         "Example pros: mock text standing in for the real value. Same field and type, made-up content."
       ],
-      "cons": [],
+      "cons": [
+        "Example cons: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example cons: mock text standing in for the real value. Same field and type, made-up content."
+      ],
       "verdict": "Example verdict: mock text standing in for the real value. Same field and type, made-up content."
     },
     "marketAvailability": {
       "startDate": null,
       "endDate": null,
-      "isStartDateUnknown": true,
+      "isStartDateUnknown": false,
       "isEndDateUnknown": false
     },
     "tags": [
@@ -91,16 +93,14 @@
       3051,
       3448
     ],
-    "officialLink": "https://www.loungelovers.com.au/example/56592",
+    "officialLink": "https://www.nickscali.com.au/example/56592",
     "specificationValues": {
       "Type of Furniture Offered": [
-        "Sofas",
-        "Outdoor"
+        "Living",
+        "Sofas"
       ]
     },
-    "universalIds": [
-      "19079465285"
-    ],
+    "universalIds": [],
     "videos": [],
     "specHighlights": [],
     "capacityText": null,
@@ -158,7 +158,17 @@
           "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/70059.jpg"
         },
-        "comments": [],
+        "comments": [
+          {
+            "id": "id36078153",
+            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+            "submittedAt": "2026-01-15T10:00:00Z",
+            "author": {
+              "displayName": "Example display name",
+              "isBrandManager": true
+            }
+          }
+        ],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
         "isVerified": false,
@@ -192,13 +202,13 @@
       "id": "id24683951",
       "name": "Example name",
       "slug": "Example slug",
-      "url": "https://www.plush.com.au/example/46485",
+      "url": "https://www.koalaliving.com.au/example/46485",
       "isManaged": true
     },
     "contact": {
-      "email": null,
-      "website": "https://www.plush.com.au/example/91501",
-      "phone": null
+      "email": "user30@example.com",
+      "website": "https://www.koalaliving.com.au/example/91501",
+      "phone": "+1 555 0100"
     },
     "categories": [
       {
@@ -216,15 +226,15 @@
     ],
     "locations": [],
     "statistics": {
-      "rating": 5.93,
+      "rating": 6.19,
       "numberOfReviews": 13061,
-      "numberOfQuestions": 598,
+      "numberOfQuestions": 58,
       "ratingDistribution": [
-        9820,
-        154
+        820,
+        64
       ],
-      "numberOfLeaves": 6,
-      "numberOfReviewsLastYear": 991
+      "numberOfLeaves": 51,
+      "numberOfReviewsLastYear": 7291
     },
     "isDiscontinued": false,
     "featuredReview": {
@@ -276,15 +286,17 @@
       6858,
       7882
     ],
-    "officialLink": "https://www.plush.com.au/example/25065",
+    "officialLink": "https://koalaliving.com.au/example/25065",
     "specificationValues": {
       "Type of Furniture Offered": [
-        "Sofas",
-        "Living"
-      ]
+        "Living",
+        "Dining"
+      ],
+      "dd789968-7d94-480f-98c9-e99fa8115039": false,
+      "e4fc3476-8ed9-423a-ad5f-298c7f28ed49": true
     },
     "universalIds": [
-      "18882253141"
+      "22688333663"
     ],
     "videos": [],
     "specHighlights": [],
@@ -308,17 +320,7 @@
           "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/30796.jpg"
         },
-        "comments": [
-          {
-            "id": "id24683951",
-            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-            "submittedAt": "2026-01-15T10:00:00Z",
-            "author": {
-              "displayName": "Example display name",
-              "isBrandManager": true
-            }
-          }
-        ],
+        "comments": [],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
         "isVerified": false,
@@ -353,17 +355,7 @@
           "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/79222.jpg"
         },
-        "comments": [
-          {
-            "id": "id62995661",
-            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-            "submittedAt": "2026-01-15T10:00:00Z",
-            "author": {
-              "displayName": "Example display name",
-              "isBrandManager": true
-            }
-          }
-        ],
+        "comments": [],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
         "isVerified": false,

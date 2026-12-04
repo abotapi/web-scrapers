@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~darty-com-scraper/run-syn
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max products total |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -60,11 +66,11 @@ Full details on the [scraper page](https://apify.com/abotapi/darty-com-scraper?u
 | `category` | string |
 | `price` | integer |
 | `currency` | string |
-| `originalPrice` | integer |
-| `discountAmount` | integer |
-| `discountPercent` | integer |
+| `originalPrice` | null |
+| `discountAmount` | null |
+| `discountPercent` | null |
 | `isOnSpecial` | boolean |
-| `promoLabel` | string |
+| `promoLabel` | null |
 | `rating` | integer |
 | `reviewCount` | integer |
 | `inStock` | boolean |

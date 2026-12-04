@@ -6,25 +6,26 @@
     "listing_type": "sale",
     "property_type": "Condo",
     "property_type_group": "N",
-    "price": 587374,
+    "price": 2387374,
     "price_formatted": "Example price_formatted",
     "currency": "MYR",
     "price_psf": "Example price_psf",
     "bedrooms": 4,
     "bathrooms": 5,
-    "floor_area": 976,
+    "floor_area": 2776,
     "tenure": "Example tenure",
     "developer": "Example developer",
     "is_developer_listing": false,
     "agent_name": "Example agent_name",
-    "agent_id": 937528,
-    "agent_license": "ren79718",
-    "state": "Selangor",
-    "region": "Selangor",
+    "agent_id": 11737528,
+    "agent_license": "ren14248",
+    "state": "Example state",
+    "region": "Example region",
     "city": "Example city",
+    "nearby_mrt": "Example nearby_mrt",
     "badges": [
       "Example badges",
-      "Example badges"
+      "Condominium"
     ],
     "posted_date": "Example posted_date",
     "posted_unix": 2767167919,
@@ -38,24 +39,35 @@
     "status": "ACT",
     "agency_name": "Example agency_name",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "headline": "Example headline: mock text standing in for the real value. Same field and type, made-up content.",
-    "latitude": 2.47,
-    "longitude": 106.69,
+    "headline": "Example headline",
+    "latitude": 2.45,
+    "longitude": 106.76,
+    "nearby_mrts": [
+      {
+        "id": "SP19",
+        "name": "Example name",
+        "latitude": 2.45,
+        "longitude": 106.75,
+        "distance_m": 9594,
+        "distance_text": "Example distance_text",
+        "duration_text": "Example duration_text"
+      }
+    ],
     "nearby_schools": [
       {
-        "id": "72205",
+        "id": "97998",
         "name": "Example name",
-        "latitude": 2.47,
-        "longitude": 106.7,
+        "latitude": 2.45,
+        "longitude": 106.76,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
       },
       {
-        "id": "04658",
+        "id": "12773",
         "name": "Example name",
-        "latitude": 3.55,
-        "longitude": 88.41,
+        "latitude": 3.52,
+        "longitude": 88.45,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
@@ -63,28 +75,24 @@
     ],
     "facilities": [
       "Example facilities",
-      "BBQ"
+      "Example facilities"
     ],
     "amenities": [
       "Example amenities",
       "Example amenities"
-    ],
-    "images_full": [
-      "https://my1-cdn.pgimgs.com/example/66676.jpg",
-      "https://my1-cdn.pgimgs.com/example/26210.jpg"
-    ],
-    "property_type_text": "Example property_type_text"
+    ]
   },
   {
     "id": 293896177,
     "title": "Example title",
-    "address": "Example address",
+    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
     "listing_type": "sale",
-    "property_type": "Landed",
-    "property_type_group": "T",
+    "property_type": "Condo",
+    "property_type_group": "N",
     "price": 0,
     "price_formatted": "Example price_formatted",
     "currency": "MYR",
+    "price_psf": "Example price_psf",
     "bedrooms": 3,
     "bathrooms": 8,
     "tenure": "Example tenure",
@@ -94,7 +102,8 @@
     "agent_id": 86877222,
     "state": "Selangor",
     "region": "Selangor",
-    "city": "Klang",
+    "city": "Example city",
+    "nearby_mrt": "Example nearby_mrt",
     "badges": [
       "Freehold",
       "Example badges"
@@ -119,14 +128,12 @@
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "headline": "Example headline",
-    "latitude": 3.47,
-    "longitude": 98.38,
-    "postal_code": "48606",
+    "latitude": 3.35,
+    "longitude": 98.53,
+    "postal_code": "05472",
     "project_name": "Example project_name",
-    "project_id": "id94270990",
+    "project_id": "onikkp",
     "project_legacy_id": 27425,
-    "project_status_code": "Example project_status_code",
-    "total_units": 550,
-    "tenure_detail": "Example tenure_detail"
+    "project_status_code": "Example project_status_code"
   }
 ]

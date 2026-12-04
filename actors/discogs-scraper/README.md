@@ -47,7 +47,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~discogs-scraper/run-sync-
 | `maxPriceVersions` | integer | Pressings to price per album |
 | `currency` | string | Price currency |
 | `proxyConfiguration` | object | Proxy configuration |
-| `discogsToken` | string | Discogs personal access token (optiona |
+| `discogsToken` | string | Discogs personal access token (unused) |
 | `query` | array | Alias of searchQueries |
 | `type` | string | Alias of searchType (release, master,  |
 | `maxResults` | integer | Alias of maxItems (no minimum of 20) |
@@ -70,10 +70,10 @@ Full details on the [scraper page](https://apify.com/abotapi/discogs-scraper?utm
 | `lowestPrice` | null |
 | `currency` | null |
 | `blockedFromSale` | null |
-| `marketplaceUrl` | string |
-| `wantToHaveRatio` | float |
-| `haveCount` | integer |
-| `wantCount` | integer |
+| `marketplaceUrl` | null |
+| `wantToHaveRatio` | null |
+| `haveCount` | null |
+| `wantCount` | null |
 | `ratingAverage` | null |
 | `ratingCount` | null |
 | `priceCurrency` | null |
@@ -90,8 +90,8 @@ Full details on the [scraper page](https://apify.com/abotapi/discogs-scraper?utm
 | `masterWantToHaveRatio` | null |
 | `priceSuggestionCurrency` | null |
 | `priceSuggestionsRaw` | null |
-| `primaryGenre` | string |
-| `primaryStyle` | string |
+| `primaryGenre` | null |
+| `primaryStyle` | null |
 | `primaryFormat` | string |
 | `primaryLabel` | string |
 | `priceSuggestionMint` | null |
@@ -104,7 +104,7 @@ Full details on the [scraper page](https://apify.com/abotapi/discogs-scraper?utm
 | `priceSuggestionPoor` | null |
 | `kind` | string |
 | `recordId` | string |
-| `entityId` | integer |
+| `entityId` | null |
 | `url` | string |
 
 ---

@@ -18,7 +18,7 @@
       "id": 5169432,
       "name": "Example name",
       "url": "https://www.totaljobs.com/example/38354",
-      "logoUrl": "https://recruit.totaljobs.com/example/94940.jpg",
+      "logoUrl": "",
       "isAnonymous": false
     },
     "location": {
@@ -34,10 +34,10 @@
       "streetAddress": null
     },
     "salary": {
-      "rawText": null,
-      "min": null,
-      "max": null,
-      "currency": null,
+      "rawText": "Example raw text",
+      "min": 15.04,
+      "max": 17.23,
+      "currency": "GBP",
       "period": null
     },
     "workFromHome": null,

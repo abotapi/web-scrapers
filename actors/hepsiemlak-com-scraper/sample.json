@@ -1,12 +1,12 @@
 [
   {
     "recordType": "listing",
-    "listingId": "979469-66",
+    "listingId": "157362-340",
     "url": "https://www.hepsiemlak.com/example/84506",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "price": 4028640,
     "currency": "TRY",
-    "grossSqm": 551,
+    "grossSqm": 11,
     "rooms": 4,
     "bedrooms": 1,
     "propertyTypes": [
@@ -40,13 +40,13 @@
     "longitude": 28.34,
     "mapLocation": {
       "lat": 30.74,
-      "lon": 36.36
+      "lon": 36.35
     },
     "roomCount": 7,
     "livingRoomCount": 4,
-    "roomPlan": "8+7",
+    "roomPlan": "2+5",
     "sellerType": "Example seller type",
-    "netAreaSqm": 190,
+    "netAreaSqm": 10,
     "owner": {
       "id": 5035965,
       "name": "Example name",
@@ -58,6 +58,70 @@
     },
     "firm": {
       "id": 535965,
+      "name": "Example name",
+      "type": "Example type",
+      "url": "Example url"
+    }
+  },
+  {
+    "recordType": "listing",
+    "listingId": "236108-762",
+    "url": "https://www.hepsiemlak.com/example/8613",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "price": 9447089,
+    "currency": "TRY",
+    "grossSqm": 33,
+    "rooms": 2,
+    "bedrooms": 4,
+    "propertyTypes": [
+      "Apartment",
+      "Residence"
+    ],
+    "imageUrl": "https://hecdn01.hemlak.com/example/88597.jpg",
+    "city": "Istanbul",
+    "country": "TR",
+    "descriptionSnippet": "Example description snippet: mock text standing in for the real value. Same field and type, made-up content.",
+    "sellerName": "Example seller name",
+    "sellerOfficeUrl": "https://www.hepsiemlak.com/example/40564",
+    "position": 1,
+    "county": "Example county",
+    "district": "Example district",
+    "mainCategory": "Residential",
+    "subCategory": "Apartment",
+    "category": "Example category",
+    "createDate": "2026-01-15T10:00:00Z",
+    "updatedDate": "2026-01-15T10:00:00Z",
+    "listingUpdatedDate": "2026-01-15T10:00:00Z",
+    "startDate": "2026-01-15T10:00:00Z",
+    "buildingAge": 0,
+    "floorName": "Example floor name",
+    "images": [
+      "https://hecdn01.hemlak.com/example/72115.jpg",
+      "https://hecdn01.hemlak.com/example/57472.jpg"
+    ],
+    "imageCount": 10,
+    "latitude": 51.63,
+    "longitude": 25.21,
+    "mapLocation": {
+      "lat": 45.07,
+      "lon": 26.07
+    },
+    "roomCount": 7,
+    "livingRoomCount": 5,
+    "roomPlan": "1+1",
+    "sellerType": "Example seller type",
+    "netAreaSqm": 60,
+    "owner": {
+      "id": 8770617,
+      "name": "Example name",
+      "type": "Example type",
+      "url": "Example url",
+      "phones": [
+        "+1 555 0100"
+      ]
+    },
+    "firm": {
+      "id": 670617,
       "name": "Example name",
       "type": "Example type",
       "url": "Example url"

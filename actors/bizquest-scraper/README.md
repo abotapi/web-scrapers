@@ -83,12 +83,12 @@ Full details on the [scraper page](https://apify.com/abotapi/bizquest-scraper?ut
 | `isFranchise` | boolean |
 | `categoryDetails` | null |
 | `brokerName` | string |
-| `brokerCompany` | null |
+| `brokerCompany` | string |
 | `brokerPhone` | string |
-| `tpnPhone` | null |
+| `tpnPhone` | string |
 | `tpnPhoneExt` | null |
-| `brokerPhoto` | null |
-| `brokerProfileUrl` | null |
+| `brokerPhoto` | string |
+| `brokerProfileUrl` | string |
 | `brokerCertifications` | null |
 | `contactInfo` | object |
 | `hotProperty` | boolean |

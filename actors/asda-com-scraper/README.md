@@ -1,8 +1,8 @@
-# Asda Scraper
+# Asda Groceries Scraper
 
-Scrape Asda Groceries (asda.com) products: prices per region, was-prices and Rollback offers, multibuy promotions, price per unit, categories, brands, ratings, dietary flags and per-store stock. Search by keyword, category or brand, or paste search and product links.
+Scrape Asda Groceries (asda.com) by keyword, category, brand or URL. Extract regional prices, was-prices, Rollback deals, multibuy offers, unit prices, brands, ratings, dietary flags and store-level stock. Supports search and product URLs.
 
-**[Open Asda Scraper on Apify](https://apify.com/abotapi/asda-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Asda Groceries Scraper on Apify](https://apify.com/abotapi/asda-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/asda-com-scraper?ut
 | `imageUrl` | string |
 | `flavour` | string |
 | `countryOfOrigin` | list |
-| `keywords` | string |
+| `keywords` | null |
 | `status` | string |
 | `displayOnline` | boolean |
 | `salesType` | string |

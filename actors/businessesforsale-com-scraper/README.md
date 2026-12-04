@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/businessesforsale-c
 | `labels` | list |
 | `searchCountry` | string |
 | `locationText` | string |
-| `locationDetail` | null |
+| `locationDetail` | string |
 | `country` | null |
 | `region` | null |
 | `locality` | null |
@@ -91,14 +91,14 @@ Full details on the [scraper page](https://apify.com/abotapi/businessesforsale-c
 | `priceCurrency` | string |
 | `businessFunction` | null |
 | `revenueDisplay` | string |
-| `revenueValue` | null |
+| `revenueValue` | integer |
 | `cashFlowDisplay` | string |
-| `cashFlowValue` | null |
+| `cashFlowValue` | integer |
 | `tenure` | null |
 | `sizeSqFt` | null |
-| `tradingHours` | null |
-| `employees` | null |
-| `yearsEstablished` | null |
+| `tradingHours` | string |
+| `employees` | string |
+| `yearsEstablished` | string |
 | `description` | string |
 | `categories` | list |
 | `financials` | object |
@@ -108,7 +108,7 @@ Full details on the [scraper page](https://apify.com/abotapi/businessesforsale-c
 | `imageCount` | integer |
 | `images` | list |
 | `location` | string |
-| `status` | null |
+| `status` | string |
 | `ebitda` | null |
 | `ffne` | null |
 | `inventoryValue` | null |

@@ -1,6 +1,6 @@
 [
   {
-    "id": "791771866",
+    "id": "910066594",
     "url": "https://www.idealista.com/example/18053",
     "market": "ES",
     "operation": "sale",
@@ -8,7 +8,8 @@
     "propertyType": "flat",
     "price": 9332611,
     "priceText": "Example price text",
-    "priceDropped": false,
+    "previousPrice": 8900275,
+    "priceDropped": true,
     "currency": "EUR",
     "size": 787,
     "rooms": 4,
@@ -23,7 +24,7 @@
     "hasVideo": true,
     "has3DTour": true,
     "hasFloorPlan": true,
-    "hasHomeStaging": false,
+    "hasHomeStaging": true,
     "source": "Example source",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "address": "Example address",
@@ -32,7 +33,7 @@
     "pricePerM2": 8704,
     "energyConsumptionRating": "Example energy consumption rating",
     "energyEmissionsRating": "Example energy emissions rating",
-    "reference": "ag974400",
+    "reference": "m02299",
     "features": [
       "Example features",
       "Example features"
@@ -41,7 +42,6 @@
     "condition": "Example condition",
     "orientation": "Example orientation",
     "constructionYear": 6292,
-    "heating": "Example heating",
-    "latitude": 38.4
+    "heating": "Example heating"
   }
 ]

@@ -2,9 +2,9 @@
   {
     "kind": "event",
     "recordId": "id18077924",
-    "eventId": "051302381",
+    "eventId": "516654031",
     "url": "https://www.viagogo.com/example/42331",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "dayOfWeek": "Example day of week",
     "formattedDate": "Example formatted date",
     "formattedTime": "Example formatted time",
@@ -15,21 +15,22 @@
     "isTbd": false,
     "isMultidayEvent": false,
     "isParkingEvent": false,
+    "venueTimeZoneOffsetHours": 5,
     "eventState": 2,
     "hasListings": false,
     "allowPublicPurchase": true,
     "isUnderHundred": false,
-    "venueId": 835158944,
+    "venueId": 48944,
     "venueName": "Example venue name",
-    "venueCity": "Lancaster",
+    "venueCity": "Nienburg",
     "venueLocation": "Example venue location",
-    "countryCode": "GB",
+    "countryCode": "DE",
     "countryName": "Example country name",
     "searchKeyword": "Example search keyword",
     "raw": {
       "eventId": 441661088,
       "indexName": "id78649415",
-      "name": "Example name",
+      "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
       "url": "https://www.viagogo.com/example/42331",
       "dayOfWeek": "Example day of week",
       "formattedDate": "Example formatted date",
@@ -40,23 +41,18 @@
       "isDateConfirmed": true,
       "isTimeConfirmed": true,
       "eventState": 2,
-      "venueId": 835158944,
+      "venueId": 48944,
       "venueName": "Example venue name",
       "allowPublicPurchase": true,
       "formattedVenueLocation": "Example formatted venue location",
-      "countryCode": "GB",
+      "countryCode": "DE",
       "hasActiveListings": false,
-      "venueCity": "Lancaster",
-      "holidayMessage": {
-        "message": "Example message",
-        "hasValue": true,
-        "tagKind": "Neutral",
-        "theme": "calendar"
-      },
+      "venueCity": "Nienburg",
       "isParkingEvent": false,
       "countryName": "Example country name",
       "eventMetadata": {
         "common": {
+          "venueTimeZoneOffset": "9386012",
           "eventStartDateTime": 8839682435643
         }
       },
@@ -66,6 +62,7 @@
     "formattedDateWithoutYear": "Example formatted date without year",
     "notificationSignupLinkMessage": {
       "message": "Example message",
+      "disclaimer": "Example disclaimer: mock text standing in for the real value. Same field and type, made-up content.",
       "hasValue": true,
       "featureTrackingKey": ""
     },
@@ -77,16 +74,17 @@
     "notificationModalContent": {
       "hasValue": true,
       "eventGridItemMessage": "Example event grid item message",
-      "notificationModalFormContent": "Example notification modal form content",
+      "notificationModalFormContent": "Example notification modal form content: mock text standing in for the real value. Same field and type, made-up content.",
       "notificationModalConfirmationContent": "Example notification modal confirmation content",
       "featureTrackingKey": "id91884695"
     },
     "isFavorite": false,
     "aggregateFavorites": 0,
-    "userDistanceFromVenue": "7868892.9271",
+    "userDistanceFromVenue": "4875448.8775",
     "isRefetchedGlobalEvent": false,
     "eventMetadata": {
       "common": {
+        "venueTimeZoneOffset": "9386012",
         "eventStartDateTime": 8839682435643
       }
     }

@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vrbo-vacation-renta
 | `reviewCount` | integer |
 | `latitude` | null |
 | `longitude` | null |
-| `image` | null |
+| `image` | string |
 | `images` | list |
 | `imagesCount` | integer |
 | `badges` | list |

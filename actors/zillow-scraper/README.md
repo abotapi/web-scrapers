@@ -79,8 +79,6 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `formattedPrice` | string |
 | `currency` | string |
 | `taxAssessedValue` | integer |
-| `priceChange` | integer |
-| `priceChangeDate` | string |
 | `streetAddress` | string |
 | `city` | string |
 | `state` | string |
@@ -101,12 +99,14 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `isUndisclosedAddress` | boolean |
 | `has3dTour` | boolean |
 | `hasVideo` | boolean |
-| `openHouse` | string |
 | `heroImage` | string |
 | `photos` | list |
 | `cardType` | string |
 | `isValid` | boolean |
 | `hasImage` | boolean |
+| `marketingTagline` | string |
+| `listingSubType` | object |
+| `sourceSearchUrl` | string |
 
 ---
 

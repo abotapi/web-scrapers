@@ -1,11 +1,11 @@
 [
   {
-    "id": "cam259nzbck",
-    "shortSku": "cam554nzbck",
-    "model": "cam416nz",
+    "id": "mni9yg26bck",
+    "shortSku": "mni4yg77bck",
+    "model": "mni9yg70",
     "name": "Example name",
     "title": "Example title",
-    "brand": "Example brand",
+    "brand": "MARNI",
     "color": "Black",
     "price": 448,
     "discountPrice": null,
@@ -27,18 +27,18 @@
     "sizes": [
       {
         "label": "Example label",
-        "sku": "cam881nzbcki87a534",
+        "sku": "mni7yg90bckuza0a64",
         "inStock": true
       },
       {
         "label": "Example label",
-        "sku": "cam850nzbckuza7a59",
+        "sku": "mni0yg27bckja92a88",
         "inStock": true
       }
     ],
     "skus": [
-      "cam818nzbckja42a28",
-      "cam540nzbcki89a081"
+      "mni0yg15bckuza7a78",
+      "mni6yg75bckja40a03"
     ],
     "otherColors": [],
     "images": [

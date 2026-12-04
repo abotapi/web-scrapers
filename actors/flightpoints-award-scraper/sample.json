@@ -1,230 +1,112 @@
 [
   {
-    "id": "Example id: mock text standing in for the real value. Same field and type, made-up content.",
-    "source": "roame",
+    "id": "Example id",
+    "source": "flightpoints",
     "origin": "JFK",
     "destination": "LHR",
     "departureDate": "2026-01-15",
-    "program": "alaska",
+    "program": "AA",
     "programName": "Example program name",
     "airline": "Example airline",
-    "alliance": null,
-    "fareClassLabel": "Example fare class label",
-    "itineraryId": "id82541156",
-    "departureTime": "30:57",
-    "arrivalTime": "51:56",
-    "durationMinutes": 646,
-    "numStops": 2,
-    "fareClass": "FARE_CLASS_ECON",
-    "cabinClasses": [
-      "ECON",
-      "ECON"
+    "alliance": "oneworld",
+    "alliances": [
+      "oneworld"
     ],
-    "awardPoints": 729759,
-    "surcharge": 64,
-    "roameScore": 90024,
-    "availableSeats": 3,
-    "operatingAirlines": [
-      "EI",
-      "EI"
-    ],
-    "flightNumberOrder": [],
-    "equipmentTypes": [
-      "Example equipment types",
-      "Example equipment types"
-    ],
-    "allAirports": [
-      "JFK",
-      "SNN"
-    ],
-    "itineraryHash": "id41634871",
-    "md5": "id43420225",
-    "bookingUrl": "https://www.alaskaair.com/example/96033",
-    "segments": [
-      {
-        "segmentNumber": 2,
-        "origin": "JFK",
-        "destination": "SNN",
-        "departureTime": "2026-01-15T10:00:00Z",
-        "arrivalTime": "2026-01-15T10:00:00Z",
-        "flightNumber": "930",
-        "airlineCode": "EI",
-        "aircraft": "Example aircraft",
-        "layoverTime": null,
-        "travelMinutes": 250,
-        "airlineName": null,
-        "cabin": "ECON",
-        "fareClass": null,
-        "distance": null,
-        "widebody": false,
-        "layoverMinutes": null,
-        "travelTimeMinutes": 738
-      },
-      {
-        "segmentNumber": 4,
-        "origin": "SNN",
-        "destination": "LHR",
-        "departureTime": "2026-01-15T10:00:00Z",
-        "arrivalTime": "2026-01-15T10:00:00Z",
-        "flightNumber": "390",
-        "airlineCode": "EI",
-        "aircraft": "Example aircraft",
-        "layoverTime": 824,
-        "travelMinutes": 34,
-        "airlineName": null,
-        "cabin": "ECON",
-        "fareClass": null,
-        "distance": null,
-        "widebody": false,
-        "layoverMinutes": 515,
-        "travelTimeMinutes": 98
-      }
-    ],
+    "durationMinutes": null,
+    "numStops": 0,
     "cabins": {
       "economy": {
-        "miles": 473509,
-        "taxes": 82,
+        "miles": 23509,
+        "taxes": 4.59,
         "seats": 6,
-        "stops": 9,
+        "stops": 0,
         "airlines": [
-          "EI",
-          "EI"
+          "AA",
+          "BA"
+        ]
+      },
+      "premium": {
+        "miles": 23509,
+        "taxes": 437.47,
+        "seats": 6,
+        "stops": 0,
+        "airlines": [
+          "AA",
+          "BA"
+        ]
+      },
+      "business": {
+        "miles": 23509,
+        "taxes": 601.47,
+        "seats": 6,
+        "stops": 0,
+        "airlines": [
+          "AA",
+          "BA"
         ]
       }
     },
     "lastSeen": "2026-01-15T10:00:00Z",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "economy": {
-      "miles": 473509,
-      "tax": 80,
+      "miles": 23509,
+      "tax": 6.16,
       "seats": 6,
-      "stops": 9,
+      "stops": 0,
       "airlineCodes": [
-        "EI",
-        "EI"
+        "AA",
+        "BA"
       ],
       "available": true
     },
-    "premiumEconomy": null,
-    "business": null,
+    "premiumEconomy": {
+      "miles": 23509,
+      "tax": 586.85,
+      "seats": 6,
+      "stops": 0,
+      "airlineCodes": [
+        "AA",
+        "BA"
+      ],
+      "available": true
+    },
+    "business": {
+      "miles": 23509,
+      "tax": 806.85,
+      "seats": 6,
+      "stops": 0,
+      "airlineCodes": [
+        "AA",
+        "BA"
+      ],
+      "available": true
+    },
     "first": null,
-    "stops": 9,
-    "originName": null,
-    "destinationName": null,
-    "coordinates": null
-  },
-  {
-    "id": "Example id: mock text standing in for the real value. Same field and type, made-up content.",
-    "source": "roame",
-    "origin": "JFK",
-    "destination": "LHR",
-    "departureDate": "2026-01-15",
-    "program": "alaska",
-    "programName": "Example program name",
-    "airline": "Example airline",
-    "alliance": null,
-    "fareClassLabel": "Example fare class label",
-    "itineraryId": "id11433042",
-    "departureTime": "77:02",
-    "arrivalTime": "74:03",
-    "durationMinutes": 376,
-    "numStops": 4,
-    "fareClass": "FARE_CLASS_ECON",
-    "cabinClasses": [
-      "ECON",
-      "ECON"
-    ],
-    "awardPoints": 360378,
-    "surcharge": 84,
-    "roameScore": 91320,
-    "availableSeats": 8,
-    "operatingAirlines": [
-      "AY",
-      "AY"
-    ],
-    "flightNumberOrder": [],
-    "equipmentTypes": [
-      "455",
-      "Example equipment types"
-    ],
-    "allAirports": [
-      "JFK",
-      "HEL"
-    ],
-    "itineraryHash": "id70909154",
-    "md5": "id91934238",
-    "bookingUrl": "https://www.alaskaair.com/example/33560",
-    "segments": [
+    "stops": 0,
+    "originName": "Example origin name",
+    "destinationName": "Example destination name",
+    "coordinates": {
+      "origin": {
+        "latitude": 29.26,
+        "longitude": -74.52
+      },
+      "destination": {
+        "latitude": 37.06,
+        "longitude": -0.47
+      }
+    },
+    "searchId": "id96205027",
+    "flightId": "Example flight id",
+    "connections": [],
+    "airlines": [
       {
-        "segmentNumber": 3,
-        "origin": "JFK",
-        "destination": "HEL",
-        "departureTime": "2026-01-15T10:00:00Z",
-        "arrivalTime": "2026-01-15T10:00:00Z",
-        "flightNumber": "37",
-        "airlineCode": "AY",
-        "aircraft": "810",
-        "layoverTime": null,
-        "travelMinutes": 987,
-        "airlineName": null,
-        "cabin": "ECON",
-        "fareClass": null,
-        "distance": null,
-        "widebody": true,
-        "layoverMinutes": null,
-        "travelTimeMinutes": 473
+        "code": "AA",
+        "name": null
       },
       {
-        "segmentNumber": 6,
-        "origin": "HEL",
-        "destination": "LHR",
-        "departureTime": "2026-01-15T10:00:00Z",
-        "arrivalTime": "2026-01-15T10:00:00Z",
-        "flightNumber": "5778",
-        "airlineCode": "AY",
-        "aircraft": "Example aircraft",
-        "layoverTime": 219,
-        "travelMinutes": 189,
-        "airlineName": null,
-        "cabin": "ECON",
-        "fareClass": null,
-        "distance": null,
-        "widebody": false,
-        "layoverMinutes": 795,
-        "travelTimeMinutes": 151
+        "code": "BA",
+        "name": null
       }
-    ],
-    "cabins": {
-      "economy": {
-        "miles": 599774,
-        "taxes": 78,
-        "seats": 1,
-        "stops": 9,
-        "airlines": [
-          "AY",
-          "AY"
-        ]
-      }
-    },
-    "lastSeen": "2026-01-15T10:00:00Z",
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "economy": {
-      "miles": 599774,
-      "tax": 19,
-      "seats": 1,
-      "stops": 9,
-      "airlineCodes": [
-        "AY",
-        "AY"
-      ],
-      "available": true
-    },
-    "premiumEconomy": null,
-    "business": null,
-    "first": null,
-    "stops": 9,
-    "originName": null,
-    "destinationName": null,
-    "coordinates": null
+    ]
   }
 ]

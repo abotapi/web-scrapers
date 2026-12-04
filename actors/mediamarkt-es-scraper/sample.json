@@ -41,12 +41,12 @@
     "installment": {
       "__typename": "Example __typename",
       "duration": 46,
-      "finalRate": 67.88,
-      "interestEffective": 20.29,
+      "finalRate": 79.21,
+      "interestEffective": 20.27,
       "interestNominal": 18.57,
-      "interestTotal": 62.65,
-      "monthlyRate": 64.57,
-      "totalAmount": 748.38
+      "interestTotal": 73.06,
+      "monthlyRate": 75.35,
+      "totalAmount": 873.26
     },
     "image": "https://assets.mmsrg.com/example/91927.jpg",
     "images": [

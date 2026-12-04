@@ -1,4 +1,4 @@
-"""Boots Scraper: minimal example. Docs: https://apify.com/abotapi/boots-com-scraper
+"""Boots UK Scraper: minimal example. Docs: https://apify.com/abotapi/boots-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

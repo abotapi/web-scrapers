@@ -68,15 +68,15 @@ Full details on the [scraper page](https://apify.com/abotapi/hostelworld-scraper
 | `avgRating` | float |
 | `numberReviews` | integer |
 | `cityCenterDistanceKm` | float |
-| `latitude` | string |
-| `longitude` | string |
+| `latitude` | float |
+| `longitude` | float |
 | `hasAvailability` | boolean |
 | `isNew` | boolean |
 | `intro` | string |
 | `sharedMinPrice` | float |
 | `privateMinPrice` | float |
 | `currency` | string |
-| `sustainability` | null |
+| `sustainability` | list |
 | `badges` | list |
 | `imageUrls` | list |
 | `totalImagesCount` | integer |
@@ -84,18 +84,13 @@ Full details on the [scraper page](https://apify.com/abotapi/hostelworld-scraper
 | `sourceQuery` | string |
 | `sourceUrl` | string |
 | `scrapedAt` | string |
-| `description` | string |
-| `hostelworldSays` | null |
-| `addressFull` | string |
-| `directions` | string |
-| `checkInFrom` | integer |
-| `checkInUntil` | integer |
-| `latestCheckOut` | string |
-| `depositPercentage` | integer |
-| `freeCancellation` | object |
-| `cancellationPolicy` | object |
-| `cancellationPoliciesRaw` | null |
-| `paymentMethods` | list |
+| `reviewsSummary` | null |
+| `reviewsCount` | null |
+| `reviews` | null |
+| `changeType` | string |
+| `changedFields` | list |
+| `firstSeenAt` | string |
+| `lastSeenAt` | string |
 
 ---
 

@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/tori-fi-scraper?utm
 | `sellerType` | string |
 | `condition` | string |
 | `organisationName` | null |
-| `brand` | null |
+| `brand` | string |
 | `location` | string |
 | `postalCode` | string |
 | `postalName` | string |

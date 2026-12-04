@@ -69,10 +69,10 @@ Full details on the [scraper page](https://apify.com/abotapi/pchome-24h-scraper?
 | `discount_pct` | float |
 | `discount_text` | null |
 | `currency` | string |
-| `rating` | integer |
-| `review_count` | integer |
-| `reviews` | list |
-| `reviews_delivered` | integer |
+| `rating` | null |
+| `review_count` | null |
+| `reviews` | null |
+| `reviews_delivered` | null |
 | `stock_qty` | integer |
 | `stock_status` | string |
 | `sale_status` | string |
@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pchome-24h-scraper?
 | `is_preorder` | boolean |
 | `preorder_date` | null |
 | `has_coupon` | boolean |
-| `coupon_act_ids` | list |
+| `coupon_act_ids` | null |
 | `category_ids` | list |
 | `category_path` | list |
 | `store_id` | string |

@@ -47,6 +47,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~casasbahia-com-br-scraper
 | `failOnNoResults` | boolean | Fail when nothing is found |
 | `ignoreSiteFailures` | boolean | Succeed even if the site refused every |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,13 +76,13 @@ Full details on the [scraper page](https://apify.com/abotapi/casasbahia-com-br-s
 | `price` | float |
 | `originalPrice` | float |
 | `discountPercent` | integer |
-| `discountAmount` | float |
+| `discountAmount` | integer |
 | `listPrice` | float |
 | `currency` | string |
 | `onSale` | boolean |
-| `cashPrice` | integer |
-| `cashPriceLabel` | string |
-| `cashDiscountPercent` | integer |
+| `cashPrice` | null |
+| `cashPriceLabel` | null |
+| `cashDiscountPercent` | null |
 | `hasPixDiscount` | boolean |
 | `hasBoletoDiscount` | boolean |
 | `installmentText` | string |
@@ -93,7 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/casasbahia-com-br-s
 | `sellerName` | string |
 | `sellerCount` | integer |
 | `offerCount` | integer |
-| `minOfferPrice` | integer |
+| `minOfferPrice` | float |
 | `maxOfferPrice` | float |
 | `image` | string |
 | `images` | list |

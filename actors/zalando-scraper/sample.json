@@ -1,6 +1,6 @@
 [
   {
-    "sku": "an490c6bd-q99",
+    "sku": "wg883c7ko-q01",
     "name": "Example name",
     "brand": "Example brand",
     "url": "https://www.zalando.co.uk/example/60791",
@@ -10,7 +10,7 @@
     "shortDescription": null,
     "condition": null,
     "price": 23,
-    "originalPrice": 33.99,
+    "originalPrice": 54.99,
     "promotionalPrice": 73,
     "discountPercentage": 70,
     "currency": "GBP",
@@ -18,32 +18,28 @@
     "dealFlag": "Example deal flag",
     "flags": [
       {
-        "kind": "CAMPAIGN",
-        "label": "Example label"
-      },
-      {
         "kind": "DEAL",
         "label": "Example label"
       }
     ],
     "sizes": [
-      "XS",
-      "S"
+      "07",
+      "23"
     ],
     "sizeSkus": [
       {
-        "size": "XS",
-        "sku": "an746c5bd-q0581xs240"
+        "size": "71",
+        "sku": "wg415c3ko-q875787598"
       },
       {
-        "size": "S",
-        "sku": "an516c3bd-q82099s021"
+        "size": "30",
+        "sku": "wg569c9ko-q491451861"
       }
     ],
     "image": "https://img01.ztat.net/example/71618.jpg",
     "images": [
       "https://img01.ztat.net/example/32976.jpg",
-      "https://video01.ztat.net/example/83109.jpg"
+      "https://img01.ztat.net/example/83109.jpg"
     ],
     "rating": null,
     "available": true,
@@ -63,7 +59,7 @@
     "lowerPriceLabel": null,
     "item": {
       "id": "Example id",
-      "sku": "an490c6bd-q99",
+      "sku": "wg883c7ko-q01",
       "name": "Example name",
       "navigationTargetGroup": "WOMEN",
       "silhouette": "DRESS",
@@ -98,19 +94,23 @@
         {
           "gallerySmall": {
             "__typename": "Example __typename",
-            "uri": "https://video01.ztat.net/example/44324"
+            "uri": "https://img01.ztat.net/example/44324.jpg",
+            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
           },
           "galleryMedium": {
             "__typename": "Example __typename",
-            "uri": "https://video01.ztat.net/example/44324"
+            "uri": "https://img01.ztat.net/example/44324.jpg",
+            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
           },
           "galleryLarge": {
             "__typename": "Example __typename",
-            "uri": "https://video01.ztat.net/example/44324"
+            "uri": "https://img01.ztat.net/example/44324.jpg",
+            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
           },
           "galleryExtraLarge": {
             "__typename": "Example __typename",
-            "uri": "https://video01.ztat.net/example/44324"
+            "uri": "https://img01.ztat.net/example/44324.jpg",
+            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
           }
         }
       ],
@@ -168,7 +168,7 @@
       },
       "displayPrice": {
         "trackingCurrentAmount": 87,
-        "trackingDiscountAmount": 7.62,
+        "trackingDiscountAmount": 6.53,
         "promotional": {
           "amount": 6414
         },
@@ -180,12 +180,12 @@
       },
       "simples": [
         {
-          "size": "XS",
-          "sku": "an746c5bd-q0581xs240"
+          "size": "71",
+          "sku": "wg415c3ko-q875787598"
         },
         {
-          "size": "S",
-          "sku": "an516c3bd-q82099s021"
+          "size": "30",
+          "sku": "wg569c9ko-q491451861"
         }
       ],
       "defaultMediaInfo": {
@@ -238,10 +238,6 @@
       "experienceWatermarkSmall": null,
       "productFlags": [
         {
-          "kind": "CAMPAIGN",
-          "formatted": "CyberWknd"
-        },
-        {
           "kind": "DEAL",
           "formatted": "Example formatted"
         }
@@ -258,6 +254,6 @@
       }
     },
     "title": "Example title",
-    "wasPrice": 40.45
+    "wasPrice": 65.44
   }
 ]

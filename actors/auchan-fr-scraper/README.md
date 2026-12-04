@@ -62,7 +62,7 @@ Full details on the [scraper page](https://apify.com/abotapi/auchan-fr-scraper?u
 | `productUrl` | string |
 | `price` | float |
 | `currency` | string |
-| `unitPrice` | float |
+| `unitPrice` | integer |
 | `unitOfMeasure` | string |
 | `wasPrice` | null |
 | `discountAmount` | null |
@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/auchan-fr-scraper?u
 | `deliveryChannel` | string |
 | `stock` | integer |
 | `priceValidUntil` | string |
-| `averageRating` | null |
+| `averageRating` | float |
 | `reviewCount` | integer |
 | `images` | list |
 | `categoryPath` | null |
@@ -85,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/auchan-fr-scraper?u
 | `url` | string |
 | `imageUrl` | string |
 | `inStock` | boolean |
-| `rating` | null |
+| `rating` | float |
 | `scrapedAt` | string |
 | `reviewItems` | list |
 

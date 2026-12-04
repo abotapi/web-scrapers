@@ -57,8 +57,8 @@ Full details on the [scraper page](https://apify.com/abotapi/fanduel-odds-scrape
 | `competitionId` | integer |
 | `competition` | string |
 | `sport` | string |
-| `moneyline` | object |
-| `spread` | null |
+| `moneyline` | null |
+| `spread` | object |
 | `total` | null |
 | `oddsTimestamp` | string |
 | `url` | string |

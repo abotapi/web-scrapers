@@ -33,6 +33,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~showpo-com-scraper/run-sy
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -53,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/showpo-com-scraper?
 | `attributes` | list |
 | `price` | float |
 | `listPrice` | float |
-| `compareAtPrice` | float |
+| `compareAtPrice` | null |
 | `onSale` | boolean |
 | `discountPercent` | integer |
 | `currency` | string |
@@ -65,8 +71,8 @@ Full details on the [scraper page](https://apify.com/abotapi/showpo-com-scraper?
 | `description` | string |
 | `imageUrl` | string |
 | `imageUrls` | list |
-| `ratingValue` | integer |
-| `reviewCount` | integer |
+| `ratingValue` | null |
+| `reviewCount` | null |
 | `sizesAvailable` | list |
 | `sizesUnavailable` | list |
 | `descriptionHtml` | string |
@@ -83,7 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/showpo-com-scraper?
 | `tags` | list |
 | `sizingGuide` | null |
 | `restockLabel` | null |
-| `sizeInformation` | string |
+| `sizeInformation` | null |
 
 ---
 

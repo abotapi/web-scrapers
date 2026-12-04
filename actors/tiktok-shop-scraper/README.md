@@ -50,23 +50,25 @@ Full details on the [scraper page](https://apify.com/abotapi/tiktok-shop-scraper
 | `title` | string |
 | `url` | string |
 | `categoryPath` | list |
-| `price` | integer |
+| `price` | float |
 | `currency` | string |
-| `originalPrice` | null |
-| `discountPercent` | null |
+| `originalPrice` | float |
+| `discountPercent` | integer |
 | `soldCount` | integer |
-| `rating` | null |
+| `rating` | float |
 | `reviewCount` | integer |
 | `ratingHistogram` | null |
 | `images` | list |
 | `shopName` | string |
 | `description` | null |
 | `variations` | list |
-| `reviews` | list |
 | `searchMode` | string |
 | `shopId` | string |
-| `resultSource` | string |
 | `scrapedAt` | string |
+| `changeType` | string |
+| `changedFields` | list |
+| `firstSeenAt` | string |
+| `lastSeenAt` | string |
 
 ---
 

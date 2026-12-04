@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~ycombinator-com-scraper/r
 | `maxListings` | integer | Max companies |
 | `maxPages` | integer | Max search pages |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -76,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ycombinator-com-scr
 | `regions` | list |
 | `allLocations` | string |
 | `teamSize` | integer |
-| `yearFounded` | integer |
+| `yearFounded` | null |
 | `launchedAt` | integer |
 | `isHiring` | boolean |
 | `topCompany` | boolean |
@@ -85,12 +91,12 @@ Full details on the [scraper page](https://apify.com/abotapi/ycombinator-com-scr
 | `hasDemoDayVideo` | boolean |
 | `hasQuestionAnswers` | boolean |
 | `formerNames` | list |
-| `logoUrl` | string |
+| `logoUrl` | null |
 | `smallLogoUrl` | string |
-| `location` | string |
-| `city` | string |
-| `cityTag` | string |
-| `country` | string |
+| `location` | null |
+| `city` | null |
+| `cityTag` | null |
+| `country` | null |
 | `linkedinUrl` | null |
 | `twitterUrl` | null |
 | `facebookUrl` | null |

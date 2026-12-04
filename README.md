@@ -2,9 +2,9 @@
 
 # Web Scrapers
 
-<strong>485 ready-to-run web scrapers, each with a Python example, a cURL call and sample output.</strong>
+<strong>488 ready-to-run web scrapers, each with a Python example, a cURL call and sample output.</strong>
 
-![Scrapers](https://img.shields.io/badge/scrapers-485-blue?style=flat-square) ![Examples](https://img.shields.io/badge/examples-MIT-lightgrey?style=flat-square)
+![Scrapers](https://img.shields.io/badge/scrapers-488-blue?style=flat-square) ![Examples](https://img.shields.io/badge/examples-MIT-lightgrey?style=flat-square)
 
 </div>
 
@@ -22,7 +22,7 @@ python actors/coupang-scraper/example.py
 
 ## Scrapers by category
 
-[Real Estate](#real-estate) (84) · [Social Media](#social-media) (28) · [Video](#video) (19) · [E-commerce](#e-commerce) (177) · [More](#more) (177)
+[Real Estate](#real-estate) (84) · [Social Media](#social-media) (28) · [Video](#video) (19) · [E-commerce](#e-commerce) (180) · [More](#more) (177)
 
 ### Real Estate
 
@@ -34,40 +34,40 @@ python actors/coupang-scraper/example.py
 | [Domain.com.au Scraper](actors/domain-com-au-scraper) | Extract enriched Domain.com.au property listings across buy, rent, and sold, with AI-enhanced content and deep… |
 | [Housing.com Scraper](actors/housing-com-scraper) | Scrape residential property listings from Housing.com across 750+ cities. Extract structured data for properties… |
 | [Commercial Property AU Scraper](actors/realcommercial-au-scraper) | Scrape Australian commercial property listings with detailed property data. Extract descriptions, highlights,… |
-| [Cian RU Scraper](actors/cian-ru-scraper) | Collect property listings from Cian.ru by search filters or direct URLs. Returns structured rows with listing URL,… |
-| [Trade Me NZ Scraper](actors/trademe-co-nz-scraper) | Scrape trademe.co.nz across all five sections: Marketplace goods and auctions, Property, Motors, Jobs and Services.… |
 | [Real Estate AU Agents Scraper](actors/au-property-agents-scraper) | Scrape Australian real estate agent and agency profiles by suburb or profile URLs. Returns names, roles, agencies,… |
+| [Trade Me NZ Scraper](actors/trademe-co-nz-scraper) | Scrape trademe.co.nz across all five sections: Marketplace goods and auctions, Property, Motors, Jobs and Services.… |
 | [Batdongsan.com.vn Scraper](actors/batdongsan-com-vn-scraper) | Scrape Batdongsan.com.vn property listings into clean JSON. Search by listing type, property category, city, or… |
-| [LoopNet Scraper](actors/loopnet-scraper) | Scrape LoopNet commercial listings across the US, including office, retail, industrial, multifamily, land and… |
-| [PropertyGuru SG Scraper](actors/propertyguru-sg-scraper) | Scrape PropertyGuru.com.sg sale and rental listings with 30+ structured fields, including price, PSF, floor area,… |
-| [Propwire Scraper](actors/propwire-property-leads-scraper) | Scrape Propwire.com: 157M+ US MLS & off-market properties with owner names, mailing addresses, equity, foreclosure… |
-| [StreetEasy Scraper](actors/streeteasy-scraper) | Scrape StreetEasy property listings across NYC and Jersey City, including sales, rentals and in-contract properties.… |
+| [Cian RU Scraper](actors/cian-ru-scraper) | Collect property listings from Cian.ru by search filters or direct URLs. Returns structured rows with listing URL,… |
 | [Zap Imóveis Scraper](actors/zapimoveis-scraper) | Scrape Zap Imóveis sale, rental and new-development listings by city, filters or URL. Extract 80+ fields including… |
-| [Hipflat Thailand Scraper](actors/hipflat-scraper) | Scrape Hipflat (hipflat.co.th) properties for sale and rent across Thailand. Extract prices, price per m², beds,… |
-| [Auction.com Scraper](actors/auction-com-scraper) | Extract foreclosure, REO, short-sale, and auction listings from Auction.com in minutes. Search by location and… |
 | [Bayut.com Scraper](actors/bayut-com-scraper) | Scrape Bayut.com property listings with prices, beds, baths, area, GPS, agent and agency details, phone, WhatsApp,… |
+| [LoopNet Scraper](actors/loopnet-scraper) | Scrape LoopNet commercial listings across the US, including office, retail, industrial, multifamily, land and… |
 | [NewHomeSource Scraper](actors/newhomesource-scraper) | Scrape new homes, floor plans, builders and communities from NewHomeSource.com. Search by US state or city, or paste… |
+| [PropertyGuru SG Scraper](actors/propertyguru-sg-scraper) | Scrape PropertyGuru.com.sg sale and rental listings with 30+ structured fields, including price, PSF, floor area,… |
 | [Otodom.pl Scraper](actors/otodom-pl-scraper) | Scrape Otodom.pl properties for sale and rent, including apartments, houses, plots, commercial spaces, garages,… |
-| [Rumah123 Scraper](actors/rumah123-indonesia-property-scraper) | Pull structured property listings from Rumah123.com, Indonesia’s largest property portal. Search by location with… |
+| [StreetEasy Scraper](actors/streeteasy-scraper) | Scrape StreetEasy property listings across NYC and Jersey City, including sales, rentals and in-contract properties.… |
+| [Auction.com Scraper](actors/auction-com-scraper) | Extract foreclosure, REO, short-sale, and auction listings from Auction.com in minutes. Search by location and… |
 | [DDproperty Thailand Scraper](actors/ddproperty-scraper) | Scrape DDproperty.com Thailand listings at scale. Extract prices, property features, images, agent contacts, GPS… |
-| [Crexi Scraper](actors/crexi-commercial-listings-scraper) | Scrape crexi.com commercial listings: asking price, cap rate, square footage, units, year built, lot size, APN,… |
+| [Hipflat Thailand Scraper](actors/hipflat-scraper) | Scrape Hipflat (hipflat.co.th) properties for sale and rent across Thailand. Extract prices, price per m², beds,… |
 | [ImmobilienScout24.de Scraper](actors/immoscout24-scraper) | $0.9💰/1K for Gold discount. Extract property listings from immobilienscout24.de, Germany's #1 real estate platform… |
+| [Propwire Scraper](actors/propwire-property-leads-scraper) | Scrape Propwire.com: 157M+ US MLS & off-market properties with owner names, mailing addresses, equity, foreclosure… |
+| [Rumah123 Scraper](actors/rumah123-indonesia-property-scraper) | Pull structured property listings from Rumah123.com, Indonesia’s largest property portal. Search by location with… |
+| [Crexi Scraper](actors/crexi-commercial-listings-scraper) | Scrape crexi.com commercial listings: asking price, cap rate, square footage, units, year built, lot size, APN,… |
+| [Furnished Finder Scraper](actors/furnishedfinder-scraper) | Scrape Furnished Finder (furnishedfinder.com) rental listings by city or URL. Extract prices, bedrooms, bathrooms,… |
 | [HouseSigma Scraper](actors/housesigma-com) | Scrape HouseSigma (housesigma.com) property listings across Ontario, BC and Alberta. Search by city or URL. Extract… |
 | [Property24 Scraper](actors/property24-scraper) | Extract structured property listings from Property24, South Africa’s largest property portal. Search by location or… |
-| [Realtor.ca Scraper](actors/realtor-ca-scraper) | Scrape Realtor.ca real estate listings across Canada. Extract property prices, descriptions, photos, agent contacts,… |
-| [Subito.it Scraper](actors/subito-it-scraper) | Scrape Subito.it classifieds across cars, real estate, jobs, electronics and more. Search by keyword, filters or… |
 | [591.com.tw Scraper](actors/591-com-tw-scraper) | Extract property listings from 591房屋交易網 591.com.tw, Taiwan’s largest real estate marketplace. Search by city or use… |
-| [Dubizzle.com Scraper](actors/dubizzle-com-scraper) | Scrape dubizzle.com across the UAE for property, motors, and agent listings. Search by filters or URLs with auto… |
-| [Furnished Finder Scraper](actors/furnishedfinder-scraper) | Scrape Furnished Finder (furnishedfinder.com) rental listings by city or URL. Extract prices, bedrooms, bathrooms,… |
+| [Realtor.ca Scraper](actors/realtor-ca-scraper) | Scrape Realtor.ca real estate listings across Canada. Extract property prices, descriptions, photos, agent contacts,… |
 | [Homes.co.nz Scraper](actors/homes-co-nz-scraper) | Scrape Homes.co.nz listings by location or URL with pagination. Extract property details, valuations, agents, branch… |
 | [PAP.fr Scraper](actors/pap-fr-scraper) | Scrape PAP.fr real estate listings across France. Extract property prices, addresses, room counts, floor areas, full… |
 | [Properstar Scraper](actors/properstar-scraper) | Extract property listings from Properstar across global domains like .com, .co.uk, .ch, and .fr. Use search pages,… |
 | [PropertyGuru MY Scraper](actors/propertyguru-my-scraper) | Scrape PropertyGuru.com.my sale and rental listings with 30+ structured fields, including MYR price, built-up area,… |
+| [Rent.com Scraper](actors/rent-com-scraper) | Extract rental listings from rent.com. Get comprehensive data including monthly rent ranges, full address with GPS,… |
+| [Subito.it Scraper](actors/subito-it-scraper) | Scrape Subito.it classifieds across cars, real estate, jobs, electronics and more. Search by keyword, filters or… |
 | [Tutti.ch Scraper](actors/tutti-ch-scraper) | Scrape listings from tutti.ch across all 23 categories, including vehicles, property, electronics, furniture,… |
 | [Avito Real Estate Scraper](actors/avito-real-estate-listings-scraper) | Scrape Avito real estate: apartments and rooms for sale or rent with rooms, area, floor, price per square metre,… |
 | [CommercialGuru SG Property Listings & Agent Contacts Scraper](actors/commercialguru-sg-scraper) | Scrape commercialguru.com.sg Singapore listings at scale. Extract prices, PSF, floor area, tenure, property type,… |
+| [Dubizzle.com Scraper](actors/dubizzle-com-scraper) | Scrape dubizzle.com across the UAE for property, motors, and agent listings. Search by filters or URLs with auto… |
 | [Fotocasa Spain Scraper](actors/fotocasa-es-scraper) | Scrape Fotocasa.es property listings for sale and rent across Spain. Extract 140+ fields including prices, floor… |
-| [Funda in Business Scraper](actors/fundainbusiness-nl-commercial-property-scraper) | Scrape Funda in Business commercial listings: offices, retail, industrial, catering and more. Full detail pages,… |
 | [Immobiliare.it Scraper](actors/immobiliare-it-scraper) | Extract property listings from Immobiliare.it with clean structured data including prices, descriptions, GPS… |
 | [Immoweb.be Scraper](actors/immoweb-scraper) | Extract property listings from immoweb.be. Get price, location, coordinates, images, and 27 structured fields per… |
 | [LandWatch Scraper](actors/landwatch-scraper) | Scrape land, farm, ranch, and rural property listings from LandWatch.com. Search by location, price, acreage… |
@@ -84,6 +84,7 @@ python actors/coupang-scraper/example.py
 | [US Distressed Property Scraper](actors/distressed-us-scraper) | Scrape US distressed property leads from Socrata open data across Chicago, New York, Seattle and New Orleans.… |
 | [Domclick.ru Scraper](actors/domclick-scraper) | Scrape Domclick.ru real estate listings across Russia by city or URL. Extract 70+ fields including prices, area,… |
 | [DR Horton Scraper](actors/drhorton-scraper) | Scrape D.R. Horton (drhorton.com) new-home communities and quick move-in homes across the US by state. Extract home… |
+| [Funda in Business Scraper](actors/fundainbusiness-nl-commercial-property-scraper) | Scrape Funda in Business commercial listings: offices, retail, industrial, catering and more. Full detail pages,… |
 | [Hepsiemlak Scraper](actors/hepsiemlak-com-scraper) | Scrape Hepsiemlak (hepsiemlak.com) property listings for sale and rent across Turkey. Search by city, district or… |
 | [Homely.com.au Scraper](actors/homely-com-au-scraper) | Scrape Homely.com.au properties for sale, rent, and sold, plus agent finder, suburb reviews, ratings, and Q&A.… |
 | [Idealista Scraper](actors/idealista-scraper) | Scrape Idealista properties across Spain, Italy, and Portugal. Extract 35+ fields including prices, sizes, rooms,… |
@@ -105,7 +106,6 @@ python actors/coupang-scraper/example.py
 | [Naver Land Scraper](actors/naver-land-listings) | Scrape Naver Land (land.naver.com) real estate listings from map URLs. Extract property titles, prices, floor areas,… |
 | [Redfin Scraper](actors/redfin-scraper) | Scrape redfin.com home listings: price, beds, baths, sqft, lot, year built, coordinates, address, MLS, status, days… |
 | [REIWA Scraper](actors/reiwa-com-au-scraper) | Scrape REIWA.com.au property listings across Western Australia, including sales, rentals, sold properties,… |
-| [Rent.com Scraper](actors/rent-com-scraper) | Extract rental listings from rent.com. Get comprehensive data including monthly rent ranges, full address with GPS,… |
 | [Rightmove UK Scraper](actors/rightmove-scraper) | Fast, reliable Rightmove.co.uk scraper for UK properties for sale, rent and sold-price records. Search by location… |
 | [Trulia Scraper](actors/trulia-scraper) | Scrape Trulia.com property listings by location, filters, or URL. Extract prices, beds, baths, square footage,… |
 | [View.com.au Scraper](actors/view-com-au-scraper) | Scrape View.com.au properties for sale, rent and recently sold across Australia. Search by suburb, city, state or… |
@@ -119,28 +119,28 @@ python actors/coupang-scraper/example.py
 | --- | --- |
 | [Dzen.ru Scraper](actors/dzen-ru-scraper) | Scrape Dzen.ru (ex Yandex.Zen): articles, videos and channels. Full article text with likes and comment counts,… |
 | [TikTok Live Recorder Scraper](actors/tiktok-live-recorder) | Record TikTok LIVE streams to MP4 at a fraction of the cost. Extract full stream metadata and all available quality… |
-| [TikTok Profile Scraper](actors/tiktok-scraper) | Scrape TikTok without login. Extract profiles, bios, follower stats and videos; search by hashtag or keyword; scrape… |
 | [Twitch Scraper](actors/twitch-scraper) | Scrape Twitch data at scale, including channels, live streams, clips, VODs, and top games. Extract HLS m3u8 stream… |
 | [Lemon8 Search Scraper](actors/lemon8-discover-scraper) | Scrape Lemon8 posts by keyword across multiple regions. Extract posts, images, videos, comments, engagement metrics,… |
+| [TikTok Profile Scraper](actors/tiktok-scraper) | Scrape TikTok without login. Extract profiles, bios, follower stats and videos; search by hashtag or keyword; scrape… |
 | [OK.ru Scraper](actors/ok-ru-scraper) | Scrape public OK.ru users, groups, topics, posts, videos, games and greetings by keyword or URL. Extract profiles,… |
-| [Lemon8 Profile Scraper](actors/lemon8-profile-scraper) | Scrape Lemon8 user profiles with automated multi-profile discovery. Extract profile data, detailed posts, engagement… |
-| [YouTube Transcript & Subtitle Scraper](actors/youtube-transcript-scraper) | Extract transcripts and subtitles from YouTube videos in bulk using video, playlist, channel URLs, or keyword… |
 | [Local.ch Scraper](actors/local-ch-scraper) | Scrape Local.ch Swiss business listings by category, location or URL. Extract company names, addresses, GPS… |
+| [Lemon8 Profile Scraper](actors/lemon8-profile-scraper) | Scrape Lemon8 user profiles with automated multi-profile discovery. Extract profile data, detailed posts, engagement… |
+| [Strava Data Scraper](actors/strava-public-data-scraper) | Scrape public Strava data: clubs (members, location, sport, settings), athlete profiles and every current challenge… |
+| [YouTube Transcript & Subtitle Scraper](actors/youtube-transcript-scraper) | Extract transcripts and subtitles from YouTube videos in bulk using video, playlist, channel URLs, or keyword… |
 | [Pikabu Scraper](actors/pikabu-scraper) | Scrape Pikabu (Пикабу): keyword search, hot/new/best feeds, communities, tags, full story details with media, all… |
 | [Roblox Scraper](actors/roblox-scraper) | Scrape Roblox experiences, marketplace items, users and communities. Player counts, visits, likes, genre, creator,… |
-| [Strava Data Scraper](actors/strava-public-data-scraper) | Scrape public Strava data: clubs (members, location, sport, settings), athlete profiles and every current challenge… |
+| [Universal Media Extractor Scraper](actors/universal-media-extractor) | Extract videos, audio, and metadata from 1000+ websites including YouTube, TikTok, Twitter/X, Instagram, Vimeo,… |
 | [LTK Scraper](actors/shopltk-com-scraper) | Scrape LTK (shopltk.com) creator shops by handle or URL. Extract creator profiles, posts, linked products, retailer… |
 | [Truth Social Scraper](actors/truthsocial-com-scraper) | Scrape public Truth Social profiles, posts, media, metrics, author data, and complete source objects using profile… |
-| [Universal Media Extractor Scraper](actors/universal-media-extractor) | Extract videos, audio, and metadata from 1000+ websites including YouTube, TikTok, Twitter/X, Instagram, Vimeo,… |
 | [ViewStats Scraper](actors/viewstats-channel-analytics) | Scrape YouTube channel analytics from ViewStats. Look up channels by handle, URL, or keyword search. Returns… |
 | [TikTok Comments Scraper](actors/tiktok-comments-scraper) | Scrape comments from TikTok videos using one or more video URLs or IDs. Extract comment text, author, likes, reply… |
-| [TikTok Shop Scraper](actors/tiktok-shop-scraper) | Scrape TikTok Shop by keyword, category or product URL. Extract prices, discounts, sales, ratings, images, shops,… |
 | [Untappd Beer Scraper](actors/untappd-scraper) | Scrape Untappd beers, breweries, venues and check-ins by keyword, brewery, Top Rated chart or pasted link. Returns… |
-| [Wattpad Scraper](actors/wattpad-scraper) | Scrape Wattpad stories by keyword, tag, category, language or URL. Extract authors, reads, votes, tags, completion… |
 | [Lemon8 Media Scraper](actors/lemon8-media-scraper) | Lightweight Lemon8 scraper for extracting image and video URLs from posts, with optional media downloads. Built for… |
 | [Letterboxd Scraper](actors/letterboxd-film-reviews-scraper) | Scrape Letterboxd films and reviews by search phrase, popular or genre lists, or film URL. Extract ratings,… |
 | [Reddit Scraper](actors/reddit-scraper) | Scrape Reddit posts, comments and media from any subreddit or user profile. Search by keyword, sort by hot, new, top… |
 | [Stocktwits Scraper](actors/stocktwits-com-scraper) | Scrape Stocktwits message streams with bull/bear sentiment labels, bodies, likes, replies, cashtags and author stats… |
+| [TikTok Shop Scraper](actors/tiktok-shop-scraper) | Scrape TikTok Shop by keyword, category or product URL. Extract prices, discounts, sales, ratings, images, shops,… |
+| [Wattpad Scraper](actors/wattpad-scraper) | Scrape Wattpad stories by keyword, tag, category, language or URL. Extract authors, reads, votes, tags, completion… |
 | [Duolingo Scraper](actors/duolingo-learner-scraper) | Scrape public Duolingo data without login. Extract learner profiles with streaks, XP and achievements, weekly league… |
 | [Lemon8 Feed Scraper](actors/lemon8-feeds-scraper) | Scrape Lemon8 feeds across 22 categories and 10+ regions. Extract posts, images, videos, comments, engagement… |
 | [Mastodon Scraper](actors/mastodon-social-scraper) | Scrape trending Mastodon profiles and related posts from any Mastodon instance. Extract usernames, bios, follower… |
@@ -156,98 +156,98 @@ python actors/coupang-scraper/example.py
 | [GoodShort Scraper](actors/goodshort-catalog-scraper) | Scrape the GoodShort short-drama catalog: titles with exact views, follows, genres and trope tags, synopses, covers,… |
 | [ZOZOTOWN Scraper](actors/zozotown-scraper) | Scrape ZOZOTOWN (zozo.jp), Japan's largest fashion marketplace: name, brand, JPY price with was-price and discount,… |
 | [CrazyGames Scraper](actors/crazygames-scraper) | Scrape CrazyGames games with ratings, upvotes and downvotes, total plays and likes, developer, category and tags,… |
-| [NetShort Scraper](actors/netshort-scraper) | Scrape the NetShort short-drama catalog: series with synopses, like and follow counters, categories, episode lists… |
-| [ReelShort Scraper](actors/reelshort-com-scraper) | Scrape the ReelShort vertical short-drama catalog: titles, synopses, themes and full tag taxonomy, episode counts,… |
 | [Suno Scraper](actors/suno-music-scraper) | Collect public Suno music data: songs with lyrics, style tags, model version, play and like counts, audio, video and… |
 | [Ycombinator Scraper](actors/ycombinator-com-scraper) | Pull every ycombinator.com company across every batch, with founders, social URLs, application Q&A, demo-day video,… |
 | [Appliances Online AU Scraper](actors/appliancesonline-com-au-scraper) | Scrape Appliances Online (appliancesonline.com.au) products by category, keyword or URL. Extract titles, brands, AUD… |
 | [CommentSold Scraper](actors/commentsold-com-scraper) | Scrape CommentSold boutique shops by name or URL. Extract product catalogs, descriptions, variant prices, stock… |
 | [Discogs Scraper](actors/discogs-scraper) | Scrape the Discogs catalogue by keyword, filter or link: releases, masters, artists and labels with tracklists,… |
-| [DramaBox Scraper](actors/dramabox-com-scraper) | Scrape DramaBox short-drama series by browsing the catalogue or entering a series ID. Extract series metadata,… |
 | [GE Globo Scraper](actors/globo-ge) | Scrape GE Globo (ge.globo.com) sports news, videos, matches and content feeds. Extract structured articles, video… |
-| [ShortMax Scraper](actors/shortmax-scraper) | Scrape the ShortMax short-drama catalog: titles, descriptions, creators, view and follow counters, two genre… |
+| [NetShort Scraper](actors/netshort-scraper) | Scrape the NetShort short-drama catalog: series with synopses, like and follow counters, categories, episode lists… |
 | [SpaceX Launches Scraper](actors/spacex-com) | Pull the full SpaceX launch catalog from spacex.com in clean JSON. Filter by vehicle, mission type, status, launch… |
 | [Udio Scraper](actors/udio-com-scraper) | Scrape public Udio tracks by keyword, track URL or playlist. Extract song titles, complete generation prompts,… |
+| [DramaBox Scraper](actors/dramabox-com-scraper) | Scrape DramaBox short-drama series by browsing the catalogue or entering a series ID. Extract series metadata,… |
 | [JioHotstar Scraper](actors/hotstar-com-scraper) | Scrape the JioHotstar catalog by content type or URL. Extract shows, movies, episodes, sports, clips and live… |
+| [ReelShort Scraper](actors/reelshort-com-scraper) | Scrape the ReelShort vertical short-drama catalog: titles, synopses, themes and full tag taxonomy, episode counts,… |
+| [ShortMax Scraper](actors/shortmax-scraper) | Scrape the ShortMax short-drama catalog: titles, descriptions, creators, view and follow counters, two genre… |
 
 ### E-commerce
 
 | Scraper | What it does |
 | --- | --- |
 | [Coupang Scraper](actors/coupang-scraper) | Scrape Coupang.com products by keyword, category or URL. Extract 20+ fields including title, brand, price, discount,… |
-| [bol.com Scraper](actors/bol-com-scraper) | Scrape bol.com products: title, price, list price and discount, EAN, brand, images, condition, delivery, full… |
 | [Trendyol Scraper](actors/trendyol-scraper) | Scrape Trendyol products, prices, ratings, badges, sellers, full reviews and Q&A. Search by keyword with filters,… |
+| [bol.com Scraper](actors/bol-com-scraper) | Scrape bol.com products: title, price, list price and discount, EAN, brand, images, condition, delivery, full… |
 | [Instacart Scraper](actors/instacart-grocery-price-scraper) | Scrape Instacart grocery catalogs with per-store prices. Run keywords across several stores at once to compare what… |
-| [Lazada Scraper](actors/lazada-scraper) | Scrape Lazada products and reviews across SEA markets, including Malaysia, Singapore, Indonesia, Philippines,… |
 | [Ozon.ru Scraper](actors/ozon-ru-scraper) | Extract structured product data from Ozon.ru, Russia’s largest marketplace. Search by keyword or use product,… |
+| [Lazada Scraper](actors/lazada-scraper) | Scrape Lazada products and reviews across SEA markets, including Malaysia, Singapore, Indonesia, Philippines,… |
 | [GOAT Scraper](actors/goat-sneaker-scraper) | Scrape GOAT (goat.com), the sneaker and streetwear resale marketplace. Search or paste product, brand, collection… |
 | [Cdiscount Scraper](actors/cdiscount-scraper) | Scrape product data from Cdiscount.com by keyword, category, or URL. Apply filters and sorting, then enrich results… |
-| [Jumia Marketplace Scraper](actors/jumia-marketplace-scraper) | Scrape Jumia, Africa's largest marketplace: products with local prices, discounts, ratings, official-store badges… |
 | [OTTO.de Scraper](actors/otto-de-scraper) | Scrape OTTO.de products by search or URL. Extract prices, discounts, variants, availability, brand, seller,… |
-| [Wayfair Scraper](actors/wayfair-scraper) | Scrape Wayfair.com furniture and home products by keyword or URL, including product, category, brand and sitemap… |
-| [IKEA Scraper](actors/ikea-scraper) | Scrape IKEA products across 50+ markets. Extract names, prices, currencies, ratings, full reviews, colours,… |
-| [Mango Scraper](actors/mango-com-scraper) | Scrape Mango (shop.mango.com) fashion products: current price plus strike-through Rebajas (sale) discount, full… |
 | [Darty Scraper](actors/darty-com-scraper) | Scrape Darty (darty.com) products: current price plus strike-through reference price and discount, brand, category… |
+| [Jumia Marketplace Scraper](actors/jumia-marketplace-scraper) | Scrape Jumia, Africa's largest marketplace: products with local prices, discounts, ratings, official-store badges… |
+| [Wayfair Scraper](actors/wayfair-scraper) | Scrape Wayfair.com furniture and home products by keyword or URL, including product, category, brand and sitemap… |
 | [HORNBACH Products Scraper](actors/hornbach-de-scraper) | Scrape HORNBACH (hornbach.de) DIY, building & garden products: current + strike-through price with discount,… |
+| [Mango Scraper](actors/mango-com-scraper) | Scrape Mango (shop.mango.com) fashion products: current price plus strike-through Rebajas (sale) discount, full… |
 | [Zalando Scraper](actors/zalando-scraper) | Scrape Zalando products: name, brand, current and original price, discount, sizes, images, deal flags and rating,… |
-| [Chemist Warehouse AU Scraper](actors/chemistwarehouse-com-au-scraper) | Scrape chemistwarehouse.com.au products with prices, RRP, discounts, stock, images, ingredients, directions,… |
-| [Kmart Scraper](actors/kmart-au-scraper) | Scrape products and customer reviews from Kmart.com.au. Search by keyword or use product/category URLs with sorting… |
+| [IKEA Scraper](actors/ikea-scraper) | Scrape IKEA products across 50+ markets. Extract names, prices, currencies, ratings, full reviews, colours,… |
 | [Woolworths AU Scraper](actors/woolworths-au-scraper) | Scrape Woolworths Australia (woolworths.com.au) grocery products and reviews. Search by keyword or paste product /… |
-| [Casas Bahia Brazil Electronics & Home Goods Scraper](actors/casasbahia-com-br-scraper) | Scrape products from Casas Bahia Brazil by keyword, department, or URL. Filter by brand, price, discount, rating,… |
-| [KREAM Scraper](actors/kream-scraper) | Scrape KREAM (kream.co.kr) sneaker and fashion resale data by keyword search, filters, sorts, or product URLs.… |
-| [YesStyle Scraper](actors/yesstyle-com-scraper) | Scrape YesStyle products by keyword or URL. Extract prices, discounts, ratings, stock, images, categories, variants… |
 | [Boulanger.com Scraper](actors/boulanger-com-scraper) | Scrape Boulanger (boulanger.com) electronics and home-appliance products: current price plus strike-through… |
 | [Bunnings Scraper](actors/bunnings-com-au-scraper) | Scrape bunnings.com.au products with full specifications, price, brand, stock, image gallery, warranty, customer… |
-| [Carrefour Spain Scraper](actors/carrefour-es-scraper) | Scrape Carrefour Spain (carrefour.es) products. Search by keyword, browse a category, or paste product/category… |
-| [CVS Scraper](actors/cvs-product-scraper) | Scrape CVS.com pharmacy, beauty, health and personal care products by keyword search. Extract product names, brands,… |
-| [Douglas Germany Scraper](actors/douglas-de) | Scrape Douglas.de beauty and fragrance products by keyword, category, brand, or URL. Extract brands, current and… |
-| [MediaMarkt Germany Scraper](actors/mediamarkt-de-scraper) | Scrape MediaMarkt.de products by keyword or URL. Extract current and original prices, discounts, brands, EANs,… |
-| [Netshoes Brazil Scraper](actors/netshoes-scraper) | Scrape sportswear and footwear from netshoes.com.br. Search by keyword with the store's own brand, size, colour and… |
-| [REWE.de Scraper](actors/rewe-de-scraper) | Scrape REWE Germany (rewe.de) grocery products: current price, was-price and discount when genuinely on offer,… |
 | [Wine-Searcher Scraper](actors/wine-searcher-scraper) | Look up wines on wine-searcher.com by name, URL, or LWIN code. Returns 30+ fields, including critic scores, prices,… |
-| [Zara Scraper](actors/zara-com-scraper) | Scrape Zara (zara.com) products: current price plus strike-through Rebajas (sale) discount, full colour variant… |
-| [Currys UK Scraper](actors/currys-co-uk) | Scrape Currys UK products, including electronics, home appliances, computers, TVs and gaming. Search by keyword or… |
-| [Fnac Scraper](actors/fnac-com-scraper) | Scrape Fnac (fnac.com) products: current price plus strike-through discount, colour/model variant matrix, brand,… |
+| [Carrefour Spain Scraper](actors/carrefour-es-scraper) | Scrape Carrefour Spain (carrefour.es) products. Search by keyword, browse a category, or paste product/category… |
+| [Casas Bahia Brazil Electronics & Home Goods Scraper](actors/casasbahia-com-br-scraper) | Scrape products from Casas Bahia Brazil by keyword, department, or URL. Filter by brand, price, discount, rating,… |
+| [Chemist Warehouse AU Scraper](actors/chemistwarehouse-com-au-scraper) | Scrape chemistwarehouse.com.au products with prices, RRP, discounts, stock, images, ingredients, directions,… |
+| [Douglas Germany Scraper](actors/douglas-de) | Scrape Douglas.de beauty and fragrance products by keyword, category, brand, or URL. Extract brands, current and… |
+| [Kmart Scraper](actors/kmart-au-scraper) | Scrape products and customer reviews from Kmart.com.au. Search by keyword or use product/category URLs with sorting… |
+| [Rakuten Ichiba Scraper](actors/rakuten-ichiba-scraper) | Scrape Rakuten Ichiba (rakuten.co.jp) by keyword or URL. Extract JPY prices, discounts, Rakuten points, shipping,… |
+| [YesStyle Scraper](actors/yesstyle-com-scraper) | Scrape YesStyle products by keyword or URL. Extract prices, discounts, ratings, stock, images, categories, variants… |
 | [Digitec Galaxus Scraper](actors/galaxus-marketplace-scraper) | Scrape Digitec Galaxus, Switzerland's largest online retailer: products with local prices, discounts, ratings, stock… |
 | [Gmarket.co.kr Scraper](actors/gmarket-global-scraper) | Scrape Gmarket.co.kr product listings and customer reviews into clean JSON. Search by keyword, paste product URLs,… |
-| [Rakuten Ichiba Scraper](actors/rakuten-ichiba-scraper) | Scrape Rakuten Ichiba (rakuten.co.jp) by keyword or URL. Extract JPY prices, discounts, Rakuten points, shipping,… |
-| [SeatGeek Scraper](actors/seatgeek-events-scraper) | Scrape SeatGeek events with ticket price ranges (lowest, highest, average, median), venues, performers, dates and… |
+| [KREAM Scraper](actors/kream-scraper) | Scrape KREAM (kream.co.kr) sneaker and fashion resale data by keyword search, filters, sorts, or product URLs.… |
+| [REWE.de Scraper](actors/rewe-de-scraper) | Scrape REWE Germany (rewe.de) grocery products: current price, was-price and discount when genuinely on offer,… |
 | [Sephora Scraper](actors/sephora-product-scraper) | Scrape Sephora products across 21+ storefronts (US, AU, NZ, SG, MY, ID, TH, PH, MX, DE, RO, SE, GR, DK) with a… |
+| [Zara Scraper](actors/zara-com-scraper) | Scrape Zara (zara.com) products: current price plus strike-through Rebajas (sale) discount, full colour variant… |
+| [Coles Australia Scraper](actors/coles-au-scraper) | Scrape Coles.com.au grocery products and customer reviews. Search by keyword, browse categories, or use… |
+| [Currys UK Scraper](actors/currys-co-uk) | Scrape Currys UK products, including electronics, home appliances, computers, TVs and gaming. Search by keyword or… |
+| [CVS Scraper](actors/cvs-product-scraper) | Scrape CVS.com pharmacy, beauty, health and personal care products by keyword search. Extract product names, brands,… |
+| [Fnac Scraper](actors/fnac-com-scraper) | Scrape Fnac (fnac.com) products: current price plus strike-through discount, colour/model variant matrix, brand,… |
+| [MediaMarkt Germany Scraper](actors/mediamarkt-de-scraper) | Scrape MediaMarkt.de products by keyword or URL. Extract current and original prices, discounts, brands, EANs,… |
+| [SeatGeek Scraper](actors/seatgeek-events-scraper) | Scrape SeatGeek events with ticket price ranges (lowest, highest, average, median), venues, performers, dates and… |
 | [StockX Scraper](actors/stockx-market-data-scraper) | Scrape StockX market data by keyword, category or URL. Every row carries lowest ask, highest bid, last sale, bid ask… |
 | [A101 Turkey Scraper](actors/a101-product-scraper) | Scrape A101.com.tr products across A101 Ekstra and A101 Kapıda. Extract 80+ fields including prices, discounts,… |
 | [ALDI AU Scraper](actors/aldi-com-au-scraper) | Scrape ALDI Australia (aldi.com.au) products: name, brand, price, was-price, savings, unit price, size, category,… |
 | [Allegro Scraper](actors/allegro-pl-scraper) | Scrape Allegro marketplace (allegro.pl) by keyword or URL. Extract product offers, prices, delivery options, seller… |
 | [Amazon Australia Product & Reviews Scraper](actors/amazon-au-scraper) | Scrape Amazon Australia (amazon.com.au) products and customer reviews. Search by keyword or paste product, search… |
 | [Auchan France Scraper](actors/auchan-fr-scraper) | Scrape Auchan.fr products: grocery, drinks, household and general merchandise. Real price scoped to your… |
-| [Coles Australia Scraper](actors/coles-au-scraper) | Scrape Coles.com.au grocery products and customer reviews. Search by keyword, browse categories, or use… |
 | [Costco AU Scraper](actors/costco-au-scraper) | Scrape Costco.com.au products by keyword or product, search and category URLs. Extract prices, brands, ratings,… |
 | [dm.de Scraper](actors/dm-de-scraper) | Scrape dm-drogerie markt (dm.de) products: current + strike-through Ausverkauf price with discount, per-unit pricing… |
 | [Kaufland.de Scraper](actors/kaufland-de-scraper) | Scrape Kaufland.de, Germany's hypermarket and online marketplace: keyword/category/brand search or paste links.… |
 | [Kmart Australia Scraper Lite](actors/kmart-au-scraper-lite) | Scrape kmart.com.au products and reviews: names, brand, prices, promotions, ratings, reviews, colours, sizes,… |
 | [LeroyMerlin.es Scraper](actors/leroymerlin-es-scraper) | Scrape Leroy Merlin Spain (leroymerlin.es) DIY and home-improvement products: price, strike-through original price… |
 | [Naver Shopping Scraper](actors/naver-brand-store-scraper) | Scrape Naver Shopping products by Korean or English keyword, or by URL. Returns 190+ fields per product, including… |
-| [Thalia.de Scraper](actors/thalia-de-scraper) | Scrape Thalia.de books, eBooks, audiobooks, toys and stationery. Search by keyword or category, browse Schnäppchen… |
-| [ThredUp Scraper](actors/thredup-scraper) | Scrape ThredUp resale listings by keyword, department, brand, size, condition, price or URL. Extract 35+ fields… |
+| [Netshoes Brazil Scraper](actors/netshoes-scraper) | Scrape sportswear and footwear from netshoes.com.br. Search by keyword with the store's own brand, size, colour and… |
+| [ROSSMANN Scraper](actors/rossmann-de-scraper) | Scrape ROSSMANN (rossmann.de) drugstore products by keyword, category, special offers or URL. Extract current and… |
+| [SHEIN Scraper](actors/shein-product-scraper) | Scrape SHEIN product listings by keyword or from any category, sale or search link. Returns product ID, SKU, title,… |
+| [UNIQLO Scraper](actors/uniqlo-com-scraper) | Scrape UNIQLO products across 21 country storefronts in local currency. Price with pre discount original price, per… |
+| [Walgreens Scraper](actors/walgreens-com) | Scrape Walgreens products by keyword, category or URL. Extract product names, prices, promotions, stock… |
 | [Cardmarket Scraper](actors/cardmarket-com-scraper) | Scrape Cardmarket trading cards by keyword or URL. Extract price guides, trends, 30/7/1-day averages, daily price… |
 | [Dan Murphy's Scraper](actors/danmurphys-scraper) | Scrape Dan Murphy's products by category, keyword or specials. Extract 45+ fields, including regular, sale and… |
 | [El Corte Inglés Scraper](actors/elcorteingles-es-scraper) | Scrape El Corte Inglés elcorteingles.es products across fashion, electronics, home, beauty, jewellery, toys and… |
-| [Etsy Scraper](actors/etsy-marketplace-scraper) | Scrape Etsy listings by keyword, category, or URL. Extract titles, shops, prices, discounts, availability, images,… |
+| [Gap US Scraper](actors/gap-us-shopping-scraper) | Scrape Gap US (gap.com) clothing and fashion products by category. Extract product names, prices, discounts,… |
 | [Gopuff Scraper](actors/gopuff-prices-assortment-scraper) | Scrape Gopuff, the US quick-commerce delivery store, by location or product: prices, promotions, stock and… |
 | [Kogan.com Scraper](actors/kogan-com-scraper) | Scrape Kogan.com products with full details and customer reviews. Search by keyword or paste category/search URLs… |
 | [Kohl's Scraper](actors/kohls-com-scraper) | Scrape Kohl's (kohls.com) products by keyword search or category browsing. Extract product names, brands, prices,… |
-| [E.Leclerc Scraper](actors/leclerc-fr-scraper) | Scrape E.Leclerc France (e.leclerc) grocery and retail products. Search by keyword or category, or paste product and… |
 | [Officeworks Scraper](actors/officeworks-scraper) | Scrape Officeworks products by keyword, category, or URL. Extract names, brands, prices, GST, stock by state,… |
 | [PcComponentes Scraper](actors/pccomponentes-com-scraper) | Scrape PcComponentes (pccomponentes.com) products: current price plus strike-through reference-price discount,… |
+| [Poshmark Scraper](actors/poshmark-scraper) | Scrape Poshmark fashion-resale listings: keyword search, brand and category browse, sold listings with sold dates,… |
 | [Rent the Runway Scraper](actors/renttherunway-scraper) | Scrape Rent the Runway (renttherunway.com) designer clothing and accessories by category, keyword or URL. Extract… |
-| [ROSSMANN Scraper](actors/rossmann-de-scraper) | Scrape ROSSMANN (rossmann.de) drugstore products by keyword, category, special offers or URL. Extract current and… |
-| [SHEIN Scraper](actors/shein-product-scraper) | Scrape SHEIN product listings by keyword or from any category, sale or search link. Returns product ID, SKU, title,… |
 | [Swappa Scraper](actors/swappa-com) | Scrape Swappa used-tech listings by device, carrier, storage, condition or color. Extract prices, seller details,… |
-| [The RealReal Scraper](actors/therealreal-scraper) | Scrape luxury consignment listings from therealreal.com. Browse by designer, category or keyword and get designer,… |
-| [UNIQLO Scraper](actors/uniqlo-com-scraper) | Scrape UNIQLO products across 21 country storefronts in local currency. Price with pre discount original price, per… |
+| [Thalia.de Scraper](actors/thalia-de-scraper) | Scrape Thalia.de books, eBooks, audiobooks, toys and stationery. Search by keyword or category, browse Schnäppchen… |
+| [Veepee Scraper](actors/veepee-scraper) | Scrape Veepee flash sales: live campaigns with brands, dates and discounts plus per-sale items with price,… |
 | [Viagogo Scraper](actors/viagogo-events-scraper) | Scrape Viagogo events by artist, production, venue, city, category, or URL. Extract event names, dates, venues,… |
 | [AliExpress Scraper](actors/aliexpress-scraper) | Scrape AliExpress products: search by keyword or category, or process pasted search, category and product URLs page… |
 | [Americanas Brazil Scraper](actors/americanas-com-br-scraper) | Scrape Americanas Brazil (americanas.com.br) by keyword, department or pasted link. Returns SKU, title, brand,… |
-| [Asda Scraper](actors/asda-com-scraper) | Scrape Asda Groceries (asda.com) products: prices per region, was-prices and Rollback offers, multibuy promotions,… |
+| [Asda Groceries Scraper](actors/asda-com-scraper) | Scrape Asda Groceries (asda.com) by keyword, category, brand or URL. Extract regional prices, was-prices, Rollback… |
 | [ASOS Scraper](actors/asos-com-scraper) | Scrape ASOS (asos.com) fashion products by keyword, category or URL. Extract selling prices, original prices,… |
 | [BIG W Marketplace Scraper Lite](actors/bigw-marketplace-scraper-lite) | Scrape BIG W products & specials from bigw.com.au: name, title, brand, seller, price, was/original price, discount… |
 | [BIG W Marketplace Scraper](actors/bigw-marketplace-scraper) | Scrape BIG W Marketplace seller listings from bigw.com.au: name, brand, price, was-price, saving, condition,… |
@@ -256,25 +256,26 @@ python actors/coupang-scraper/example.py
 | [CDON Scraper](actors/cdon-scraper) | Scrape CDON (cdon.se, cdon.no, cdon.dk, cdon.fi) marketplace products in Sweden, Norway, Denmark and Finland:… |
 | [Cotton On Group Scraper](actors/cottonon-com-scraper) | Scrapes Cotton On Group(cottonon.com) brands, including Cotton On, Body, Kids, Typo, Factorie and Supre. Extract… |
 | [Danawa Scraper](actors/danawa-scraper) | Scrape Danawa (danawa.com), Korea's price comparison platform, by keyword, category or product URL. Extract the… |
+| [Decathlon.es Scraper](actors/decathlon-es-scraper) | Scrape Decathlon Spain (decathlon.es) sporting goods: current price plus strike-through discount, brand, seller,… |
 | [Dienmayxanh Scraper](actors/dienmayxanh-scraper) | Scrape dienmayxanh.com home appliances and electronics with full specifications, current & original price, discount,… |
 | [Drogasil Brazil Pharmacy Scraper](actors/drogasil-com-br-scraper) | Scrape Drogasil (drogasil.com.br) medicines, health and beauty products by keyword, catalogue section or pasted… |
 | [druni.es Scraper](actors/druni-es-scraper) | Scrape Druni beauty, cosmetics and perfume products. Search by keyword, category, Ofertas Flash deals or paste… |
+| [Etsy Scraper](actors/etsy-marketplace-scraper) | Scrape Etsy listings by keyword, category, or URL. Extract titles, shops, prices, discounts, availability, images,… |
 | [eXtra Scraper](actors/extra-com-scraper) | Scrape eXtra electronics and appliances across Saudi Arabia, Bahrain and Oman by keyword, brand, category or URL.… |
 | [Fashion Nova Scraper](actors/fashionnova-com-scraper) | Scrape Fashion Nova products by keyword, collection or URL. Extract product names, current and original prices,… |
 | [Flashfood Scraper](actors/flashfood-grocery-deals-scraper) | Scrape Flashfood discounted groceries and stores by location or store. Extract current and original prices, savings,… |
 | [Fordeal Scraper](actors/fordeal-scraper) | Scrape Fordeal (fordeal.com) products across Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain, Oman, Egypt and more in… |
 | [Fruugo Scraper](actors/fruugo-com-scraper) | Scrape Fruugo marketplace products by keyword or URL across country storefronts. Extract product names, prices,… |
-| [Gap US Scraper](actors/gap-us-shopping-scraper) | Scrape Gap US (gap.com) clothing and fashion products by category. Extract product names, prices, discounts,… |
 | [Grailed Scraper](actors/grailed-marketplace-scraper) | Scrape Grailed designer fashion and streetwear by keyword, category, designer, condition, size or URL. Extract… |
 | [IKEA Scraper Lite](actors/ikea-scraper-lite) | Scrape IKEA products across 50+ markets. Extract names, prices, currencies, ratings, full reviews, colours,… |
 | [Jarir Bookstore Scraper](actors/jarir-scraper) | Scrape Jarir Bookstore (jarir.com) across Saudi Arabia, UAE, Kuwait, Qatar and Bahrain in English or Arabic. Extract… |
 | [JB Hi-Fi AU Scraper](actors/jbhifi-com-au-product-scraper) | Scrape JB Hi-Fi Australia (jbhifi.com.au) products by keyword search or category browsing. Extract product names,… |
 | [Switch Scraper](actors/joinswitch-rental-scraper) | Scrape Switch designer handbag and jewelry rental listings by keyword, filter or URL. Extract product names, brands,… |
 | [Kakaku.com Scraper](actors/kakaku-scraper) | Scrape Kakaku.com Japan by keyword, category or URL. Extract lowest and highest prices, shop offers, shipping costs,… |
+| [E.Leclerc Scraper](actors/leclerc-fr-scraper) | Scrape E.Leclerc France (e.leclerc) grocery and retail products. Search by keyword or category, or paste product and… |
 | [Lowe's Scraper](actors/lowes-com-scraper) | Scrape Lowe's (lowes.com) home improvement, tools, appliances and building supplies by keyword search. Extract… |
 | [Magazine Luiza Scraper](actors/magazineluiza-com-br-scraper) | Scrape Magazine Luiza (magazineluiza.com.br) by keyword, brand, seller or URL. Extract product names, prices, cash… |
 | [MediaMarkt.es Scraper](actors/mediamarkt-es-scraper) | Scrape MediaMarkt Spain (mediamarkt.es) products: current price, strike-through original price + discount on offers,… |
-| [Mercadona Scraper](actors/mercadona-es-scraper) | Scrape Mercadona products by delivery-area postal code. Search by keyword or category, or paste product and category… |
 | [Isetan Mitsukoshi Scraper](actors/mistore-jp-scraper) | Scrape the Isetan Mitsukoshi department store online shop (mistore.jp). Search by keyword or department, or paste… |
 | [M.Video Scraper](actors/mvideo-scraper) | Scrape M.Video (mvideo.ru), the Russian electronics and home appliance retailer: prices, sale and promo prices,… |
 | [Next.co.uk Scraper](actors/next-uk-product-scraper) | Scrape Next.co.uk: keyword search, category and product-listing walks, full product details (price, was-price,… |
@@ -285,35 +286,32 @@ python actors/coupang-scraper/example.py
 | [PChome 24h Scraper](actors/pchome-24h-scraper) | Scrape PChome 24h (24h.pchome.com.tw) products across Taiwan by keyword, category, store, brand or URL. Extract… |
 | [Pepper Deals Scraper](actors/pepper-deals-scraper) | Scrape deals from dealabs (FR), mydealz (DE), hotukdeals (UK), chollometro (ES) and pepper.pl (PL). Extract prices,… |
 | [Popshop Live Scraper](actors/popshop-live-scraper) | Scrape Popshop Live products by keyword, including prices, variants and stock availability. Extract live and… |
-| [Poshmark Scraper](actors/poshmark-scraper) | Scrape Poshmark fashion-resale listings: keyword search, brand and category browse, sold listings with sold dates,… |
 | [Preply Scraper](actors/preply-scraper) | Scrape Preply (preply.com) online tutor profiles by subject, filters or URL. Extract hourly rates, ratings, student… |
 | [ResQ Club Scraper](actors/resq-club-surplus-food-scraper) | Scrape ResQ Club surplus food offers in Finland, Sweden and Estonia: name, price, current price, discount, portions… |
 | [Reverb Music Gear and Sold Price Guide Scraper](actors/reverb-scraper) | Scrape reverb.com music gear: guitars, amps, synths, pedals, drums and pro audio. Search live listings by brand,… |
 | [Sharaf DG Scraper](actors/sharafdg-scraper) | Scrape Sharaf DG (sharafdg.com) products across the UAE, Saudi Arabia, Bahrain, Oman and Egypt in English and… |
 | [Shopee Cambodia Scraper](actors/shopee-collection-products) | Scrape Shopee Cambodia (shopeekh.com) public collections and campaign products without login. Extract product names,… |
 | [Showpo Scraper](actors/showpo-com-scraper) | Scrape Showpo women's fashion by keyword, collection or URL. Extract product prices, colors, sizes, stock… |
-| [SNKRDUNK Scraper](actors/snkrdunk-com-scraper) | Scrape SNKRDUNK (snkrdunk.com), Japan's sneaker and streetwear resale marketplace: JP and EN names, brand, style… |
 | [Target AU Scraper](actors/target-au-scraper) | Scrape products and customer reviews from Target.com.au. Search by keyword or use product/category URLs with sorting… |
 | [THE ICONIC Scraper](actors/theiconic-com-au-scraper) | Scrape THE ICONIC (theiconic.com.au) fashion products: name, brand, price, sale price, sizes with stock and price… |
+| [The RealReal Scraper](actors/therealreal-scraper) | Scrape luxury consignment listings from therealreal.com. Browse by designer, category or keyword and get designer,… |
 | [The Warehouse NZ Scraper](actors/thewarehouse-co-nz-scraper) | Scrape The Warehouse NZ (thewarehouse.co.nz) products by keyword, category or URL. Extract prices, stock… |
+| [ThredUp Scraper](actors/thredup-scraper) | Scrape ThredUp resale listings by keyword, department, brand, size, condition, price or URL. Extract 35+ fields… |
 | [Tokopedia Scraper](actors/tokopedia-scraper) | Extract product data from Tokopedia, Indonesia’s largest marketplace. Search by keyword with sorting and filters, or… |
 | [Too Good To Go Scraper](actors/toogoodtogo-surprise-bag-scraper) | Scrape Too Good To Go (TGTG) stores and surprise bags by location or item: price, value, savings, quantity, pickup… |
-| [Veepee Scraper](actors/veepee-scraper) | Scrape Veepee flash sales: live campaigns with brands, dates and discounts plus per-sale items with price,… |
 | [VidaXL Scraper](actors/vidaxl-com-scraper) | Scrape the vidaXL storefronts by keyword or URL across 6 European markets. Every row carries price, currency, brand,… |
 | [Vivino Wine Scraper](actors/vivino-wine-data-scraper) | Scrape Vivino.com for wine ratings, prices, taste profiles, food pairings, grapes, and reviews. Search by wine names… |
 | [Vivrelle Scraper](actors/vivrelle-com-scraper) | Scrape Vivrelle luxury handbag and jewelry rentals by keyword, filters or URL. Extract product names, designer… |
 | [Vogue Scraper](actors/vogue-com-scraper) | Scrape Vogue fashion, beauty and culture articles, runway shows, designer archives and shopping picks. Extract full… |
-| [Walgreens Products & Reviews Scraper](actors/walgreens-com) | Scrape Walgreens products by keyword, category or product URL. Extract prices, promotions, availability,… |
 | [24S Scraper](actors/24s-com-scraper) | Scrape 24S luxury fashion by category, filters, or URL. Extract brand, name, price, discounts, size stock, colors,… |
 | [Argos Scraper](actors/argos-co-uk-scraper) | Scrape Argos (argos.co.uk) products: prices, was-prices and offers, delivery costs, EAN, images, categories, ratings… |
 | [ASKUL Scraper](actors/askul-scraper) | Scrape ASKUL (askul.co.jp) office supplies and workplace goods in Japan: prices with and without tax, stock,… |
 | [Bic Camera Scraper](actors/biccamera-com-scraper) | Scrape Bic Camera (biccamera.com) products: JPY price, list price and discount, Bic Point amount and rate, stock and… |
-| [Boots Scraper](actors/boots-com-scraper) | Scrape Boots (boots.com) products: current and regular prices, savings, price per unit, stock and basket… |
+| [Boots UK Scraper](actors/boots-com-scraper) | Scrape Boots (boots.com) products by keyword, category, brand or URL. Extract current and regular prices, discounts,… |
 | [Cainz Scraper](actors/cainz-com-scraper) | Scrape Cainz (cainz.com) home-improvement and household products in Japan: prices in yen, sale flags, stock, JAN… |
-| [Carrefour UAE Scraper](actors/carrefouruae-scraper) | Scrape Carrefour UAE (carrefouruae.com) products in English and Arabic: prices, discounts, promotions, stock,… |
+| [Carrefour UAE Scraper](actors/carrefouruae-scraper) | Scrape Carrefour UAE (carrefouruae.com) products in English and Arabic. Extract prices, discounts, promotions,… |
 | [Castorama.fr Scraper](actors/castorama-fr-scraper) | Scrape Castorama.fr DIY and home-improvement products by keyword, category, or URL. Extract prices, original prices,… |
 | [Chrono24 Scraper](actors/chrono24-scraper) | Scrape Chrono24 luxury watch listings by keyword, filters or URL. Extract 50+ fields including brand, model,… |
-| [Decathlon.es Scraper](actors/decathlon-es-scraper) | Scrape Decathlon Spain (decathlon.es) sporting goods: current price plus strike-through discount, brand, seller,… |
 | [B&Q UK Scraper](actors/diy-com-scraper) | Scrape B&Q (diy.com) products by keyword or URL. Extract prices, VAT, discounts, EANs, descriptions, specifications,… |
 | [Dunelm Scraper](actors/dunelm-scraper) | Scrape Dunelm (dunelm.com) home and furniture products in the UK: prices, original prices, discounts, stock, every… |
 | [eBay Scraper](actors/ebay-com-scraper) | Scrape eBay by keyword, category, seller or pasted link across 16 country storefronts. Returns id, title, condition,… |
@@ -329,22 +327,27 @@ python actors/coupang-scraper/example.py
 | [John Lewis Scraper](actors/johnlewis-com-scraper) | Scrape John Lewis (johnlewis.com) products: prices and price history, promotions, colour and size variants, stock,… |
 | [Joom Scraper](actors/joom-com-scraper) | Scrape Joom products by keyword or URL. Extract product names, prices, discounts, sellers, ratings and images, with… |
 | [Kaspi.kz Scraper](actors/kaspi-kz-scraper) | Scrape Kaspi.kz marketplace products by keyword or URL. Extract product listings, seller offers, prices, delivery… |
-| [KLEKT Scraper](actors/klekt-com-scraper) | Scrape KLEKT (klekt.com) sneaker and streetwear resale listings. Browse products using catalogue filters and extract… |
+| [SSF Shop Scraper](actors/klekt-com-scraper) | Scrape SSF SHOP (ssfshop.com) Korean fashion brands including BEANPOLE, 8 SECONDS, KUHO and more. Search by keyword,… |
 | [Lidl Spain Scraper](actors/lidl-es-scraper) | Scrape Lidl.es grocery and non-food products across weekly offers, tools, home, garden, kitchen, fashion, kids,… |
 | [LuLu Hypermarket Scraper](actors/luluhypermarket-scraper) | Scrape LuLu Hypermarket (luluhypermarket.com) grocery and general merchandise across the UAE, Saudi Arabia, Qatar,… |
 | [Marks & Spencer Scraper](actors/marksandspencer-scraper) | Collect marksandspencer.com (M&S) products and individual reviews from keyword searches, categories or product… |
+| [Mercadona Scraper](actors/mercadona-es-scraper) | Scrape Mercadona products by delivery-area postal code. Search by keyword or category, or paste product and category… |
 | [Miravia Spain Scraper](actors/miravia-es-scraper) | Scrape Miravia Spain by keyword, seller store or URL. Every row carries the selling price and the original price,… |
 | [MUJI Scraper](actors/muji-scraper) | Scrape MUJI products from the United States, Canada and Australia storefronts. Search by keyword or paste product,… |
+| [Mumzworld Scraper](actors/mumzworld-scraper) | Scrape Mumzworld baby, kids and maternity products across the UAE, Saudi Arabia, Kuwait, Qatar, Bahrain and Oman in… |
 | [Myer Scraper](actors/myer-au-scraper) | Scrape Myer (myer.com.au) department-store products: name, brand, price, was-price, saving, availability, category,… |
 | [OnBuy Scraper](actors/onbuy-marketplace-scraper) | Scrape OnBuy listings by keyword search or by pasting search, category, brand, shop or product links. Returns… |
 | [Ounass Scraper](actors/ounass-scraper) | Scrape Ounass (ounass.ae) luxury fashion across UAE, Saudi Arabia, Kuwait, Qatar, Bahrain and Oman in English or… |
 | [PB Tech Scraper](actors/pbtech-co-nz-scraper) | Scrape pbtech.co.nz products with full specifications, price, brand, condition, per-store stock, image gallery,… |
 | [Pinkoi Scraper](actors/pinkoi-scraper) | Scrape Pinkoi (pinkoi.com) design marketplace products across Taiwan, Hong Kong, Japan, Thailand and Korea: prices,… |
+| [Ponto Frio Scraper](actors/pontofrio-com-br-scraper) | Scrape Ponto Frio Brazil (pontofrio.com.br) by keyword, department or URL. Extract BRL prices, discounts, Pix… |
 | [Sainsbury's Scraper](actors/sainsburys-co-uk-scraper) | Scrape Sainsbury's (sainsburys.co.uk) groceries: prices, unit prices, Nectar offers and promotions, availability,… |
-| [Sam's Club Scraper](actors/samsclub-scraper) | Scrape Sam's Club (samsclub.com) products by keyword, catalogue, category or URL. Extract prices, original prices,… |
+| [Sam's Club Scraper](actors/samsclub-scraper) | Scrape Sam's Club products across US (samsclub.com) and Mexico (sams.com.mx) stores. Search by keyword, category or… |
 | [Samsung Brazil Scraper](actors/samsung-scraper) | Scrape Samsung Brazil (shop.samsung.com/br) phones, TVs, appliances and computers. Extract prices, list prices,… |
+| [SNKRDUNK Scraper](actors/snkrdunk-com-scraper) | Scrape SNKRDUNK (snkrdunk.com), Japan's sneaker and streetwear resale marketplace: JP and EN names, brand, style… |
 | [Sports Direct UK Scraper](actors/sports-direct-scraper) | Scrape Sports Direct (sportsdirect.com) UK products by keyword, filters or URL. Extract prices, original prices,… |
 | [SSENSE Scraper](actors/ssense-product-scraper) | Scrape SSENSE (ssense.com) designer fashion by keyword, category, designer or URL. Extract product names, selling… |
+| [Tesco Scraper](actors/tesco-com-scraper) | Scrape Tesco (tesco.com, tesco.ie) products: prices, unit prices, Clubcard and multibuy offers, ingredients,… |
 | [Thegioididong Scraper](actors/thegioididong-scraper) | Scrape thegioididong.com products with full specifications, current & original price, discount, brand, category,… |
 | [Vestiaire Collective Scraper](actors/vestiaire-collective-scraper) | Scrape Vestiaire Collective luxury resale listings across 7 markets. Extract prices, product details, seller… |
 | [Walmart Scraper](actors/walmart-scraper) | Scrape Walmart.com by keyword, URL, or item ID. Extract prices, was-prices, sellers, marketplace offers, stock,… |
@@ -366,76 +369,76 @@ python actors/coupang-scraper/example.py
 | [BBB Scraper](actors/bbb-org-scraper) | Scrape bbb.org (Better Business Bureau, USA & Canada) business profiles: BBB rating, accreditation, contact and… |
 | [ProductReview Australia Scraper](actors/product-reviews-australia-scraper) | Scrape ProductReview.com.au products, businesses and customer reviews. Search by location, category or keyword with… |
 | [HH.ru Scraper](actors/hh-ru-jobs-scraper) | Scrape HH.ru (HeadHunter) job listings by filters or URLs. Extract 50+ fields including salaries, experience,… |
-| [OLX Scraper](actors/olx-scraper) | Fast OLX scraper across 9 countries, including Poland, Romania, Portugal, Ukraine, Bulgaria, Kazakhstan, Uzbekistan,… |
-| [Mercari Japan Scraper](actors/mercari-jp-scraper) | Scrape Mercari Japan listings, sellers and reviews at scale. Extract names, prices, conditions, photos, shipping… |
 | [DoorDash Scraper](actors/doordash-scraper) | Extract structured doordash.com data at scale. Search by keyword or paste store URLs to get store details, ratings,… |
 | [Houzz Pro Scraper](actors/houzz-scraper) | Pull Houzz pro listings across global sites. Search by category and location, keyword, or URL, plus review mode for… |
-| [Yellow Pages AU Scraper](actors/yellow-pages-au-scraper) | Scrape Yellow Pages Australia (yellowpages.com.au) business listings by category and location from $1/1K results.… |
+| [OLX Scraper](actors/olx-scraper) | Fast OLX scraper across 9 countries, including Poland, Romania, Portugal, Ukraine, Bulgaria, Kazakhstan, Uzbekistan,… |
+| [Mercari Japan Scraper](actors/mercari-jp-scraper) | Scrape Mercari Japan listings, sellers and reviews at scale. Extract names, prices, conditions, photos, shipping… |
 | [2GIS Scraper](actors/2gis-places-scraper) | Extract business and place data from 2GIS.com at scale. Get names, addresses, phones, emails, websites, social… |
-| [Klook Scraper](actors/klook-activities-scraper) | Scrape Klook activities, tours, attractions and travel experiences from search pages or activity URLs. Extract… |
+| [Award Flight Scraper](actors/flightpoints-award-scraper) | Scrape award flight availability from Flightpoints.com and Roame.travel by route and date. Compare miles, taxes,… |
+| [Yellow Pages AU Scraper](actors/yellow-pages-au-scraper) | Scrape Yellow Pages Australia (yellowpages.com.au) business listings by category and location from $1/1K results.… |
 | [Dealroom.net Scraper](actors/dealroom-co-scraper) | Scrape Dealroom.net market maps, company lookup results, live signals, and newly founded startup records. Supports… |
 | [FINN.no Jobs Scraper](actors/finn-no-jobs-scraper) | Scrape active FINN.no job listings by search filters or URL. Extract 30+ fields including full descriptions,… |
-| [Award Flight Scraper](actors/flightpoints-award-scraper) | Scrape award flight availability from Flightpoints.com and Roame.travel by route and date. Compare miles, taxes,… |
+| [Klook Scraper](actors/klook-activities-scraper) | Scrape Klook activities, tours, attractions and travel experiences from search pages or activity URLs. Extract… |
+| [CareerBuilder Scraper](actors/careerbuilder-scraper) | Scrape CareerBuilder.com job listings by search or URL. Returns title, company profile, location with coordinates,… |
 | [Flightradar24 Scraper](actors/flightradar24-live-flight-tracker) | Live aircraft positions by map area (callsign, lat/lng, altitude, speed, vertical speed, heading, squawk,… |
 | [JobTeaser Scraper](actors/jobteaser-scraper) | Scrape early-career jobs and internships from JobTeaser across Europe. Search with 15 filters or use JobTeaser URLs.… |
 | [RepVue Scraper](actors/repvue-scraper) | Scrape RepVue company profiles, RepVue Score, sales-rep reviews, and compensation by role (OTE, base, percentiles)… |
-| [CareerBuilder Scraper](actors/careerbuilder-scraper) | Scrape CareerBuilder.com job listings by search or URL. Returns title, company profile, location with coordinates,… |
+| [Sutochno.ru Scraper](actors/sutochno-ru-scraper) | Scrape Sutochno.ru short-term rentals, apartments and hotels by city, dates, guests or URL. Extract property… |
 | [Turo Scraper](actors/turo-scraper) | Collect Turo vehicles by location and trip dates or listing URLs. Get make, model, year, ratings, photos, dated… |
-| [Viator Scraper](actors/viator-com-scraper) | Collect Viator.com tour and activity results from destinations, categories, search pages, or pasted URLs. Returns… |
-| [Zomato Scraper](actors/zomato-scraper) | Scrape restaurants and reviews from zomato.com. Get names, cuisines, ratings and votes, cost for two, address and… |
 | [AI Search Tool Scraper](actors/ai-web-search-tool) | Give your AI agents real-world knowledge. This Actor provides high-quality web, news, image, video, and book search… |
-| [AutoTrader UK Scraper](actors/autotrader) | Pull structured vehicle listings from autotrader.co.uk at scale. Search by filters or use AutoTrader URLs. Returns… |
-| [Bayt.com Scraper](actors/bayt-com-jobs-scraper) | Scrape Bayt.com job listings by keyword, country, or URL. Extract structured data including job title, company,… |
-| [Carsales.com.au Scraper](actors/carsales-au-scraper) | Scrape structured vehicle listings from Carsales.com.au from $1 per 1K results. Built to bypass the 20-page /… |
 | [JobStreet Scraper](actors/jobstreet-scraper) | Scrape JobStreet listings across Malaysia, Singapore, Indonesia, and the Philippines. Extract titles, companies,… |
 | [OpenTable Scraper](actors/opentable-reviews-scraper) | Scrape full OpenTable.com restaurant reviews by keyword, area, or restaurant profile URLs. Collect every available… |
-| [Sutochno.ru Scraper](actors/sutochno-ru-scraper) | Scrape Sutochno.ru short-term rentals, apartments and hotels by city, dates, guests or URL. Extract property… |
-| [Werk.nl Scraper](actors/werk-nl-scraper) | Scrape job vacancies from werk.nl, the official Dutch government job board by UWV. Uses werk.nl’s vacancy data… |
+| [Bayt.com Scraper](actors/bayt-com-jobs-scraper) | Scrape Bayt.com job listings by keyword, country, or URL. Extract structured data including job title, company,… |
+| [BusinessesForSale.com Scraper](actors/businessesforsale-com-scraper) | Extract businesses and franchises listed for sale on BusinessesForSale.com. Search by keywords, country, price,… |
+| [Carsales.com.au Scraper](actors/carsales-au-scraper) | Scrape structured vehicle listings from Carsales.com.au from $1 per 1K results. Built to bypass the 20-page /… |
+| [Clutch Scraper](actors/clutch-directory-scraper) | Scrape Clutch.co company directories and profiles by search or URL. Extract 40+ fields including company names,… |
 | [Deezer Scraper](actors/deezer-com-scraper) | Scrape Deezer by keyword or URL. Extract tracks, albums, artists, playlists, lyrics, radios, charts and public… |
 | [Google Maps Scraper](actors/google-maps-scraper) | Extract business data from Google Maps at scale. Get names, addresses, phone numbers, websites, ratings, reviews,… |
 | [HiPages Scraper](actors/hipages-business-scraper) | Scrape business listings from HiPages Australia by category, location, or URL. Extract business names, contact… |
 | [NHS Jobs Scraper](actors/jobs-nhs-uk-scraper) | Scrape NHS Jobs (nhs.uk) by search filters or URL. Extract 50+ fields including job titles, pay bands, salaries,… |
+| [KKday Scraper](actors/kkday-com-scraper) | Scrape KKday travel activities by keyword, city or URL. Every row carries prices, discount, ratings, booking counts,… |
 | [mobile.de Scraper](actors/mobile-de-scraper) | Scrape mobile.de vehicle listings with 30+ fields including price, mileage, registration, power, fuel, transmission,… |
 | [Planity Scraper](actors/planity-scraper) | Scrape Planity (planity.com) beauty salons across France, including hairdressers, barbers, nail salons and spas.… |
-| [Product Hunt Scraper](actors/product-hunt-launches-scraper) | Extract producthunt.com data including products, launches, keyword search results, maker profiles, reviews,… |
 | [TIDAL Scraper](actors/tidal-catalog-scraper) | Scrape TIDAL tracks, albums, artists, playlists and public mixes by search phrase or URL. Extract structured… |
+| [Viator Scraper](actors/viator-com-scraper) | Collect Viator.com tour and activity results from destinations, categories, search pages, or pasted URLs. Returns… |
+| [Werk.nl Scraper](actors/werk-nl-scraper) | Scrape job vacancies from werk.nl, the official Dutch government job board by UWV. Uses werk.nl’s vacancy data… |
 | [Wolt Scraper](actors/wolt-restaurants-scraper) | Scrape Wolt restaurants and full menus by city or URL. Extract 60+ fields including restaurant names, addresses, GPS… |
-| [AI Agent Web Fetcher Scraper](actors/ai-fetch-python) | An advanced web fetcher that can fetch almost all websites and convert them to LLM-friendly Markdown format. Perfect… |
+| [Zomato Scraper](actors/zomato-scraper) | Scrape restaurants and reviews from zomato.com. Get names, cuisines, ratings and votes, cost for two, address and… |
 | [Anghami Scraper](actors/anghami-catalog-scraper) | Scrape Anghami's public catalog by keyword or player URL. Rows carry their kind (song, album, artist, playlist, tag)… |
 | [Auto.ru Scraper](actors/auto-ru-scraper) | Scrape Auto.ru car listings: search by make, model, year, price, mileage, body, engine, gearbox, drive, seller and… |
 | [AutoScout24 Scraper](actors/autoscout24-scraper) | A lean, production-grade scraper for autoscout24.com. Point it at a search, get back clean JSON with 30+ fields per… |
-| [BusinessesForSale.com Scraper](actors/businessesforsale-com-scraper) | Extract businesses and franchises listed for sale on BusinessesForSale.com. Search by keywords, country, price,… |
+| [AutoTrader UK Scraper](actors/autotrader) | Pull structured vehicle listings from autotrader.co.uk at scale. Search by filters or use AutoTrader URLs. Returns… |
+| [Booksy Scraper](actors/booksy-beauty-business-scraper) | Scrape Booksy beauty businesses across the US, UK and Poland by category, location or URL. Extract business… |
 | [Cars.com Scraper](actors/cars-com-scraper) | Scrape Cars.com listings by make, ZIP, radius or URL. Extract 90+ fields including prices, MSRP, payments, mileage,… |
-| [Clutch Scraper](actors/clutch-directory-scraper) | Scrape Clutch.co company directories and profiles by search or URL. Extract 40+ fields including company names,… |
+| [Computrabajo Scraper](actors/computrabajo-jobs-scraper) | Scrape Computrabajo jobs across 17 Latin American countries by keyword or URL. Extract salaries, requirements,… |
 | [Daangn Scraper](actors/daangn-scraper) | Scrape Daangn (당근) marketplace listings by keyword and region. Returns 35+ fields per item, including price, status,… |
-| [Dice.com Scraper](actors/dice-com-scraper) | Scrape tech job listings from Dice.com by keyword, filters, or URL. Extract job titles, companies, recruiter types,… |
 | [F6S Scraper](actors/f6s-directory-scraper) | Extract structured data from F6S.com. Scrape funding programs, startup accelerators, events, and jobs from a single… |
 | [Fonbet Scraper](actors/fonbet-ru-scraper) | Scrape Fonbet (fonbet.ru) sports betting events by sport, tournament, team or URL. Extract odds across all markets,… |
+| [Fresha Scraper](actors/fresha-salon-spa-scraper) | Scrape Fresha salon and spa listings: business profiles, service menus with prices and durations, opening hours,… |
 | [Gumtree.com Scraper](actors/gumtree-uk-scraper) | Scrape Gumtree.com classifieds across motors, property, jobs, services, pets and goods for sale. Extract titles,… |
-| [KKday Scraper](actors/kkday-com-scraper) | Scrape KKday travel activities by keyword, city or URL. Every row carries prices, discount, ratings, booking counts,… |
+| [Kijiji.ca Scraper](actors/kijiji-scraper) | Scrape Kijiji.ca listings across property, vehicles, jobs, electronics, furniture, services, and more. Search by… |
 | [OfferUp Scraper](actors/offerup-scraper) | Scrape OfferUp listings by keyword, location and radius. Returns 40+ fields per item: price, condition, GPS, full… |
+| [Product Hunt Scraper](actors/product-hunt-launches-scraper) | Extract producthunt.com data including products, launches, keyword search results, maker profiles, reviews,… |
 | [Songkick Scraper](actors/songkick-concert-calendar-scraper) | Scrape Songkick concert and event calendars: upcoming and past dates, venues, cities, artists, ticket availability… |
 | [Superprof Scraper](actors/superprof-tutor-scraper) | Scrape Superprof tutors by subject and location, or paste tutor URLs. One rich record per tutor: name, photo, price,… |
 | [Takealot Scraper](actors/takealot-com-scraper) | Scrape Takealot (takealot.com) South African marketplace products by keyword or URL. Extract prices, discounts,… |
-| [Vrbo Scraper](actors/vrbo-vacation-rentals-scraper) | Scrape Vrbo.com vacation rentals by location, region, GPS coordinates, property URL or ID. Extract prices,… |
-| [Wellfound Jobs Scraper](actors/wellfound-jobs-scraper) | Scrape startup jobs from Wellfound.com by keyword, location, role, or remote status. Extract job details,… |
+| [Totaljobs UK Scraper](actors/totaljobs-com-scraper) | Scrape Totaljobs.com UK job listings by keyword, location, filters or URL. Extract 40+ fields including job titles,… |
 | [Yellow NZ Scraper](actors/yellow-nz-scraper) | Scrape Yellow.co.nz (New Zealand Yellow Pages) business listings. Extract business names, addresses, phone numbers,… |
 | [2dehands & 2ememain Scraper](actors/2dehands-2ememain-scraper) | Scrape classifieds from 2dehands.be and 2ememain.be by keyword, filters, or URLs. Returns title, price, location,… |
+| [AI Agent Web Fetcher Scraper](actors/ai-fetch-python) | An advanced web fetcher that can fetch almost all websites and convert them to LLM-friendly Markdown format. Perfect… |
 | [AniList Scraper](actors/anilist-anime-manga-scraper) | Scrape AniList (anilist.co) anime and manga by keyword, URL or ID. Extract romaji, English and native titles,… |
 | [Autotrader US Scraper](actors/autotrader-com-scraper) | Scrape US car listings from Autotrader by make, model, ZIP, price, year, body style, filters, or listing URLs.… |
 | [Avito Auto Scraper](actors/avito-auto-listings-scraper) | Scrape Avito transport: used and new car listings with year, mileage, price, the site's own make facet (186 makes),… |
 | [Hot Pepper Beauty Scraper](actors/beauty-hotpepper-jp-scraper) | Scrape Japanese hair, nail, relaxation and esthetic salons from Hot Pepper Beauty (beauty.hotpepper.jp). Search by… |
-| [BetaList Scraper](actors/betalist-com-scraper) | Scrape BetaList.com startup profiles with founder and contact enrichment. Extract startup names, taglines,… |
 | [BetMGM Scraper](actors/betmgm-com-odds-scraper) | Scrape BetMGM (betmgm.com) live and upcoming sports betting odds. Extract events, moneylines, spreads, totals,… |
 | [BizQuest Scraper](actors/bizquest-scraper) | Extract business-for-sale, franchise, and asset listings from BizQuest. Search by category, US state, asking price,… |
 | [Blocket Sweden Scraper](actors/blocket-se-scraper) | Scrape Blocket, Sweden's largest marketplace: used cars, motorcycles, boats and goods with prices, specs, equipment,… |
 | [BookMyShow Scraper](actors/bookmyshow-scraper) | Scrape BookMyShow movies and live events by city, category or URL. Extract genres, languages, posters, synopsis,… |
-| [Booksy Scraper](actors/booksy-beauty-business-scraper) | Scrape Booksy beauty businesses across the US, UK and Poland by category, location or URL. Extract business… |
 | [Care for Kids Scraper](actors/careforkids-com-au-scraper) | Scrape Australia’s largest childcare directory careforkids.com.au with long day care, preschool, family day care,… |
 | [Comparably Scraper](actors/comparably-scraper) | Extract rich company data from comparably.com using company names or profile URLs. Get ratings, culture scores, CEO… |
-| [Computrabajo Scraper](actors/computrabajo-jobs-scraper) | Scrape Computrabajo jobs across 17 Latin American countries by keyword or URL. Extract salaries, requirements,… |
 | [Concert Archives Scraper](actors/concert-archives-scraper) | Scrape Concert Archives concert and tour history: past and upcoming dates, venues, cities, line-ups, tours, genres,… |
 | [Curtsy Scraper](actors/curtsy-app-scraper) | Scrape Curtsy secondhand fashion by keyword, brand, category or URL. Extract brands, sizes, listing and retail… |
+| [Dice.com Scraper](actors/dice-com-scraper) | Scrape tech job listings from Dice.com by keyword, filters, or URL. Extract job titles, companies, recruiter types,… |
 | [Dun & Bradstreet Scraper](actors/dnb-com-scraper) | Scrape Dun & Bradstreet (dnb.com) business directory by company name, country, size, role or industry. Extract… |
 | [Doc To Markdown MCP Server Scraper](actors/doc-to-markdown-mcp) | An MCP server that converts documents to clean Markdown. Convert PDFs, Word docs, Excel spreadsheets, PowerPoints,… |
 | [DraftKings Scraper](actors/draftkings-sportsbook-odds-scraper) | Scrape DraftKings Sportsbook odds, game lines, team totals, player and game props, futures, Pick6 multipliers and… |
@@ -449,7 +452,6 @@ python actors/coupang-scraper/example.py
 | [Flippa Scraper](actors/flippa-com-scraper) | Scrape Flippa listings with full enrichment, including revenue, profit, valuation multiples, traffic, business age,… |
 | [FotMob Scraper](actors/fotmob-scraper) | Pull structured football data from FotMob: match details with scores, team stats, events, lineups, player ratings,… |
 | [France Travail Scraper](actors/francetravail-fr-scraper) | Scrape France Travail job listings by keyword, location, contract, sector, salary or URL. Extract job titles,… |
-| [Fresha Scraper](actors/fresha-salon-spa-scraper) | Scrape Fresha salon and spa listings: business profiles, service menus with prices and durations, opening hours,… |
 | [Fuel Price Scraper](actors/fuel-prices-anz-scraper) | Scrape current petrol and fuel prices across Australia and New Zealand. Search by address or GPS coordinates to find… |
 | [Google Play Reviews Scraper](actors/google-play-reviews-scraper) | Collect Google Play reviews and ratings for any app across country storefronts. Search by app name or use a Google… |
 | [Gupy.io Scraper](actors/gupy-io-scraper) | Scrape Gupy.io job listings by keyword, state, city, workplace type, job type, company, PWD or feedback badge.… |
@@ -463,7 +465,6 @@ python actors/coupang-scraper/example.py
 | [JobStreet Company Scraper](actors/jobstreet-companies-reviews-scraper) | Scrape JobStreet company profiles and employee reviews across Malaysia, Singapore, Indonesia and the Philippines.… |
 | [Jora Jobs Scraper](actors/jora-jobs-scraper) | Scrape Jora.com job listings across supported countries by keyword, filters, or URL. Extract full job descriptions,… |
 | [Justia Lawyer Profiles Scraper](actors/justia-lawyer-scraper) | Scrape attorney profiles from the Justia Lawyer Directory. Extract names, contacts, office locations, practice… |
-| [Kijiji.ca Scraper](actors/kijiji-scraper) | Scrape Kijiji.ca listings across property, vehicles, jobs, electronics, furniture, services, and more. Search by… |
 | [Kleinanzeigen.de Scraper](actors/kleinanzeigen-de-scraper) | Scrape Kleinanzeigen.de ads by keyword, category, location, price, seller type, or search URL. Extract descriptions,… |
 | [Leboncoin Scraper](actors/leboncoin-fr-scraper) | Scrape Leboncoin.fr classifieds across cars, property, jobs, electronics, furniture and 35+ categories. Extract… |
 | [MyAnimeList Scraper](actors/myanimelist-scraper) | Scrape MyAnimeList anime and manga by keyword, ranking chart or URL. Extract titles, scores, ranks, members, genres,… |
@@ -481,27 +482,28 @@ python actors/coupang-scraper/example.py
 | [SEEK Company Reviews Scraper](actors/seek-companies-reviews-scraper) | Scrape SEEK Australia and New Zealand company profiles and employee reviews. Choose aggregated company data with top… |
 | [Signal NFX Scraper](actors/signal-nfx-investor-scraper) | Scrape Signal NFX (signal.nfx.com) investor profiles across 32,000+ VCs, angels and scouts. Search investor lists… |
 | [SimplyHired Scraper](actors/simplyhired-com-scraper) | Scrape active SimplyHired jobs across the US, UK, Canada, Australia, Ireland and India from $1/1K listings. Search… |
-| [Sportsbook Odds Scraper (1xBet, Melbet, Linebet, Paripulse)](actors/sportsbook-odds-scraper) | Collect live and prematch betting odds from 1xBet, Melbet, Linebet and Paripulse. Give it the brands and feeds you… |
 | [Tabelog Japan Scraper](actors/tabelog-scraper) | Scrape Tabelog (tabelog.com) restaurants in Japan by keyword, area or URL. Extract names, cuisines, ratings,… |
 | [TaskRabbit Scraper](actors/taskrabbit-tasker-scraper) | Scrape TaskRabbit tasker profiles by US city and service. Extract hourly rates, ratings, reviews, completed tasks,… |
+| [ThomasNet Scraper](actors/thomasnet-supplier-scraper) | Scrape ThomasNet suppliers and manufacturers by keyword, category, location, certification or company type, or paste… |
 | [Ticketmaster Scraper](actors/ticketmaster-event-discovery) | Scrape Ticketmaster events across the US, UK, Australia and Canada. Search concerts, sports and events by keyword,… |
 | [Timeleft Scraper](actors/timeleft-schedules-scraper) | Scrape Timeleft (timeleft.com) event schedules across 200 cities: dinners, drinks, coffees, runs, walks and brunches… |
 | [Tori.fi Scraper](actors/tori-fi-scraper) | Scrape Tori.fi, Finland's classifieds marketplace, by keyword, filters or URL. Extract listing titles, prices,… |
-| [Totaljobs UK Scraper](actors/totaljobs-com-scraper) | Scrape Totaljobs.com UK job listings by keyword, location, filters or URL. Extract 40+ fields including job titles,… |
 | [Traveloka Hotel Scraper](actors/traveloka-com-scraper) | Scrape Traveloka hotels across Singapore, Malaysia, Indonesia, Thailand, Vietnam and the Philippines: nightly… |
 | [Treatwell UK Scraper](actors/treatwell-co-uk-scraper) | Scrape Treatwell UK salons, spas and barbers by city, treatment or URL. Extract ratings, addresses, GPS coordinates,… |
 | [TrueLocal AU Directory Listings & Reviews Scraper](actors/truelocal-com-au-scraper) | Scrape TrueLocal.com.au business listings by keyword, location, or URL. Extract names, addresses, GPS coordinates,… |
 | [TrustMate.io Scraper](actors/trustmate-io-reviews-scraper) | Scrape complete company review histories from TrustMate.io. Paste company profile URLs, slugs, or domains, with… |
 | [Vinted Scraper](actors/vinted-marketplace-scraper) | Scrape Vinted across 27 country marketplaces by keyword, filters, item or seller URL. Extract prices, currencies,… |
+| [Vrbo Scraper](actors/vrbo-vacation-rentals-scraper) | Scrape Vrbo.com vacation rentals by location, region, GPS coordinates, property URL or ID. Extract prices,… |
 | [Web Scraper For Llms](actors/web-scraper-for-llms) | Stealth web scraping engine built for LLMs. Converts any web page to clean markdown or HTML |
 | [WEBTOON Scraper](actors/webtoons-com-scraper) | Scrape the WEBTOON catalog into structured data. Extract series, genres, rankings and complete episode lists,… |
 | [Wego Scraper](actors/wego-com-scraper) | Scrape Wego hotels by city or search URL. Get rates, providers, booking links, coordinates, scores, images and… |
-| [Yandex Search Scraper](actors/yandex-serp-scraper) | Scrape Yandex web, image and video search results with URLs, snippets and organic rankings for SEO and competitor… |
+| [Wellfound Jobs Scraper](actors/wellfound-jobs-scraper) | Scrape startup jobs from Wellfound.com by keyword, location, role, or remote status. Extract job details,… |
 | [Airbnb Scraper](actors/airbnb-stays-reviews-scraper) | Scrape Airbnb stays by destination or link: nightly and total price, rating breakdown, host stats, amenities, house… |
 | [AllTrails Hiking Scraper](actors/alltrails-hiking-scraper) | Scrape AllTrails, the world's largest hiking platform: trails with difficulty, length, elevation gain, route type,… |
 | [Apple App Store Scraper](actors/app-store-reviews-scraper) | Scrape Apple App Store reviews across 150+ countries by app name or URL. Extract ratings, review titles, text,… |
 | [Bandsintown Scraper](actors/bandsintown-concert-event-scraper) | Scrape Bandsintown concert and festival dates: artist tour calendars, venue profiles, ticket links, lineups, RSVP… |
 | [bet365 Odds Scraper](actors/bet365-odds-scraper) | Scrape bet365 live in-play and pre-match odds across 20+ sports. Extract fixture listings, full event betting… |
+| [BetaList Scraper](actors/betalist-com-scraper) | Scrape BetaList.com startup profiles with founder and contact enrichment. Extract startup names, taglines,… |
 | [Booking.com Scraper](actors/booking-com-scraper) | Scrape booking.com hotels, apartments, villas and hostels. Search any destination with the site's own filters (type,… |
 | [Caterer UK Scraper](actors/caterer-com-scraper) | Scrape Caterer.com UK hospitality jobs, including chef, hotel, restaurant, bar and events roles. Search by keyword,… |
 | [CWJobs UK Scraper](actors/cwjobs-scraper) | Scrape CWJobs.co.uk tech and IT job listings by keyword, location, salary, work type, date or URL. Extract job… |
@@ -523,14 +525,15 @@ python actors/coupang-scraper/example.py
 | [RemoteOK Scraper](actors/remoteok-com-scraper) | Scrape RemoteOK (remoteok.com) job listings by keyword or URL. Extract job titles, companies, locations, remote work… |
 | [Rover Pet Care Scraper](actors/rover-pet-care-scraper) | Scrape Rover.com pet-care providers: sitter search by city, rates per stay type, ratings and review history,… |
 | [Sportsbet AU Scraper](actors/sportsbet-au-scraper) | Scrape sportsbet.com.au odds: events, markets, selections and prices for AFL, NRL, soccer, cricket, tennis and more,… |
+| [Sportsbook Odds Scraper (1xBet, Melbet, Linebet, Paripulse)](actors/sportsbook-odds-scraper) | Collect live and prematch betting odds from 1xBet, Melbet, Linebet and Paripulse. Give it the brands and feeds you… |
 | [StepStone Germany Scraper](actors/stepstone-de) | Scrape StepStone.de job listings by keyword, location, filters or URL. Extract 35+ fields including job titles,… |
-| [ThomasNet Scraper](actors/thomasnet-supplier-scraper) | Scrape ThomasNet suppliers and manufacturers by keyword, category, location, certification or company type, or paste… |
 | [Trip.com Hotel Scraper](actors/trip-com-scraper) | Scrape Trip.com hotel listings by destination or URL. Extract hotel prices, room types, amenities, policies, nearby… |
 | [Trustpilot Scraper](actors/trustpilot-reviews-scraper) | Scrape Trustpilot business profiles and reviews on any country domain: TrustScore, the exact 1-5 star distribution… |
 | [TuneIn Scraper](actors/tunein-radio-podcast-scraper) | Scrape TuneIn by keyword, category, genre, location or URL. Extract stations and podcasts with artwork, genre,… |
 | [Vinted France Scraper](actors/vinted-fr-scraper) | Scrape Vinted.fr second-hand fashion listings by keyword, brand, price, condition, sort filters or URL. Extract… |
 | [WeWorkRemotely Scraper](actors/we-work-remotely-jobs-scraper) | Extract current remote job listings from weworkremotely.com. Use keyword search or WWR feed, category, and… |
 | [Yandex Maps Scraper](actors/yandex-maps-scraper) | Scrape Yandex Maps businesses and places by keyword or URL for lead generation, research and market analysis. Парсер… |
+| [Yandex Search Scraper](actors/yandex-serp-scraper) | Scrape Yandex web, image and video search results with URLs, snippets and organic rankings for SEO and competitor… |
 | [Yanolja (NOL) Scraper](actors/yanolja-com-scraper) | Scrape Yanolja (NOL), Korea's largest accommodations marketplace, by region or URL. Every row carries name, address,… |
 | [ZipRecruiter Scraper](actors/ziprecruiter-com-scraper) | Scrape ZipRecruiter jobs with titles, companies, salaries, locations, benefits, apply URLs and full descriptions.… |
 

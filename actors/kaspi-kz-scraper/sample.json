@@ -1,22 +1,68 @@
 [
   {
-    "merchantId": "178290",
-    "merchantName": "Example merchant name",
-    "logoUrl": "https://resources.cdn-kaspi.kz/example/27914.jpg",
-    "phone": "+1 555 0100",
-    "joinedAt": "2026-01-15T10:00:00Z",
+    "kind": "product",
+    "id": "083507203",
+    "productId": "372463341",
+    "title": "Example title",
+    "name": "Example name",
+    "brand": "Apple",
+    "isBrandOfficialPartner": false,
+    "brandOfficialPartner": false,
+    "category": "Example category",
+    "categoryCode": "Smartphones",
+    "categoryId": "50420",
+    "categoryPath": [
+      "Smartphones",
+      "Example category path"
+    ],
+    "breadcrumbs": [
+      "Example breadcrumbs",
+      "Example breadcrumbs"
+    ],
+    "price": 744668,
+    "salePrice": 450502,
+    "originalPrice": null,
+    "priceFormatted": "Example price formatted",
+    "priceMinusBonus": 958262,
+    "priceWithBonus": 668239,
+    "bonusAmount": 23856,
+    "bonusKzt": 42914,
+    "currency": "KZT",
+    "creditMonthlyPrice": 89924,
+    "monthlyInstallmentAmount": 12718,
+    "monthlyInstallment": {
+      "id": 92,
+      "installment": true,
+      "formattedPerMonth": "Example formatted per month"
+    },
+    "installmentMonths": 35,
+    "loanAvailable": true,
+    "inStock": true,
+    "stockCount": 4,
+    "deliveryDuration": "TODAY",
+    "city": "Almaty",
+    "cityId": "466200369",
+    "cityName": "Example city name",
+    "image": "https://resources.cdn-kaspi.kz/example/38877.jpg",
+    "images": [
+      "https://resources.cdn-kaspi.kz/example/5499.jpg",
+      "https://resources.cdn-kaspi.kz/example/1962.jpg"
+    ],
+    "galleryImages": [
+      {
+        "small": "https://resources.cdn-kaspi.kz/example/23179.jpg",
+        "medium": "https://resources.cdn-kaspi.kz/example/25737.jpg",
+        "large": "https://resources.cdn-kaspi.kz/example/98876.jpg"
+      },
+      {
+        "small": "https://resources.cdn-kaspi.kz/example/37294.jpg",
+        "medium": "https://resources.cdn-kaspi.kz/example/85956.jpg",
+        "large": "https://resources.cdn-kaspi.kz/example/88430.jpg"
+      }
+    ],
     "rating": 5.44,
-    "ratingZonePercentage": 5.68,
-    "reviewsCount": 1067,
-    "salesCountRounded": 33225,
-    "tier": "TOP",
-    "cancelledPercentage": 0.73,
-    "returnedPercentage": 0.06,
-    "lateDeliveryPercentage": 0.04,
-    "shopInShop": "AVAILABLE",
-    "legalAddress": "Example legal address: mock text standing in for the real value. Same field and type, made-up content.",
-    "profileUrl": "https://kaspi.kz/example/12741",
-    "profileStatus": "ok",
-    "recordType": "merchant"
+    "avgRating": 3.72,
+    "reviewsQuantity": 7723,
+    "reviewsCount": 46067
   }
 ]

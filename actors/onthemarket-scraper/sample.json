@@ -1,7 +1,7 @@
 [
   {
     "recordType": "property",
-    "id": "51593393",
+    "id": "90201743",
     "url": "https://www.onthemarket.com/example/97228",
     "channel": "FOR-SALE",
     "propertyTitle": "Example property title",
@@ -11,10 +11,10 @@
     "bathrooms": 4,
     "displayPrice": "Example display price",
     "shortPrice": "Example short price",
-    "price": 823376,
-    "priceQualifier": "Example price qualifier",
-    "latitude": 59.25,
-    "longitude": 0.06,
+    "price": 2623376,
+    "priceQualifier": null,
+    "latitude": 59.33,
+    "longitude": -0.16,
     "mainLabel": "Example main label",
     "daysSinceAddedReduced": "Example days since added reduced",
     "feesLabel": null,

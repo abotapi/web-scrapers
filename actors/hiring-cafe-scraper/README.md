@@ -77,26 +77,34 @@ Full details on the [scraper page](https://apify.com/abotapi/hiring-cafe-scraper
 | `job_information` | object |
 | `v5_processed_job_data` | object |
 | `v5_processed_company_data` | object |
+| `_geoloc` | list |
 | `job_title` | string |
 | `employment_types` | list |
+| `role_type` | string |
+| `job_category` | string |
+| `seniority` | string |
 | `workplace_type` | string |
 | `location` | string |
+| `employer_type` | string |
 | `salary_currency` | string |
 | `posted_at` | string |
 | `company_name` | string |
+| `company_website` | string |
 | `company_tagline` | string |
-| `salary_min` | integer |
-| `salary_max` | integer |
-| `salary_frequency` | string |
+| `company_industry` | string |
+| `min_years_experience` | integer |
+| `education_required` | list |
 | `technical_tools` | list |
-| `yearly_min_compensation` | integer |
-| `yearly_max_compensation` | integer |
+| `languages` | list |
+| `security_clearance` | string |
+| `physical_requirements` | object |
+| `company_employees` | integer |
+| `company_founded` | integer |
+| `company_hq_country` | string |
+| `company_funding` | object |
+| `company_stock` | object |
+| `views_on_site` | integer |
 | `workplace_cities` | list |
-| `workplace_states` | list |
-| `workplace_countries` | list |
-| `core_job_title` | string |
-| `requirements_summary` | string |
-| `detailFetched` | boolean |
 
 ---
 

@@ -76,7 +76,7 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `images` | list |
 | `thumbnailImage` | string |
 | `sponsored` | boolean |
-| `promoLabel` | string |
+| `promoLabel` | null |
 | `searchMode` | string |
 | `originalAsin` | string |
 | `loadedCountryCode` | string |

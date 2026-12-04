@@ -12,7 +12,7 @@
     "isExclusiveList": false,
     "isUnderOffer": false,
     "daysOnMarket": "Example days on market",
-    "daysOnHomely": 3,
+    "daysOnHomely": 39,
     "isNew": false,
     "price": {
       "display": "Example display",
@@ -54,11 +54,16 @@
     ],
     "videos": [],
     "externalLinks": [],
-    "inspections": [],
+    "inspections": [
+      {
+        "startsOn": "2026-01-15T10:00:00Z",
+        "endsOn": null
+      }
+    ],
     "auction": null,
     "landFeatures": null,
     "slugs": {},
-    "nextInspection": null,
+    "nextInspection": "Example next inspection",
     "soldOn": null,
     "soldPrice": "Example sold price",
     "soldPriceValue": null,

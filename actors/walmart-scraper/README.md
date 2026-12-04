@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/walmart-scraper?utm
 | `shortDescription` | null |
 | `imageUrl` | string |
 | `price` | integer |
-| `wasPrice` | integer |
+| `wasPrice` | null |
 | `priceRangeLow` | integer |
 | `priceRangeHigh` | null |
 | `currency` | string |

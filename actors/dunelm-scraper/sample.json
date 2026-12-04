@@ -60,7 +60,7 @@
         "name": "Example name",
         "price": 795,
         "originalPrice": null,
-        "inStock": true,
+        "inStock": false,
         "options": {
           "colour": "Example colour",
           "curtainLining": "Example curtain lining",

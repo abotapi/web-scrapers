@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/extra-com-scraper?u
 | `price` | integer |
 | `wasPrice` | integer |
 | `currency` | string |
-| `discountPercentage` | integer |
+| `discountPercentage` | float |
 | `installmentAmount` | float |
 | `cashbackValue` | null |
 | `availability` | string |

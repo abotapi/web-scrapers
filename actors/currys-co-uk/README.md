@@ -37,6 +37,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~currys-co-uk/run-sync-get
 | `maxPages` | integer | Max pages per search |
 | `maxListings` | integer | Max total products |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -53,10 +59,10 @@ Full details on the [scraper page](https://apify.com/abotapi/currys-co-uk?utm_so
 | `url` | string |
 | `title` | string |
 | `brand` | string |
-| `price` | integer |
-| `wasPrice` | float |
-| `discount` | float |
-| `discountPercent` | float |
+| `price` | float |
+| `wasPrice` | null |
+| `discount` | null |
+| `discountPercent` | null |
 | `currency` | string |
 | `availabilityStatus` | string |
 | `searchUrl` | string |
@@ -65,10 +71,10 @@ Full details on the [scraper page](https://apify.com/abotapi/currys-co-uk?utm_so
 | `ean` | string |
 | `rating` | float |
 | `reviewCount` | integer |
-| `description` | string |
+| `description` | null |
 | `images` | list |
 | `specs` | list |
-| `priceValidUntil` | string |
+| `priceValidUntil` | null |
 | `carePlans` | list |
 | `financeOptions` | list |
 | `scrapedAt` | string |

@@ -1,17 +1,17 @@
 [
   {
-    "advertId": "317944546357848",
+    "advertId": "392061040077217",
     "url": "https://www.autotrader.co.uk/example/14184",
     "channel": "cars",
     "title": "Example title",
     "subTitle": "Example sub title",
-    "attentionGrabber": null,
+    "attentionGrabber": "Example attention grabber",
     "make": "BMW",
     "model": "Example model",
     "vehicleCategory": "car",
     "year": 7623,
     "condition": "used",
-    "mileage": 895633,
+    "mileage": 85633,
     "price": 3166,
     "priceFormatted": "Example price formatted",
     "priceIndicator": "NOANALYSIS",
@@ -41,14 +41,14 @@
       "https://m.atcdn.co.uk/example/56937.jpg",
       "https://m.atcdn.co.uk/example/49173.jpg"
     ],
-    "numberOfImages": 1,
+    "numberOfImages": 10,
     "badges": [
       {
-        "type": "MILEAGE",
+        "type": "Example type",
         "text": "Example text"
       },
       {
-        "type": "REGISTERED_YEAR",
+        "type": "MILEAGE",
         "text": "Example text"
       }
     ]

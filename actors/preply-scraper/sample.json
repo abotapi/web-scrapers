@@ -1,13 +1,13 @@
 [
   {
-    "id": 3924986,
+    "id": 54986,
     "position": 7,
     "publicUrl": "https://preply.com/example/93417",
     "canonicalUrl": "https://preply.com/example/23828",
     "fullName": "Example full name",
     "firstName": "Example first name",
     "avatarUrl": "https://avatars.preply.com/example/93472.jpg",
-    "isOnline": false,
+    "isOnline": true,
     "lastSeen": "2026-01-15T10:00:00Z",
     "dateJoined": "2026-01-15T10:00:00Z",
     "timezone": "Example timezone",
@@ -28,20 +28,20 @@
         "description": "Example description"
       },
       {
-        "name": "Example name",
+        "name": "speaks_shared_language_b0",
         "title": "Example title",
-        "description": "Example description"
+        "description": null
       }
     ],
-    "averageScore": 1,
+    "averageScore": 4.52,
     "lessonRatingAverageScore": 8,
-    "numberReviews": 80,
+    "numberReviews": 440,
     "activeStudentsCount": 40,
-    "totalLessons": 793,
-    "yearsOfExperience": 55,
-    "preplyTenureYears": 0,
-    "responseTime": 1.65,
-    "lessonsBookedLast48h": 6,
+    "totalLessons": 27793,
+    "yearsOfExperience": 1,
+    "preplyTenureYears": 3,
+    "responseTime": 4.12,
+    "lessonsBookedLast48h": 69,
     "recentLeadsAmount": 2,
     "hasAvailability": true,
     "price": 33,
@@ -53,14 +53,18 @@
         "alias": "english",
         "name": "Example name",
         "languageCode": "en",
-        "topLessonsBadge": null,
+        "topLessonsBadge": "TOP_5",
         "retentionTier": null,
-        "retentionTypicalLessons": null,
-        "popularityBookings": null,
-        "popularityWindowHours": null
+        "retentionTypicalLessons": 69,
+        "popularityBookings": 15,
+        "popularityWindowHours": 27
       }
     ],
-    "subjectPopularityNudge": null,
-    "topLessonsBadge": null
+    "subjectPopularityNudge": {
+      "alias": "english",
+      "numberOfRecentBookings": 42,
+      "windowHours": 99
+    },
+    "topLessonsBadge": "TOP_5"
   }
 ]

@@ -1,6 +1,6 @@
 # Carrefour UAE Scraper
 
-Scrape Carrefour UAE (carrefouruae.com) products in English and Arabic: prices, discounts, promotions, stock, barcodes, ingredients, nutrition, origin, images and categories. Search by keyword or category, or paste search, category, product and sitemap links.
+Scrape Carrefour UAE (carrefouruae.com) products in English and Arabic. Extract prices, discounts, promotions, stock, barcodes, ingredients, nutrition, origin, images and categories. Search by keyword, category or URL, including product, search and sitemap links.
 
 **[Open Carrefour UAE Scraper on Apify](https://apify.com/abotapi/carrefouruae-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

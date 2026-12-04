@@ -90,7 +90,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bol-com-scraper?utm
 | `originalPrice` | integer |
 | `savingsAmount` | integer |
 | `savingsPercent` | null |
-| `promoLabel` | string |
+| `promoLabel` | null |
 | `specialsCategory` | null |
 | `condition` | string |
 | `availability` | string |

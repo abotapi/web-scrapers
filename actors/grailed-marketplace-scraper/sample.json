@@ -1,8 +1,8 @@
 [
   {
-    "recordId": "722019535",
+    "recordId": "901149020",
     "rowType": "product",
-    "listingId": "635987439",
+    "listingId": "090911846",
     "url": "https://www.grailed.com/example/62560",
     "title": "Example title",
     "createdAt": "2026-01-15T10:00:00Z",
@@ -20,7 +20,7 @@
     "sold": false,
     "soldAt": null,
     "soldPrice": 0,
-    "size": "s",
+    "size": "l",
     "condition": "is_used",
     "conditionLabel": "Used",
     "category": "outerwear",
@@ -29,9 +29,7 @@
     "color": "blue",
     "location": "Example location",
     "strata": "hype",
-    "styles": [
-      "streetwear"
-    ],
+    "styles": [],
     "badges": [],
     "buyNow": true,
     "makeOffer": true,
@@ -44,37 +42,37 @@
         "enabled": true
       },
       "ca": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "uk": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "eu": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "asia": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "au": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       },
       "other": {
-        "amount": 76,
-        "enabled": true
+        "amount": 0,
+        "enabled": false
       }
     },
-    "heat": 5055.33,
-    "measurementCount": 0,
+    "heat": 5109.67,
+    "measurementCount": 5,
     "sellerAvatarUrl": "https://media-assets.grailed.com/example/76414.jpg",
     "followerCount": 20,
-    "sellerId": 16673479,
+    "sellerId": 7673479,
     "sellerUsername": "Example seller username",
     "sellerUrl": "https://www.grailed.com/example/36439",
-    "sellerRating": null
+    "sellerRating": 3
   }
 ]

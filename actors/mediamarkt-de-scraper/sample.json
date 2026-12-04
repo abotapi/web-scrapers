@@ -11,7 +11,7 @@
     ],
     "category": "Example category",
     "url": "https://www.mediamarkt.de/example/33732",
-    "rating": 5.13,
+    "rating": 5.07,
     "reviewCount": 38,
     "isMarketplace": false,
     "price": 637,
@@ -22,11 +22,19 @@
     "isOnSpecial": true,
     "strikePriceType": "RRP",
     "shippingCost": 0,
-    "installment": null,
+    "installment": {
+      "__typename": "Example __typename",
+      "duration": 62,
+      "finalRate": null,
+      "interestEffective": 9.27,
+      "interestNominal": 13.2,
+      "interestTotal": 64.56,
+      "monthlyRate": 31.75,
+      "totalAmount": 720.88
+    },
     "image": "https://assets.mmsrg.com/example/96984.jpg",
     "images": [
-      "https://assets.mmsrg.com/example/62822.jpg",
-      "https://assets.mmsrg.com/example/10111.jpg"
+      "https://assets.mmsrg.com/example/62822.jpg"
     ],
     "onlineAvailable": true,
     "availabilityStatus": "AVAILABLE",
@@ -37,17 +45,17 @@
     "imageUrl": "https://assets.mmsrg.com/example/98166.jpg",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "reviews": {
-      "averageRating": 3.91,
+      "averageRating": 3.86,
       "totalReviewCount": 63,
       "items": [
         {
-          "id": "9251009659",
+          "id": "6019363520",
           "rating": 3,
           "title": "Example title",
-          "text": "Example text",
+          "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
           "date": "2026-01-15T10:00:00Z",
           "isVerifiedPurchaser": true,
-          "reviewerName": "sani060",
+          "reviewerName": "Example reviewer name",
           "syndicationSource": null
         }
       ]

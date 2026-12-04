@@ -1,7 +1,7 @@
 [
   {
     "code": "935946",
-    "productCode": "6223420571061",
+    "productCode": "7798111592123",
     "name": "Example name",
     "url": "https://www.thegioididong.com/example/8691",
     "brand": "Apple",
@@ -14,11 +14,11 @@
     "imageUrl": "https://cdn.tgdd.vn/example/21687.jpg",
     "label": null,
     "price": 72729634,
-    "originalPrice": 54709660,
-    "discount": "Example discount",
-    "discountPercent": 2,
-    "savings": 1456855,
-    "isOnSpecial": true,
+    "originalPrice": null,
+    "discount": null,
+    "discountPercent": null,
+    "savings": null,
+    "isOnSpecial": false,
     "searchQuery": "Example search query",
     "searchMode": "search",
     "source": "Example source",
@@ -88,7 +88,7 @@
     ],
     "sku": "6487982005096",
     "categoryPath": [
-      "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example category path",
       "Example category path"
     ],
     "productId": "434953",

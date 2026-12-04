@@ -3,6 +3,7 @@
     "type": "listing",
     "id": "id48964162",
     "listingId": "id98085080",
+    "propertyId": "id78033595",
     "url": "https://homes.co.nz/example/88940",
     "canonicalUrl": "https://homes.co.nz/example/39518",
     "listingDetailUrl": "https://homes.co.nz/example/93232",
@@ -26,13 +27,13 @@
     "addressParts": {
       "full": "Example full",
       "suburb": "Example suburb",
-      "city": "Wellington"
+      "city": "WELLINGTON"
     },
     "bedrooms": 6,
     "bathrooms": 1,
     "carSpaces": 0,
-    "floorArea": 0,
-    "landArea": 848,
+    "floorArea": 97,
+    "landArea": 0,
     "latitude": -32.21,
     "longitude": 122.34,
     "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/25457.jpg",
@@ -60,7 +61,6 @@
     ],
     "media": [],
     "mediaCount": 0,
-    "openHomes": [],
-    "openHomeCount": 0
+    "openHomes": []
   }
 ]

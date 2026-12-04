@@ -59,10 +59,10 @@ Full details on the [scraper page](https://apify.com/abotapi/anilist-anime-manga
 | `titleNative` | string |
 | `format` | string |
 | `status` | string |
-| `episodes` | integer |
+| `episodes` | null |
 | `chapters` | null |
 | `volumes` | null |
-| `durationMin` | integer |
+| `durationMin` | null |
 | `averageScore` | integer |
 | `meanScore` | integer |
 | `popularity` | integer |
@@ -71,10 +71,10 @@ Full details on the [scraper page](https://apify.com/abotapi/anilist-anime-manga
 | `countryOfOrigin` | string |
 | `isAdult` | boolean |
 | `description` | string |
-| `season` | string |
-| `seasonYear` | integer |
+| `season` | null |
+| `seasonYear` | null |
 | `startDate` | string |
-| `endDate` | string |
+| `endDate` | null |
 | `studios` | list |
 | `nextAiringEpisode` | null |
 | `nextAiringAt` | null |
@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/anilist-anime-manga
 | `coverUrl` | string |
 | `anilistUrl` | string |
 | `genresText` | string |
-| `studiosText` | string |
+| `studiosText` | null |
 | `synonyms` | list |
 | `source` | string |
 | `hashtag` | string |

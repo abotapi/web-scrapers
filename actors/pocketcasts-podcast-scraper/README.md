@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pocketcasts-podcast
 | `description` | string |
 | `descriptionHtml` | string |
 | `category` | string |
-| `explicit` | null |
+| `explicit` | boolean |
 | `showType` | string |
 | `audioOnly` | boolean |
 | `isPrivate` | boolean |
@@ -85,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pocketcasts-podcast
 | `genres` | list |
 | `primaryGenre` | string |
 | `country` | null |
-| `contentRating` | null |
+| `contentRating` | string |
 | `releaseDate` | string |
 | `searchTerm` | string |
 | `chartRank` | null |

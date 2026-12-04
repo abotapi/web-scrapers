@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cainz-com-scraper?u
 | `department_code` | string |
 | `line_code` | string |
 | `class_code` | string |
-| `description` | string |
+| `description` | null |
 | `supplier_code` | string |
 | `supplier_name` | string |
 | `brand_name` | null |

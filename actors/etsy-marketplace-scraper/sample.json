@@ -1,22 +1,22 @@
 [
   {
-    "listingId": "5409605244",
+    "listingId": "4766542214",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "url": "https://www.etsy.com/example/43631.jpg",
-    "shopId": "11471294",
+    "url": "https://www.etsy.com/example/43631",
+    "shopId": "49620586",
     "shopName": "Example shop name",
     "shopUrl": "https://www.etsy.com/example/11341",
     "categoryPath": [
       "Jewelry",
       "Necklaces"
     ],
-    "price": 59,
+    "price": 33.05,
     "currency": "USD",
-    "originalPrice": 642,
+    "originalPrice": 41.13,
     "discountPercentage": 20,
     "onSale": true,
     "availability": "in_stock",
-    "quantityAvailable": 3855,
+    "quantityAvailable": 255,
     "images": [
       "https://i.etsystatic.com/example/33521.jpg",
       "https://i.etsystatic.com/example/25172.jpg"
@@ -25,7 +25,7 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionHTML": "Example description h t m l: mock text standing in for the real value. Same field and type, made-up content.",
     "listedOn": "2026-01-15",
-    "favorites": 20276,
+    "favorites": 476,
     "highlights": [
       "Example highlights",
       "Example highlights"
@@ -39,32 +39,35 @@
       "addressCountry": "Example address country",
       "addressRegion": "Example address region"
     },
-    "rating": 6.17,
-    "reviewCount": 66526,
+    "rating": 9,
+    "reviewCount": 7,
     "ratingBreakdown": {
-      "itemQuality": 3.92,
-      "shipping": 3.82,
-      "customerService": 2,
-      "buyersRecommend": 41
+      "itemQuality": 8,
+      "shipping": 9,
+      "customerService": 2.23
     },
     "reviews": [
       {
-        "reviewId": "4464629687",
-        "reviewAuthor": "id50374388",
+        "reviewId": "7912282008",
+        "reviewAuthor": "Example review author",
         "reviewRating": 5,
         "reviewDate": "Example review date",
         "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewPhotos": [],
+        "reviewPhotos": [
+          "https://i.etsystatic.com/example/31649.jpg"
+        ],
         "reviewHelpfulCount": null,
         "reviewVariantContext": null
       },
       {
-        "reviewId": "2921121483",
-        "reviewAuthor": "Example review author",
+        "reviewId": "3220843960",
+        "reviewAuthor": null,
         "reviewRating": 9,
-        "reviewDate": "Example review date",
-        "reviewBody": "Example review body",
-        "reviewPhotos": [],
+        "reviewDate": null,
+        "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewPhotos": [
+          "https://i.etsystatic.com/example/69238.jpg"
+        ],
         "reviewHelpfulCount": null,
         "reviewVariantContext": null
       }
@@ -74,11 +77,11 @@
         "name": "Example name",
         "options": [
           {
-            "variationId": "0451024224",
+            "variationId": "0888590802",
             "label": "Example label"
           },
           {
-            "variationId": "4653824467",
+            "variationId": "2811901085",
             "label": "Example label"
           }
         ]
@@ -87,11 +90,11 @@
         "name": "Example name",
         "options": [
           {
-            "variationId": "5526150503",
+            "variationId": "3656273370",
             "label": "Example label"
           },
           {
-            "variationId": "2253239862",
+            "variationId": "1148017910",
             "label": "Example label"
           }
         ]

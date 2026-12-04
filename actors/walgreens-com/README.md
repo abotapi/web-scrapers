@@ -1,8 +1,8 @@
-# Walgreens Products & Reviews Scraper
+# Walgreens Scraper
 
-Scrape Walgreens products by keyword, category or product URL. Extract prices, promotions, availability, ingredients, descriptions, product details, ratings and customer reviews in clean, structured data.
+Scrape Walgreens products by keyword, category or URL. Extract product names, prices, promotions, stock availability, ingredients, descriptions, specifications, ratings and customer reviews. Get clean, structured data for price monitoring, competitor analysis and retail market research.
 
-**[Open Walgreens Products & Reviews Scraper on Apify](https://apify.com/abotapi/walgreens-com?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Walgreens Scraper on Apify](https://apify.com/abotapi/walgreens-com?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

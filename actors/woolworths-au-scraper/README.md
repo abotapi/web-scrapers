@@ -94,11 +94,11 @@ Full details on the [scraper page](https://apify.com/abotapi/woolworths-au-scrap
 | `thumbnailImage` | string |
 | `description` | string |
 | `promoLabel` | string |
-| `promotionInfo` | string |
 | `inStorePrice` | float |
 | `inStoreIsOnSpecial` | boolean |
 | `inStoreCupPrice` | float |
 | `inStoreCupString` | string |
+| `richDescription` | string |
 
 ---
 

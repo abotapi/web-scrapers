@@ -38,7 +38,7 @@
     "characteristics": null,
     "feedbacks": [
       {
-        "id": "iqppyhhqlm0zmcinotep",
+        "id": "8yaluv6xbwc7zltm48sy",
         "createdDate": "2026-01-15T10:00:00Z",
         "updatedDate": "2026-01-15T10:00:00Z",
         "rating": 8,
@@ -46,14 +46,14 @@
         "pros": "",
         "cons": "",
         "size": "9",
-        "userName": null,
+        "userName": "Example user name",
         "answerText": "Example answer text: mock text standing in for the real value. Same field and type, made-up content.",
-        "helpfulVotes": 13,
+        "helpfulVotes": 0,
         "unhelpfulVotes": 0,
-        "photosCount": 0
+        "photosCount": 3
       },
       {
-        "id": "3udby8pt8ueysuorstj0",
+        "id": "cv6q7zxaqujvelidj4cm",
         "createdDate": "2026-01-15T10:00:00Z",
         "updatedDate": "2026-01-15T10:00:00Z",
         "rating": 3,
@@ -63,7 +63,7 @@
         "size": "8",
         "userName": "Example user name",
         "answerText": "Example answer text: mock text standing in for the real value. Same field and type, made-up content.",
-        "helpfulVotes": 0,
+        "helpfulVotes": 2,
         "unhelpfulVotes": 0,
         "photosCount": 0
       }
@@ -75,7 +75,7 @@
         "1": 9,
         "2": 0,
         "3": 1,
-        "4": 0,
+        "4": 4,
         "5": 87
       },
       "withText": 47,

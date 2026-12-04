@@ -1,7 +1,7 @@
 [
   {
     "recordType": "product",
-    "product_id": "dyaj39-2983kflih",
+    "product_id": "dyajnr-6685kmxlb",
     "product_url": "https://24h.pchome.com.tw/example/70752",
     "title": "Example title",
     "nick": "Example nick",
@@ -19,26 +19,14 @@
     "lowest_price": 19141,
     "regular_price": 42994,
     "prime_price": null,
-    "discount_pct": 2.27,
+    "discount_pct": 0.73,
     "discount_text": null,
     "currency": "TWD",
-    "rating": 3,
-    "review_count": 6,
-    "reviews": [
-      {
-        "review_id": "id41506231",
-        "rating": 3,
-        "date": "2026-01-15",
-        "text": "Example text",
-        "author": "Example author",
-        "variant": null,
-        "seller_reply": "Example seller_reply",
-        "likes": 0,
-        "photo_urls": null
-      }
-    ],
-    "reviews_delivered": 3,
-    "stock_qty": 18,
+    "rating": null,
+    "review_count": null,
+    "reviews": null,
+    "reviews_delivered": null,
+    "stock_qty": 9,
     "stock_status": "in_stock",
     "sale_status": "ForSale",
     "sale_status_code": 5,
@@ -47,11 +35,8 @@
     "is_on_sale": false,
     "is_preorder": false,
     "preorder_date": null,
-    "has_coupon": true,
-    "coupon_act_ids": [
-      "c604740",
-      "c632519"
-    ],
+    "has_coupon": false,
+    "coupon_act_ids": null,
     "category_ids": [
       "587323041096458",
       "303783281061358"
@@ -60,7 +45,7 @@
       "Example category_path",
       "APPLE"
     ],
-    "store_id": "dyaj94",
+    "store_id": "DYAJNR",
     "seller": "Example seller",
     "author": null,
     "publish_date": null

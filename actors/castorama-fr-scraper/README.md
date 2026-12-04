@@ -60,7 +60,6 @@ Full details on the [scraper page](https://apify.com/abotapi/castorama-fr-scrape
 | `discountAmount` | integer |
 | `discountPercentage` | integer |
 | `isOnSpecial` | boolean |
-| `promotionLabel` | string |
 | `sellerName` | string |
 | `soldByCastorama` | boolean |
 | `categoryPath` | list |

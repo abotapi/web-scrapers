@@ -56,8 +56,8 @@ Full details on the [scraper page](https://apify.com/abotapi/planity-scraper?utm
 | `main_type` | string |
 | `types` | string |
 | `pl_categories` | list |
-| `phone` | null |
-| `phone_number` | null |
+| `phone` | string |
+| `phone_number` | string |
 | `address` | object |
 | `street` | string |
 | `city` | string |
@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/planity-scraper?utm
 | `parent_place_id` | string |
 | `pl_status` | integer |
 | `_pl_status` | integer |
-| `campaign_sms_sender` | null |
+| `campaign_sms_sender` | string |
 | `has_availabilities` | integer |
 | `has_cm` | boolean |
 | `has_pos` | integer |

@@ -37,6 +37,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~lowes-com-scraper/run-syn
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `watchStockQuantity` | boolean | Count stock unit changes (incremental  |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -66,20 +72,20 @@ Full details on the [scraper page](https://apify.com/abotapi/lowes-com-scraper?u
 | `pickupEligible` | boolean |
 | `parcelEligible` | boolean |
 | `freeShipping` | boolean |
-| `storeNumber` | string |
+| `storeNumber` | null |
 | `marketingBullets` | list |
-| `brandId` | string |
+| `brandId` | null |
 | `groups` | list |
-| `collection` | object |
+| `collection` | null |
 | `categories` | list |
 | `merchandisingHierarchy` | object |
-| `measurements` | object |
+| `measurements` | null |
 | `guides` | list |
 | `images` | list |
 | `videos` | list |
-| `status` | string |
-| `lowesExclusive` | boolean |
-| `energyStar` | boolean |
+| `status` | null |
+| `lowesExclusive` | null |
+| `energyStar` | null |
 | `priceInfo` | object |
 | `savingsAmount` | null |
 | `savingsPercent` | null |
@@ -87,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lowes-com-scraper?u
 | `promotions` | list |
 | `inventory` | list |
 | `storeInfo` | null |
-| `barcode` | string |
+| `barcode` | null |
 
 ---
 

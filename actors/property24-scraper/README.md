@@ -74,8 +74,10 @@ Full details on the [scraper page](https://apify.com/abotapi/property24-scraper?
 | `currency` | string |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
+| `garages` | integer |
 | `parkingSpaces` | integer |
 | `floorSize` | integer |
+| `erfSize` | integer |
 | `suburbName` | string |
 | `description` | string |
 | `mainImage` | string |
@@ -102,8 +104,6 @@ Full details on the [scraper page](https://apify.com/abotapi/property24-scraper?
 | `details` | list |
 | `keyFeatures` | list |
 | `photos` | list |
-| `photoCount` | integer |
-| `listingMedia` | object |
 
 ---
 

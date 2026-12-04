@@ -80,12 +80,12 @@ Full details on the [scraper page](https://apify.com/abotapi/luluhypermarket-scr
 | `tax_rate` | integer |
 | `product_type` | string |
 | `pack_variant_type` | string |
-| `pack_size_convtobuom` | string |
-| `pack_size_label` | string |
+| `pack_size_convtobuom` | null |
+| `pack_size_label` | null |
 | `content` | string |
 | `images` | list |
 | `videos` | list |
-| `description` | null |
+| `description` | string |
 | `short_description` | string |
 | `bullet_points_1_to_6` | list |
 | `ean_list` | list |

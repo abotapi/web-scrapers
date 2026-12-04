@@ -3,7 +3,7 @@
     "code": "nbkacn33987a",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.pbtech.co.nz/example/22132",
-    "price": 1600.22,
+    "price": 1905.76,
     "originalPrice": null,
     "currency": "NZD",
     "reviewCount": 3,
@@ -18,7 +18,7 @@
       "GPU Model": "Example g p u  model",
       "Operating System": "Example operating  system"
     },
-    "promotion": "Example promotion",
+    "promotion": null,
     "imageUrl": "https://www.pbtech.co.nz/example/71492.jpg",
     "discountPercent": null,
     "searchMode": "search",
@@ -32,7 +32,7 @@
       "https://www.pbtech.co.nz/example/27369.jpg",
       "https://www.pbtech.co.nz/example/3491.jpg"
     ],
-    "basePrice": 1520.87,
+    "basePrice": 1811.26,
     "availability": "Example availability",
     "condition": "New",
     "priceValidUntil": "2026-01-15",
@@ -45,7 +45,7 @@
     "storeStock": [
       {
         "branch": "Example branch",
-        "stock": 1
+        "stock": 0
       },
       {
         "branch": "Example branch",

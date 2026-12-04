@@ -1,24 +1,24 @@
 [
   {
     "id": "id50004913",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "author": "Example author",
     "subreddit": "Example subreddit",
     "created_utc": "2026-01-15T10:00:00Z",
-    "edited_utc": null,
+    "edited_utc": "2026-01-15T10:00:00Z",
     "permalink": "https://reddit.com/example/14097",
     "url": "https://www.reddit.com/example/89067",
     "score": 1,
     "upvote_ratio": 2,
-    "num_comments": 6,
+    "num_comments": 0,
     "num_crossposts": null,
     "selftext": "Example selftext: mock text standing in for the real value. Same field and type, made-up content.",
     "post_type": "text",
     "is_nsfw": false,
     "is_spoiler": false,
-    "flair": "Example flair",
+    "flair": null,
     "total_awards": 0,
-    "has_media": true,
+    "has_media": false,
     "domain": "self.Python",
     "locked": false,
     "subreddit_subscribers": 1035024,
@@ -28,8 +28,8 @@
       "is_cake_day": false,
       "is_blocked": null,
       "profile_is_nsfw": false,
-      "icon_url": "https://styles.redditmedia.com/example/59774",
-      "snoovatar_url": null,
+      "icon_url": "https://i.redd.it/example/59774.jpg",
+      "snoovatar_url": "https://i.redd.it/example/93157.jpg",
       "attributes": {}
     },
     "awards": [],
@@ -37,9 +37,7 @@
     "video_info": null,
     "crosspost_from": null,
     "media_urls": {
-      "images": [
-        "https://external-preview.redd.it/example/76489.jpg"
-      ],
+      "images": [],
       "videos": [],
       "galleries": []
     },

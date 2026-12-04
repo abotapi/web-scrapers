@@ -37,7 +37,7 @@
     "reviews": {
       "averageRating": 5,
       "ratingCount": 33,
-      "totalReviewCount": 6,
+      "totalReviewCount": 51,
       "items": [
         {
           "rating": 2,
@@ -46,8 +46,59 @@
           "author": "Example author",
           "date": "Example date: mock text standing in for the real value. Same field and type, made-up content.",
           "verifiedPurchase": true
+        },
+        {
+          "rating": 1,
+          "title": "Example title",
+          "body": "Example body",
+          "author": "Example author",
+          "date": "Example date: mock text standing in for the real value. Same field and type, made-up content.",
+          "verifiedPurchase": true
         }
       ]
+    },
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "productId": "72377274",
+    "sku": null,
+    "name": "Example name",
+    "brand": null,
+    "category": null,
+    "breadcrumbPath": null,
+    "url": "https://www.fnac.com/example/84614",
+    "price": 2885,
+    "currency": "EUR",
+    "originalPrice": null,
+    "discountAmount": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
+    "promoLabel": null,
+    "unitPrice": null,
+    "image": "https://static.fnac-static.com/example/85021.jpg",
+    "rating": 3.78,
+    "reviewCount": 69,
+    "onlineAvailable": true,
+    "storePickupAvailable": null,
+    "condition": "new",
+    "sellerName": "Example seller name",
+    "cardCharacteristics": {
+      "Capacité de stockage": "Example capacité de stockage",
+      "Taille de l'écran (pouces)": "Example taille de l'écran (pouces)",
+      "Couleur": "Example couleur"
+    },
+    "sellerId": null,
+    "sellerType": "Example seller type",
+    "sellerLocation": "Example seller location",
+    "isRefurbished": false,
+    "conditionDetail": null,
+    "availability": "Example availability",
+    "inStock": true,
+    "reviews": {
+      "averageRating": 4.46,
+      "ratingCount": 26,
+      "totalReviewCount": 0,
+      "items": []
     },
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ssense-product-scra
 | `price` | integer |
 | `regularPrice` | integer |
 | `onSale` | boolean |
-| `discountPercent` | integer |
+| `discountPercent` | float |
 | `currency` | string |
 | `inStock` | boolean |
 | `imageUrl` | string |

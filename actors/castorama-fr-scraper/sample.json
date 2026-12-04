@@ -10,7 +10,6 @@
     "discountAmount": 85,
     "discountPercentage": 10,
     "isOnSpecial": true,
-    "promotionLabel": "Example promotion label",
     "sellerName": "Example seller name",
     "soldByCastorama": true,
     "categoryPath": [

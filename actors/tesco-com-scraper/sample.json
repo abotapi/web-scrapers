@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "product",
+    "id": "252894994",
+    "tpnc": "185690130",
+    "tpnb": "47705291",
+    "baseProductId": "89661509",
+    "gtin": "62887515991160",
+    "title": "Example title",
+    "brandName": "Example brand name",
+    "description": "Example description",
+    "status": "AvailableForSale",
+    "isForSale": true,
+    "isNew": false,
+    "price": 1.35,
+    "unitPrice": 0.57,
+    "unitOfMeasure": "litre",
+    "currency": "GBP",
+    "promotions": [],
+    "promotionText": null,
+    "clubcardPrice": null,
+    "isClubcardPrice": false,
+    "bulkBuyLimit": 22,
+    "bulkBuyLimitMessage": "Example bulk buy limit message",
+    "averageWeight": 0,
+    "productType": "SingleProduct",
+    "seller": null,
+    "restrictions": [],
+    "unavailabilityReasons": [],
+    "imageUrl": "https://digitalcontent.api.tesco.com/example/42358.jpg",
+    "images": [
+      "https://digitalcontent.api.tesco.com/example/95636.jpg"
+    ],
+    "videos": [],
+    "superDepartmentName": "Example super department name",
+    "departmentName": "Example department name",
+    "aisleName": "Example aisle name",
+    "shelfName": "Example shelf name",
+    "url": "https://www.tesco.com/example/43637",
+    "region": "UK",
+    "reviewCount": 137,
+    "overallRating": 9,
+    "reviews": [
+      {
+        "reviewId": "Example review id",
+        "reviewRating": 9,
+        "reviewRatingRange": 5,
+        "reviewSummary": "Example review summary",
+        "reviewText": "Example review text",
+        "reviewAuthorNickname": null,
+        "reviewSubmissionDateTime": "2026-01-15T10:00:00Z",
+        "reviewVerifiedBuyer": true,
+        "syndicated": false,
+        "syndicationSource": null,
+        "promotionalReview": false,
+        "sampledReview": false,
+        "status": "Approved"
+      }
+    ],
+    "listingTotal": 250
+  }
+]

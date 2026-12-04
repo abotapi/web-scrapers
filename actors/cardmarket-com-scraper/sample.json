@@ -6,18 +6,18 @@
     "game": "Example game",
     "expansion": null,
     "rarity": null,
-    "fromPrice": 0.55,
-    "imageUrl": null,
+    "fromPrice": 1.09,
+    "imageUrl": "https://product-images.s3.cardmarket.com/example/11802.jpg",
     "url": "https://www.cardmarket.com/example/69867",
     "sourceType": "search",
-    "sourceTitle": "Example source title",
+    "sourceTitle": "Charizard",
     "sourceUrl": "https://www.cardmarket.com/example/1126",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "position": 1,
     "detailFetched": true,
     "offers": [
       {
-        "offerId": "6945619700",
+        "offerId": "1318072667",
         "sellerComment": "Example seller comment",
         "sellerName": "Example seller name",
         "sellerUrl": "https://www.cardmarket.com/example/19960",
@@ -28,11 +28,11 @@
         "conditionCode": null,
         "language": null,
         "quantity": 5,
-        "price": 0.47
+        "price": 0.94
       },
       {
-        "offerId": "0114974193",
-        "sellerComment": "Example seller comment: mock text standing in for the real value. Same field and type, made-up content.",
+        "offerId": "3508290693",
+        "sellerComment": null,
         "sellerName": "Example seller name",
         "sellerUrl": "https://www.cardmarket.com/example/60300",
         "salesCount": null,
@@ -45,32 +45,118 @@
         "price": 6
       }
     ],
-    "productId": "793301",
+    "productId": "009351",
     "availableCount": 2308,
-    "priceTrend": 3.06,
-    "avg30": 3.97,
-    "avg7": 3.18,
+    "priceTrend": 2.1,
+    "avg30": 3.15,
+    "avg7": 2.43,
     "avg1": 2.29,
     "chart30d": [
       {
-        "date": "96.70.7394",
-        "price": 2.59
+        "date": "53.55.5709",
+        "price": 2.48
       },
       {
-        "date": "80.35.7344",
-        "price": 4.4
+        "date": "89.41.5777",
+        "price": 2.75
       }
     ],
     "chart14d": [
       {
-        "date": "83.64.0360",
-        "price": 3.66
+        "date": "22.56.3962",
+        "price": 2.33
       },
       {
-        "date": "44.25.5632",
-        "price": 3.09
+        "date": "60.58.8663",
+        "price": 2.82
       }
     ],
-    "offersCount": 10
+    "offersCount": 10,
+    "cardName": "Example card name",
+    "setName": null,
+    "currency": "EUR",
+    "price1dChangePct": -12.1,
+    "price7dVs30dChangePct": 0.88,
+    "rawPriceEur": 3.1
+  },
+  {
+    "id": "Example id",
+    "kind": "product",
+    "title": "Example title",
+    "game": "Example game",
+    "expansion": null,
+    "rarity": null,
+    "fromPrice": 9,
+    "imageUrl": "https://product-images.s3.cardmarket.com/example/64576.jpg",
+    "url": "https://www.cardmarket.com/example/41203",
+    "sourceType": "search",
+    "sourceTitle": "Charizard",
+    "sourceUrl": "https://www.cardmarket.com/example/86926",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "position": 4,
+    "detailFetched": true,
+    "offers": [
+      {
+        "offerId": "6203051054",
+        "sellerComment": null,
+        "sellerName": "Example seller name",
+        "sellerUrl": "https://www.cardmarket.com/example/61189",
+        "salesCount": null,
+        "availableFromSeller": null,
+        "sellerCountry": null,
+        "condition": null,
+        "conditionCode": null,
+        "language": null,
+        "quantity": 2,
+        "price": 3
+      },
+      {
+        "offerId": "9279720946",
+        "sellerComment": "Example seller comment",
+        "sellerName": "Example seller name",
+        "sellerUrl": "https://www.cardmarket.com/example/72842",
+        "salesCount": null,
+        "availableFromSeller": null,
+        "sellerCountry": null,
+        "condition": null,
+        "conditionCode": null,
+        "language": null,
+        "quantity": 5,
+        "price": 2.75
+      }
+    ],
+    "productId": "637902",
+    "availableCount": 2085,
+    "priceTrend": 2.55,
+    "avg30": 2.74,
+    "avg7": 2.9,
+    "avg1": 2.98,
+    "chart30d": [
+      {
+        "date": "21.02.5094",
+        "price": 3.1
+      },
+      {
+        "date": "61.46.2811",
+        "price": 3.33
+      }
+    ],
+    "chart14d": [
+      {
+        "date": "19.85.5915",
+        "price": 3.39
+      },
+      {
+        "date": "43.23.0483",
+        "price": 3.65
+      }
+    ],
+    "offersCount": 62,
+    "cardName": "Example card name",
+    "setName": null,
+    "currency": "EUR",
+    "price1dChangePct": 5.04,
+    "price7dVs30dChangePct": 7.21,
+    "rawPriceEur": 3.43
   }
 ]

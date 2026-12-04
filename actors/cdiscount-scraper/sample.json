@@ -8,9 +8,9 @@
     "url": "https://www.cdiscount.com/example/47306",
     "categoryPath": "17/7977/088908/96932831",
     "condition": "Example condition",
-    "price": 327.99,
+    "price": 344.39,
     "currency": "EUR",
-    "priceWithoutVAT": 360.0,
+    "priceWithoutVAT": 377.99,
     "originalPrice": null,
     "discountPercent": null,
     "discountAmount": null,
@@ -36,8 +36,8 @@
     },
     "sellerId": 218661,
     "sellerName": "Example seller name",
-    "sellerRating": 3.94,
-    "sellerRatingsCount": 59,
+    "sellerRating": 3.89,
+    "sellerRatingsCount": 599,
     "sellerSalesCount": 28069,
     "sellerCountry": "Example seller country",
     "sellerRaw": {
@@ -48,8 +48,8 @@
       "sellerPoolId": 5,
       "sellerRating": {
         "sellerId": 0,
-        "sellerRating": 3.94,
-        "totalReviewCount": 15
+        "sellerRating": 3.89,
+        "totalReviewCount": 105
       },
       "sellerSource": "Example seller source"
     },

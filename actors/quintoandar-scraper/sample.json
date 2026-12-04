@@ -5,13 +5,13 @@
     "listingId": 797765625,
     "url": "https://www.quintoandar.com.br/example/89169",
     "recordType": "listing",
-    "recordId": "286612211",
+    "recordId": "942195809",
     "sourceName": "Example source name",
     "sourceDomain": "Example source domain",
     "sourceUrl": "https://www.quintoandar.com.br/example/76646",
     "dealType": "rent",
     "transactionType": "rent",
-    "iptuPlusCondoFee": 6651,
+    "iptuPlusCondoFee": 351,
     "from_url": "https://www.quintoandar.com.br/example/53619",
     "fonte": "Example fonte",
     "source": "Example source",
@@ -38,7 +38,7 @@
     "visit_status": "ACCEPT_NEW",
     "visitStatus": "ACCEPT_NEW",
     "currency": "BRL",
-    "rent": 26576,
-    "rent_price": 57994
+    "rent": 8576,
+    "rent_price": 3994
   }
 ]

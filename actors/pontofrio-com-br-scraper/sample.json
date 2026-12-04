@@ -1,0 +1,76 @@
+[
+  {
+    "productId": "3852210",
+    "productGroupId": "609815",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Electrolux",
+    "brandId": "517",
+    "url": "https://www.pontofrio.com.br/example/5665",
+    "categoryName": "Example category name",
+    "categoryPath": [
+      "Example category path",
+      "Refrigeradores"
+    ],
+    "categoryIds": [
+      "53",
+      "31"
+    ],
+    "price": 2019.9,
+    "originalPrice": 3358.94,
+    "discountPercent": 21,
+    "discountAmount": 1131,
+    "listPrice": 2539.87,
+    "currency": "BRL",
+    "onSale": true,
+    "cashPrice": null,
+    "cashPriceLabel": null,
+    "cashDiscountPercent": null,
+    "hasPixDiscount": false,
+    "hasBoletoDiscount": false,
+    "installmentText": "Example installment text",
+    "installmentCount": 9,
+    "installmentValue": 293.32,
+    "installmentInterestFree": true,
+    "installmentOptions": [
+      {
+        "type": "Bandeira",
+        "count": 9,
+        "installmentValue": 1759.91,
+        "monthlyInterest": 0,
+        "totalPrice": 2059.9,
+        "interestFree": true,
+        "label": "Example label"
+      },
+      {
+        "type": "Bandeira",
+        "count": 5,
+        "installmentValue": 879.96,
+        "monthlyInterest": 0,
+        "totalPrice": 2339.88,
+        "interestFree": true,
+        "label": "Example label"
+      }
+    ],
+    "inStock": true,
+    "availability": {
+      "national": true,
+      "regional": false,
+      "commercial": true
+    },
+    "pickupInStore": false,
+    "deliveryEstimate": null,
+    "shippingCost": null,
+    "sellerId": "76784",
+    "sellerName": "Example seller name",
+    "sellerCount": 6,
+    "offerCount": 6,
+    "minOfferPrice": 1479.93,
+    "maxOfferPrice": 1479.93,
+    "image": "https://imgs.pontofrio.com.br/example/16428.jpg",
+    "images": [
+      "https://imgs.pontofrio.com.br/example/15244.jpg",
+      "https://imgs.pontofrio.com.br/example/61408.jpg"
+    ],
+    "videos": []
+  }
+]

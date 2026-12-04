@@ -90,7 +90,7 @@ Full details on the [scraper page](https://apify.com/abotapi/rumah123-indonesia-
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `carports` | integer |
-| `garages` | integer |
+| `garages` | null |
 | `floors` | integer |
 | `landSize` | integer |
 | `buildingSize` | integer |
@@ -98,7 +98,7 @@ Full details on the [scraper page](https://apify.com/abotapi/rumah123-indonesia-
 | `maidBathrooms` | null |
 | `certificate` | string |
 | `electricity` | string |
-| `furnishing` | string |
+| `furnishing` | null |
 | `paymentMethod` | string |
 | `isStudioType` | string |
 | `locationText` | string |

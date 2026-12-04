@@ -16,17 +16,17 @@
     "externalApplyUrl": null,
     "applyUrlIsExternal": false,
     "applyUrlDomain": "Example apply url domain",
-    "companyWebsiteUrl": "https://oneimaging.com/example/21375",
-    "companyWebsiteDomain": "oneimaging.com",
+    "companyWebsiteUrl": "https://sezzle.com/example/21375",
+    "companyWebsiteDomain": "sezzle.com",
     "companyLogoUrl": null,
-    "headquarters": null,
+    "headquarters": "Example headquarters",
     "locationText": "Example location text",
     "region": "Example region",
-    "regionSlug": "Example region slug",
+    "regionSlug": "emea-only",
     "country": null,
     "state": null,
     "isRemote": true,
-    "isWorldwide": true,
+    "isWorldwide": false,
     "jobType": null,
     "employmentType": null,
     "category": "Example category",
@@ -46,7 +46,7 @@
       "Example tags",
       "python"
     ],
-    "seniorityLevel": null,
+    "seniorityLevel": "Senior",
     "postedAt": "2026-01-15T10:00:00Z"
   }
 ]

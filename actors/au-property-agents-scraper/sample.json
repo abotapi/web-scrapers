@@ -173,20 +173,8 @@
     "reviews": [
       {
         "rating": 2,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "text": "Example text",
         "reply": null,
-        "reviewerRole": "Example reviewer role",
-        "publishDate": "2026-01-15",
-        "listing": {
-          "propertyType": "Apartment",
-          "suburb": "Example suburb",
-          "state": "NSW"
-        }
-      },
-      {
-        "rating": 5,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "reply": "Example reply: mock text standing in for the real value. Same field and type, made-up content.",
         "reviewerRole": "Example reviewer role",
         "publishDate": "2026-01-15",
         "listing": {

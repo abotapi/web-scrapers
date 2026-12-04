@@ -3,28 +3,30 @@
     "listingId": "id72412637",
     "url": "https://easyauto123.com.au/example/16729",
     "title": "Example title",
-    "make": "MITSUBISHI",
-    "model": "TRITON",
-    "variant": "GLX",
+    "make": "MAZDA",
+    "model": "CX-5",
+    "variant": "Example variant",
     "year": 2342,
     "price": 42324,
     "priceType": "DAP",
-    "state": "QLD",
+    "state": "SA",
     "location": "Example location",
-    "region": "Brisbane",
-    "siteCode": "EH",
-    "odometer": 742735,
-    "vin": "mmajrkb95ed299813",
-    "fuelType": "Diesel",
+    "region": "Adelaide",
+    "siteCode": "EM",
+    "odometer": 22735,
+    "vin": "jm3kf9wla25996593",
+    "fuelType": "Petrol",
     "transmission": "Automatic",
     "driveType": "Example drive type",
     "engineCapacity": "2.7",
     "colour": "White",
     "vehicleTypes": [
-      "UTE"
+      "Wagon",
+      "SUV"
     ],
-    "fuelConsumption": "6.1",
-    "carType": "Budget",
+    "fuelConsumption": "9.8",
+    "carType": "Example car type",
+    "banner": "Example banner",
     "status": "IN-STOCK",
     "updatedAt": "2026-01-15T10:00:00Z",
     "primaryImage": "https://steagprdinventoryaue01.blob.core.windows.net/example/79583.jpg",
@@ -40,8 +42,8 @@
         "taxIncluded": true,
         "calculationInfo": "Example calculation info",
         "displayText": "Example display text",
-        "dollarValue": 12918.13,
-        "taxValue": 1066.64
+        "dollarValue": 98719,
+        "taxValue": 3139.92
       },
       {
         "component": "SD",
@@ -49,20 +51,20 @@
         "taxIncluded": null,
         "calculationInfo": "Example calculation info",
         "displayText": "Example display text",
-        "dollarValue": 372,
-        "taxValue": 6
+        "dollarValue": 1272,
+        "taxValue": null
       }
     ],
     "storeName": "Example store name",
     "storeEmail": "user72@example.com",
     "storePhone": "+1 555 0100",
     "storeAddress": "Example store address",
-    "storeRating": 3.3,
+    "storeRating": 3.53,
     "storeRaw": {
       "addressComponents": [
         {
-          "longName": "296",
-          "shortName": "922",
+          "longName": "01",
+          "shortName": "82",
           "types": [
             "street_number"
           ]
@@ -83,7 +85,7 @@
             "close": {
               "date": "2026-01-15",
               "day": 5,
-              "time": "7793"
+              "time": "8194"
             },
             "open": {
               "date": "2026-01-15",
@@ -95,7 +97,7 @@
             "close": {
               "date": "2026-01-15",
               "day": 5,
-              "time": "3300"
+              "time": "5529"
             },
             "open": {
               "date": "2026-01-15",
@@ -104,7 +106,7 @@
             }
           }
         ],
-        "specialDays": [],
+        "specialDays": null,
         "weekdayText": [
           "Example weekday text",
           "Example weekday text"
@@ -116,8 +118,8 @@
       "friendlyName": "Example friendly name",
       "geometry": {
         "location": {
-          "lat": -32.9,
-          "lng": 177.57
+          "lat": -41.92,
+          "lng": 160.75
         }
       },
       "internationalPhoneNumber": "+1 555 0100",
@@ -130,45 +132,44 @@
           "Example weekday text"
         ]
       },
-      "placeId": "chijebmbhe9ykwsrgnenxus6nae",
+      "placeId": "chijf1l-jrzjsgor41n3mnxgs10",
       "purchaseFlow": "V1",
-      "rating": 4.36,
-      "region": "Brisbane",
+      "rating": 4.65,
+      "region": "Adelaide",
       "salesPersonEmail": "user51@example.com",
-      "siteCode": "EH",
+      "siteCode": "EM",
       "url": "https://maps.google.com/example/16729",
       "userRatingsTotal": 3919,
       "website": "https://easyauto123.com.au/example/80374",
       "state": null,
       "transportRegion": null,
       "distanceBySiteCode": {
-        "EB": 1388.99,
-        "EC": 2848.87,
-        "ED": 1286.71,
-        "EE": 6.82,
-        "EG": 440.1,
-        "EH": 0,
-        "EJ": 3294.85,
-        "EK": 891.56,
-        "EL": 3615.84,
-        "EM": 2077.67,
-        "EN": 449.4,
-        "EO": 2228.47,
-        "EQ": 3838.79,
-        "ER": 431.46,
-        "EV": 768.71,
-        "EY": 659.47,
-        "QI": 29.74,
-        "QR": 17.4,
-        "SS": 1848.39,
-        "VW": 1159.93,
-        "YS": 699.35
+        "EB": 646.69,
+        "EC": 1675.65,
+        "ED": 757.33,
+        "EE": 1303.67,
+        "EG": 857.52,
+        "EH": 1755.55,
+        "EJ": 1948.56,
+        "EK": 1378.55,
+        "EL": 2134.12,
+        "EM": 0,
+        "EN": 890.04,
+        "EO": 1441.48,
+        "EQ": 2257.13,
+        "ER": 865.51,
+        "EV": 1159.35,
+        "EY": 1322.54,
+        "QI": 1371.61,
+        "QR": 1364.13,
+        "SS": 25.29,
+        "VW": 567.14,
+        "YS": 1057.64
       }
     },
     "detailFetched": true,
     "productCategory": "USED",
     "availableSince": "Example available since: mock text standing in for the real value. Same field and type, made-up content.",
-    "ancapRating": "0",
-    "co2Emission": "348"
+    "co2Emission": "230"
   }
 ]

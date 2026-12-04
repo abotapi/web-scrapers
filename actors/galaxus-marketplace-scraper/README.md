@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/galaxus-marketplace
 | `currency` | string |
 | `oldPrice` | null |
 | `discountPercent` | null |
-| `ratingAverage` | float |
+| `ratingAverage` | integer |
 | `ratingCount` | integer |
 | `availability` | string |
 | `stock` | object |

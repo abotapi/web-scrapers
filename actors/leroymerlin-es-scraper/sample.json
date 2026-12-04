@@ -59,7 +59,7 @@
       "items": [
         {
           "rating": 5,
-          "body": "Example body",
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
           "author": "Example author",
           "date": "2026-01-15"
         }

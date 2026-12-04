@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/argos-co-uk-scraper
 | `price` | float |
 | `wasPrice` | integer |
 | `currency` | string |
-| `discountPercent` | integer |
+| `discountPercent` | float |
 | `specialOfferText` | string |
 | `avgRating` | float |
 | `reviewsCount` | integer |

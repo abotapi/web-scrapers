@@ -1,29 +1,32 @@
 [
   {
-    "productId": "11585",
-    "sku": "5059733",
+    "productId": "777745",
+    "sku": "3919355",
     "name": "Example name",
-    "brand": "LOEWE",
+    "brand": "LANCOME",
     "category": "Example category",
     "url": "https://www.druni.es/example/40775",
-    "price": 68.75,
+    "price": 38.6,
     "currency": "EUR",
-    "originalPrice": 682,
-    "discountAmount": 64.37,
-    "discountPercent": 56.17,
+    "originalPrice": 52,
+    "discountAmount": 38.76,
+    "discountPercent": 29,
     "isOnSpecial": true,
     "promoLabel": null,
     "packSizes": null,
     "onlineAvailable": true,
     "image": "https://www.druni.es/example/44639.jpg",
-    "features": [],
+    "features": [
+      "Example features",
+      "Example features"
+    ],
     "reviews": {
-      "averageRating": 5.68,
+      "averageRating": 6.32,
       "totalReviewCount": 77,
       "items": [
         {
           "rating": 1,
-          "body": "Example body",
+          "body": null,
           "author": "Example author",
           "date": "2026-01-15"
         }
@@ -34,7 +37,7 @@
     ],
     "outOfStock": false,
     "productUrl": "https://www.druni.es/example/89706",
-    "lowestPrice": 82.67,
+    "lowestPrice": 46.41,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

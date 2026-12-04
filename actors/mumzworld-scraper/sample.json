@@ -1,0 +1,76 @@
+[
+  {
+    "kind": "product",
+    "productId": "473253",
+    "sku": "zbb-bd241c-g",
+    "skus": [
+      "zbb-bd601c-g"
+    ],
+    "name": "Example name",
+    "nameAlternateLanguage": "+1 555 0100",
+    "brand": "Example brand",
+    "brandId": "86649",
+    "url": "https://www.mumzworld.com/example/19522",
+    "market": "AE",
+    "language": "en",
+    "currency": "AED",
+    "price": 557,
+    "priceMax": null,
+    "originalPrice": 531,
+    "discountPercent": 90.98,
+    "isOnSale": true,
+    "priceFormatted": "Example price formatted",
+    "originalPriceFormatted": "Example original price formatted",
+    "pricesByCurrency": {
+      "AED": 398,
+      "SAR": 233.67,
+      "KWD": 16.32,
+      "QAR": 218.94,
+      "BHD": 18.74,
+      "OMR": 17.08,
+      "USD": 69.36
+    },
+    "specialPriceFrom": "2026-01-15",
+    "specialPriceTo": "2026-01-15",
+    "inStock": true,
+    "availableInMarket": true,
+    "lowStockQuantity": null,
+    "maxSaleQuantity": 6,
+    "productType": "simple",
+    "categories": [
+      "Gear",
+      "Example categories"
+    ],
+    "categoryPath": "Example category path",
+    "categoryPaths": [
+      "Example category paths"
+    ],
+    "categoryIds": [
+      "625",
+      "213"
+    ],
+    "collections": [
+      "Example collections",
+      "Example collections"
+    ],
+    "collectionSlugs": [
+      "Example collection slugs",
+      "Example collection slugs"
+    ],
+    "ageGroups": [
+      "Example age groups",
+      "Example age groups"
+    ],
+    "gender": "Example gender",
+    "colors": [
+      "Green"
+    ],
+    "attributes": null,
+    "image": "https://www.mumzworld.com/example/56933.jpg",
+    "images": [
+      "https://www.mumzworld.com/example/63454.jpg",
+      "https://www.mumzworld.com/example/64542.jpg"
+    ],
+    "variantCount": 0
+  }
+]

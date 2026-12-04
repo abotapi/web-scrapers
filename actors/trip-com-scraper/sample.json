@@ -13,7 +13,7 @@
     "address": "Example address",
     "lat": 43.36,
     "lng": 152.34,
-    "priceCurrent": 925,
+    "priceCurrent": 25,
     "priceOriginal": 856,
     "priceTotalWithTaxes": 753,
     "discountPercent": 36,
@@ -58,13 +58,13 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "rooms": [
       {
-        "roomId": "7046993926",
+        "roomId": "8177404953",
         "roomName": "Example room name",
         "mealInfo": null,
         "cancelInfo": "Example cancel info",
         "guestCountInfo": "Example guest count info",
         "roomPrice": {
-          "current": 726,
+          "current": 96,
           "original": 776,
           "currency": "USD",
           "taxesAndFeesTotal": 977
@@ -102,9 +102,9 @@
           "https://ak-d.tripcdn.com/example/48684.jpg"
         ],
         "reviewVideos": [],
-        "reviewerNickname": "gaofeideying9445",
+        "reviewerNickname": "Example reviewer nickname",
         "reviewerRegion": "Example reviewer region",
-        "reviewerAvatarUrl": "https://ak-d.tripcdn.com/example/43738.jpg",
+        "reviewerAvatarUrl": null,
         "reviewerLevel": "Example reviewer level",
         "reviewUsefulCount": 0,
         "reviewSourceName": "Example review source name",

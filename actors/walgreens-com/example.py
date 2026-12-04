@@ -1,4 +1,4 @@
-"""Walgreens Products & Reviews Scraper: minimal example. Docs: https://apify.com/abotapi/walgreens-com
+"""Walgreens Scraper: minimal example. Docs: https://apify.com/abotapi/walgreens-com
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

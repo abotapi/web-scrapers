@@ -9,11 +9,10 @@
     "bathrooms": 6,
     "agent_name": "Example agent_name",
     "agent_verified": true,
-    "latitude": 11.73,
-    "longitude": 128.33,
+    "latitude": 11.67,
+    "longitude": 128.32,
     "agent_phone": "+1 555 0100",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "floor": 4,
     "facilities": [
       "Example facilities",
       "Example facilities"
@@ -22,11 +21,11 @@
       "https://pix.dotproperty.co.th/example/9237.jpg",
       "https://pix.dotproperty.co.th/example/69097.jpg"
     ],
-    "image_count": 52,
+    "image_count": 7,
     "og_image": "https://pix.dotproperty.co.th/example/94830.jpg",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "listing_id_text": "stueri79sqm",
-    "agent_listing_count": 94,
+    "listing_id_text": "id68322531",
+    "agent_listing_count": 2794,
     "agent_url": "https://www.dotproperty.com.ph/example/22347",
     "breadcrumbs": [
       "Example breadcrumbs",
@@ -41,8 +40,9 @@
     "property_type": "Condo",
     "operation": "sale",
     "region": "Example region",
-    "city": "Example city",
+    "city": "Mandaluyong",
     "area": "Example area",
+    "agent_location": "Example agent_location",
     "location_source": "detail_page",
     "scraped_at": "2026-01-15T10:00:00Z"
   }

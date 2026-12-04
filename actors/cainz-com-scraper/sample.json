@@ -1,7 +1,7 @@
 [
   {
     "kind": "product",
-    "product_id": "6209888540395",
+    "product_id": "4325011323247",
     "product_name": "Example product_name",
     "product_url": "https://www.cainz.com/example/49974",
     "category_id": "0621",
@@ -18,13 +18,13 @@
     ],
     "department_code": "786",
     "line_code": "343",
-    "class_code": "4630",
-    "description": "Example description",
-    "supplier_code": "364640",
+    "class_code": "2643",
+    "description": null,
+    "supplier_code": "586457",
     "supplier_name": "Example supplier_name",
     "brand_name": null,
-    "sku": "0316131838879",
-    "jan_code_gtin": "5835052392228",
+    "sku": "1904862842203",
+    "jan_code_gtin": "3553047718801",
     "price": 7092,
     "price_currency": "JPY",
     "is_on_sale": false,
@@ -37,23 +37,23 @@
       "https://imgix.cainz.com/example/32132.jpg",
       "https://imgix.cainz.com/example/69899.jpg"
     ],
-    "variation_id": "722459245365373",
+    "variation_id": "852079344301384",
     "variation_label": "Example variation_label",
     "variation_options": [
       {
-        "option_id": "88082715444367072",
+        "option_id": "34011719641609900",
         "name": "Example name",
-        "image_url": null
+        "image_url": "https://imgix.cainz.com/example/28209.jpg"
       },
       {
-        "option_id": "24767316292704243",
+        "option_id": "75949686060367409",
         "name": "Example name",
-        "image_url": null
+        "image_url": "https://imgix.cainz.com/example/32701.jpg"
       }
     ],
     "variant_product_ids": [
-      "9315211896886",
-      "2852253486609"
+      "7241361316156",
+      "0340827564964"
     ],
     "review_score": 0,
     "review_total_reviews": 0,
@@ -65,6 +65,74 @@
     "sales_end_date": null,
     "consumption_tax_rate": 98,
     "consumption_tax_category": "4",
+    "wappens_badges": []
+  },
+  {
+    "kind": "product",
+    "product_id": "5401478616899",
+    "product_name": "Example product_name",
+    "product_url": "https://www.cainz.com/example/52845",
+    "category_id": "5373",
+    "category_name": "Example category_name",
+    "category_breadcrumb": [
+      {
+        "code": "Example code",
+        "name": "Example name"
+      },
+      {
+        "code": "09",
+        "name": "Example name"
+      }
+    ],
+    "department_code": "258",
+    "line_code": "234",
+    "class_code": "6655",
+    "description": null,
+    "supplier_code": "549908",
+    "supplier_name": "Example supplier_name",
+    "brand_name": null,
+    "sku": "9870321171724",
+    "jan_code_gtin": "2317226584098",
+    "price": 2177,
+    "price_currency": "JPY",
+    "is_on_sale": false,
+    "availability_status": "InStock",
+    "store_code": "401",
+    "stock_status": "Example stock_status",
+    "stock_status_updated_at": "Example stock_status_updated_at",
+    "image_url": "https://imgix.cainz.com/example/10281.jpg",
+    "image_urls": [
+      "https://imgix.cainz.com/example/81743.jpg",
+      "https://imgix.cainz.com/example/81116.jpg"
+    ],
+    "variation_id": "835636568497374",
+    "variation_label": "Example variation_label",
+    "variation_options": [
+      {
+        "option_id": "57128823377022670",
+        "name": "Example name",
+        "image_url": "https://imgix.cainz.com/example/10281.jpg"
+      },
+      {
+        "option_id": "18970500285026060",
+        "name": "Example name",
+        "image_url": "https://imgix.cainz.com/example/30180.jpg"
+      }
+    ],
+    "variant_product_ids": [
+      "9922893544234",
+      "5765553781378"
+    ],
+    "review_score": 0,
+    "review_total_reviews": 0,
+    "review_stars": 0,
+    "origin_country_code": "JPN",
+    "product_name_kanji": "Example product_name_kanji",
+    "product_name_katakana": "Example product_name_katakana",
+    "sales_start_date": null,
+    "sales_end_date": null,
+    "consumption_tax_rate": 38,
+    "consumption_tax_category": "8",
     "wappens_badges": []
   }
 ]

@@ -86,7 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/chemistwarehouse-co
 | `transactionLimit` | null |
 | `isAdultProduct` | boolean |
 | `isGenericBrand` | boolean |
-| `quantity` | null |
+| `quantity` | integer |
 | `multipackQty` | integer |
 | `rating` | float |
 | `reviewCount` | integer |

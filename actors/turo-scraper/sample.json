@@ -1,20 +1,20 @@
 [
   {
-    "id": "1754400",
+    "id": "4358507",
     "url": "https://turo.com/example/21710",
     "title": "Example title",
-    "make": "Toyota",
-    "model": "Example model",
+    "make": "Chevrolet",
+    "model": "Blazer",
     "year": 6998,
-    "vehicleType": "CAR",
+    "vehicleType": "SUV",
     "rating": 3,
     "completedTrips": 61,
     "hostId": 28554431,
     "city": "Example city",
     "state": "CA",
     "country": "US",
-    "latitude": 32.11,
-    "longitude": -95.89,
+    "latitude": 32.04,
+    "longitude": -95.84,
     "location": {
       "address": "Example address",
       "addressLines": [
@@ -22,10 +22,10 @@
       ],
       "city": "Example city",
       "country": "US",
-      "id": 502630,
-      "latitude": 32.11,
+      "id": 77002630,
+      "latitude": 32.04,
       "locationSource": "GOOGLE",
-      "longitude": -95.89,
+      "longitude": -95.84,
       "precision": {
         "accuracy": 0.08,
         "level": "APPROXIMATE"
@@ -41,12 +41,12 @@
       }
     ],
     "averageDailyPrice": {
-      "amount": 41.1,
+      "amount": 41.33,
       "currency": "USD"
     },
-    "tripTotal": 311.5,
+    "tripTotal": 236.28,
     "currency": "USD",
-    "quotedDailyPrice": 79.69,
+    "quotedDailyPrice": 60.45,
     "quote": {
       "discountSavingsText": null,
       "includedLineItems": [
@@ -58,7 +58,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": 306.08,
+            "amount": 236.2,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -73,7 +73,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": -3.19,
+            "amount": -5.45,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -93,19 +93,19 @@
       ],
       "priceDisplayType": "TOTAL",
       "totalTripPrice": {
-        "amount": 301.84,
+        "amount": 228.95,
         "currencyCode": "USD"
       },
       "totalTripPriceBeforeDiscount": {
-        "amount": 306.08,
+        "amount": 236.2,
         "currencyCode": "USD"
       },
       "vehicleDailyPrice": {
-        "amount": 102.03,
+        "amount": 78.74,
         "currencyCode": "USD"
       },
       "vehicleDailyPriceAfterDiscount": {
-        "amount": 100.61,
+        "amount": 76.33,
         "currencyCode": "USD"
       },
       "pricingDisplay": {
@@ -160,15 +160,15 @@
     "searchVehicle": {
       "availability": null,
       "avgDailyPrice": {
-        "amount": 41.1,
+        "amount": 41.33,
         "currency": "USD"
       },
       "badges": [
         {
           "label": "Example label",
-          "type": "GREAT_DEAL",
+          "type": "ALL_STAR_HOST",
           "variant": "SUBTLE",
-          "variantRole": "SUCCESS"
+          "variantRole": "RECOMMENDATION"
         }
       ],
       "completedTrips": 61,
@@ -190,11 +190,11 @@
         "country": "US",
         "distance": {
           "unit": "MILES",
-          "value": 12.15
+          "value": 5.86
         },
         "homeLocation": {
-          "lat": 35.19,
-          "lng": -129.03
+          "lat": 35.11,
+          "lng": -128.97
         },
         "isDelivery": false,
         "locationId": null,
@@ -211,18 +211,13 @@
         "reservationDeliveryType": null,
         "state": "CA"
       },
-      "make": "Toyota",
-      "model": "Example model",
+      "make": "Chevrolet",
+      "model": "Blazer",
       "numberOfSeats": 3,
       "rating": 3,
-      "seoCategory": "CAR",
-      "tags": [
-        {
-          "label": "Example label",
-          "type": "Example type"
-        }
-      ],
-      "type": "CAR",
+      "seoCategory": "SUV",
+      "tags": [],
+      "type": "SUV",
       "year": 6998
     },
     "detail": {
@@ -242,20 +237,17 @@
       "basicCarDetails": {
         "automaticTransmission": true,
         "avActiveLabel": null,
-        "averageFuelEconomy": 49.87,
+        "averageFuelEconomy": 26.77,
         "averageFuelEconomyWithLabel": "Example average fuel economy with label",
         "batteryRange": null,
         "batteryRangeLabel": null,
         "cityFuelEconomy": 89,
-        "fuelGrade": {
-          "label": "Example label",
-          "value": "REGULAR"
-        },
+        "fuelGrade": null,
         "fuelType": {
           "label": "Example label",
-          "value": "HYBRID"
+          "value": "GASOLINE"
         },
-        "fuelTypeAndGradeLabel": "Example fuel type and grade label",
+        "fuelTypeAndGradeLabel": "Gas",
         "fuelUnit": "MILES_PER_GALLON",
         "fuelUnitLabel": "MPG",
         "highwayFuelEconomy": 44,
@@ -270,13 +262,13 @@
         "smallLuggageCapacity": 3,
         "transmissionLabel": "Automatic"
       },
-      "color": "WHITE",
+      "color": null,
       "currentVehicleProtection": {
         "companyInfo": null,
-        "deliveryOwnerFraction": 0.58,
+        "deliveryOwnerFraction": 0.65,
         "displayName": "Example display name",
-        "hostDeliveryTakeRate": 0.97,
-        "hostTakeRate": 0.99,
+        "hostDeliveryTakeRate": 1.09,
+        "hostTakeRate": 1.12,
         "insurance": null,
         "insuranceLicenseNumber": null,
         "insuranceProviderCaption": null,
@@ -285,15 +277,15 @@
         "insuranceProviderTitle": "Example insurance provider title",
         "label": "Example label",
         "location": null,
-        "vehicleProtectionLevel": "eightyplan_us_4200",
+        "vehicleProtectionLevel": "ninetyplan_us_5939",
         "website": null
       },
       "dateRangeRate": {
         "appliedDiscountUnit": "DAILY",
         "days": 8,
-        "defaultAverageDailyPrice": 41.44,
+        "defaultAverageDailyPrice": 42.54,
         "defaultAverageDailyPriceWithCurrency": {
-          "amount": 47.09,
+          "amount": 48.34,
           "currencyCode": "USD"
         },
         "interval": {
@@ -308,7 +300,7 @@
             "localTime": "15:10"
           }
         },
-        "rentalPrice": 106.32,
+        "rentalPrice": 106.89,
         "rentalPriceBeforeDiscount": 171,
         "rentalPriceBeforeDiscountWithCurrency": {
           "amount": 275,
@@ -316,7 +308,7 @@
         },
         "rentalPriceDiscountPercentage": 3,
         "rentalPriceWithCurrency": {
-          "amount": 137.01,
+          "amount": 137.75,
           "currencyCode": "USD"
         }
       },
@@ -420,10 +412,10 @@
         ],
         "city": "Example city",
         "country": "US",
-        "id": 502630,
-        "latitude": 32.11,
+        "id": 77002630,
+        "latitude": 32.04,
         "locationSource": "GOOGLE",
-        "longitude": -95.89,
+        "longitude": -95.84,
         "precision": {
           "accuracy": 0.08,
           "level": "APPROXIMATE"
@@ -464,23 +456,23 @@
       "rate": {
         "airportDeliveryFee": null,
         "airportDeliveryLocationsAndFees": [],
-        "averageDailyPrice": 29.23,
+        "averageDailyPrice": 29.38,
         "averageDailyPriceWithCurrency": {
-          "amount": 45.67,
+          "amount": 45.91,
           "currencyCode": "USD"
         },
         "customDeliveryDistance": null,
         "customDeliveryDistanceWithUnit": null,
         "customDeliveryFee": null,
-        "daily": 28.87,
+        "daily": 29.02,
         "dailyDistance": {
-          "scalar": null,
+          "scalar": 279,
           "unit": "MI",
-          "unlimited": true
+          "unlimited": false
         },
-        "dailyMileage": null,
+        "dailyMileage": 996,
         "excessFeePerDistance": {
-          "amount": 0,
+          "amount": 0.19,
           "currencyCode": "USD"
         },
         "homeLocationFee": "Example home location fee",
@@ -547,10 +539,10 @@
           "verified": false
         },
         "listingCreatedTime": 8884800416517,
-        "make": "Toyota",
+        "make": "Chevrolet",
         "marketAreaId": null,
         "marketCountry": "US",
-        "model": "Example model",
+        "model": "Blazer",
         "name": "Example name",
         "registration": {
           "insuranceCardUrl": "https://help.turo.com/example/75232",
@@ -558,8 +550,8 @@
           "regionRequired": true,
           "state": "CA"
         },
-        "trim": "SE",
-        "type": "CAR",
+        "trim": "LT",
+        "type": "SUV",
         "url": "https://turo.com/example/21710",
         "vin": null,
         "year": 6998,
@@ -584,7 +576,7 @@
       }
     },
     "host": {
-      "approvedToDrive": false,
+      "approvedToDrive": true,
       "bio": {
         "employment": "",
         "home": "",
@@ -624,10 +616,10 @@
           ],
           "city": "Example city",
           "country": "US",
-          "id": 502630,
-          "latitude": 32.11,
+          "id": 77002630,
+          "latitude": 32.04,
           "locationSource": "GOOGLE",
-          "longitude": -95.89,
+          "longitude": -95.84,
           "precision": {
             "accuracy": 0.08,
             "level": "APPROXIMATE"
@@ -641,22 +633,22 @@
         "month": 2,
         "year": 6998
       },
-      "numberOfRatingsFromCarOwners": 0,
+      "numberOfRatingsFromCarOwners": 6,
       "numberOfRatingsFromRenters": 457,
-      "numberOfRentalsFromCarOwners": 0,
+      "numberOfRentalsFromCarOwners": 3,
       "numberOfRentalsFromRenters": 537,
       "ratingsFromCarOwners": {
-        "overall": null,
-        "overallRatingToHundredth": null
+        "overall": 7,
+        "overallRatingToHundredth": 2
       },
       "ratingsFromRenters": {
         "overall": 7,
         "overallRatingToHundredth": 6.06
       },
-      "responseRate": 191,
+      "responseRate": 11,
       "responseTime": {
-        "unit": "MINUTE",
-        "value": 0
+        "unit": "HOUR",
+        "value": 8
       },
       "verifications": [
         {
@@ -678,7 +670,7 @@
         "rating": 3,
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "date": "2026-01-15",
-        "time": "28:04",
+        "time": "68:21",
         "dateEpochMillis": 1082320090509,
         "autoPosted": false,
         "reviewer": {
@@ -693,13 +685,13 @@
     "reviewsStatus": "complete",
     "availability": null,
     "avgDailyPrice": {
-      "amount": 41.1,
+      "amount": 41.33,
       "currency": "USD"
     },
     "imageUrl": "https://images.turo.com/example/26496.jpg",
     "isAllStarHost": true,
     "isFavoritedBySearcher": false,
     "isNewListing": false,
-    "seoCategory": "CAR"
+    "seoCategory": "SUV"
   }
 ]
