@@ -2,7 +2,7 @@
   {
     "searchMode": "search",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "productId": "104742662142125611081753",
+    "productId": "963517443476591030772855",
     "title": "Example title",
     "brand": "Example brand",
     "url": "https://www.mistore.jp/example/75112",
@@ -11,21 +11,20 @@
     "priceMin": 71108,
     "priceMax": 84766,
     "currency": "JPY",
-    "onSale": false,
+    "onSale": true,
     "inStock": true,
     "colorCodes": [
-      "94389409843096033678",
-      "39627431006564288735"
+      "83494969642285754983"
     ],
     "badgeCodes": [
-      "1057082",
-      "0872343"
+      "9096525",
+      "7521099"
     ],
     "saleStartsAt": "2026-01-15T10:00:00Z",
-    "saleEndsAt": null,
+    "saleEndsAt": "2026-01-15T10:00:00Z",
     "cardholderOnly": false,
     "digitalProduct": null,
-    "brandCode": "230388",
+    "brandCode": "687329",
     "brandUrl": "https://www.mistore.jp/example/77284",
     "sku": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -44,38 +43,149 @@
     "videos": [],
     "variants": [
       {
-        "variantId": "118373902359082619289034",
-        "color": "Example color",
-        "colorCode": "32",
+        "variantId": "311911679911660989106733",
+        "color": "CAMEL",
+        "colorCode": "41",
         "size": null,
         "sizeCode": null,
-        "barcode": "6491705708932",
+        "barcode": "4446819881805",
         "price": 61773,
         "originalPrice": null,
         "discountPercent": null,
         "currency": "JPY",
         "stock": 13,
         "inStock": true,
-        "onSale": false,
+        "onSale": true,
         "image": "https://isetan.scene7.com/example/74418.jpg",
+        "saleStartsAt": "2026-01-15T10:00:00Z",
+        "saleEndsAt": "2026-01-15T10:00:00Z"
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Example name",
+        "value": "Example value"
+      },
+      {
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ],
+    "allergens": [],
+    "giftOptions": [
+      {
+        "name": "Example name",
+        "available": false,
+        "note": "Example note"
+      },
+      {
+        "name": "Example name",
+        "available": false,
+        "note": "Example note"
+      }
+    ],
+    "paymentMethods": [
+      "Example payment methods",
+      "Example payment methods"
+    ],
+    "badges": [],
+    "notices": [
+      "Example notices",
+      "Example notices: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Example name",
+        "url": "https://www.mistore.jp/example/75112"
+      },
+      {
+        "name": "Example name",
+        "url": "https://www.mistore.jp/example/98248"
+      }
+    ],
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "topCategory": "Example top category"
+  },
+  {
+    "searchMode": "search",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "productId": "117048981063325798355628",
+    "title": "Example title",
+    "brand": "Example brand",
+    "url": "https://www.mistore.jp/example/79599",
+    "image": "https://isetan.scene7.com/example/97848.jpg",
+    "price": 53652,
+    "priceMin": 69752,
+    "priceMax": 73509,
+    "currency": "JPY",
+    "onSale": true,
+    "inStock": true,
+    "colorCodes": [
+      "55087229253694365561",
+      "41978332508080021771"
+    ],
+    "badgeCodes": [
+      "5888849",
+      "7855509"
+    ],
+    "saleStartsAt": "2026-01-15T10:00:00Z",
+    "saleEndsAt": null,
+    "cardholderOnly": false,
+    "digitalProduct": null,
+    "brandCode": "352188",
+    "brandUrl": "https://www.mistore.jp/example/24414",
+    "sku": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "originalPrice": null,
+    "discountPercent": null,
+    "availability": null,
+    "stockNote": null,
+    "images": [
+      "https://isetan.scene7.com/example/38590.jpg",
+      "https://isetan.scene7.com/example/41203.jpg"
+    ],
+    "thumbnails": [
+      "https://isetan.scene7.com/example/13601.jpg",
+      "https://isetan.scene7.com/example/1976.jpg"
+    ],
+    "videos": [],
+    "variants": [
+      {
+        "variantId": "152207583296268104922559",
+        "color": "Example color",
+        "colorCode": "11",
+        "size": "Example size",
+        "sizeCode": "LEL10",
+        "barcode": "4775072822065",
+        "price": 53652,
+        "originalPrice": null,
+        "discountPercent": null,
+        "currency": "JPY",
+        "stock": 9,
+        "inStock": true,
+        "onSale": true,
+        "image": "https://isetan.scene7.com/example/97848.jpg",
         "saleStartsAt": "2026-01-15T10:00:00Z",
         "saleEndsAt": null
       },
       {
-        "variantId": "893563143861329330016479",
+        "variantId": "006085287159983510602654",
         "color": "Example color",
-        "colorCode": "72",
-        "size": null,
-        "sizeCode": null,
-        "barcode": "2943617439278",
-        "price": 71695,
+        "colorCode": "48",
+        "size": "Example size",
+        "sizeCode": "LEL10",
+        "barcode": "9826525487937",
+        "price": 57234,
         "originalPrice": null,
         "discountPercent": null,
         "currency": "JPY",
         "stock": 0,
         "inStock": false,
-        "onSale": false,
-        "image": "https://isetan.scene7.com/example/40647.jpg",
+        "onSale": true,
+        "image": "https://isetan.scene7.com/example/10971.jpg",
         "saleStartsAt": "2026-01-15T10:00:00Z",
         "saleEndsAt": null
       }
@@ -115,11 +225,11 @@
     "breadcrumbs": [
       {
         "name": "Example name",
-        "url": "https://www.mistore.jp/example/75112"
+        "url": "https://www.mistore.jp/example/79599"
       },
       {
         "name": "Example name",
-        "url": "https://www.mistore.jp/example/98248"
+        "url": "https://www.mistore.jp/example/74733"
       }
     ],
     "categoryPath": [

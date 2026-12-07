@@ -1,9 +1,9 @@
 [
   {
     "kind": "product",
-    "productId": "035055154",
+    "productId": "895957556",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Lenovo",
+    "brand": "HP",
     "url": "https://www.johnlewis.com/example/31720",
     "canonicalURL": "https://www.johnlewis.com/example/81923",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -17,16 +17,24 @@
       "https://media.johnlewiscontent.com/example/10870.jpg",
       "https://media.johnlewiscontent.com/example/9542.jpg"
     ],
-    "defaultSkuId": "408983579",
+    "defaultSkuId": "063341373",
     "defaultVariantId": "id17981116",
     "currency": "GBP",
-    "priceMin": 359.99,
-    "priceMax": 384.99,
+    "priceMin": 431.99,
+    "priceMax": 461.99,
     "priceDisplay": "Example price display",
     "previousPrice": null,
     "discountPercent": null,
     "reductionHistory": [],
     "promotions": [
+      {
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "type": "promotional",
+        "description": null,
+        "group": "Example group",
+        "category": null,
+        "promotionType": "Example promotion type"
+      },
       {
         "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
         "type": "promotional",
@@ -46,12 +54,12 @@
         "promotionType": "Example promotion type"
       },
       {
-        "title": "Example title",
-        "type": "additional",
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "type": "promotional",
         "description": null,
-        "group": null,
+        "group": "Example group",
         "category": null,
-        "promotionType": null
+        "promotionType": "Example promotion type"
       }
     ],
     "outOfStock": false,
@@ -77,7 +85,7 @@
         "key": "batterylife",
         "name": "Example name",
         "values": [
-          "user61@example.com"
+          "Example values"
         ],
         "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content.",
         "heroRanking": null
@@ -94,7 +102,7 @@
       {
         "name": "Example name",
         "values": [
-          "user61@example.com"
+          "Example values"
         ],
         "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content."
       }
@@ -134,6 +142,170 @@
         "earliestFulfilment": {
           "orderByLocalTimeToday": "63:72",
           "collectFromLocalTimeTomorrow": "15:16"
+        }
+      }
+    ],
+    "deliveryInfo": {
+      "standardDeliveryPrice": 0,
+      "standardDelivery": "Example standard delivery",
+      "cheapestOptionPrice": 0,
+      "clickAndCollect": true,
+      "options": [
+        "Example options",
+        "Example options"
+      ]
+    }
+  },
+  {
+    "kind": "product",
+    "productId": "479843403",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "ASUS",
+    "url": "https://www.johnlewis.com/example/77229",
+    "canonicalURL": "https://www.johnlewis.com/example/53376",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "productTypeHierarchy": "Example product type hierarchy",
+    "sellingProductType": "Laptops",
+    "averageRating": null,
+    "reviewCount": 0,
+    "ratingPercentage": null,
+    "mainImageUrl": "https://media.johnlewiscontent.com/example/67560.jpg",
+    "imageUrls": [
+      "https://media.johnlewiscontent.com/example/13210.jpg",
+      "https://media.johnlewiscontent.com/example/64115.jpg"
+    ],
+    "defaultSkuId": "146466678",
+    "defaultVariantId": "id87450823",
+    "currency": "GBP",
+    "priceMin": 269.49,
+    "priceMax": 272.99,
+    "priceDisplay": "Example price display",
+    "previousPrice": 846.99,
+    "discountPercent": 40,
+    "reductionHistory": [
+      {
+        "chronology": 0,
+        "min": 559.99,
+        "max": 720.99,
+        "display": "Example display"
+      }
+    ],
+    "promotions": [
+      {
+        "title": "Example title",
+        "type": "promotional",
+        "description": null,
+        "group": "Example group",
+        "category": null,
+        "promotionType": "Example promotion type"
+      },
+      {
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "type": "promotional",
+        "description": null,
+        "group": "Example group",
+        "category": null,
+        "promotionType": "Example promotion type"
+      }
+    ],
+    "messaging": [
+      {
+        "title": "Example title",
+        "type": "promotional",
+        "description": null,
+        "group": "Example group",
+        "category": null,
+        "promotionType": "Example promotion type"
+      },
+      {
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "type": "promotional",
+        "description": null,
+        "group": "Example group",
+        "category": null,
+        "promotionType": "Example promotion type"
+      }
+    ],
+    "outOfStock": false,
+    "availableToOrder": true,
+    "unavailableReason": null,
+    "preOrder": null,
+    "futureAvailability": null,
+    "isInStoreOnly": false,
+    "isOutlet": false,
+    "isProductSet": false,
+    "ageRestriction": 0,
+    "attributes": [
+      {
+        "key": "memoryram",
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ],
+        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content.",
+        "heroRanking": null
+      },
+      {
+        "key": "Example key",
+        "name": "Example name",
+        "values": [
+          "WUXGA"
+        ],
+        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content.",
+        "heroRanking": null
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Example name",
+        "values": [
+          "Example values"
+        ],
+        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      {
+        "name": "Example name",
+        "values": [
+          "WUXGA"
+        ],
+        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "id": "045253",
+        "name": "Example name",
+        "url": "https://www.johnlewis.com/example/77229"
+      },
+      {
+        "id": "33344235",
+        "name": "Example name",
+        "url": "https://www.johnlewis.com/example/8100"
+      }
+    ],
+    "categoryPath": "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
+    "fulfilmentOptions": [
+      {
+        "id": "4",
+        "group": "UK",
+        "headline": "Example headline",
+        "shortDescription": "Example short description",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "price": 0,
+        "priceDisplay": "Example price display",
+        "earliestFulfilment": null
+      },
+      {
+        "id": "252",
+        "group": "CC",
+        "headline": "Example headline",
+        "shortDescription": "Example short description",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "price": 0,
+        "priceDisplay": "Example price display",
+        "earliestFulfilment": {
+          "orderByLocalTimeToday": "02:93",
+          "collectFromLocalTimeTomorrow": "31:30"
         }
       }
     ],

@@ -6,37 +6,76 @@
     "title": "Example title",
     "distressType": "tax-sale",
     "url": "https://www.taxsales.ca/example/11493",
-    "caseNumber": "1895534383054652197",
-    "deadlineAt": "2026-01-15T10:00:00Z",
+    "caseNumber": "449707672",
+    "auctionDate": "2026-01-15T10:00:00Z",
     "location": {
-      "address": "Example address",
-      "city": "Ottawa",
-      "region": "ON",
+      "city": "Example city",
+      "region": "AB",
       "country": "ca"
     },
     "valueText": "Example value text",
-    "valueAmount": 106428.87,
+    "valueAmount": 211378,
     "valueCurrency": "CAD",
     "attachments": [
       {
-        "label": "Example label",
-        "url": "https://scontent-iad3-2.xx.fbcdn.net/example/11493"
+        "label": "Example label: mock text standing in for the real value. Same field and type, made-up content.",
+        "url": "https://server.arcgisonline.com/example/11493.jpg"
       }
     ],
     "details": {
-      "saleMethod": "tender",
+      "saleMethod": "auction",
       "valueKind": "Example value kind",
-      "pin": "65794-8828",
-      "legalDescription": "Example legal description: mock text standing in for the real value. Same field and type, made-up content.",
-      "assessedValue": 764517,
-      "submitTenders": "Example submit tenders: mock text standing in for the real value. Same field and type, made-up content.",
-      "municipalNotice": "Example municipal notice: mock text standing in for the real value. Same field and type, made-up content.",
+      "legalDescription": "Example legal description",
+      "auctionLocation": "Example auction location",
       "noticeConditions": [
+        "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content.",
         "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content."
       ],
-      "geo": "28.765406,-00.5087131",
-      "locationApproximate": false,
-      "officialSourceUrl": "https://www.ontario.ca/example/81383",
+      "geo": "35.1025167,-975.8726047",
+      "locationApproximate": true,
+      "officialSourceUrl": "https://kings-printer.alberta.ca/example/81383",
+      "statusHistory": [
+        "Example status history",
+        "Example status history"
+      ]
+    },
+    "status": "Active"
+  },
+  {
+    "recordId": "Example record id",
+    "country": "ca",
+    "source": "taxsales",
+    "title": "Example title",
+    "distressType": "tax-sale",
+    "url": "https://www.taxsales.ca/example/59627",
+    "caseNumber": "418087906",
+    "auctionDate": "2026-01-15T10:00:00Z",
+    "location": {
+      "city": "Example city",
+      "region": "AB",
+      "country": "ca"
+    },
+    "valueText": "Example value text",
+    "valueAmount": 576624,
+    "valueCurrency": "CAD",
+    "attachments": [
+      {
+        "label": "Example label: mock text standing in for the real value. Same field and type, made-up content.",
+        "url": "https://server.arcgisonline.com/example/59627.jpg"
+      }
+    ],
+    "details": {
+      "saleMethod": "auction",
+      "valueKind": "Example value kind",
+      "legalDescription": "Example legal description",
+      "auctionLocation": "Example auction location",
+      "noticeConditions": [
+        "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "geo": "86.0859636,-530.9371956",
+      "locationApproximate": true,
+      "officialSourceUrl": "https://kings-printer.alberta.ca/example/96989",
       "statusHistory": [
         "Example status history",
         "Example status history"

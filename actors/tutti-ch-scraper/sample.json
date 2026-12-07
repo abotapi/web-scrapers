@@ -1,9 +1,9 @@
 [
   {
-    "listingId": "93986821",
-    "title": "Example title",
+    "listingId": "02772948",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": "774.-",
+    "price": "894.-",
     "priceValue": 258,
     "currency": "CHF",
     "categoryId": "bicycles",
@@ -11,8 +11,8 @@
     "parentCategoryId": null,
     "parentCategoryLabel": null,
     "locationName": "Example location name",
-    "postcode": "5143",
-    "canton": "TG",
+    "postcode": "5646",
+    "canton": "SZ",
     "cantonName": "Example canton name",
     "latitude": null,
     "longitude": null,

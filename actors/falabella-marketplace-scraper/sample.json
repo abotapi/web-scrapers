@@ -2,7 +2,7 @@
   {
     "recordType": "product",
     "id": "42376256",
-    "skuId": "47080599",
+    "skuId": "76742645",
     "name": "Example name",
     "brand": "APPLE",
     "url": "https://www.falabella.com/example/13428",
@@ -11,7 +11,7 @@
     "price": 793333,
     "priceDisplay": "Example price display",
     "oldPrice": 4076961,
-    "discountPercent": 16,
+    "discountPercent": null,
     "ratingAverage": 4.97,
     "ratingCount": 272,
     "sellerId": "Example seller id",
@@ -40,11 +40,9 @@
     "shippingOptions": [],
     "market": "CL",
     "marketHost": "Example market host",
-    "offering_id": "64260301",
-    "discount_label": "Example discount_label",
-    "badges": [
-      "Example badges"
-    ],
+    "offering_id": "83214815",
+    "discount_label": null,
+    "badges": [],
     "promotions": [],
     "category_id": "g426188",
     "total_reviews": 347,
@@ -53,7 +51,7 @@
       "Example shipping_labels"
     ],
     "raw_product": "Example raw_product: mock text standing in for the real value. Same field and type, made-up content.",
-    "internet_price": 616272,
+    "internet_price": 5116272,
     "normal_price": 7206129,
     "sourceType": "search",
     "sourceId": "iphone",
@@ -61,6 +59,6 @@
     "position": 4,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "product_id": "80062083",
-    "sku_id": "54803011"
+    "sku_id": "74082935"
   }
 ]

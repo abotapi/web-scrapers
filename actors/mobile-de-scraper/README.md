@@ -105,7 +105,7 @@ Full details on the [scraper page](https://apify.com/abotapi/mobile-de-scraper?u
 | `sellerName` | string |
 | `sellerCity` | string |
 | `sellerCountry` | string |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
 | `description` | null |
 | `features` | list |
@@ -116,7 +116,7 @@ Full details on the [scraper page](https://apify.com/abotapi/mobile-de-scraper?u
 | `priceRating` | string |
 | `priceRatingLabel` | string |
 | `vatDeductible` | boolean |
-| `accidentFree` | null |
+| `accidentFree` | boolean |
 | `damageCondition` | null |
 | `highlights` | list |
 

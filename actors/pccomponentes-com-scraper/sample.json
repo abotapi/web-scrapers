@@ -1,55 +1,45 @@
 [
   {
-    "productId": "22861572",
-    "articleId": "97131968",
+    "productId": "91311862",
+    "articleId": "78364188",
     "objectId": "Example object id",
     "condition": null,
     "conditionType": "new",
     "availability": "IN_STOCK",
-    "availabilityLocations": [
-      "MADRID",
-      "BARCELONA"
-    ],
+    "availabilityLocations": null,
     "seller": "Example seller",
-    "mpn": "alu-i18927-2233-418-wh",
+    "mpn": "74gw33jssp",
     "specs": {
+      "Memoria Ram": "Example memoria  ram",
       "Sistema Operativo": "Example sistema  operativo",
       "Tipo de Portátil": "Example tipo de  portátil",
-      "Procesador": "Example procesador",
-      "Idioma del Teclado": "Example idioma del  teclado"
+      "Procesador": "Example procesador"
     },
-    "sku": "alu-i69109-4950-140-wh",
+    "sku": "74gw49jssp",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Alurin",
+    "brand": "Lenovo",
     "category": "Example category",
     "url": "https://www.pccomponentes.com/example/58970",
     "price": 529,
     "currency": "EUR",
-    "originalPrice": 744.14,
-    "discountAmount": 148.79,
+    "originalPrice": 871,
+    "discountAmount": 230,
     "discountPercent": 50,
     "isOnSpecial": true,
     "image": "https://thumb.pccomponentes.com/example/34671.jpg",
-    "rating": 3.59,
-    "reviewCount": 181,
+    "rating": 3.69,
+    "reviewCount": 91,
     "onlineAvailable": true,
     "freeShipping": true,
-    "priceOld": 516.59,
+    "priceOld": 474,
     "discount": 44,
     "query": "portatil",
     "scraped_at": "2026-01-15T10:00:00Z",
     "reviews": {
-      "averageRating": 4.81,
-      "ratingCount": 667,
-      "totalReviewCount": 655,
-      "items": [
-        {
-          "rating": 8,
-          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-          "author": "bea0762",
-          "date": "2026-01-15T10:00:00Z"
-        }
-      ]
+      "averageRating": null,
+      "ratingCount": 0,
+      "totalReviewCount": 0,
+      "items": []
     }
   }
 ]

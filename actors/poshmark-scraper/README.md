@@ -42,6 +42,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~poshmark-scraper/run-sync
 | `maxComments` | integer | Max comments per listing |
 | `maxItems` | integer | Max items |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -62,8 +68,8 @@ Full details on the [scraper page](https://apify.com/abotapi/poshmark-scraper?ut
 | `brandPath` | string |
 | `size` | string |
 | `sizeDisplay` | string |
-| `condition` | string |
-| `conditionLabel` | string |
+| `condition` | null |
+| `conditionLabel` | null |
 | `price` | integer |
 | `originalPrice` | integer |
 | `currency` | string |
@@ -92,7 +98,7 @@ Full details on the [scraper page](https://apify.com/abotapi/poshmark-scraper?ut
 | `poshPassEligible` | boolean |
 | `soldPrice` | null |
 | `status` | string |
-| `nwt` | boolean |
+| `nwt` | null |
 
 ---
 

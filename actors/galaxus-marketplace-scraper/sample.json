@@ -1,10 +1,10 @@
 [
   {
     "recordType": "product",
-    "id": "59001877",
+    "id": "04886669",
     "productId": 85203680,
     "name": "Example name",
-    "brand": "HP",
+    "brand": "Lenovo",
     "productTypeName": "Example product type name",
     "productTypeId": 9,
     "url": "https://www.galaxus.ch/example/47442",
@@ -13,8 +13,8 @@
       "https://www.galaxus.ch/example/8178.jpg",
       "https://www.galaxus.ch/example/24796.jpg"
     ],
-    "price": 479,
-    "priceExclVat": 574.64,
+    "price": 4979,
+    "priceExclVat": 1225.7,
     "currency": "CHF",
     "oldPrice": null,
     "discountPercent": null,

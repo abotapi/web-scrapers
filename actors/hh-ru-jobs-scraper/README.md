@@ -64,14 +64,14 @@ Full details on the [scraper page](https://apify.com/abotapi/hh-ru-jobs-scraper?
 | `searchSessionId` | string |
 | `company` | object |
 | `salaryFrom` | integer |
-| `salaryTo` | integer |
+| `salaryTo` | null |
 | `salaryCurrency` | string |
 | `salaryGross` | boolean |
 | `salaryMode` | string |
-| `salaryFrequency` | null |
+| `salaryFrequency` | string |
 | `compensation` | object |
 | `area` | object |
-| `address` | object |
+| `address` | null |
 | `workExperience` | string |
 | `employment` | string |
 | `employmentForm` | string |

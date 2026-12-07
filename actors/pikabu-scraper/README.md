@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pikabu-scraper?utm_
 | `authorId` | string |
 | `authorName` | string |
 | `authorLink` | string |
-| `authorAvatar` | null |
+| `authorAvatar` | string |
 | `communityName` | null |
 | `communityLink` | null |
 

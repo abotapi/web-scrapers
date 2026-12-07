@@ -80,6 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/property24-scraper?
 | `erfSize` | integer |
 | `suburbName` | string |
 | `description` | string |
+| `badges` | list |
 | `mainImage` | string |
 | `source` | string |
 | `scrapedAt` | string |
@@ -103,7 +104,6 @@ Full details on the [scraper page](https://apify.com/abotapi/property24-scraper?
 | `listingDate` | string |
 | `details` | list |
 | `keyFeatures` | list |
-| `photos` | list |
 
 ---
 

@@ -38,6 +38,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hotpepper-jp-scraper/run-
 | `maxPages` | integer | Max list pages per list |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -81,7 +87,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hotpepper-jp-scrape
 | `rating` | float |
 | `reviewCount` | integer |
 | `reviews` | list |
-| `reviewsDelivered` | null |
+| `reviewsDelivered` | integer |
 | `address` | string |
 | `phone` | string |
 | `hours` | string |

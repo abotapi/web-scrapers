@@ -71,11 +71,11 @@ Full details on the [scraper page](https://apify.com/abotapi/therealreal-scraper
 | `primaryMaterial` | string |
 | `attributes` | object |
 | `retailPrice` | integer |
-| `listPrice` | float |
+| `listPrice` | integer |
 | `originalPrice` | integer |
 | `currency` | string |
 | `discountPct` | integer |
-| `vsRetailPct` | float |
+| `vsRetailPct` | integer |
 | `isOnSale` | boolean |
 | `availability` | string |
 | `isSold` | boolean |

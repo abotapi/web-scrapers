@@ -11,9 +11,9 @@
       "aspirateur"
     ],
     "url": "https://www.boulanger.com/example/13968",
-    "price": 512.61,
+    "price": 216,
     "currency": "EUR",
-    "priceExclTax": 330.12,
+    "priceExclTax": 399.2,
     "originalPrice": null,
     "discountAmount": null,
     "discountPercent": null,
@@ -21,7 +21,7 @@
     "promoLabel": null,
     "unitPrice": null,
     "image": "https://boulanger.scene7.com/example/98343.jpg",
-    "rating": 4.43,
+    "rating": 4.48,
     "reviewCount": 69,
     "onlineAvailable": true,
     "storePickupAvailable": null,
@@ -29,7 +29,7 @@
     "sellerName": "Example seller name",
     "isBundle": false,
     "reviews": {
-      "averageRating": 5.01,
+      "averageRating": 5.12,
       "ratingCount": 91,
       "totalReviewCount": 43,
       "ratingBreakdown": {

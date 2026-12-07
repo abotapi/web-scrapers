@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/discogs-scraper?utm
 | `lowestPrice` | null |
 | `currency` | null |
 | `blockedFromSale` | null |
-| `marketplaceUrl` | null |
+| `marketplaceUrl` | string |
 | `wantToHaveRatio` | null |
 | `haveCount` | null |
 | `wantCount` | null |
@@ -90,8 +90,8 @@ Full details on the [scraper page](https://apify.com/abotapi/discogs-scraper?utm
 | `masterWantToHaveRatio` | null |
 | `priceSuggestionCurrency` | null |
 | `priceSuggestionsRaw` | null |
-| `primaryGenre` | null |
-| `primaryStyle` | null |
+| `primaryGenre` | string |
+| `primaryStyle` | string |
 | `primaryFormat` | string |
 | `primaryLabel` | string |
 | `priceSuggestionMint` | null |
@@ -103,9 +103,9 @@ Full details on the [scraper page](https://apify.com/abotapi/discogs-scraper?utm
 | `priceSuggestionFair` | null |
 | `priceSuggestionPoor` | null |
 | `kind` | string |
-| `recordId` | string |
-| `entityId` | null |
-| `url` | string |
+| `detailLoaded` | boolean |
+| `priceStatsLoaded` | boolean |
+| `entityId` | integer |
 
 ---
 

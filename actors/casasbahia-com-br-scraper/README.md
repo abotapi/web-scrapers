@@ -58,52 +58,6 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~casasbahia-com-br-scraper
 
 Full details on the [scraper page](https://apify.com/abotapi/casasbahia-com-br-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo).
 
-## Sample output
-
-[`sample.json`](sample.json) is **mock data**: the same fields and types as real output, with made-up values.
-
-| Field | Type |
-| --- | --- |
-| `productId` | string |
-| `productGroupId` | string |
-| `title` | string |
-| `brand` | string |
-| `brandId` | string |
-| `url` | string |
-| `categoryName` | string |
-| `categoryPath` | list |
-| `categoryIds` | list |
-| `price` | float |
-| `originalPrice` | float |
-| `discountPercent` | integer |
-| `discountAmount` | integer |
-| `listPrice` | float |
-| `currency` | string |
-| `onSale` | boolean |
-| `cashPrice` | null |
-| `cashPriceLabel` | null |
-| `cashDiscountPercent` | null |
-| `hasPixDiscount` | boolean |
-| `hasBoletoDiscount` | boolean |
-| `installmentText` | string |
-| `installmentCount` | integer |
-| `installmentValue` | float |
-| `installmentInterestFree` | boolean |
-| `installmentOptions` | list |
-| `inStock` | boolean |
-| `availability` | object |
-| `pickupInStore` | boolean |
-| `deliveryEstimate` | null |
-| `shippingCost` | null |
-| `sellerId` | string |
-| `sellerName` | string |
-| `sellerCount` | integer |
-| `offerCount` | integer |
-| `minOfferPrice` | float |
-| `maxOfferPrice` | float |
-| `image` | string |
-| `images` | list |
-| `videos` | list |
 
 ---
 

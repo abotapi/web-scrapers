@@ -1,32 +1,38 @@
 [
   {
-    "productId": "cs7mgy7pm",
-    "variationId": "s2wh890tikul",
-    "articleNumber": "s6wh671t",
+    "productId": "s1lb29ap",
+    "variationId": "s3lb96aphw1b",
+    "articleNumber": "s2lb92apbc7",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "HOMAVO",
+    "brand": "Example brand",
     "url": "https://www.otto.de/example/92532",
     "image": "https://i.otto.de/example/68309.jpg",
     "images": [
       "https://i.otto.de/example/38997.jpg",
       "https://i.otto.de/example/27128.jpg"
     ],
-    "price": 959.99,
+    "price": 2111.99,
     "currency": "EUR",
-    "originalPrice": 1462.99,
-    "discountPercent": 54,
+    "originalPrice": 1401.39,
+    "discountPercent": 9,
     "isOnSpecial": true,
     "promoLabel": "Example promo label",
     "availability": "AVAILABLE",
     "availabilityText": "Example availability text",
     "rating": 4.54,
-    "reviewCount": 49,
+    "reviewCount": 409,
     "variants": [
       {
-        "variationId": "s2wh890tikul",
-        "color": "unknown",
-        "hexCode": null,
-        "selected": true
+        "variationId": "s7lb58ap5o62",
+        "color": "Example color",
+        "hexCode": "739981",
+        "selected": false
+      },
+      {
+        "variationId": "s1lb70ap3ynd",
+        "color": "Example color: mock text standing in for the real value. Same field and type, made-up content.",
+        "hexCode": "baab9b",
+        "selected": false
       }
     ],
     "category": null,
@@ -40,25 +46,11 @@
     "returnPolicy": null,
     "reviews": {
       "averageRating": 3.24,
-      "reviewCount": 49,
+      "reviewCount": 409,
       "items": [
         {
           "reviewId": "id19181106",
           "rating": 5,
-          "verifiedPurchase": null,
-          "author": null,
-          "location": null,
-          "date": null,
-          "title": null,
-          "body": null,
-          "helpfulVotes": null,
-          "helpfulVotesTotal": null,
-          "variantPurchased": null,
-          "seller": null
-        },
-        {
-          "reviewId": "id86966892",
-          "rating": 2,
           "verifiedPurchase": null,
           "author": null,
           "location": null,
@@ -76,93 +68,7 @@
     "priceCurrency": "EUR",
     "aggregateRating": {
       "ratingValue": 5.67,
-      "reviewCount": 49
-    }
-  },
-  {
-    "productId": "s29jq0bb",
-    "variationId": "s7s2cdadma5t",
-    "articleNumber": "s59jq6bbp73",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "GrainGold",
-    "url": "https://www.otto.de/example/97175",
-    "image": "https://i.otto.de/example/18147.jpg",
-    "images": [
-      "https://i.otto.de/example/58123.jpg",
-      "https://i.otto.de/example/86454.jpg"
-    ],
-    "price": 892,
-    "currency": "EUR",
-    "originalPrice": 1831,
-    "discountPercent": 95,
-    "isOnSpecial": true,
-    "promoLabel": "Example promo label",
-    "availability": "AVAILABLE",
-    "availabilityText": "Example availability text",
-    "rating": 8,
-    "reviewCount": 1,
-    "variants": [
-      {
-        "variationId": "sannbmjf3mns",
-        "color": "Grau",
-        "hexCode": "209a82",
-        "selected": false
-      },
-      {
-        "variationId": "s8s8cdadma0t",
-        "color": "Beige",
-        "hexCode": "aa0a5c",
-        "selected": true
-      }
-    ],
-    "category": null,
-    "seller": null,
-    "ean": null,
-    "gtin": null,
-    "sku": null,
-    "description": null,
-    "specs": null,
-    "breadcrumb": null,
-    "returnPolicy": null,
-    "reviews": {
-      "averageRating": 3,
-      "reviewCount": 1,
-      "items": [
-        {
-          "reviewId": "id14226036",
-          "rating": 8,
-          "verifiedPurchase": null,
-          "author": null,
-          "location": null,
-          "date": null,
-          "title": null,
-          "body": null,
-          "helpfulVotes": null,
-          "helpfulVotesTotal": null,
-          "variantPurchased": null,
-          "seller": null
-        },
-        {
-          "reviewId": "id86350591",
-          "rating": 4,
-          "verifiedPurchase": null,
-          "author": null,
-          "location": null,
-          "date": null,
-          "title": null,
-          "body": null,
-          "helpfulVotes": null,
-          "helpfulVotesTotal": null,
-          "variantPurchased": null,
-          "seller": null
-        }
-      ]
-    },
-    "link": "https://www.otto.de/example/20021",
-    "priceCurrency": "EUR",
-    "aggregateRating": {
-      "ratingValue": 4,
-      "reviewCount": 1
+      "reviewCount": 409
     }
   }
 ]

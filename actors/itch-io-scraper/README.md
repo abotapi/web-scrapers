@@ -70,15 +70,33 @@ Full details on the [scraper page](https://apify.com/abotapi/itch-io-scraper?utm
 | `coverImageUrl` | string |
 | `genre` | string |
 | `platforms` | list |
-| `rating` | null |
-| `ratingCount` | null |
+| `rating` | float |
+| `ratingCount` | integer |
 | `scrapedAt` | string |
 | `sourceUrl` | string |
-| `priceUsd` | null |
-| `priceLabel` | null |
+| `priceUsd` | float |
+| `priceLabel` | string |
 | `isOnSale` | boolean |
 | `salePercent` | null |
-| `recordId` | string |
+| `description` | string |
+| `status` | string |
+| `publishedAt` | null |
+| `updatedAt` | null |
+| `tags` | list |
+| `madeWith` | list |
+| `languages` | list |
+| `inputs` | list |
+| `accessibility` | list |
+| `averageSession` | string |
+| `files` | list |
+| `isBrowserPlayable` | boolean |
+| `hasDevlog` | boolean |
+| `hasDemo` | boolean |
+| `updateTitle` | string |
+| `updatePublishedAt` | string |
+| `updateUrl` | string |
+| `reviews` | list |
+| `reviewsReturned` | integer |
 
 ---
 

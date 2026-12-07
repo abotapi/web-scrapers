@@ -1,15 +1,15 @@
 [
   {
-    "productId": "855383",
-    "sku": "wl1610g6",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "productId": "234550",
+    "sku": "wgh536a1au",
+    "title": "Example title",
     "url": "https://www.appliancesonline.com.au/example/57927",
-    "brand": "Example brand",
+    "brand": "Bosch",
     "manufacturer": {
       "name": "Example name",
       "url": "Example url",
       "thumbnail": "Example thumbnail",
-      "recyclingMember": false
+      "recyclingMember": true
     },
     "price": 5916,
     "rrp": 1920,
@@ -19,25 +19,28 @@
     "inStock": true,
     "stockStatus": 6,
     "stockByWarehouse": {
+      "201main": 0,
+      "301whse": 0,
       "401whse": 0,
-      "801whse": 7,
-      "301whse": 5,
-      "201main": 8,
-      "ao-ql-cns": 0,
-      "ao-dc-gle": 0,
-      "701whse": 5,
-      "501whse": 7,
+      "501whse": 0,
       "601whse": 0,
+      "701whse": 5,
+      "801whse": 7,
+      "ao-dc-gle": 0,
+      "ao-ql-cns": 0,
       "ao-ql-tsv": 0,
       "national": 3
     },
-    "available": null,
+    "available": true,
     "featured": false,
     "featuredLabel": null,
     "ribbonType": null,
     "popularity": 29137,
-    "badges": null,
-    "isGreenProduct": false,
+    "badges": [
+      "Example badges",
+      "Example badges"
+    ],
+    "isGreenProduct": true,
     "carePlans": [
       {
         "name": "Example name",
@@ -54,174 +57,243 @@
     "efficiencyLabels": null,
     "image": "https://www.appliancesonline.com.au/example/14028.jpg",
     "images": [
-      "https://www.appliancesonline.com.au/example/5354.jpg"
+      "https://www.appliancesonline.com.au/example/5354.jpg",
+      "https://www.appliancesonline.com.au/example/88861.jpg"
     ],
     "media": [],
     "dimensions": null,
-    "specs": null,
+    "specs": {
+      "key Specifications": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": "https://www.appliancesonline.com.au/example/57927"
+        },
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        }
+      ],
+      "warranty": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        }
+      ],
+      "door": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        }
+      ],
+      "smart Features": [
+        {
+          "name": "Example name",
+          "value": "7 ",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "9 ",
+          "url": null
+        }
+      ],
+      "additional Dimensions": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        }
+      ],
+      "programs": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
+          "url": null
+        }
+      ],
+      "energy Efficiency": [
+        {
+          "name": "Example name",
+          "value": "4.8 ",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "099 ",
+          "url": null
+        }
+      ],
+      "water Efficiency": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "7 ",
+          "url": null
+        }
+      ],
+      "other Features": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "9 ",
+          "url": null
+        }
+      ],
+      "safety Features": [
+        {
+          "name": "Example name",
+          "value": "7 ",
+          "url": null
+        }
+      ],
+      "electrical Connection": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        }
+      ],
+      "country of Origin": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        }
+      ],
+      "noise Level": [
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        },
+        {
+          "name": "Example name",
+          "value": "Example value",
+          "url": null
+        }
+      ],
+      "notes": [
+        {
+          "name": "Example name",
+          "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
+          "url": null
+        }
+      ],
+      "Other": [
+        {
+          "name": "Example name",
+          "value": "7 "
+        },
+        {
+          "name": "Example name",
+          "value": "0532261803936 "
+        }
+      ]
+    },
     "keySpecs": null,
     "attr": {
-      "attr_Brand": "Example attr_ brand",
-      "attr_Full_length_Agitator": 0,
+      "attr_Brand": "Bosch",
       "attr_Water_Inlets": "Example attr_ water_ inlets",
       "attr_Manufacturer_Warranty": "Example attr_ manufacturer_ warranty",
       "attr_Washing_capacity": 12,
       "attr_Weight__kg_": 23,
-      "attr_Energy_Star_Rating": "7.7",
+      "attr_Energy_Star_Rating": "5.9",
       "attr_Depth__mm_": 106,
-      "attr_Height__mm_": 9676,
+      "attr_Depth_With_Door_Open": 4362,
+      "attr_Height__mm_": 676,
       "attr_Width__mm_": 586,
       "attr_Type_of_connection": "Example attr_ type_of_connection",
+      "attr_Range_": "Example attr_ range_",
+      "attr_Programmable_timer": 4,
+      "attr_Accessories_included": "Example attr_ accessories_included: mock text standing in for the real value. Same field and type, made-up content.",
       "attr_Control_type": "Example attr_ control_type",
       "attr_Delay_Start": 7,
       "attr_Depth_Package_Dimensions": 755,
       "attr_Default_Door_Hinge": "Example attr_ default_ door_ hinge",
       "attr_Finish_Colour": "White",
-      "attr_Height_Package_Dimensions": 6966,
-      "attr_Litres_Used_Per_Wash": 591,
+      "attr_Height_Package_Dimensions": 666,
+      "attr_Litres_Used_Per_Wash": 51,
+      "attr_Light_type": "LED",
+      "attr_Noise_when_working": 55,
       "attr_Number_of_Programs": 52,
       "attr_Origin": "Example attr_ origin",
-      "attr_Family_size_washing_machine": 5,
-      "attr_Time_delay": 2,
-      "attr_Water_Star_Rating": "2",
+      "attr_Reload": 4,
+      "attr_Temperature_Control": "Example attr_ temperature_ control",
+      "attr_Warranty_Note": "Example attr_ warranty_ note",
+      "attr_Water_Star_Rating": "0",
       "attr_Width_Package_Dimensions": 565,
-      "attr_Auto_Balance": 8,
-      "attr_Auto_Load_Sensing": 1,
+      "attr_WiFi": 6,
+      "attr_Reversible_door": "Example attr_ reversible_door",
+      "attr_Add_items_after_youve_started_the_load": 4,
       "attr_Time_Remaining_Display": 3,
       "attr_Washing_Machine_Type": "Example attr_ washing_ machine_ type",
       "attr_Packaged_Weight": 11,
-      "attr_WELS_Product_Registration_Number": "c10230",
-      "attr_Finish_Colour_Description": "Example attr_ finish_ colour_ description",
-      "attr_Low_profile_Agitator": 4,
-      "attr_Use": "Example attr_ use",
-      "attr_Stock_401WHSE": 0,
-      "attr_IsAvailableOnHand_401WHSE": 0,
-      "attr_Stock_801WHSE": 6,
-      "attr_IsAvailableOnHand_801WHSE": 2,
-      "attr_Stock_301WHSE": 3,
-      "attr_IsAvailableOnHand_301WHSE": 8,
-      "attr_Stock_201MAIN": 5
+      "attr_Connected_load": 2.6,
+      "attr_Automatic_dosing": 9,
+      "attr_WELS_Product_Registration_Number": "c38802",
+      "attr_Finish_Colour_Description": "Example attr_ finish_ colour_ description"
     },
-    "warrantyNote": null,
+    "warrantyNote": "Example warranty note",
     "modelNumber": null,
     "manufacturerNumber": null,
     "origin": "Example origin",
-    "energyCalculatorEnabled": null,
-    "features": null,
-    "manuals": null,
-    "delivery": null,
-    "questions": null
-  },
-  {
-    "productId": "511769",
-    "sku": "wl6814p4",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "url": "https://www.appliancesonline.com.au/example/43769",
-    "brand": "Example brand",
-    "manufacturer": {
-      "name": "Example name",
-      "url": "Example url",
-      "thumbnail": "Example thumbnail",
-      "recyclingMember": false
-    },
-    "price": 2162,
-    "rrp": 1327,
-    "savings": 887,
-    "onSale": true,
-    "altPriceMsg": null,
-    "inStock": true,
-    "stockStatus": 9,
-    "stockByWarehouse": {
-      "501whse": 2,
-      "801whse": 1,
-      "401whse": 0,
-      "301whse": 4,
-      "701whse": 9,
-      "201main": 2,
-      "ao-ql-tsv": 0,
-      "601whse": 0,
-      "ao-dc-gle": 0,
-      "ao-ql-cns": 0,
-      "national": 4
-    },
-    "available": null,
-    "featured": false,
-    "featuredLabel": null,
-    "ribbonType": null,
-    "popularity": 78801,
-    "badges": null,
-    "isGreenProduct": false,
-    "carePlans": [
+    "energyCalculatorEnabled": true,
+    "features": [
       {
-        "name": "Example name",
-        "price": 362,
-        "productId": 245291
+        "title": "Example title",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "imageUrl": "https://www.appliancesonline.com.au/example/58903.jpg"
       },
       {
-        "name": "Example name",
-        "price": 515,
-        "productId": 709483
+        "title": "Example title",
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "imageUrl": "https://www.appliancesonline.com.au/example/74752.jpg"
       }
     ],
-    "associatedFreeProducts": null,
-    "efficiencyLabels": null,
-    "image": "https://www.appliancesonline.com.au/example/62405.jpg",
-    "images": [
-      "https://www.appliancesonline.com.au/example/6771.jpg"
+    "manuals": [
+      {
+        "title": "Example title",
+        "type": null,
+        "url": "https://www.appliancesonline.com.au/example/57927"
+      },
+      {
+        "title": "Example title",
+        "type": null,
+        "url": "https://www.appliancesonline.com.au/example/59463"
+      }
     ],
-    "media": [],
-    "dimensions": null,
-    "specs": null,
-    "keySpecs": null,
-    "attr": {
-      "attr_Brand": "Example attr_ brand",
-      "attr_Full_length_Agitator": 0,
-      "attr_Water_Inlets": "Example attr_ water_ inlets",
-      "attr_Manufacturer_Warranty": "Example attr_ manufacturer_ warranty",
-      "attr_Washing_capacity": 94,
-      "attr_Weight__kg_": 82,
-      "attr_Energy_Star_Rating": "8.4",
-      "attr_Depth__mm_": 220,
-      "attr_Height__mm_": 8323,
-      "attr_Width__mm_": 186,
-      "attr_Type_of_connection": "Example attr_ type_of_connection",
-      "attr_Control_type": "Example attr_ control_type",
-      "attr_Delay_Start": 7,
-      "attr_Depth_Package_Dimensions": 423,
-      "attr_Default_Door_Hinge": "Example attr_ default_ door_ hinge",
-      "attr_Finish_Colour": "White",
-      "attr_Height_Package_Dimensions": 9277,
-      "attr_Litres_Used_Per_Wash": 873,
-      "attr_Number_of_Programs": 74,
-      "attr_Origin": "Example attr_ origin",
-      "attr_Family_size_washing_machine": 7,
-      "attr_Time_delay": 2,
-      "attr_Water_Star_Rating": "5",
-      "attr_Width_Package_Dimensions": 442,
-      "attr_Auto_Load_Sensing": 1,
-      "attr_Time_Remaining_Display": 6,
-      "attr_Washing_Machine_Type": "Example attr_ washing_ machine_ type",
-      "attr_Packaged_Weight": 16,
-      "attr_Automatic_dosing": 2,
-      "attr_WELS_Product_Registration_Number": "c85725",
-      "attr_Finish_Colour_Description": "Example attr_ finish_ colour_ description",
-      "attr_Low_profile_Agitator": 3,
-      "attr_Use": "Example attr_ use",
-      "attr_Stock_501WHSE": 8,
-      "attr_IsAvailableOnHand_501WHSE": 9,
-      "attr_Stock_801WHSE": 3,
-      "attr_IsAvailableOnHand_801WHSE": 8,
-      "attr_Stock_401WHSE": 0,
-      "attr_IsAvailableOnHand_401WHSE": 0,
-      "attr_Stock_301WHSE": 8
-    },
-    "warrantyNote": null,
-    "modelNumber": null,
-    "manufacturerNumber": null,
-    "origin": "Example origin",
-    "energyCalculatorEnabled": null,
-    "features": null,
-    "manuals": null,
     "delivery": null,
     "questions": null
   }

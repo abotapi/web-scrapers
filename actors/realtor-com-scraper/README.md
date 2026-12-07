@@ -59,11 +59,17 @@ Full details on the [scraper page](https://apify.com/abotapi/realtor-com-scraper
 | `listingKey` | string |
 | `coordinates` | object |
 | `price` | object |
+| `priceReducedAmount` | integer |
+| `lastPriceChangeDate` | string |
 | `hoaFee` | integer |
+| `soldPrice` | integer |
+| `soldDate` | string |
 | `estimateDate` | string |
 | `descriptionText` | string |
 | `pricePerSqft` | integer |
 | `features` | object |
+| `flags` | object |
+| `hasMatterport` | boolean |
 | `streetViewUrl` | string |
 | `countyFips` | string |
 | `agents` | list |

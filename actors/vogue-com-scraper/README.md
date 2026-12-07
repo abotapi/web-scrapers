@@ -39,6 +39,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~vogue-com-scraper/run-syn
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max feed pages per section (0  no cap) |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -74,7 +80,6 @@ Full details on the [scraper page](https://apify.com/abotapi/vogue-com-scraper?u
 | `keywords` | list |
 | `bodyText` | string |
 | `accessibleFree` | boolean |
-| `isBasedOn` | string |
 | `inLanguage` | string |
 | `thumbnailUrl` | string |
 | `wordCount` | integer |
@@ -90,6 +95,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vogue-com-scraper?u
 | `templateType` | string |
 | `revisions` | integer |
 | `galleryImages` | integer |
+| `breadcrumbs` | list |
 
 ---
 

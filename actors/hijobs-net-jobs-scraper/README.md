@@ -82,8 +82,8 @@ Full details on the [scraper page](https://apify.com/abotapi/hijobs-net-jobs-scr
 | `longitude` | float |
 | `salary` | object |
 | `salaryRaw` | string |
-| `salaryMin` | integer |
-| `salaryMax` | integer |
+| `salaryMin` | float |
+| `salaryMax` | float |
 | `categories` | list |
 | `sector` | null |
 | `specialism` | null |

@@ -1,8 +1,8 @@
 [
   {
     "kind": "product",
-    "productId": "3528068635",
-    "sku": "82969621",
+    "productId": "0314764053",
+    "sku": "17170688",
     "url": "https://www.dunelm.com/example/16532",
     "productUrl": "id3815107",
     "name": "Example name",
@@ -28,18 +28,25 @@
     "price": 75,
     "originalPrice": null,
     "priceRangeMin": 88,
-    "priceRangeMax": 922,
+    "priceRangeMax": 22,
     "discountPercent": null,
     "currency": "GBP",
     "inStock": true,
-    "rating": 4.83,
-    "reviewCount": 1397,
+    "rating": 4.63,
+    "reviewCount": 497,
     "reviews": [
       {
         "author": "Example author",
         "rating": 9,
         "title": "Example title",
-        "text": "Example text",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "date": "2026-01-15T10:00:00Z"
+      },
+      {
+        "author": "Example author",
+        "rating": 4,
+        "title": "Example title",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "date": "2026-01-15T10:00:00Z"
       }
     ],
@@ -52,33 +59,31 @@
       "Example colours",
       "Sage"
     ],
-    "colourGroup": "Green",
-    "skuCount": 858,
+    "colourGroup": "Natural",
+    "skuCount": 48,
     "skus": [
       {
-        "skuId": "56109841",
+        "skuId": "30591251",
         "name": "Example name",
-        "price": 795,
+        "price": 75,
         "originalPrice": null,
         "inStock": false,
         "options": {
           "colour": "Example colour",
-          "curtainLining": "Example curtain lining",
           "curtainSize": "Example curtain size"
         },
-        "colourGroup": "Green",
+        "colourGroup": "Blue",
         "clickAndCollect": true,
         "image": "https://images.dunelm.com/example/4557.jpg"
       },
       {
-        "skuId": "16353150",
+        "skuId": "82333336",
         "name": "Example name",
         "price": 63,
         "originalPrice": null,
         "inStock": true,
         "options": {
           "colour": "Sage",
-          "curtainLining": "Example curtain lining",
           "curtainSize": "Example curtain size"
         },
         "colourGroup": "Green",
@@ -88,18 +93,13 @@
     ],
     "skuName": "Example sku name",
     "skuOptions": {
-      "colour": "Sage",
-      "curtainLining": "Example curtain lining",
+      "colour": "Mushroom",
       "curtainSize": "Example curtain size"
     },
     "options": {
       "colour": [
         "Example colour",
         "Sage"
-      ],
-      "curtainLining": [
-        "Example curtain lining",
-        "Example curtain lining"
       ],
       "curtainSize": [
         "Example curtain size",
@@ -272,9 +272,293 @@
     "consciousChoice": [
       "Example conscious choice"
     ],
-    "supplierID": "CLE01",
+    "supplierID": "WEI06",
     "isBundle": false,
-    "sticker": null,
+    "sticker": {
+      "label": "Example label",
+      "colour": "dunelmGreen"
+    },
+    "clickAndCollect": true
+  },
+  {
+    "kind": "product",
+    "productId": "8587330903",
+    "sku": "47235519",
+    "url": "https://www.dunelm.com/example/334",
+    "productUrl": "id28914429",
+    "name": "Example name",
+    "brand": "Dunelm",
+    "department": "Example department",
+    "type": "Curtains",
+    "skuType": "Example sku type",
+    "category": "Example category",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Example name",
+        "url": "https://www.dunelm.com/example/334"
+      },
+      {
+        "name": "Example name",
+        "url": "https://www.dunelm.com/example/55372"
+      }
+    ],
+    "price": 48,
+    "originalPrice": null,
+    "priceRangeMin": 93,
+    "priceRangeMax": 19,
+    "discountPercent": null,
+    "currency": "GBP",
+    "inStock": true,
+    "rating": 5.75,
+    "reviewCount": 8947,
+    "reviews": [
+      {
+        "author": "Example author",
+        "rating": 8,
+        "title": "Example title",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "date": "2026-01-15T10:00:00Z"
+      },
+      {
+        "author": "Example author",
+        "rating": 9,
+        "title": "Example title",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "date": "2026-01-15T10:00:00Z"
+      }
+    ],
+    "image": "https://images.dunelm.com/example/98017.jpg",
+    "images": [
+      "https://images.dunelm.com/example/6028.jpg",
+      "https://images.dunelm.com/example/13920.jpg"
+    ],
+    "colours": [
+      "Example colours",
+      "Charcoal"
+    ],
+    "colourGroup": "Natural",
+    "skuCount": 18,
+    "skus": [
+      {
+        "skuId": "30593911",
+        "name": "Example name",
+        "price": 48,
+        "originalPrice": null,
+        "inStock": true,
+        "options": {
+          "colour": "Example colour",
+          "curtainSize": "Example curtain size"
+        },
+        "colourGroup": "Grey",
+        "clickAndCollect": true,
+        "image": "https://images.dunelm.com/example/98017.jpg"
+      },
+      {
+        "skuId": "50736207",
+        "name": "Example name",
+        "price": 50,
+        "originalPrice": null,
+        "inStock": true,
+        "options": {
+          "colour": "Charcoal",
+          "curtainSize": "Example curtain size"
+        },
+        "colourGroup": "Grey",
+        "clickAndCollect": true,
+        "image": "https://images.dunelm.com/example/26587.jpg"
+      }
+    ],
+    "skuName": "Example sku name",
+    "skuOptions": {
+      "colour": "Linen",
+      "curtainSize": "Example curtain size"
+    },
+    "options": {
+      "colour": [
+        "Example colour",
+        "Charcoal"
+      ],
+      "curtainSize": [
+        "Example curtain size",
+        "Example curtain size"
+      ]
+    },
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "features": [
+      {
+        "property": "Example property",
+        "value": "Example value: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      {
+        "property": "Example property",
+        "value": "Example value"
+      }
+    ],
+    "facets": {
+      "Shop By Discount": [
+        {
+          "value": "Example value",
+          "count": 1
+        },
+        {
+          "value": "Example value",
+          "count": 95
+        }
+      ],
+      "Colour": [
+        {
+          "value": "Example value",
+          "count": 28
+        },
+        {
+          "value": "Example value",
+          "count": 5
+        }
+      ],
+      "Product Type": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Curtain Drop": [
+        {
+          "value": "Example value",
+          "count": 1
+        },
+        {
+          "value": "Example value",
+          "count": 5
+        }
+      ],
+      "Curtain Width": [
+        {
+          "value": "Example value",
+          "count": 1
+        },
+        {
+          "value": "Example value",
+          "count": 5
+        }
+      ],
+      "Lining": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Design": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Highlights": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Room": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Type": [
+        {
+          "value": "Example value",
+          "count": 1918
+        },
+        {
+          "value": "Example value",
+          "count": 5
+        }
+      ],
+      "Material": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Brand": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 95
+        }
+      ],
+      "Department": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Style": [
+        {
+          "value": "Example value",
+          "count": 118
+        },
+        {
+          "value": "Example value",
+          "count": 545
+        }
+      ],
+      "Range": [
+        {
+          "value": "Example value",
+          "count": 1
+        },
+        {
+          "value": "Example value",
+          "count": 5
+        }
+      ]
+    },
+    "consciousChoice": [
+      "Example conscious choice"
+    ],
+    "supplierID": "SHA71",
+    "isBundle": false,
+    "sticker": {
+      "label": "Example label",
+      "colour": "dunelmGreen"
+    },
     "clickAndCollect": true
   }
 ]

@@ -1,27 +1,27 @@
 [
   {
-    "productId": "358678456",
+    "productId": "331958683",
     "sku": "id26056093",
     "spu": "id46186238",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://au.shein.com/example/955",
     "category": "Example category",
-    "categoryId": "3289",
-    "price": 12.82,
-    "originalPrice": null,
-    "discountPercent": null,
-    "discountAmount": null,
-    "isOnSale": false,
+    "categoryId": "0293",
+    "price": 38.0,
+    "originalPrice": 40.78,
+    "discountPercent": 5,
+    "discountAmount": 1.46,
+    "isOnSale": true,
     "currency": "Example currency",
-    "priceUsd": 6.36,
-    "rating": 3.71,
-    "reviewsCount": 68,
+    "priceUsd": 18.86,
+    "rating": 4.0,
+    "reviewsCount": 158,
     "inStock": true,
     "stock": 856,
     "isFlashSale": false,
     "isClearance": false,
     "hasVideo": false,
-    "storeCode": "0198304045",
+    "storeCode": "8586644695",
     "mallCode": "8",
     "image": "https://img.ltwebstatic.com/example/33446.jpg",
     "images": [
@@ -30,11 +30,76 @@
     ],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "priceFormatted": "Example price formatted",
-    "originalPriceFormatted": null,
+    "originalPriceFormatted": "Example original price formatted",
     "currencyCode": "AUD",
     "country": "AU",
     "estimatedPrice": null,
-    "reviewsCountText": null,
+    "reviewsCountText": "566+",
+    "fit": {
+      "trueSize": "Example true size",
+      "large": "Example large",
+      "small": "Example small"
+    },
+    "soldCountText": "Example sold count text",
+    "rankLabel": null,
+    "badges": [
+      {
+        "text": "Example text",
+        "type": "sales"
+      }
+    ],
+    "dealEndsAt": null,
+    "promotions": [
+      {
+        "id": "42183103",
+        "typeId": "27",
+        "endTime": "2026-01-15T10:00:00Z",
+        "endTimestamp": 2845108829,
+        "endsAt": "2026-01-15T10:00:00Z",
+        "isReturn": true,
+        "isFullShop": false,
+        "note": "Example note"
+      }
+    ],
+    "quickShip": false,
+    "isCustomizable": false
+  },
+  {
+    "productId": "6928620",
+    "sku": "id27215369",
+    "spu": "id92913206",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://au.shein.com/example/52650",
+    "category": "Example category",
+    "categoryId": "3942",
+    "price": 78.34,
+    "originalPrice": 61.22,
+    "discountPercent": 7,
+    "discountAmount": 3.07,
+    "isOnSale": true,
+    "currency": "Example currency",
+    "priceUsd": 47.38,
+    "rating": 4.55,
+    "reviewsCount": 6438,
+    "inStock": true,
+    "stock": 700,
+    "isFlashSale": false,
+    "isClearance": false,
+    "hasVideo": false,
+    "storeCode": "7576755105",
+    "mallCode": "2",
+    "image": "https://img.ltwebstatic.com/example/30832.jpg",
+    "images": [
+      "https://img.ltwebstatic.com/example/41773.jpg",
+      "https://img.ltwebstatic.com/example/80531.jpg"
+    ],
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "priceFormatted": "Example price formatted",
+    "originalPriceFormatted": "Example original price formatted",
+    "currencyCode": "AUD",
+    "country": "AU",
+    "estimatedPrice": null,
+    "reviewsCountText": "0205+",
     "fit": {
       "trueSize": "Example true size",
       "large": "Example large",
@@ -53,7 +118,18 @@
       }
     ],
     "dealEndsAt": null,
-    "promotions": [],
+    "promotions": [
+      {
+        "id": "32735337",
+        "typeId": "08",
+        "endTime": "2026-01-15T10:00:00Z",
+        "endTimestamp": 5639894691,
+        "endsAt": "2026-01-15T10:00:00Z",
+        "isReturn": true,
+        "isFullShop": false,
+        "note": "Example note"
+      }
+    ],
     "quickShip": false,
     "isCustomizable": false
   }

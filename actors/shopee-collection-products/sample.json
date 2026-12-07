@@ -10,7 +10,7 @@
     "originalPrice": 42499,
     "discountPercent": 62,
     "currency": "KHR",
-    "rating": 4.62,
+    "rating": 4.63,
     "ratingCount": 297,
     "ratingDistribution": [
       602,
@@ -86,7 +86,7 @@
     ],
     "brand": null,
     "inStock": true,
-    "likes": 8,
+    "likes": 44,
     "isVerifiedSeller": false,
     "collectionId": "83941399",
     "collectionName": null,
@@ -129,7 +129,7 @@
       ],
       "catid": 567927,
       "shopee_verified": false,
-      "liked_count": 8,
+      "liked_count": 80,
       "item_type": 0,
       "reference_item_id": null,
       "shop_data": {

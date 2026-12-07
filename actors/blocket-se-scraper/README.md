@@ -100,13 +100,13 @@ Full details on the [scraper page](https://apify.com/abotapi/blocket-se-scraper?
 | `maxTrailerWeight` | integer |
 | `bootLitres` | integer |
 | `co2` | integer |
-| `fuelConsumption` | float |
+| `fuelConsumption` | integer |
 | `regno` | string |
 | `chassisNumber` | string |
 | `registrationClass` | string |
 | `registrationDate` | string |
 | `inspectionLast` | string |
-| `inspectionNext` | null |
+| `inspectionNext` | string |
 | `previousOwners` | integer |
 | `salesForm` | string |
 

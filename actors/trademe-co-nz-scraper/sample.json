@@ -1,6 +1,6 @@
 [
   {
-    "listingId": "6126021002",
+    "listingId": "9200318022",
     "vertical": "marketplace",
     "title": "Example title",
     "url": "https://www.trademe.co.nz/example/32807",
@@ -23,7 +23,7 @@
     "memberId": "06423",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "price": 897,
-    "oldPrice": 596.05,
+    "oldPrice": 577.85,
     "percentageOff": 18,
     "categoryPath": "Example category path",
     "location": "Example location",

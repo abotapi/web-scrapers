@@ -1,21 +1,21 @@
 [
   {
-    "productId": "4078189853436",
-    "sku": "1572102905967",
+    "productId": "9859202",
+    "sku": "2582782",
     "name": "Example name",
-    "brand": "Sonstige",
+    "brand": "Metabo",
     "category": "Ventilatoren",
     "url": "https://www.obi.de/example/12202",
-    "price": 19.34,
+    "price": 114.86,
     "currency": "EUR",
-    "originalPrice": null,
-    "originalPriceType": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "isOnSpecial": false,
+    "originalPrice": 115.61,
+    "originalPriceType": "STRIKE_PRICE",
+    "discountAmount": 3.61,
+    "discountPercent": 9,
+    "isOnSpecial": true,
     "unitPrice": null,
     "unitPriceUnit": null,
-    "rating": 3.76,
+    "rating": 2.79,
     "reviewCount": 5,
     "onlineAvailable": true,
     "inStock": true,
@@ -23,11 +23,10 @@
     "storeAvailabilityStatus": "Example store availability status",
     "image": "https://bilder.obi.de/example/3770.jpg",
     "images": [
-      "https://bilder.obi.de/example/31679.jpg",
-      "https://bilder.obi.de/example/82418.jpg"
+      "https://bilder.obi.de/example/31679.jpg"
     ],
     "reviews": {
-      "averageRating": 4.2,
+      "averageRating": 3.12,
       "totalReviewCount": 6,
       "ratingDistribution": [
         {
@@ -43,10 +42,10 @@
         {
           "rating": 8,
           "title": "Example title",
-          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "body": "Example body",
           "author": "Example author",
           "date": "2026-01-15T10:00:00Z",
-          "isRecommended": null,
+          "isRecommended": true,
           "verifiedPurchaser": true,
           "helpfulVotes": 0,
           "unhelpfulVotes": 0,

@@ -13,13 +13,13 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/kmart-au-scraper").call(
     run_input={
         "mode": "search",
-        "queries": ["headphones"],
-        "store": "au",
+        "searchTerms": ["towel"],
         "sortBy": "relevance",
-        "maxReviewsPerProduct": 10,
+        "maxReviews": 10,
         "maxItems": 10,
         "maxPages": 1,
-        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "AU"},
+        "proxy": {"useApifyProxy": True},
+        "changeScope": "all",
     },
     logger=None,  # don't stream the run log to your console
 )

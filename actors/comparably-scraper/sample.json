@@ -1,30 +1,30 @@
 [
   {
     "companyId": 29459,
-    "slug": "microsoft",
+    "slug": "google",
     "url": "https://www.comparably.com/example/36926",
     "name": "Example name",
     "fullName": "Example full name",
     "mission": "Example mission: mock text standing in for the real value. Same field and type, made-up content.",
-    "website": "http://www.microsoft.com/example/29272",
+    "website": "http://www.google.com/example/29272",
     "phone": "+1 555 0100",
     "address": "Example address",
-    "revenue": 0,
+    "revenue": 317924448219,
     "logo": "https://cdn.comparably.com/example/64656.jpg",
-    "backgroundUrl": "https://cdn.comparably.com/example/41484",
+    "backgroundUrl": "https://cdn.comparably.com/example/41484.jpg",
     "employeeParticipantCount": 8937,
     "totalRatingsCount": 50770,
     "lastModifiedDate": "2026-01-15T10:00:00Z",
     "isClaimedCompany": true,
     "isPremiumCompany": false,
-    "overallRating": 3.33,
+    "overallRating": 3.4,
     "letterGrade": "Example letter grade",
-    "isChoiceEmployer": false,
+    "isChoiceEmployer": true,
     "cultureScore": 42,
     "cultureGrade": "Example culture grade",
     "cultureScoreLabel": "Example culture score label",
     "totalAnswers": 87611,
-    "lastAnswerLabel": "Example last answer label",
+    "lastAnswerLabel": "today",
     "ceoName": "Example ceo name",
     "ceoScore": "Example ceo score",
     "ceoTotalScore": 34,
@@ -50,14 +50,14 @@
     ],
     "bottomDimensions": [
       {
-        "category": "Manager",
+        "category": "Example category",
         "grade": "Example grade",
         "score": "Example score",
         "percent": 40,
         "url": null
       },
       {
-        "category": "Retention",
+        "category": "eNPS",
         "grade": "Example grade",
         "score": "Example score",
         "percent": 86,
@@ -73,25 +73,25 @@
     "metro": {
       "metroId": 8,
       "name": "Example name",
-      "mainCityId": 23517,
-      "mainCityStateId": 11,
+      "mainCityId": 5517,
+      "mainCityStateId": 2,
       "verified": true,
       "visibleOnSite": true
     },
     "awards": [
       {
-        "filePath": "https://c4-static.comparably.com/example/90673.jpg",
+        "filePath": "https://c2-static.comparably.com/example/90673.jpg",
         "toolTip": "Example tool tip"
       },
       {
-        "filePath": "https://c2-static.comparably.com/example/46081.jpg",
+        "filePath": "https://c4-static.comparably.com/example/46081.jpg",
         "toolTip": "Example tool tip"
       }
     ],
     "relatedCompanies": [],
     "reviews": [
       {
-        "reviewId": "4945670",
+        "reviewId": "7881159",
         "url": "https://www.comparably.com/example/36926",
         "question": "Example question",
         "text": "Example text",

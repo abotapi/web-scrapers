@@ -28,7 +28,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~aldi-com-au-scraper/run-s
 | `searchTerms` | array | Search terms |
 | `categories` | array | Categories |
 | `specialsCategory` | string | Specials / offers range |
-| `specialBuysDates` | array | Special Buys on-sale dates |
+| `specialBuysDates` | array | On-sale dates (Special Buys) |
 | `excludeCategories` | array | Exclude departments |
 | `brands` | array | Brands |
 | `themes` | array | Themes |

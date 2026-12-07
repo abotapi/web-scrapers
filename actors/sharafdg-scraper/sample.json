@@ -30,7 +30,7 @@
     "product_type_ar": "Example product_type_ar",
     "tags": [
       "Example tags",
-      "Example tags"
+      "DGFridayDeal"
     ],
     "tags_ar": [
       "Example tags_ar"
@@ -47,7 +47,7 @@
     "store_price": 9096,
     "store_was_price": 0,
     "in_stock": true,
-    "free_shipping": false,
+    "free_shipping": true,
     "images": [
       "https://pimcdn.sharafdg.com/example/56721.jpg",
       "https://pimcdn.sharafdg.com/example/93627.jpg"

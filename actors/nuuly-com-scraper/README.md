@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~nuuly-com-scraper/run-syn
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per listing |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -69,14 +75,14 @@ Full details on the [scraper page](https://apify.com/abotapi/nuuly-com-scraper?u
 | `availabilityStatus` | string |
 | `isVintage` | boolean |
 | `previouslyRented` | null |
-| `ratingAverage` | float |
-| `ratingCount` | integer |
-| `ratingHistogram` | object |
-| `fitRatingAverage` | integer |
+| `ratingAverage` | null |
+| `ratingCount` | null |
+| `ratingHistogram` | null |
+| `fitRatingAverage` | null |
 | `sizeDisplayName` | null |
-| `description` | string |
-| `additionalDescription` | string |
-| `fabricCare` | string |
+| `description` | null |
+| `additionalDescription` | null |
+| `fabricCare` | null |
 | `modelNotes` | null |
 | `colors` | list |
 | `sizes` | list |
@@ -84,11 +90,8 @@ Full details on the [scraper page](https://apify.com/abotapi/nuuly-com-scraper?u
 | `imageUrl` | string |
 | `imageUrls` | list |
 | `reviews` | list |
-| `reviewsTotal` | integer |
+| `reviewsTotal` | null |
 | `scrapedAt` | string |
-| `choiceId` | string |
-| `merchandiseClass` | string |
-| `brandSlug` | string |
 
 ---
 

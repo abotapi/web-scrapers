@@ -88,7 +88,7 @@ Full details on the [scraper page](https://apify.com/abotapi/view-com-au-scraper
 | `state` | string |
 | `postcode` | string |
 | `priceDisplay` | string |
-| `priceValue` | integer |
+| `priceValue` | null |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `carSpaces` | integer |

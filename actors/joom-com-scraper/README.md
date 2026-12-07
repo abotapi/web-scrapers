@@ -60,8 +60,8 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `imageUrl` | string |
 | `imageUrls` | list |
 | `inStock` | boolean |
-| `averageRating` | null |
-| `reviewCountText` | null |
+| `averageRating` | float |
+| `reviewCountText` | string |
 | `isAd` | boolean |
 | `storeId` | string |
 | `position` | integer |
@@ -69,24 +69,24 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `scopeKind` | string |
 | `categoryId` | string |
 | `description` | string |
-| `minPrice` | integer |
-| `maxPrice` | integer |
+| `minPrice` | float |
+| `maxPrice` | float |
 | `shippingMinPrice` | integer |
 | `shippingMaxPrice` | integer |
 | `shippingCurrency` | string |
 | `category` | string |
 | `storeName` | string |
-| `storeRating` | null |
+| `storeRating` | float |
 | `reviewCount` | integer |
 | `ratingDistribution` | object |
 | `variantsCount` | integer |
 | `variantSizes` | list |
 | `variantColors` | list |
-| `variantMinPrice` | integer |
-| `variantMaxPrice` | integer |
+| `variantMinPrice` | null |
+| `variantMaxPrice` | null |
 | `inventoryTotal` | integer |
-| `deliveryMinDays` | integer |
-| `deliveryMaxDays` | integer |
+| `deliveryMinDays` | null |
+| `deliveryMaxDays` | null |
 
 ---
 

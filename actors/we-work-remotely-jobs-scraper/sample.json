@@ -2,7 +2,7 @@
   {
     "rowType": "job",
     "jobId": "id1652941",
-    "jobSlug": "Example job slug",
+    "jobSlug": "id56128707",
     "guid": "https://weworkremotely.com/example/17682",
     "source": "Example source",
     "rawTitle": "Example raw title",
@@ -16,13 +16,13 @@
     "externalApplyUrl": null,
     "applyUrlIsExternal": false,
     "applyUrlDomain": "Example apply url domain",
-    "companyWebsiteUrl": "https://sezzle.com/example/21375",
-    "companyWebsiteDomain": "sezzle.com",
+    "companyWebsiteUrl": "https://jobs.workable.com/example/21375",
+    "companyWebsiteDomain": "Example company website domain",
     "companyLogoUrl": null,
     "headquarters": "Example headquarters",
     "locationText": "Example location text",
     "region": "Example region",
-    "regionSlug": "emea-only",
+    "regionSlug": "usa-only",
     "country": null,
     "state": null,
     "isRemote": true,
@@ -40,13 +40,13 @@
     "skillsCount": 0,
     "technologies": [
       "Example technologies",
-      "AWS"
+      "Example technologies"
     ],
     "tags": [
       "Example tags",
       "python"
     ],
-    "seniorityLevel": "Senior",
+    "seniorityLevel": null,
     "postedAt": "2026-01-15T10:00:00Z"
   }
 ]

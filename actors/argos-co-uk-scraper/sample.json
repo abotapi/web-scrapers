@@ -1,15 +1,15 @@
 [
   {
     "kind": "product",
-    "productId": "9166033",
+    "productId": "0092148",
     "name": "Example name",
-    "brand": "Breville",
-    "price": 33.63,
-    "wasPrice": 15,
+    "brand": "Example brand",
+    "price": 56,
+    "wasPrice": null,
     "currency": "GBP",
-    "discountPercent": 27.5,
-    "specialOfferText": "Example special offer text",
-    "avgRating": 5.31,
+    "discountPercent": null,
+    "specialOfferText": null,
+    "avgRating": 5.2,
     "reviewsCount": 8086,
     "deliveryCost": 5.64,
     "freeDelivery": false,
@@ -24,7 +24,9 @@
     "madeToOrder": false,
     "badge": {
       "BADGE_VALUE": [],
-      "BADGE_PRODUCT": [],
+      "BADGE_PRODUCT": [
+        "INFO_exclusive"
+      ],
       "BADGE_DELIVERY": []
     },
     "creditAttributes": {
@@ -53,79 +55,12 @@
       }
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "ean": "2048852501104",
+    "ean": "8088614210871",
     "channels": [
       "ARGOS_UK_WEB",
       "ARGOS_UK_CAT"
     ],
     "maximumQuantity": 17,
-    "ageRestrictedFlag": false,
-    "fastTrack": false,
-    "variants": null,
-    "inStock": true,
-    "globallyOutOfStock": false,
-    "endOfLineOutOfStock": false
-  },
-  {
-    "kind": "product",
-    "productId": "1766006",
-    "name": "Example name",
-    "brand": "Breville",
-    "price": 22.03,
-    "wasPrice": 78,
-    "currency": "GBP",
-    "discountPercent": 27.77,
-    "specialOfferText": "Example special offer text",
-    "avgRating": 3.81,
-    "reviewsCount": 4620,
-    "deliveryCost": 4.46,
-    "freeDelivery": false,
-    "deliverable": true,
-    "collectable": true,
-    "reservable": true,
-    "fulfilmentAgent": "Example fulfilment agent",
-    "clearance": false,
-    "hasVariations": false,
-    "hasMultiplePrices": false,
-    "soldByTrustedSeller": false,
-    "madeToOrder": false,
-    "badge": {
-      "BADGE_VALUE": [],
-      "BADGE_PRODUCT": [],
-      "BADGE_DELIVERY": []
-    },
-    "creditAttributes": {
-      "message": "Example message",
-      "providerName": "Example provider name",
-      "offeringType": "Example offering type"
-    },
-    "relevancyRank": 4,
-    "image": "https://media.4rgos.it/example/13657.jpg",
-    "images": [
-      "https://media.4rgos.it/example/22282.jpg",
-      "https://media.4rgos.it/example/4385.jpg"
-    ],
-    "url": "https://www.argos.co.uk/example/21717",
-    "category": "Kettles",
-    "breadcrumb": [
-      {
-        "id": "605719",
-        "name": "Example name",
-        "url": "https://www.argos.co.uk/example/21717"
-      },
-      {
-        "id": "80703",
-        "name": "Example name",
-        "url": "https://www.argos.co.uk/example/68322"
-      }
-    ],
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "ean": "0270904456337",
-    "channels": [
-      "ARGOS_UK_WEB",
-      "ARGOS_UK_CAT"
-    ],
-    "maximumQuantity": 41,
     "ageRestrictedFlag": false,
     "fastTrack": false,
     "variants": null,

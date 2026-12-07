@@ -84,7 +84,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pepper-deals-scrape
 | `category` | string |
 | `categorySlug` | string |
 | `shippingFree` | boolean |
-| `shippingPrice` | null |
+| `shippingPrice` | integer |
 | `voucherCode` | null |
 | `posterUsername` | string |
 | `posterUserId` | string |

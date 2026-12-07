@@ -1,4 +1,4 @@
-"""Doc To Markdown MCP Server Scraper: minimal example. Docs: https://apify.com/abotapi/doc-to-markdown-mcp
+"""SSG.com Scraper: minimal example. Docs: https://apify.com/abotapi/ssg-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -10,9 +10,16 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 
-run = client.actor("abotapi/doc-to-markdown-mcp").call(
+run = client.actor("abotapi/ssg-com-scraper").call(
     run_input={
-        "defaultHeadingStyle": "atx",
+        "mode": "search",
+        "query": "노트북",
+        "mall": "all",
+        "sort": "best",
+        "maxReviews": 10,
+        "maxPages": 1,
+        "maxItems": 10,
+        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]},
     },
     logger=None,  # don't stream the run log to your console
 )

@@ -1,15 +1,15 @@
 [
   {
-    "storeId": "12700673",
+    "storeId": "144314",
     "name": "Example name",
     "url": "https://www.doordash.com/example/57278",
     "description": "Example description",
-    "storeBio": null,
+    "storeBio": "https://a816-health.nyc.gov/example/79020",
     "isConvenience": false,
     "isShippingOnly": false,
     "rating": 3.46,
-    "ratingCount": 49,
-    "ratingCountDisplay": "(53+)",
+    "ratingCount": 1759,
+    "ratingCountDisplay": "Example rating count display",
     "priceTier": "Example price tier",
     "priceRange": 4,
     "cuisines": [
@@ -31,12 +31,12 @@
     "coverSquareImageUrl": "https://img.cdn4dd.com/example/35038.jpg",
     "businessHeaderImageUrl": "https://img.cdn4dd.com/example/25807.jpg",
     "photoCountText": null,
-    "businessId": "252571",
+    "businessId": "927260",
     "businessName": "Example business name",
     "businessLink": "Example business link",
     "businessTags": [
       "American",
-      "Pizzeria"
+      "Breakfast"
     ],
     "distance": "mi",
     "latitude": 51.75,
@@ -48,14 +48,14 @@
     "timezone": "Example timezone"
   },
   {
-    "storeId": "705036",
+    "storeId": "318174",
     "name": "Example name",
     "url": "https://www.doordash.com/example/27413",
     "description": "Example description",
-    "storeBio": null,
+    "storeBio": "https://a816-health.nyc.gov/example/36576",
     "isConvenience": false,
     "isShippingOnly": false,
-    "rating": 4.36,
+    "rating": 4.75,
     "ratingCount": 6794,
     "ratingCountDisplay": "Example rating count display",
     "priceTier": "Example price tier",
@@ -71,23 +71,26 @@
     "offersCatering": false,
     "offersGroupOrder": true,
     "offersScheduling": true,
-    "additionalImages": [],
+    "additionalImages": [
+      "https://img.cdn4dd.com/example/63133.jpg",
+      "https://img.cdn4dd.com/example/99316.jpg"
+    ],
     "etaMinutes": 57,
     "pickupEtaMinutes": 33,
     "deliveryFee": "Example delivery fee",
     "coverImageUrl": "https://img.cdn4dd.com/example/65701.jpg",
     "coverSquareImageUrl": "https://img.cdn4dd.com/example/49941.jpg",
     "businessHeaderImageUrl": "https://img.cdn4dd.com/example/98897.jpg",
-    "photoCountText": null,
-    "businessId": "4513",
+    "photoCountText": "Example photo count text",
+    "businessId": "737659",
     "businessName": "Example business name",
     "businessLink": "Example business link",
     "businessTags": [
-      "Example business tags",
-      "Pizza"
+      "Mexican",
+      "Empanadas"
     ],
     "distance": "mi",
-    "latitude": 36.65,
+    "latitude": 36.69,
     "longitude": -65.11,
     "city": "Example city",
     "state": "NY",

@@ -75,8 +75,8 @@ Full details on the [scraper page](https://apify.com/abotapi/fever-com-scraper?u
 | `venueAddress` | null |
 | `latitude` | null |
 | `longitude` | null |
-| `rating` | null |
-| `ratingCount` | null |
+| `rating` | float |
+| `ratingCount` | integer |
 | `isNew` | boolean |
 | `imageUrl` | string |
 | `description` | null |

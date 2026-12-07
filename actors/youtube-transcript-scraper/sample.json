@@ -1,60 +1,11 @@
 [
   {
-    "videoId": "_uqrj0tkzlc",
+    "videoId": "vkmmqojw2oy",
     "videoUrl": "https://www.youtube.com/example/57547",
     "videoTitle": "Example video title",
-    "channelName": null,
-    "channelUrl": null,
+    "channelName": "Example channel name",
+    "channelUrl": "https://www.youtube.com/example/36665",
     "durationSeconds": 35152,
-    "source": "Example source",
-    "sourceType": "search",
-    "fetchedAt": "2026-01-15T10:00:00Z",
-    "success": true,
-    "error": null,
-    "language": "English",
-    "languageCode": "en",
-    "isGenerated": false,
-    "isTranslated": false,
-    "translatedTo": null,
-    "charCount": 311803,
-    "segmentCount": 5907,
-    "transcript": "user80@example.com",
-    "segments": [
-      {
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "start": 0,
-        "duration": 8
-      },
-      {
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "start": 7,
-        "duration": 1
-      }
-    ],
-    "data": [
-      {
-        "start": 0,
-        "dur": 7,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
-      },
-      {
-        "start": 7,
-        "dur": 3,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
-      }
-    ],
-    "srt": "user73@example.com",
-    "vtt": "user52@example.com",
-    "trimmedStart": 0,
-    "trimmedDuration": 0
-  },
-  {
-    "videoId": "ix1crabkve1",
-    "videoUrl": "https://www.youtube.com/example/87817",
-    "videoTitle": "Example video title",
-    "channelName": null,
-    "channelUrl": null,
-    "durationSeconds": 25071,
     "source": "Example source",
     "sourceType": "search",
     "fetchedAt": "2026-01-15T10:00:00Z",
@@ -65,35 +16,84 @@
     "isGenerated": true,
     "isTranslated": false,
     "translatedTo": null,
-    "charCount": 129581,
-    "segmentCount": 56713,
-    "transcript": "user6@example.com",
+    "charCount": 311803,
+    "segmentCount": 5907,
+    "transcript": "user80@example.com",
     "segments": [
       {
         "text": "Example text",
-        "start": 0.22,
-        "duration": 3.56
+        "start": 0.28,
+        "duration": 8
       },
       {
         "text": "Example text",
-        "start": 2.04,
-        "duration": 2.65
+        "start": 1.98,
+        "duration": 4.44
       }
     ],
     "data": [
       {
-        "start": 0.22,
-        "dur": 2.66,
+        "start": 0.28,
+        "dur": 7,
         "text": "Example text"
       },
       {
-        "start": 2.04,
-        "dur": 3.3,
+        "start": 1.98,
+        "dur": 4.98,
         "text": "Example text"
       }
     ],
-    "srt": "user91@example.com",
-    "vtt": "user96@example.com",
+    "srt": "user73@example.com",
+    "vtt": "user52@example.com",
+    "trimmedStart": 0,
+    "trimmedDuration": 0
+  },
+  {
+    "videoId": "fwjsdhr9z9c",
+    "videoUrl": "https://www.youtube.com/example/87817",
+    "videoTitle": "Example video title: mock text standing in for the real value. Same field and type, made-up content.",
+    "channelName": "Example channel name",
+    "channelUrl": "https://www.youtube.com/example/88782",
+    "durationSeconds": 771,
+    "source": "Example source",
+    "sourceType": "search",
+    "fetchedAt": "2026-01-15T10:00:00Z",
+    "success": true,
+    "error": null,
+    "language": "Example language",
+    "languageCode": "en",
+    "isGenerated": true,
+    "isTranslated": false,
+    "translatedTo": null,
+    "charCount": 39581,
+    "segmentCount": 913,
+    "transcript": "Example transcript: mock text standing in for the real value. Same field and type, made-up content.",
+    "segments": [
+      {
+        "text": "Example text",
+        "start": 0.15,
+        "duration": 3.25
+      },
+      {
+        "text": "Example text",
+        "start": 1.9,
+        "duration": 1.85
+      }
+    ],
+    "data": [
+      {
+        "start": 0.15,
+        "dur": 2.43,
+        "text": "Example text"
+      },
+      {
+        "start": 1.9,
+        "dur": 2.3,
+        "text": "Example text"
+      }
+    ],
+    "srt": "Example srt: mock text standing in for the real value. Same field and type, made-up content.",
+    "vtt": "Example vtt: mock text standing in for the real value. Same field and type, made-up content.",
     "trimmedStart": 0,
     "trimmedDuration": 0
   }

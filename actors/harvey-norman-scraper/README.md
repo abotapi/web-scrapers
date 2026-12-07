@@ -56,7 +56,7 @@ Full details on the [scraper page](https://apify.com/abotapi/harvey-norman-scrap
 | `sku` | string |
 | `uid` | null |
 | `name` | string |
-| `brand` | null |
+| `brand` | string |
 | `url` | string |
 | `imageUrl` | string |
 | `rating` | float |
@@ -78,6 +78,20 @@ Full details on the [scraper page](https://apify.com/abotapi/harvey-norman-scrap
 | `promotionData` | object |
 | `title` | string |
 | `isOnSpecial` | boolean |
+| `brandUrl` | string |
+| `description` | string |
+| `shortDescription` | string |
+| `specifications` | object |
+| `images` | list |
+| `stockStatus` | string |
+| `gtin` | string |
+| `department` | string |
+| `category` | string |
+| `categoryPath` | string |
+| `categories` | list |
+| `dimensions` | object |
+| `specialToDate` | string |
+| `ratingDistribution` | object |
 
 ---
 

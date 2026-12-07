@@ -1,11 +1,11 @@
 [
   {
-    "id": "successfactors___ns7cloud___l2hhcm06___20222",
-    "board_token": "ns1cloud_l9hhcm81",
-    "source": "successfactors",
-    "source_and_board_token": "successfactors_ns5cloud_l1hhcm39",
-    "apply_url": "https://career-hcm20.ns2cloud.com/example/60602",
-    "objectID": "successfactors___ns7cloud___l7hhcm62___17754",
+    "id": "id15516072",
+    "board_token": "Example board_token",
+    "source": "saashr",
+    "source_and_board_token": "Example source_and_board_token",
+    "apply_url": "https://secure.entertimeonline.com/example/60602",
+    "objectID": "id36395824",
     "requisition_id": "id50241345",
     "job_url": "https://hiringcafe.com/example/86267",
     "is_expired": false,
@@ -13,23 +13,23 @@
       "num_views": 6,
       "job_title_raw": "Example job_title_raw",
       "viewedByUsers": [
-        "lweau108y4nuhohtzklcz1huxev5",
-        "z1gpslilykdgpmbfnmvrpv3usui1"
+        "laq3p7bmlqesfs22jqhegldttyp1",
+        "8qg6a4uwznehu4me7bgixocve3q0"
       ],
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "title": "Example title",
       "hiddenFromUsers": [
-        "zwiwqnrgtqcwquwolhcrnb2vaqd1",
-        "but2iodqiivvudosxwgiiiamc7b2"
+        "yuqcjolbkwxefuy8fqxnuhazao63",
+        "laq0p6bmlqesfs45jqhegldttyp2"
       ]
     },
     "v5_processed_job_data": {
       "security_clearance": "Example security_clearance",
       "masters_degree_requirement": "Example masters_degree_requirement",
-      "bi-weekly_min_compensation": null,
+      "bi-weekly_min_compensation": 9092,
       "oral_communication_level": "High",
       "workplace_physical_environment": "Example workplace_physical_environment",
-      "hourly_max_compensation": null,
+      "hourly_max_compensation": 26,
       "overnight_work": "Example overnight_work",
       "is_driver_license_required": false,
       "boundless_workplace_states": [],
@@ -40,11 +40,11 @@
       ],
       "is_workplace_worldwide_ok": false,
       "is_min_management_and_leadership_yoe_not_mentioned": true,
-      "monthly_min_compensation": null,
+      "monthly_min_compensation": 2327.87,
       "military_veterans": false,
-      "is_compensation_transparent": false,
+      "is_compensation_transparent": true,
       "land_travel_requirement": "Example land_travel_requirement",
-      "is_high_school_required": true,
+      "is_high_school_required": false,
       "number_of_workplace_continents": 1,
       "company_name": "Example company_name",
       "workplace_cities": [
@@ -57,15 +57,15 @@
       "associates_degree_requirement": "Example associates_degree_requirement",
       "number_of_workplace_counties": 2,
       "core_job_title": "Example core_job_title",
-      "weekend_availability_required": false,
-      "monthly_max_compensation": null,
+      "weekend_availability_required": true,
+      "monthly_max_compensation": 3666,
       "doctorate_degree_requirement": "Example doctorate_degree_requirement",
       "company_website": "Example company_website",
       "licenses_or_certifications": [],
       "number_of_workplace_countries": 9,
       "evening_shift_work": "Example evening_shift_work",
       "visa_sponsorship": false,
-      "daily_max_compensation": null,
+      "daily_max_compensation": 190,
       "workplace_countries": [
         "US"
       ],
@@ -79,12 +79,12 @@
       "homepage_uri": "Example homepage_uri",
       "parent_company": null,
       "latest_funding_year": 5165,
-      "latest_funding_type": "IPO",
-      "stock_exchange": "NYSE",
-      "stock_symbol": "LHX",
-      "nb_employees": 41897,
+      "latest_funding_type": "Example latest_funding_type",
+      "stock_exchange": null,
+      "stock_symbol": null,
+      "nb_employees": 47,
       "year_founded": 5364,
-      "external_id": "_snnwp6",
+      "external_id": "Example external_id",
       "org_classification": "direct_employer",
       "board_classification": "direct_employer",
       "org_entity_id": "id27961776",
@@ -98,19 +98,20 @@
         "Example industries",
         "Example industries"
       ],
-      "latest_funding_amount": null,
+      "latest_funding_amount": 54355298,
       "name": "Example name",
       "tagline": "Example tagline: mock text standing in for the real value. Same field and type, made-up content.",
-      "organization_type": "Public",
+      "organization_type": "Private",
       "subsidiaries": [
+        "Example subsidiaries",
         "Example subsidiaries"
       ],
       "status": "VALID_COMPANY"
     },
     "_geoloc": [
       {
-        "lon": -73.35,
-        "lat": 28.93
+        "lon": -111.25,
+        "lat": 39.25
       }
     ],
     "job_title": "Example job_title",
@@ -118,7 +119,7 @@
       "Example employment_types"
     ],
     "role_type": "Example role_type",
-    "job_category": "Engineering",
+    "job_category": "Example job_category",
     "seniority": "Example seniority",
     "workplace_type": "Onsite",
     "location": "Example location",
@@ -129,19 +130,18 @@
     "company_website": "Example company_website",
     "company_tagline": "Example company_tagline: mock text standing in for the real value. Same field and type, made-up content.",
     "company_industry": "Example company_industry",
-    "min_years_experience": 64,
-    "education_required": [
-      "bachelors",
-      "Example education_required"
-    ],
-    "technical_tools": [
-      "Example technical_tools",
-      "Example technical_tools"
-    ],
+    "salary_transparent": true,
+    "salary_min": 32444,
+    "salary_max": 41447,
+    "salary_frequency": "yearly",
     "languages": [
       "English"
     ],
     "security_clearance": "Example security_clearance",
+    "schedule": [
+      "evening_shift",
+      "Example schedule"
+    ],
     "physical_requirements": {
       "labor_intensity": "Example labor_intensity",
       "position": "Example position",
@@ -152,20 +152,14 @@
       "air_travel": "Example air_travel",
       "land_travel": "Example land_travel"
     },
-    "company_employees": 77397,
+    "company_employees": 87,
     "company_founded": 3979,
     "company_hq_country": "US",
     "company_funding": {
-      "latest_funding_type": "IPO",
+      "latest_funding_type": "Example latest_funding_type",
+      "latest_funding_amount": 54355298,
       "latest_funding_year": 5165
     },
-    "company_stock": {
-      "stock_symbol": "LHX",
-      "stock_exchange": "NYSE"
-    },
-    "views_on_site": 5,
-    "workplace_cities": [
-      "Example workplace_cities"
-    ]
+    "views_on_site": 5
   }
 ]

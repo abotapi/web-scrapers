@@ -1,36 +1,36 @@
 [
   {
-    "productId": "0156578",
+    "productId": "1445820",
     "ean": null,
     "url": "https://www.darty.com/example/55081",
     "image": "https://image.darty.com/example/65639.jpg",
     "name": "Example name",
-    "brand": "Lg",
+    "brand": "Proline",
     "category": "Example category",
-    "price": 1362,
+    "price": 86.39,
     "currency": "EUR",
     "originalPrice": null,
     "discountAmount": null,
     "discountPercent": null,
     "isOnSpecial": false,
     "promoLabel": null,
-    "rating": 1,
+    "rating": 4.07,
     "reviewCount": 9,
     "inStock": true,
     "condition": "new",
     "seller": "Example seller",
     "reviews": {
-      "averageRating": 2,
+      "averageRating": 2.98,
       "totalReviewCount": 8,
-      "recommendPercent": 262,
+      "recommendPercent": 82,
       "criteria": [
         {
           "name": "Example name",
-          "score": 3.71
+          "score": 3.79
         },
         {
           "name": "Example name",
-          "score": 3.67
+          "score": 3.59
         }
       ],
       "items": [
@@ -40,8 +40,8 @@
           "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
           "author": "Example author",
           "level": "Example level",
-          "postedDate": "15/16/7604",
-          "purchaseDate": "75/39/2974",
+          "postedDate": "92/79/3956",
+          "purchaseDate": "56/27/6032",
           "purchaseStore": "Example purchase store"
         }
       ]

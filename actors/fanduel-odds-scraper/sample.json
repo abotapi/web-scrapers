@@ -1,12 +1,12 @@
 [
   {
     "id": "Example id",
-    "eventId": "49853646",
+    "eventId": "33625062",
     "matchup": "Example matchup",
     "home": "Example home",
-    "away": "Example away",
-    "homeAbbr": "UTAH",
-    "awayAbbr": "TTU",
+    "away": "UCLA",
+    "homeAbbr": "IND",
+    "awayAbbr": "UCLA",
     "homeLogo": "https://assets.sportsbook.fanduel.com/example/61172.jpg",
     "awayLogo": "https://assets.sportsbook.fanduel.com/example/31551.jpg",
     "kickoffTime": "2026-01-15T10:00:00Z",
@@ -16,31 +16,31 @@
     "sport": "Example sport",
     "moneyline": null,
     "spread": {
-      "marketId": "672.696625483",
+      "marketId": "084.464926887",
       "marketName": "Example market name",
       "selections": [
         {
           "name": null,
           "selectionId": 181444,
-          "handicap": 2.05,
+          "handicap": 11.89,
           "status": "ACTIVE",
           "side": null,
           "odds": {
-            "decimal": 2.48,
-            "fractional": "794/904",
+            "decimal": 2.32,
+            "fractional": "637/224",
             "american": -842
           }
         },
         {
           "name": null,
-          "selectionId": 892994,
-          "handicap": -2.35,
+          "selectionId": 6292994,
+          "handicap": -13.63,
           "status": "ACTIVE",
           "side": null,
           "odds": {
-            "decimal": 2.37,
-            "fractional": "876/587",
-            "american": -564
+            "decimal": 4,
+            "fractional": "695/479",
+            "american": 564
           }
         }
       ]
@@ -48,6 +48,53 @@
     "total": null,
     "oddsTimestamp": "2026-01-15T10:00:00Z",
     "url": "https://sportsbook.fanduel.com/example/87397",
+    "detailFetched": false
+  },
+  {
+    "id": "Example id",
+    "marketId": "384.290281770",
+    "kind": "prop",
+    "marketType": "FIRST_HALF_TOTAL",
+    "marketName": "Example market name",
+    "marketStatus": "OPEN",
+    "numberOfRunners": 8,
+    "numberOfWinners": 1,
+    "bettingType": "MOVING_HANDICAP",
+    "eventTypeId": 3153,
+    "sport": "Example sport",
+    "competition": "Example competition",
+    "eventId": "61390638",
+    "matchup": "Example matchup",
+    "kickoffTime": "2026-01-15T10:00:00Z",
+    "inplay": false,
+    "selections": [
+      {
+        "name": null,
+        "selectionId": 7127199,
+        "handicap": 16.4,
+        "status": "ACTIVE",
+        "side": null,
+        "odds": {
+          "decimal": 1.59,
+          "fractional": "232/107",
+          "american": -690
+        }
+      },
+      {
+        "name": null,
+        "selectionId": 4451299,
+        "handicap": 25.21,
+        "status": "ACTIVE",
+        "side": null,
+        "odds": {
+          "decimal": 2.31,
+          "fractional": "023/783",
+          "american": -741
+        }
+      }
+    ],
+    "oddsTimestamp": "2026-01-15T10:00:00Z",
+    "url": "https://sportsbook.fanduel.com/example/71194",
     "detailFetched": false
   }
 ]

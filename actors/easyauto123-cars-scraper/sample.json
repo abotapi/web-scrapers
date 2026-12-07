@@ -3,9 +3,9 @@
     "listingId": "id72412637",
     "url": "https://easyauto123.com.au/example/16729",
     "title": "Example title",
-    "make": "MAZDA",
-    "model": "CX-5",
-    "variant": "Example variant",
+    "make": "TOYOTA",
+    "model": "HILUX",
+    "variant": "SR5",
     "year": 2342,
     "price": 42324,
     "priceType": "DAP",
@@ -14,17 +14,16 @@
     "region": "Adelaide",
     "siteCode": "EM",
     "odometer": 22735,
-    "vin": "jm3kf9wla25996593",
-    "fuelType": "Petrol",
+    "vin": "mr8ha1cdx10808754",
+    "fuelType": "Diesel",
     "transmission": "Automatic",
     "driveType": "Example drive type",
-    "engineCapacity": "2.7",
+    "engineCapacity": "7.0",
     "colour": "White",
     "vehicleTypes": [
-      "Wagon",
-      "SUV"
+      "UTE"
     ],
-    "fuelConsumption": "9.8",
+    "fuelConsumption": "1.3",
     "carType": "Example car type",
     "banner": "Example banner",
     "status": "IN-STOCK",
@@ -43,7 +42,7 @@
         "calculationInfo": "Example calculation info",
         "displayText": "Example display text",
         "dollarValue": 98719,
-        "taxValue": 3139.92
+        "taxValue": 3899.97
       },
       {
         "component": "SD",
@@ -170,6 +169,184 @@
     "detailFetched": true,
     "productCategory": "USED",
     "availableSince": "Example available since: mock text standing in for the real value. Same field and type, made-up content.",
-    "co2Emission": "230"
+    "ancapRating": "0"
+  },
+  {
+    "listingId": "id82003301",
+    "url": "https://easyauto123.com.au/example/93562",
+    "title": "Example title",
+    "make": "MAZDA",
+    "model": "CX-5",
+    "variant": "Example variant",
+    "year": 3606,
+    "price": 97864,
+    "priceType": "DAP",
+    "state": "SA",
+    "location": "Example location",
+    "region": "Adelaide",
+    "siteCode": "EM",
+    "odometer": 48444,
+    "vin": "jm8kf5wla02040013",
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "driveType": "Example drive type",
+    "engineCapacity": "7.8",
+    "colour": "White",
+    "vehicleTypes": [
+      "Wagon",
+      "SUV"
+    ],
+    "fuelConsumption": "0.6",
+    "carType": "Example car type",
+    "status": "IN-STOCK",
+    "updatedAt": "2026-01-15T10:00:00Z",
+    "primaryImage": "https://steagprdinventoryaue01.blob.core.windows.net/example/15967.jpg",
+    "imageUrls": [
+      "https://steagprdinventoryaue01.blob.core.windows.net/example/28082.jpg",
+      "https://steagprdinventoryaue01.blob.core.windows.net/example/96614.jpg"
+    ],
+    "imageCount": 49,
+    "contractPrice": [
+      {
+        "component": "LIST_PRICE",
+        "category": "Price",
+        "taxIncluded": true,
+        "calculationInfo": "Example calculation info",
+        "displayText": "Example display text",
+        "dollarValue": 44453,
+        "taxValue": 2029.23
+      },
+      {
+        "component": "SD",
+        "category": "Tax",
+        "taxIncluded": null,
+        "calculationInfo": "Example calculation info",
+        "displayText": "Example display text",
+        "dollarValue": 9942,
+        "taxValue": null
+      }
+    ],
+    "storeName": "Example store name",
+    "storeEmail": "user29@example.com",
+    "storePhone": "+1 555 0100",
+    "storeAddress": "Example store address",
+    "storeRating": 5.4,
+    "storeRaw": {
+      "addressComponents": [
+        {
+          "longName": "02",
+          "shortName": "98",
+          "types": [
+            "street_number"
+          ]
+        },
+        {
+          "longName": "Example long name",
+          "shortName": "Example short name",
+          "types": [
+            "route"
+          ]
+        }
+      ],
+      "businessStatus": "OPERATIONAL",
+      "currentOpeningHours": {
+        "openNow": false,
+        "periods": [
+          {
+            "close": {
+              "date": "2026-01-15",
+              "day": 9,
+              "time": "1726"
+            },
+            "open": {
+              "date": "2026-01-15",
+              "day": 9,
+              "time": "6071"
+            }
+          },
+          {
+            "close": {
+              "date": "2026-01-15",
+              "day": 7,
+              "time": "9239"
+            },
+            "open": {
+              "date": "2026-01-15",
+              "day": 7,
+              "time": "6599"
+            }
+          }
+        ],
+        "specialDays": null,
+        "weekdayText": [
+          "Example weekday text",
+          "Example weekday text"
+        ]
+      },
+      "dealershipId": "Example dealership id",
+      "formattedAddress": "Example formatted address",
+      "formattedPhoneNumber": "+1 555 0100",
+      "friendlyName": "Example friendly name",
+      "geometry": {
+        "location": {
+          "lat": -30.04,
+          "lng": 102.55
+        }
+      },
+      "internationalPhoneNumber": "+1 555 0100",
+      "isPickupLocation": false,
+      "name": "Example name",
+      "openingHours": {
+        "openNow": false,
+        "weekdayText": [
+          "Example weekday text",
+          "Example weekday text"
+        ]
+      },
+      "placeId": "chijf4l-jrzjsgor43n4mnxgs35",
+      "purchaseFlow": "V1",
+      "rating": 3.76,
+      "region": "Adelaide",
+      "salesPersonEmail": "user49@example.com",
+      "siteCode": "EM",
+      "url": "https://maps.google.com/example/93562",
+      "userRatingsTotal": 9965,
+      "website": "https://easyauto123.com.au/example/50963",
+      "state": null,
+      "transportRegion": null,
+      "distanceBySiteCode": {
+        "EB": 691.96,
+        "EC": 2248.33,
+        "ED": 757.33,
+        "EE": 1223.2,
+        "EG": 1298.53,
+        "EH": 1159.63,
+        "EJ": 1605.95,
+        "EK": 1139.3,
+        "EL": 2710.33,
+        "EM": 0,
+        "EN": 1359.78,
+        "EO": 1371.73,
+        "EQ": 2704.3,
+        "ER": 1121.51,
+        "EV": 1398.04,
+        "EY": 1089.87,
+        "QI": 1371.61,
+        "QR": 1932.52,
+        "SS": 20.71,
+        "VW": 769.69,
+        "YS": 816.22
+      }
+    },
+    "detailFetched": true,
+    "productCategory": "USED",
+    "availableSince": "Example available since: mock text standing in for the real value. Same field and type, made-up content.",
+    "co2Emission": "118",
+    "engineSpecifications": {
+      "maxPowerRPM": "8955",
+      "maxTorqueRPM": "3497",
+      "towingCapacityBraked": "1426",
+      "power": ""
+    }
   }
 ]

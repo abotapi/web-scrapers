@@ -50,7 +50,7 @@ Full details on the [scraper page](https://apify.com/abotapi/app-store-reviews-s
 | --- | --- |
 | `reviewId` | string |
 | `appId` | string |
-| `appName` | string |
+| `appName` | null |
 | `country` | string |
 | `rating` | integer |
 | `title` | string |
@@ -64,22 +64,6 @@ Full details on the [scraper page](https://apify.com/abotapi/app-store-reviews-s
 | `voteSum` | integer |
 | `voteCount` | integer |
 | `contentType` | string |
-| `appSellerName` | string |
-| `appAverageRating` | float |
-| `appRatingCount` | integer |
-| `appAverageRatingCurrentVersion` | float |
-| `appRatingCountCurrentVersion` | integer |
-| `appPrimaryGenre` | string |
-| `appContentRating` | string |
-| `appBundleId` | string |
-| `appIconUrl` | string |
-| `appStoreUrl` | string |
-| `appPrice` | integer |
-| `appCurrency` | string |
-| `appMinimumOsVersion` | string |
-| `appCurrentVersion` | string |
-| `appCurrentVersionReleaseDate` | string |
-| `appReleaseNotes` | string |
 
 ---
 

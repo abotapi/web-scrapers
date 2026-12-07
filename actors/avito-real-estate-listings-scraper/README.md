@@ -25,17 +25,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~avito-real-estate-listing
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` | string | Mode |
-| `regions` | array | Cities (search mode) |
+| `regions` | array | Cities |
 | `category` | string | Category |
 | `dealType` | string | Deal type |
 | `rooms` | integer | Rooms (apartments for sale) |
-| `features` | string | Feature facet (apartments for sale) |
+| `features` | string | Property features (apartments for sale |
 | `minPrice` | integer | Min price (RUB) |
 | `maxPrice` | integer | Max price (RUB) |
 | `query` | string | Keyword |
 | `sortBy` | string | Sort |
 | `ownerOnly` | boolean | Private owners only |
-| `urls` | array | Links (url mode) |
+| `urls` | array | Search links |
 | `maxListings` | integer | Max items |
 | `maxPages` | integer | Max pages per search |
 | `fetchDetails` | boolean | Fetch detail pages |

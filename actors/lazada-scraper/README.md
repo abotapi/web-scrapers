@@ -44,6 +44,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~lazada-scraper/run-sync-g
 | `maxPages` | integer | Max SERP pages per query/URL |
 | `maxListings` | integer | Max products total |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -74,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lazada-scraper?utm_
 | `discountAmount` | integer |
 | `promoLabel` | string |
 | `specialsCategory` | string |
-| `ratingScore` | float |
+| `ratingScore` | integer |
 | `reviewCount` | integer |
 | `itemSold` | string |
 | `inStock` | boolean |
@@ -91,7 +97,6 @@ Full details on the [scraper page](https://apify.com/abotapi/lazada-scraper?utm_
 | `canonicalUrl` | string |
 | `enrichmentStatus` | string |
 | `stockStatus` | string |
-| `badges` | list |
 | `raw` | object |
 | `fetchedAt` | string |
 

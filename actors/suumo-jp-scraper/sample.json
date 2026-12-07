@@ -1,7 +1,7 @@
 [
   {
-    "id": "438811926697",
-    "buildingId": "533740133030",
+    "id": "541666749914",
+    "buildingId": "599226376048",
     "buildingName": "Example building name",
     "buildingType": "Example building type",
     "address": "Example address",
@@ -17,9 +17,9 @@
     "rentDisplay": "Example rent display",
     "mgmtFeeYen": 72841,
     "depositYen": 843098,
-    "keyMoneyYen": 191040,
+    "keyMoneyYen": null,
     "layout": "Example layout",
-    "areaSqm": 23.99,
+    "areaSqm": 26.56,
     "url": "https://suumo.jp/example/65782",
     "sourceType": "search",
     "sourceId": "00944",
@@ -27,7 +27,7 @@
     "position": 4,
     "mode": "rental",
     "propertyType": "rental",
-    "propertyCode": "595685421945",
+    "propertyCode": "983871298364",
     "buildingTitle": "Example building title",
     "stationAccess": [
       "Example station access",
@@ -39,7 +39,6 @@
     "rent": "Example rent",
     "managementFee": "Example management fee",
     "deposit": "Example deposit",
-    "keyMoney": "Example key money",
     "area": "Example area",
     "price": "Example price",
     "exclusiveArea": "Example exclusive area",

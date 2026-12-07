@@ -83,11 +83,11 @@ Full details on the [scraper page](https://apify.com/abotapi/depop-scraper?utm_s
 | `boostedAt` | string |
 | `isSold` | null |
 | `price` | integer |
-| `totalPrice` | float |
+| `totalPrice` | integer |
 | `buyerFee` | integer |
-| `tax` | float |
+| `tax` | integer |
 | `taxType` | string |
-| `shippingCost` | float |
+| `shippingCost` | integer |
 | `shippingBoundary` | string |
 | `shippingId` | string |
 | `nationalShippingCost` | null |

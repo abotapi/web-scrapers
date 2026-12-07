@@ -1,16 +1,15 @@
 [
   {
-    "id": "8ifzh7jfmdknlbgkazpp",
+    "id": "u0q79b9rqodtbcgotlvc",
     "title": "Example title",
     "price": "Example price",
-    "price_numeric": 572083,
+    "price_numeric": 2372083,
     "currency": "GBP",
     "bedrooms": 2,
-    "bathrooms": 5,
     "property_type": "Flat",
+    "price_per_sqft": "Example price_per_sqft",
     "tags": [
-      "Fireplace",
-      "Example tags"
+      "Undo"
     ],
     "images": [
       "https://jitty-cdn.com/example/21091.jpg",
@@ -20,38 +19,51 @@
     "url": "https://jitty.com/example/66643",
     "address": "Example address",
     "latitude": 45.31,
-    "longitude": -0.21,
+    "longitude": -0.19,
     "location_source": "detail_page",
+    "area_sqft": 6828,
     "ownership": "Example ownership",
     "property_type_detail": "Flat",
     "council_tax_band": "Example council_tax_band",
-    "estate_agent": "Example estate_agent"
+    "lease_years_remaining": 44,
+    "features": [
+      "Example features",
+      "Example features"
+    ]
   },
   {
-    "id": "sq36acqloxqtwgj0mrj9",
+    "id": "z4cigxlu2eay69afwihs",
     "title": "Example title",
     "price": "Example price",
     "price_numeric": 584164,
     "currency": "GBP",
     "bedrooms": 6,
-    "property_type": "Terraced",
+    "property_type": "Flat",
+    "price_per_sqft": "Example price_per_sqft",
     "tags": [
-      "Example tags",
-      "Example tags"
+      "Undo"
     ],
     "images": [
       "https://jitty-cdn.com/example/19213.jpg",
       "https://jitty-cdn.com/example/29077.jpg"
     ],
-    "image_count": 22,
+    "image_count": 4,
     "url": "https://jitty.com/example/61158",
     "address": "Example address",
-    "latitude": 53.58,
-    "longitude": 0.24,
+    "latitude": 53.65,
+    "longitude": -0.19,
     "location_source": "detail_page",
+    "area_sqft": 883,
     "ownership": "Example ownership",
-    "property_type_detail": "Example property_type_detail",
+    "property_type_detail": "Flat",
     "council_tax_band": "Example council_tax_band",
-    "estate_agent": "Example estate_agent"
+    "epc_current_score": 36,
+    "epc_current_rating": "Example epc_current_rating",
+    "epc_potential_score": 95,
+    "epc_potential_rating": "Example epc_potential_rating",
+    "features": [
+      "Example features",
+      "Example features"
+    ]
   }
 ]

@@ -55,19 +55,11 @@ Full details on the [scraper page](https://apify.com/abotapi/anghami-catalog-scr
 | `id` | string |
 | `url` | string |
 | `coverArt` | string |
-| `title` | string |
-| `artist` | string |
-| `artistId` | string |
-| `album` | string |
-| `albumId` | string |
-| `genre` | string |
-| `isPodcast` | boolean |
-| `isAudiobook` | boolean |
-| `lyrics` | boolean |
-| `keywords` | list |
-| `durationSec` | integer |
-| `explicit` | boolean |
-| `year` | integer |
+| `name` | string |
+| `verified` | boolean |
+| `isPodcaster` | boolean |
+| `plays` | integer |
+| `followers` | integer |
 | `scrapedAt` | string |
 
 ---

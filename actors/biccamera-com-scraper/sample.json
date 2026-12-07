@@ -1,6 +1,6 @@
 [
   {
-    "itemId": "29027179",
+    "itemId": "94062735",
     "title": "Example title",
     "brand": "Example brand",
     "url": "https://www.biccamera.com/example/50116",
@@ -9,17 +9,17 @@
     "pointAmount": 95881,
     "pointRate": 80,
     "effectivePrice": 413533,
-    "rating": 1,
-    "reviewCount": 6,
+    "rating": null,
+    "reviewCount": null,
     "thumbnail": "https://image.biccamera.com/example/63917.jpg",
     "images": [
       "https://image.biccamera.com/example/86333.jpg"
     ],
     "deliveryText": "Example delivery text",
-    "arrivalDate": "Example arrival date",
+    "arrivalDate": null,
     "freeShipping": true,
     "availabilityText": null,
-    "inStock": true,
+    "inStock": null,
     "usedPrice": null,
     "usedOfferCount": null,
     "isSponsored": false,
@@ -27,8 +27,8 @@
     "variant": null,
     "source": "listing",
     "reviews": {
-      "averageRating": 4,
-      "totalReviewCount": 4,
+      "averageRating": null,
+      "totalReviewCount": 0,
       "ratingDistribution": {
         "1": 0,
         "2": 0,

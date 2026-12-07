@@ -19,7 +19,7 @@ run = client.actor("abotapi/pap-fr-scraper").call(
         "sortBy": "Default",
         "maxPages": 1,
         "maxListings": 10,
-        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "IT"},
+        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "FR"},
     },
     logger=None,  # don't stream the run log to your console
 )

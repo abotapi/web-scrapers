@@ -2,8 +2,8 @@
   {
     "recordId": "Example record id",
     "kind": "offer",
-    "offerId": "off_t1kyq37vq7",
-    "searchId": "avl_i87rjkjqvz",
+    "offerId": "off_cb2ddxqfly",
+    "searchId": "avl_bai4cgxglr",
     "originCode": "JFK",
     "originName": "Example origin name",
     "destinationCode": "LHR",
@@ -14,20 +14,20 @@
     "departsAt": "2026-01-15T10:00:00Z",
     "arrivesAt": "2026-01-15T10:00:00Z",
     "totalDurationMin": 234,
-    "totalStops": 8,
-    "flightNumbers": "Example flight numbers",
-    "airlines": "AA",
-    "points": 98649,
-    "bestPricePoints": 55037,
-    "pointsPerPerson": 37982,
-    "taxesUsd": "24.0",
+    "totalStops": 0,
+    "flightNumbers": "VS26",
+    "airlines": "VS",
+    "points": 188649,
+    "bestPricePoints": 415037,
+    "pointsPerPerson": 937982,
+    "taxesUsd": "039.04",
     "taxesCurrency": "USD",
     "seatsRemaining": 8,
     "sourceUpdatedAt": "2026-01-15T10:00:00Z",
     "sourceCreatedAt": "2026-01-15T10:00:00Z",
     "loyaltyProgram": "Example loyalty program",
-    "programIdentifier": "alaska",
-    "bookUrl": "https://www.alaskaair.com/example/63411",
+    "programIdentifier": "Example program identifier",
+    "bookUrl": "https://www.virginatlantic.com/example/63411",
     "transferInstructions": [
       {
         "earnProgramId": "pep_okaeoffkq8",
@@ -39,20 +39,20 @@
         "transferTime": "id58197222"
       },
       {
-        "earnProgramId": "pep_a5ue4m5jmz",
+        "earnProgramId": "pep_lj7oxvytyb",
         "earnProgramName": "Example earn program name",
         "transferRatio": "8",
-        "totalTransferRatio": "2",
-        "bonusTransferRatio": null,
-        "bonusDateEnd": null,
-        "transferTime": "id78307998"
+        "totalTransferRatio": "1.0",
+        "bonusTransferRatio": "0.5",
+        "bonusDateEnd": "2026-01-15T10:00:00Z",
+        "transferTime": "instant"
       }
     ],
     "segments": [
       {
         "order": 0,
-        "flightNumber": "aa2823",
-        "airlineCode": "AA",
+        "flightNumber": "VS26",
+        "airlineCode": "VS",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",
         "cabin": "economy",
@@ -68,35 +68,6 @@
           "availabilityName": "Example availability name"
         },
         "originCode": "JFK",
-        "destination": {
-          "iataCode": "RDU",
-          "name": "Example name",
-          "city": "Example city",
-          "timezone": "Example timezone",
-          "regionName": null,
-          "availabilityName": "Example availability name"
-        },
-        "destinationCode": "RDU"
-      },
-      {
-        "order": 8,
-        "flightNumber": "AA174",
-        "airlineCode": "AA",
-        "airlineName": "Example airline name",
-        "aircraftName": "Example aircraft name",
-        "cabin": "economy",
-        "departsAt": "2026-01-15T10:00:00Z",
-        "arrivesAt": "2026-01-15T10:00:00Z",
-        "durationMin": null,
-        "origin": {
-          "iataCode": "RDU",
-          "name": "Example name",
-          "city": "Example city",
-          "timezone": "Example timezone",
-          "regionName": null,
-          "availabilityName": "Example availability name"
-        },
-        "originCode": "RDU",
         "destination": {
           "iataCode": "LHR",
           "name": "Example name",

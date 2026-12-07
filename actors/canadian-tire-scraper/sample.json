@@ -61,7 +61,7 @@
   {
     "url": "https://www.canadiantire.ca/example/80883",
     "type": "Example type",
-    "code": "2962014p",
+    "code": "1217503p",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "images": [
       {
@@ -84,12 +84,12 @@
       }
     ],
     "brand": {
-      "label": "MAXIMUM",
+      "label": "DEWALT",
       "url": "https://www.canadiantire.ca/example/80883",
       "brandLogo": null,
       "isBrandShop": false
     },
-    "rating": 4.64,
+    "rating": 5.34,
     "ratingsCount": 392,
     "options": [],
     "featureBullets": [
@@ -141,38 +141,38 @@
       {
         "code": "Example code",
         "label": "Example label",
-        "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
+        "value": "Example value",
         "visibility": true,
-        "position": null
+        "position": 3
       },
       {
         "code": "Example code",
         "label": "Example label",
         "value": "Example value",
         "visibility": true,
-        "position": null
+        "position": 9
       }
     ],
-    "skuId": "940-3335-0",
+    "skuId": "536-1837-6",
     "productType": null,
     "skus": [
       {
-        "code": "5726377",
+        "code": "4102399",
         "name": "Example name",
         "specifications": [
           {
             "code": "Example code",
             "label": "Example label",
-            "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
+            "value": "Example value",
             "visibility": true,
-            "position": null
+            "position": 3
           },
           {
             "code": "Example code",
             "label": "Example label",
             "value": "Example value",
             "visibility": true,
-            "position": null
+            "position": 9
           }
         ],
         "url": "Example url",
@@ -183,28 +183,13 @@
         "primarySellingChannel": "CTR",
         "installationEligible": false,
         "corporateStatus": "ACT",
-        "videoList": [
-          {
-            "category": "PRODUCT_DEMO",
-            "title": "Example title",
-            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-            "url": "https://media-www.canadiantire.ca/example/80883",
-            "thumbnail": "https://media-www.canadiantire.ca/example/18109.jpg"
-          },
-          {
-            "category": "TESTIMONIAL",
-            "title": "Example title",
-            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-            "url": "https://media-www.canadiantire.ca/example/76252",
-            "thumbnail": "https://media-www.canadiantire.ca/example/62905.jpg"
-          }
-        ],
-        "formattedCode": "877-3707-5",
+        "videoList": [],
+        "formattedCode": "256-4536-4",
         "repairOrderRequired": false,
         "variantStatus": "ACTIVE",
         "isEligibleForExpressDelivery": true,
         "isAOAEligible": false,
-        "partNumber": "6745241",
+        "partNumber": "dcd223d8",
         "primaryVendorPartNumber": null,
         "isBopisOnly": null,
         "isEndlessAisle": null,
@@ -212,12 +197,10 @@
         "sellable": true,
         "styleCode": null,
         "marketingColour": null,
-        "isDefaultColour": null,
+        "isDefaultColour": false,
         "bundleTemplates": null,
         "supportedStoreServiceTypes": [],
-        "badges": [
-          "TESTEDFORLIFE"
-        ],
+        "badges": [],
         "restrictionMessage": null,
         "isUrgentLowStock": null
       }
@@ -225,7 +208,7 @@
     "categoryLevel": "Example category level",
     "fitmentTypeCode": null,
     "currentPrice": {
-      "value": 186.99,
+      "value": 131.99,
       "maxPrice": null,
       "minPrice": null
     },
@@ -249,10 +232,10 @@
         "tooltip": null
       }
     ],
-    "partNumber": "6745241",
+    "partNumber": "dcd223d8",
     "badges": [
-      "EXCLUSIVE",
-      "TOPRATED"
+      "TOPRATED",
+      "PROMO"
     ],
     "lowStockThreshold": 0,
     "productWheelType": null,
@@ -264,16 +247,16 @@
     "factoryInstalled": false,
     "extraInfo": [
       {
-        "skuId": "4757938",
-        "skuNumber": "852-8547-5",
-        "partNumbers": "6505+4685"
+        "skuId": "1998400",
+        "skuNumber": "648-3550-2",
+        "partNumbers": "dcd059d4"
       }
     ],
     "discriminator": "base",
     "feeMessages": [],
     "isOnSale": true,
     "originalPrice": {
-      "value": 274.99,
+      "value": 241.99,
       "maxPrice": null,
       "minPrice": null
     }

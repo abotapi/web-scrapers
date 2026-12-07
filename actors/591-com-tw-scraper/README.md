@@ -61,12 +61,12 @@ Full details on the [scraper page](https://apify.com/abotapi/591-com-tw-scraper?
 | `price` | integer |
 | `priceText` | string |
 | `priceUnit` | string |
-| `unitPrice` | string |
+| `unitPrice` | null |
 | `kind` | integer |
 | `kindName` | string |
-| `room` | null |
+| `room` | string |
 | `layout` | string |
-| `area` | integer |
+| `area` | float |
 | `areaText` | string |
 | `floor` | string |
 | `fitment` | string |

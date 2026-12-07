@@ -1,13 +1,13 @@
 [
   {
     "recordType": "product",
-    "productCode": "828912077",
+    "productCode": "99730961",
     "productName": "Example product name",
-    "modelName": "nt339vjq-a04ag",
+    "modelName": "Example model name",
     "brandName": "Example brand name",
     "makerName": "Example maker name",
-    "makerCode": 848,
-    "makerWebsite": "https://www.samsung.com/example/98918",
+    "makerCode": 5348,
+    "makerWebsite": "http://kr.msi.com/example/98918",
     "categorySeq1": 525,
     "categorySeq2": 193,
     "categorySeq3": 44350,
@@ -22,16 +22,16 @@
     "memberPrice": 1929600,
     "totalPrice": 8271113,
     "postPrice": 0,
-    "initialPrice": 0,
-    "priceTypeName": null,
+    "initialPrice": 9797831,
+    "priceTypeName": "Example price type name",
     "shopCount": 28,
     "priceCompareStatusType": "Example price compare status type",
     "wishlistCount": 73478,
-    "reviewCount": 0,
-    "commentCount": 0,
-    "rating": 0,
-    "makeDate": "73.36",
-    "inputDate": "70.90",
+    "reviewCount": 218,
+    "commentCount": 192,
+    "rating": 5.24,
+    "makeDate": "89.21",
+    "inputDate": "79.65",
     "priceModifyDate": "2026-01-15",
     "imageUrl": "https://img.danuri.io/example/79647.jpg",
     "images": [
@@ -42,7 +42,7 @@
     "url": "https://prod.danawa.com/example/28699",
     "bundleList": [
       {
-        "productSeq": "145765280",
+        "productSeq": "80520100",
         "bundleName": "Example bundle name",
         "minPrice": 2582053,
         "totalPrice": 8271113,
@@ -55,7 +55,7 @@
         "linkUrl": "https://prod.danawa.com/example/70457"
       },
       {
-        "productSeq": "145478494",
+        "productSeq": "35356120",
         "bundleName": "Example bundle name",
         "minPrice": 7314860,
         "totalPrice": 1413059,
@@ -72,9 +72,87 @@
       "Example specs",
       "Example specs"
     ],
-    "videoId": null,
-    "kcCertificationCode": "r-r-sec-nt909vjk",
+    "videoId": "u2mb8yxed4g",
+    "kcCertificationCode": "r-r-msi-ms-66l",
     "offerCount": 13,
     "lowPrice": 6792027
+  },
+  {
+    "recordType": "product",
+    "productCode": "323647650",
+    "productName": "Example product name",
+    "modelName": "77u63u-gsowk",
+    "brandName": "Example brand name",
+    "makerName": "Example maker name",
+    "makerCode": 8634,
+    "makerWebsite": "http://www.lge.co.kr/example/61630",
+    "categorySeq1": 140,
+    "categorySeq2": 817,
+    "categorySeq3": 45891,
+    "categorySeq4": 0,
+    "categoryNameList": [
+      "Example category name list",
+      "Example category name list"
+    ],
+    "uiCategoryNavigation": "Example ui category navigation",
+    "minPrice": 6522410,
+    "averagePrice": 8701086,
+    "memberPrice": 7528914,
+    "totalPrice": 5674509,
+    "postPrice": 0,
+    "initialPrice": 4745119,
+    "priceTypeName": "Example price type name",
+    "shopCount": 942,
+    "priceCompareStatusType": "Example price compare status type",
+    "wishlistCount": 69093,
+    "reviewCount": 78,
+    "commentCount": 0,
+    "rating": 4.18,
+    "makeDate": "66.75",
+    "inputDate": "91.78",
+    "priceModifyDate": "2026-01-15",
+    "imageUrl": "https://img.danuri.io/example/74976.jpg",
+    "images": [
+      "https://img.danuri.io/example/69923.jpg",
+      "https://img.danuri.io/example/76490.jpg"
+    ],
+    "linkUrl": "https://prod.danawa.com/example/62166",
+    "url": "https://prod.danawa.com/example/52926",
+    "bundleList": [
+      {
+        "productSeq": "350267226",
+        "bundleName": "Example bundle name",
+        "minPrice": 6522410,
+        "totalPrice": 5674509,
+        "memberPrice": 7528914,
+        "shopCount": 942,
+        "productPopularRank": 1,
+        "priceModifyDate": "2026-01-15",
+        "makeDate": "2026-01-15",
+        "cntSave": 77784,
+        "linkUrl": "https://prod.danawa.com/example/62166"
+      },
+      {
+        "productSeq": "936365186",
+        "bundleName": "Example bundle name",
+        "minPrice": 1159935,
+        "totalPrice": 5696298,
+        "memberPrice": 2681529,
+        "shopCount": 79,
+        "productPopularRank": 4,
+        "priceModifyDate": "2026-01-15",
+        "makeDate": "2026-01-15",
+        "cntSave": 99776,
+        "linkUrl": "https://prod.danawa.com/example/40387"
+      }
+    ],
+    "specs": [
+      "Example specs",
+      "Example specs"
+    ],
+    "videoId": null,
+    "kcCertificationCode": "r-r-lge-48u38u",
+    "offerCount": 620,
+    "lowPrice": 2775632
   }
 ]

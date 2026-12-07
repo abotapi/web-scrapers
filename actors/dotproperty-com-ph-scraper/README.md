@@ -57,14 +57,17 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `url` | string |
 | `source` | string |
 | `price` | integer |
+| `price_per_sqm` | integer |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
+| `usable_area_sqm` | integer |
 | `agent_name` | string |
 | `agent_verified` | boolean |
 | `latitude` | float |
 | `longitude` | float |
 | `agent_phone` | string |
 | `title` | string |
+| `floor` | integer |
 | `facilities` | list |
 | `images` | list |
 | `image_count` | integer |
@@ -85,7 +88,6 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `region` | string |
 | `city` | string |
 | `area` | string |
-| `agent_location` | string |
 | `location_source` | string |
 | `scraped_at` | string |
 

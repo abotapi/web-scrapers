@@ -1,19 +1,19 @@
 [
   {
     "id": "id54517178",
-    "productId": "Example product id",
+    "productId": "id28139814",
     "offerId": 5829947063,
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": null,
     "url": "https://www.cdiscount.com/example/47306",
     "categoryPath": "17/7977/088908/96932831",
-    "condition": "Example condition",
-    "price": 344.39,
+    "condition": "NEW",
+    "price": 81.99,
     "currency": "EUR",
-    "priceWithoutVAT": 377.99,
-    "originalPrice": null,
-    "discountPercent": null,
-    "discountAmount": null,
+    "priceWithoutVAT": 90.0,
+    "originalPrice": 123.19,
+    "discountPercent": 41.25,
+    "discountAmount": 13,
     "promoLabel": "Example promo label",
     "isAvailable": true,
     "sponsored": false,
@@ -29,27 +29,27 @@
     "rating": null,
     "reviewCount": null,
     "characteristics": {
-      "Taille de la diagonale": "Example taille de la diagonale",
       "Résolution du capteur": "Example résolution du capteur",
+      "Capacité de la batterie": "2874mah",
       "Capacité de la mémoire interne": "Example capacité de la mémoire interne",
-      "Qté de coeur de processeur": "Example qté de coeur de processeur"
+      "Qté de coeur de processeur": "0"
     },
     "sellerId": 218661,
     "sellerName": "Example seller name",
-    "sellerRating": 3.89,
-    "sellerRatingsCount": 599,
-    "sellerSalesCount": 28069,
+    "sellerRating": 3.86,
+    "sellerRatingsCount": 59,
+    "sellerSalesCount": 1069,
     "sellerCountry": "Example seller country",
     "sellerRaw": {
-      "expeditionCountry": "ROUMANIE",
+      "expeditionCountry": "FRANCE",
       "name": "Example name",
-      "salesCount": 82193,
+      "salesCount": 1193,
       "sellerId": 218661,
       "sellerPoolId": 5,
       "sellerRating": {
         "sellerId": 0,
-        "sellerRating": 3.89,
-        "totalReviewCount": 105
+        "sellerRating": 3.86,
+        "totalReviewCount": 15
       },
       "sellerSource": "Example seller source"
     },

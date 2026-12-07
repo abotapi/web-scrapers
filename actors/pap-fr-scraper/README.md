@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pap-fr-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "filter", "locations": [{"city": "Paris"}], "listingType": "Buy", "propertyType": "Apartment", "sortBy": "Default", "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "IT"}}'
+  -d '{"mode": "filter", "locations": [{"city": "Paris"}], "listingType": "Buy", "propertyType": "Apartment", "sortBy": "Default", "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "FR"}}'
 ```
 
 ## Inputs
@@ -76,7 +76,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `priceCurrency` | string |
 | `priceDisplay` | string |
 | `rooms` | integer |
-| `livingSpace` | integer |
+| `livingSpace` | float |
 | `bedrooms` | integer |
 | `floor` | integer |
 | `hoaChargesYearly` | null |
@@ -93,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `latitude` | float |
 | `longitude` | float |
 | `energyClass` | string |
-| `ghgClass` | null |
+| `ghgClass` | string |
 | `isActive` | boolean |
 | `reference` | string |
 | `sellerPhone` | string |
@@ -104,7 +104,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `isExclusive` | boolean |
 | `isFeatured` | boolean |
 | `hasVirtualTour` | boolean |
-| `virtualTourUrl` | string |
+| `virtualTourUrl` | null |
 | `phones` | list |
 | `hasEmail` | boolean |
 

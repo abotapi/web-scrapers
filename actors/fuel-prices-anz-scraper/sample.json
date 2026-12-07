@@ -14,13 +14,13 @@
     "phone": "+1 555 0100",
     "prices": {
       "U95": {
-        "price": 245.1,
+        "price": 256.4,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
       },
       "PremDSL": {
-        "price": 290.3,
+        "price": 275.61,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
@@ -71,7 +71,7 @@
     "longitude": 184.43,
     "u91Price": 173.05,
     "e10Price": null,
-    "u95Price": 160.51,
+    "u95Price": 167.91,
     "u98Price": null,
     "dieselPrice": null,
     "lpgPrice": null,

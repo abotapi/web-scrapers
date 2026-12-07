@@ -61,15 +61,15 @@ Full details on the [scraper page](https://apify.com/abotapi/employmenthero-jobs
 | `url` | string |
 | `title` | string |
 | `description` | string |
-| `companyOverview` | string |
+| `companyOverview` | null |
 | `postedAt` | string |
 | `employmentType` | string |
 | `employmentTerm` | string |
 | `experienceLevel` | string |
 | `workplaceType` | string |
 | `remote` | boolean |
-| `salaryMin` | float |
-| `salaryMax` | integer |
+| `salaryMin` | null |
+| `salaryMax` | null |
 | `salaryCurrency` | string |
 | `salaryRate` | string |
 | `payHidden` | boolean |
@@ -83,14 +83,14 @@ Full details on the [scraper page](https://apify.com/abotapi/employmenthero-jobs
 | `organisationName` | string |
 | `organisationSlug` | string |
 | `organisationUrl` | string |
-| `organisationLogo` | string |
-| `recruiterLogoUrl` | string |
+| `organisationLogo` | null |
+| `recruiterLogoUrl` | null |
 | `isDemoJob` | boolean |
 | `attachmentUrl` | null |
 | `locationCity` | string |
 | `locationRegion` | string |
 | `locationPostcode` | string |
-| `salaryDisplay` | string |
+| `salaryDisplay` | null |
 | `scrapedAt` | string |
 
 ---

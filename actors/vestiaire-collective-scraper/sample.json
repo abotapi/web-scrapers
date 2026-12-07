@@ -1,10 +1,10 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "75753223",
+    "productId": "16237695",
     "kind": "product",
     "url": "https://www.vestiairecollective.com/example/95149",
-    "slug": "Example slug",
+    "slug": "id72019635",
     "title": "Example title",
     "brand": "Chanel",
     "brandId": 58,
@@ -21,7 +21,7 @@
     "colors": [
       2
     ],
-    "model": "Cambon",
+    "model": "Example model",
     "modelId": 5656,
     "size": null,
     "sizeStandard": null,
@@ -37,8 +37,8 @@
       "https://images.vestiairecollective.com/example/30939.jpg"
     ],
     "imageUrl": "https://images.vestiairecollective.com/example/85092.jpg",
-    "imageCount": 1,
-    "sellerId": 47005888,
+    "imageCount": 55,
+    "sellerId": 2005888,
     "sellerName": "Example seller name",
     "sellerIsOfficialStore": false,
     "country": "AU",
@@ -46,6 +46,6 @@
     "createdAt": "2026-01-15T10:00:00Z",
     "personalizationType": "Example personalization type",
     "market": "AU",
-    "condition": "5"
+    "condition": "3"
   }
 ]

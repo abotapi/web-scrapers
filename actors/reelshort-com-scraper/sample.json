@@ -3,26 +3,17 @@
     "recordType": "title",
     "id": "id21445681",
     "bookId": "id32611825",
-    "transportId": "474992541478677181",
+    "transportId": "592874610982717380",
     "chapterId": "id68839423",
     "title": "Example title",
     "url": "https://www.reelshort.com/example/67234",
     "cover": "https://v-img.crazymaplestudios.com/example/7917.jpg",
-    "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
+    "synopsis": "Example synopsis",
     "themes": [
       "Example themes",
       "Example themes: mock text standing in for the real value. Same field and type, made-up content."
     ],
-    "tags": [
-      {
-        "name": "Example name",
-        "category": "1428"
-      },
-      {
-        "name": "Example name",
-        "category": "9807"
-      }
-    ],
+    "tags": [],
     "chapterCount": 82,
     "collectCount": 75830,
     "collectCountDisplay": "Example collect count display",
@@ -38,7 +29,7 @@
     "shelf": "Example shelf",
     "shelfRank": null,
     "resultsReturned": 4,
-    "chapterDescription": "Example chapter description: mock text standing in for the real value. Same field and type, made-up content.",
+    "chapterDescription": "Example chapter description",
     "durationSec": 205,
     "hasDub": false,
     "firstChapterId": "id59608003",
@@ -49,21 +40,8 @@
     "onlineAtDate": "2026-01-15T10:00:00Z",
     "updateStatus": 4,
     "bookSource": 1,
-    "cast": [
-      {
-        "name": "Example name",
-        "photo": "https://v-mps.crazymaplestudios.com/example/78263.jpg",
-        "imdbUrl": "https://www.imdb.com/example/26055",
-        "profileUrl": "https://www.reelshort.com/example/15562"
-      },
-      {
-        "name": "Example name",
-        "photo": "https://v-mps.crazymaplestudios.com/example/38353.jpg",
-        "imdbUrl": "https://www.imdb.com/example/2185",
-        "profileUrl": "https://www.reelshort.com/example/1422"
-      }
-    ],
-    "hasCast": true,
+    "cast": [],
+    "hasCast": false,
     "imdbId": null
   }
 ]

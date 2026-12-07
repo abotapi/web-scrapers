@@ -4,15 +4,15 @@
     "postUrl": "https://www.lemon8-app.com/example/48202",
     "images": [
       {
-        "url": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/90044.jpg",
+        "url": "https://p16-lemon8-cross-sign.tiktokcdn.com/example/90044.jpg",
         "alt": "",
         "type": "image"
       }
     ],
     "videos": [
       {
-        "url": "https://v16-lemon8.tiktokcdn-us.com/example/90044",
-        "poster": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/57147.jpg",
+        "url": "https://v16-lemon8.tiktokcdn.com/example/90044",
+        "poster": "https://p16-lemon8-cross-sign.tiktokcdn.com/example/57147.jpg",
         "type": "video"
       }
     ],
@@ -29,10 +29,10 @@
     "authorUserId": "4514625481620746057",
     "authorUsername": "Example author username",
     "authorNickname": "Example author nickname",
-    "authorAvatar": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/76941.jpg",
+    "authorAvatar": "https://p16-lemon8-cross-sign.tiktokcdn.com/example/76941.jpg",
     "authorFollowers": 924974,
-    "videoUrl": "https://v16-lemon8.tiktokcdn-us.com/example/69836",
-    "thumbnailUrl": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/31129.jpg",
+    "videoUrl": "https://v16-lemon8.tiktokcdn.com/example/69836",
+    "thumbnailUrl": "https://p16-lemon8-cross-sign.tiktokcdn.com/example/31129.jpg",
     "hashtags": [],
     "topComments": [
       {
@@ -42,6 +42,15 @@
         "replyCount": 69,
         "authorUsername": "id14335910",
         "authorNickname": "Example author nickname",
+        "createdAt": "2026-01-15T10:00:00Z"
+      },
+      {
+        "commentId": "1251147584929707143",
+        "text": "Example text",
+        "likes": 0,
+        "replyCount": 0,
+        "authorUsername": "id44541857",
+        "authorNickname": "lemon6er",
         "createdAt": "2026-01-15T10:00:00Z"
       }
     ],

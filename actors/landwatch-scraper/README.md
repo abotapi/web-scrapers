@@ -65,10 +65,10 @@ Full details on the [scraper page](https://apify.com/abotapi/landwatch-scraper?u
 | `pricePerAcre` | float |
 | `priceChangeAmount` | integer |
 | `priceChangeDate` | null |
-| `priceChangePercentage` | float |
+| `priceChangePercentage` | integer |
 | `shortPriceChangeAmount` | string |
-| `acres` | float |
-| `acreage` | float |
+| `acres` | integer |
+| `acreage` | integer |
 | `acresDisplay` | string |
 | `beds` | integer |
 | `bedsDisplay` | string |

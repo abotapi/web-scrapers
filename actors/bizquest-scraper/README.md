@@ -64,7 +64,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bizquest-scraper?ut
 | `image` | string |
 | `images` | list |
 | `askingPrice` | integer |
-| `cashFlow` | null |
+| `cashFlow` | integer |
 | `ebitda` | null |
 | `leaseRateDuration` | integer |
 | `leaseRatePerSquareFoot` | null |
@@ -83,12 +83,12 @@ Full details on the [scraper page](https://apify.com/abotapi/bizquest-scraper?ut
 | `isFranchise` | boolean |
 | `categoryDetails` | null |
 | `brokerName` | string |
-| `brokerCompany` | string |
+| `brokerCompany` | null |
 | `brokerPhone` | string |
-| `tpnPhone` | string |
+| `tpnPhone` | null |
 | `tpnPhoneExt` | null |
-| `brokerPhoto` | string |
-| `brokerProfileUrl` | string |
+| `brokerPhoto` | null |
+| `brokerProfileUrl` | null |
 | `brokerCertifications` | null |
 | `contactInfo` | object |
 | `hotProperty` | boolean |

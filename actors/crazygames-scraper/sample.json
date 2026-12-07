@@ -6,7 +6,7 @@
     "url": "https://www.crazygames.com/example/64174",
     "rating": 9.74,
     "upvotes": 71010,
-    "downvotes": 4428,
+    "downvotes": 58428,
     "ratingCount": 87172,
     "totalLikes": 53995,
     "totalPlays": 6069430,
@@ -64,9 +64,11 @@
     "orientation": "LANDSCAPE",
     "status": "PUBLISHED",
     "isKids": false,
-    "isOriginal": false,
+    "isOriginal": true,
     "hasIap": false,
-    "gameThumbLabels": [],
+    "gameThumbLabels": [
+      "originals"
+    ],
     "mobileFriendly": true,
     "iosFriendly": true,
     "androidFriendly": true,

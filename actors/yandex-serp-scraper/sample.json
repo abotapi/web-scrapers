@@ -3,14 +3,14 @@
     "query": "Example query",
     "page": 4,
     "position": 8,
-    "title": "Example title",
-    "url": "https://nymag.com/example/81063",
-    "domain": "nymag.com",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://www.tomsguide.com/example/81063",
+    "domain": "tomsguide.com",
     "breadcrumb": "Example breadcrumb",
     "snippet": null,
     "searchedAt": "2026-01-15T10:00:00Z",
     "servedDomain": "yandex.com",
-    "servedLr": 86,
+    "servedLr": 31316,
     "totalResultsFound": "Example total results found"
   }
 ]

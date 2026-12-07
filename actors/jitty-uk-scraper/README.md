@@ -69,8 +69,8 @@ Full details on the [scraper page](https://apify.com/abotapi/jitty-uk-scraper?ut
 | `price_numeric` | integer |
 | `currency` | string |
 | `bedrooms` | integer |
-| `bathrooms` | integer |
 | `property_type` | string |
+| `price_per_sqft` | string |
 | `tags` | list |
 | `images` | list |
 | `image_count` | integer |
@@ -79,10 +79,12 @@ Full details on the [scraper page](https://apify.com/abotapi/jitty-uk-scraper?ut
 | `latitude` | float |
 | `longitude` | float |
 | `location_source` | string |
+| `area_sqft` | integer |
 | `ownership` | string |
 | `property_type_detail` | string |
 | `council_tax_band` | string |
-| `estate_agent` | string |
+| `lease_years_remaining` | integer |
+| `features` | list |
 
 ---
 

@@ -1,6 +1,6 @@
 [
   {
-    "vacancyId": "132982534",
+    "vacancyId": "008398508",
     "url": "https://hh.ru/example/94842",
     "name": "Example name",
     "publicationDate": "2026-01-15T10:00:00Z",
@@ -10,14 +10,14 @@
     "searchUrl": "https://hh.ru/example/24790",
     "searchSessionId": "id10441228",
     "company": {
-      "id": 301970,
+      "id": 55201970,
       "name": "Example name",
       "visibleName": "Example visible name",
       "isAccreditedIT": false,
       "isTrusted": true,
       "category": "COMPANY",
       "state": "APPROVED",
-      "siteUrl": "http://www.charuel.ru/example/71246",
+      "siteUrl": "https://futurione.ru/example/71246",
       "logoUrl": "https://hh.ru/example/69494.jpg",
       "logos": [
         {
@@ -32,49 +32,29 @@
       "badges": []
     },
     "salaryFrom": 569126,
-    "salaryTo": 708096,
+    "salaryTo": null,
     "salaryCurrency": "RUR",
-    "salaryGross": true,
+    "salaryGross": false,
     "salaryMode": "MONTH",
-    "salaryFrequency": null,
+    "salaryFrequency": "TWICE_PER_MONTH",
     "compensation": {
       "from": 339225,
-      "to": 297510,
+      "to": null,
       "currencyCode": "RUR",
-      "gross": true,
+      "gross": false,
       "mode": "MONTH",
-      "frequency": null
+      "frequency": "TWICE_PER_MONTH"
     },
     "area": {
       "id": 2,
       "name": "Example name",
       "path": ".599.302.6."
     },
-    "address": {
-      "city": "Example city",
-      "street": "Example street",
-      "building": "9",
-      "displayName": "Example display name",
-      "lat": 57.47,
-      "lng": 44.12,
-      "metroStations": [
-        {
-          "id": 470,
-          "name": "Example name",
-          "lineColor": "Example line color"
-        },
-        {
-          "id": 851,
-          "name": "Example name",
-          "lineColor": "Example line color"
-        }
-      ],
-      "district": "Example district"
-    },
+    "address": null,
     "workExperience": "between0and9",
     "employment": "FULL",
     "employmentForm": "FULL",
-    "workSchedule": "Example work schedule",
+    "workSchedule": "remote",
     "workScheduleByDays": [
       "FIVE_ON_TWO_OFF"
     ],
@@ -82,7 +62,7 @@
       "hours_0"
     ],
     "workFormats": [
-      "ON_SITE"
+      "REMOTE"
     ],
     "workingDays": [],
     "workingTimeIntervals": [],
@@ -93,10 +73,10 @@
     "acceptHandicapped": null,
     "acceptTemporary": true,
     "acceptIncompleteResumes": false,
-    "acceptLaborContract": true,
+    "acceptLaborContract": false,
     "ageRestriction": null,
     "responseLetterRequired": false,
-    "showContact": false,
+    "showContact": true,
     "inboxPossibility": true
   }
 ]

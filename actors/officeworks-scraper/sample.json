@@ -1,15 +1,15 @@
 [
   {
-    "sku": "hpd64s4pa",
+    "sku": "acd9tsa598",
     "name": "Example name",
     "title": "Example title",
-    "brand": "HP",
+    "brand": "Acer",
     "url": "https://www.officeworks.com.au/example/65580",
-    "seoPath": "Example seo path",
+    "seoPath": "Example seo path: mock text standing in for the real value. Same field and type, made-up content.",
     "price": 405,
     "currency": "AUD",
-    "gtin": "623879178854",
-    "manufacturerPartNumber": "d85s9pa",
+    "gtin": "2004152697339",
+    "manufacturerPartNumber": "Example manufacturer part number",
     "productType": "STANDARD",
     "colour": "Silver",
     "multipackSize": null,
@@ -18,7 +18,7 @@
     "categoryPath": "boxing-day-deals",
     "availableStates": [
       "NSW",
-      "VIC"
+      "QLD"
     ],
     "isAvailableInStore": true,
     "availableOnline": true,
@@ -29,8 +29,8 @@
     "wasPrice": null,
     "savingsAmount": null,
     "savingsPercent": null,
-    "rating": 4.49,
-    "reviewCount": 45,
+    "rating": 3.02,
+    "reviewCount": 9,
     "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/71801.jpg",
     "images": [
       "https://s3-ap-southeast-2.amazonaws.com/example/44686.jpg",
@@ -44,15 +44,15 @@
     "published": true,
     "variants": [
       {
-        "sku": "hpd4fe0pa",
+        "sku": "acd0zsa746",
         "url": "https://www.officeworks.com.au/example/65580",
         "attributes": {
-          "Variation": "25-core"
+          "Variation": "Example variation"
         },
         "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/71801.jpg"
       },
       {
-        "sku": "hpd44s9pa",
+        "sku": "acx7psa431",
         "url": "https://www.officeworks.com.au/example/59210",
         "attributes": {
           "Variation": "Example variation"
@@ -62,19 +62,97 @@
     ],
     "variantAxes": {
       "Variation": [
-        "25-core",
+        "Example variation",
         "Example variation"
       ]
     },
     "variantCount": 2,
     "categoryHierarchy": [
       [
-        "Technology",
+        "Education",
         "Example category hierarchy"
       ],
       [
         "Technology",
-        "Laptops"
+        "Example category hierarchy"
+      ]
+    ]
+  },
+  {
+    "sku": "hpd14s3pa",
+    "name": "Example name",
+    "title": "Example title",
+    "brand": "HP",
+    "url": "https://www.officeworks.com.au/example/48397",
+    "seoPath": "Example seo path",
+    "price": 335,
+    "currency": "AUD",
+    "gtin": "055769178637",
+    "manufacturerPartNumber": "d80s1pa",
+    "productType": "STANDARD",
+    "colour": "Silver",
+    "multipackSize": null,
+    "unitsPerPack": 6,
+    "category": "Example category",
+    "categoryPath": "Example category path",
+    "availableStates": [
+      "NSW",
+      "ACT"
+    ],
+    "isAvailableInStore": true,
+    "availableOnline": true,
+    "isClearance": false,
+    "isOnSpecial": true,
+    "isNew": false,
+    "promoLabel": "Example promo label",
+    "wasPrice": null,
+    "savingsAmount": null,
+    "savingsPercent": null,
+    "rating": 4.71,
+    "reviewCount": 38,
+    "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/39525.jpg",
+    "images": [
+      "https://s3-ap-southeast-2.amazonaws.com/example/40942.jpg",
+      "https://s3-ap-southeast-2.amazonaws.com/example/8475.jpg"
+    ],
+    "searchMode": "search",
+    "source": "Example source",
+    "country": "AU",
+    "rangedOnline": true,
+    "rangedRetail": true,
+    "published": true,
+    "variants": [
+      {
+        "sku": "hpd8fe7pa",
+        "url": "https://www.officeworks.com.au/example/48397",
+        "attributes": {
+          "Variation": "13-core"
+        },
+        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/39525.jpg"
+      },
+      {
+        "sku": "hpd86s2pa",
+        "url": "https://www.officeworks.com.au/example/25698",
+        "attributes": {
+          "Variation": "Example variation"
+        },
+        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/98581.jpg"
+      }
+    ],
+    "variantAxes": {
+      "Variation": [
+        "13-core",
+        "Example variation"
+      ]
+    },
+    "variantCount": 5,
+    "categoryHierarchy": [
+      [
+        "Technology",
+        "Example category hierarchy"
+      ],
+      [
+        "Example category hierarchy"
       ]
     ]
   }

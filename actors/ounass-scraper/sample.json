@@ -2,16 +2,16 @@
   {
     "kind": "product",
     "productId": "id43243861",
-    "parentSku": "240042805",
-    "sku": "708390886",
+    "parentSku": "823316460",
+    "sku": "807105010",
     "name": "Example name",
     "nameEnglish": "Example name english",
     "brand": "Example brand",
     "brandEnglish": "Example brand english",
-    "url": "https://www.ounass.ae/example/77127",
-    "market": "AE",
-    "language": "en",
-    "currency": "AED",
+    "url": "https://saudi.ounass.com/example/77127",
+    "market": "SA",
+    "language": "ar",
+    "currency": "SAR",
     "price": 69140,
     "originalPrice": null,
     "discountPercent": null,
@@ -24,18 +24,18 @@
     "variantCount": 9,
     "variants": [
       {
-        "variantSku": "641803059",
+        "variantSku": "865431723",
         "size": "Example size",
         "sizeCodeId": 475,
         "variantPrice": 35485,
         "variantOriginalPrice": null,
         "variantInStock": true,
         "stockQuantity": 9,
-        "isReturnable": false
+        "isReturnable": true
       }
     ],
     "sizeType": "Example size type",
-    "color": "Brown",
+    "color": "Burgundy",
     "colors": [],
     "categoryPath": "Example category path",
     "division": "Example division",
@@ -46,12 +46,71 @@
     "productType": "Bags",
     "gender": "Womens",
     "season": "Example season",
-    "badges": [],
-    "twoHourDelivery": true,
+    "badges": [
+      "Example badges"
+    ],
+    "twoHourDelivery": false,
     "isExclusive": false,
     "isClearance": false,
     "isPromotion": false,
-    "wishlistCount": 9,
-    "image": "https://ounass-ae.atgcdn.ae/example/89338.jpg"
+    "wishlistCount": 0,
+    "image": "https://ounass-sa.atgcdn.ae/example/89338.jpg"
+  },
+  {
+    "kind": "product",
+    "productId": "id72129205",
+    "parentSku": "764689015",
+    "sku": "930066798",
+    "name": "Example name",
+    "nameEnglish": "Example name english",
+    "brand": "Example brand",
+    "brandEnglish": "LOEWE",
+    "url": "https://saudi.ounass.com/example/39874",
+    "market": "SA",
+    "language": "ar",
+    "currency": "SAR",
+    "price": 63293,
+    "originalPrice": null,
+    "discountPercent": null,
+    "isOnSale": false,
+    "inStock": true,
+    "availableSizes": [
+      "Example available sizes"
+    ],
+    "totalStock": 6,
+    "variantCount": 3,
+    "variants": [
+      {
+        "variantSku": "265483913",
+        "size": "Example size",
+        "sizeCodeId": 244,
+        "variantPrice": 61971,
+        "variantOriginalPrice": null,
+        "variantInStock": true,
+        "stockQuantity": 5,
+        "isReturnable": true
+      }
+    ],
+    "sizeType": "Example size type",
+    "color": "Neutral",
+    "colors": [],
+    "categoryPath": "Example category path",
+    "division": "Example division",
+    "group": "Example group",
+    "department": "Example department",
+    "productClass": "Example product class",
+    "subClass": "Example sub class",
+    "productType": "Bags",
+    "gender": "Womens",
+    "season": "Example season",
+    "badges": [
+      "Example badges"
+    ],
+    "twoHourDelivery": false,
+    "isExclusive": false,
+    "isClearance": false,
+    "isPromotion": false,
+    "wishlistCount": 5,
+    "image": "https://ounass-sa.atgcdn.ae/example/75186.jpg"
   }
 ]

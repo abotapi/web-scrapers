@@ -1,6 +1,6 @@
 [
   {
-    "id": "1039517210",
+    "id": "4161333281",
     "url": "https://www.avito.ru/example/88105",
     "title": "Example title",
     "price": 52276895,
@@ -19,14 +19,14 @@
     "metroId": 9774,
     "metroDistanceMin": 63,
     "rooms": 1,
-    "areaSqm": 36.11,
+    "areaSqm": 66.92,
     "floor": 6,
-    "totalFloors": 1,
+    "totalFloors": 82,
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://60.img.avito.st/example/77449.jpg",
-      "https://b10.img.avito.st/example/77267.jpg"
+      "https://b20.img.avito.st/example/77449.jpg",
+      "https://c90.img.avito.st/example/77267.jpg"
     ],
     "photoCount": 66,
     "badges": [
@@ -48,7 +48,7 @@
     "lng": null
   },
   {
-    "id": "3615669826",
+    "id": "7728968819",
     "url": "https://www.avito.ru/example/16290",
     "title": "Example title",
     "price": 25519666,
@@ -66,17 +66,17 @@
     "metro": "Example metro",
     "metroId": 2458,
     "metroDistanceMin": 58,
-    "rooms": 9,
-    "areaSqm": 101.24,
-    "floor": 1,
+    "rooms": null,
+    "areaSqm": 33.63,
+    "floor": 19,
     "totalFloors": 79,
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://b20.img.avito.st/example/40109.jpg",
-      "https://c90.img.avito.st/example/45591.jpg"
+      "https://c80.img.avito.st/example/40109.jpg",
+      "https://c70.img.avito.st/example/45591.jpg"
     ],
-    "photoCount": 71,
+    "photoCount": 8,
     "badges": [
       "Example badges",
       "Example badges"

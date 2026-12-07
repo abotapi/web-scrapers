@@ -70,13 +70,13 @@ Full details on the [scraper page](https://apify.com/abotapi/danawa-scraper?utm_
 | `totalPrice` | integer |
 | `postPrice` | integer |
 | `initialPrice` | integer |
-| `priceTypeName` | null |
+| `priceTypeName` | string |
 | `shopCount` | integer |
 | `priceCompareStatusType` | string |
 | `wishlistCount` | integer |
 | `reviewCount` | integer |
 | `commentCount` | integer |
-| `rating` | integer |
+| `rating` | float |
 | `makeDate` | string |
 | `inputDate` | string |
 | `priceModifyDate` | string |
@@ -86,7 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/danawa-scraper?utm_
 | `url` | string |
 | `bundleList` | list |
 | `specs` | list |
-| `videoId` | null |
+| `videoId` | string |
 | `kcCertificationCode` | string |
 | `offerCount` | integer |
 | `lowPrice` | integer |

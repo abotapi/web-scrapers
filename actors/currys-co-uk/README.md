@@ -71,10 +71,10 @@ Full details on the [scraper page](https://apify.com/abotapi/currys-co-uk?utm_so
 | `ean` | string |
 | `rating` | float |
 | `reviewCount` | integer |
-| `description` | null |
+| `description` | string |
 | `images` | list |
 | `specs` | list |
-| `priceValidUntil` | null |
+| `priceValidUntil` | string |
 | `carePlans` | list |
 | `financeOptions` | list |
 | `scrapedAt` | string |

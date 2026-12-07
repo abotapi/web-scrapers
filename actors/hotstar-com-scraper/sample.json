@@ -1,12 +1,12 @@
 [
   {
-    "recordId": "7395104641",
+    "recordId": "1762",
     "url": "https://www.hotstar.com/example/61346",
-    "kind": "episode",
+    "kind": "show",
     "title": "Example title",
     "showTitle": "Example show title",
-    "showId": "935",
-    "contentId": "6203272137",
+    "showId": "6808",
+    "contentId": "8020",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

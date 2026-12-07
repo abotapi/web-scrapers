@@ -78,8 +78,8 @@ Full details on the [scraper page](https://apify.com/abotapi/beauty-hotpepper-jp
 | `couponCount` | integer |
 | `coupons` | list |
 | `latestReview` | object |
-| `reviews` | list |
-| `reviewsDelivered` | integer |
+| `reviews` | null |
+| `reviewsDelivered` | null |
 | `genderPercentages` | object |
 | `agePercentages` | object |
 | `phone` | string |

@@ -1,45 +1,56 @@
 [
   {
-    "propertyId": "4825268044",
-    "listingId": "0736993266",
+    "propertyId": "1003911622",
+    "listingId": "8276014513",
     "url": "https://www.realtor.com/example/90310",
     "listingType": "for_sale",
     "status": "for_sale",
     "address": {
       "street": "Example street",
-      "streetNumber": "7147",
+      "streetNumber": "22348",
       "streetName": "Example street name",
       "streetSuffix": "Example street suffix",
       "city": "Portland",
       "state": "Oregon",
       "stateCode": "OR",
-      "postalCode": "15339",
+      "postalCode": "25008",
       "county": "Example county",
       "full": "Example full"
     },
     "listingKey": "id94529994",
     "coordinates": {
-      "latitude": 33.21,
-      "longitude": -127.44
+      "latitude": 33.29,
+      "longitude": -127.74
     },
     "price": {
       "value": 309602,
       "display": "Example display"
     },
-    "hoaFee": 72,
+    "priceReducedAmount": 36583,
+    "lastPriceChangeDate": "2026-01-15T10:00:00Z",
+    "hoaFee": 0,
+    "soldPrice": 519737,
+    "soldDate": "2026-01-15",
     "estimateDate": "2026-01-15",
     "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
     "pricePerSqft": 751,
     "features": {
-      "propertyType": "townhomes",
-      "subType": "townhouse",
+      "propertyType": "single_family",
       "bedrooms": 2,
-      "bathrooms": 1,
+      "bathrooms": 4.34,
       "bathsFull": 2,
-      "sqft": 239,
+      "bathsHalf": 1,
+      "sqft": 3839,
+      "lotSqft": 53251,
       "yearBuilt": 1339,
+      "garage": 6,
       "stories": 5
     },
+    "flags": {
+      "isPriceReduced": true,
+      "isForeclosure": true
+    },
+    "hasMatterport": true,
     "streetViewUrl": "https://maps.googleapis.com/example/3398",
     "countyFips": "81666",
     "agents": [
@@ -53,7 +64,7 @@
       }
     ],
     "brokerage": "Example brokerage",
-    "mlsId": "122162497",
+    "mlsId": "385556210",
     "mlsName": "Example mls name",
     "mlsType": "mls",
     "mlsSourceId": "PROR",
@@ -62,6 +73,72 @@
       "http://ap.rdcpix.com/example/20492.jpg"
     ],
     "photoCount": 63,
+    "listDate": "2026-01-15T10:00:00Z",
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "propertyId": "3229783047",
+    "listingId": "8329564496",
+    "url": "https://www.realtor.com/example/9365",
+    "listingType": "for_sale",
+    "status": "for_sale",
+    "address": {
+      "street": "Example street",
+      "streetNumber": "7260",
+      "streetName": "Example street name",
+      "streetSuffix": "Example street suffix",
+      "city": "Portland",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "postalCode": "26561",
+      "county": "Example county",
+      "full": "Example full"
+    },
+    "listingKey": "id44222194",
+    "coordinates": {
+      "latitude": 53.68,
+      "longitude": -107.83
+    },
+    "price": {
+      "value": 749805,
+      "display": "Example display"
+    },
+    "hoaFee": 54,
+    "estimateDate": "2026-01-15",
+    "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
+    "pricePerSqft": 115,
+    "features": {
+      "propertyType": "townhomes",
+      "subType": "townhouse",
+      "bedrooms": 1,
+      "bathrooms": 7,
+      "bathsFull": 2,
+      "sqft": 687,
+      "yearBuilt": 5185,
+      "stories": 4
+    },
+    "streetViewUrl": "https://maps.googleapis.com/example/93216",
+    "countyFips": "97706",
+    "agents": [
+      {
+        "name": "Example name",
+        "email": "user33@example.com",
+        "type": "seller",
+        "office": "Example office",
+        "phone": "+1 555 0100",
+        "phoneType": "+1 555 0100"
+      }
+    ],
+    "brokerage": "Example brokerage",
+    "mlsId": "794903927",
+    "mlsName": "Example mls name",
+    "mlsType": "mls",
+    "mlsSourceId": "PROR",
+    "photos": [
+      "http://ap.rdcpix.com/example/81124.jpg",
+      "http://ap.rdcpix.com/example/88644.jpg"
+    ],
+    "photoCount": 21,
     "listDate": "2026-01-15T10:00:00Z",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

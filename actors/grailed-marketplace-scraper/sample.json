@@ -1,34 +1,31 @@
 [
   {
-    "recordId": "901149020",
+    "recordId": "958237228",
     "rowType": "product",
-    "listingId": "090911846",
+    "listingId": "038375220",
     "url": "https://www.grailed.com/example/62560",
     "title": "Example title",
     "createdAt": "2026-01-15T10:00:00Z",
     "bumpedAt": "2026-01-15T10:00:00Z",
-    "designer": "Example designer",
+    "designer": "FELT",
     "designers": [
-      "Example designers"
+      "FELT"
     ],
     "price": 661,
-    "originalPrice": 603,
-    "askHistory": [
-      950,
-      379
-    ],
+    "originalPrice": null,
+    "askHistory": [],
     "sold": false,
     "soldAt": null,
     "soldPrice": 0,
-    "size": "l",
-    "condition": "is_used",
-    "conditionLabel": "Used",
+    "size": "xl",
+    "condition": "is_new",
+    "conditionLabel": "New",
     "category": "outerwear",
     "categoryPath": "Example category path",
     "department": "menswear",
     "color": "blue",
     "location": "Example location",
-    "strata": "hype",
+    "strata": "basic",
     "styles": [],
     "badges": [],
     "buyNow": true,
@@ -66,13 +63,13 @@
         "enabled": false
       }
     },
-    "heat": 5109.67,
+    "heat": 5119.04,
     "measurementCount": 5,
     "sellerAvatarUrl": "https://media-assets.grailed.com/example/76414.jpg",
-    "followerCount": 20,
-    "sellerId": 7673479,
+    "followerCount": 2,
+    "sellerId": 23479,
     "sellerUsername": "Example seller username",
     "sellerUrl": "https://www.grailed.com/example/36439",
-    "sellerRating": 3
+    "sellerRating": 5.39
   }
 ]

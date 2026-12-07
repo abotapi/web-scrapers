@@ -37,15 +37,15 @@
     "productType": "normal",
     "availability": "NORMAL",
     "groupIds": [
-      "w504688",
-      "w22458"
+      "w412239",
+      "w794120"
     ],
     "colour": "Example colour",
     "colourVariantCode": "68533955",
     "sizeVariantCode": "36150434",
     "inStock": true,
-    "availableOnlineQty": 14,
-    "availableStoreQty": 435,
+    "availableOnlineQty": 824,
+    "availableStoreQty": 9435,
     "bulkyProduct": false,
     "targetExclusive": false,
     "onlineExclusive": false,

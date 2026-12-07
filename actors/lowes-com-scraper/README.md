@@ -72,20 +72,20 @@ Full details on the [scraper page](https://apify.com/abotapi/lowes-com-scraper?u
 | `pickupEligible` | boolean |
 | `parcelEligible` | boolean |
 | `freeShipping` | boolean |
-| `storeNumber` | null |
+| `storeNumber` | string |
 | `marketingBullets` | list |
-| `brandId` | null |
+| `brandId` | string |
 | `groups` | list |
-| `collection` | null |
+| `collection` | object |
 | `categories` | list |
 | `merchandisingHierarchy` | object |
-| `measurements` | null |
+| `measurements` | object |
 | `guides` | list |
 | `images` | list |
 | `videos` | list |
-| `status` | null |
-| `lowesExclusive` | null |
-| `energyStar` | null |
+| `status` | string |
+| `lowesExclusive` | boolean |
+| `energyStar` | boolean |
 | `priceInfo` | object |
 | `savingsAmount` | null |
 | `savingsPercent` | null |
@@ -93,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lowes-com-scraper?u
 | `promotions` | list |
 | `inventory` | list |
 | `storeInfo` | null |
-| `barcode` | null |
+| `barcode` | string |
 
 ---
 

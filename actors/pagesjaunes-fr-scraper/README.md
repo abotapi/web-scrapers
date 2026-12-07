@@ -63,7 +63,6 @@ Full details on the [scraper page](https://apify.com/abotapi/pagesjaunes-fr-scra
 | `reviewCount` | integer |
 | `phone` | string |
 | `description` | string |
-| `paymentAccepted` | string |
 | `businessType` | string |
 | `fullAddress` | object |
 | `openingHours` | list |
@@ -74,6 +73,8 @@ Full details on the [scraper page](https://apify.com/abotapi/pagesjaunes-fr-scra
 | `products` | list |
 | `website` | string |
 | `photos` | list |
+| `latitude` | float |
+| `longitude` | float |
 | `searchTerms` | string |
 | `searchLocation` | string |
 | `detailFetched` | boolean |

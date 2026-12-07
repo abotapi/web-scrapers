@@ -75,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/autotrader?utm_sour
 | `channel` | string |
 | `title` | string |
 | `subTitle` | string |
-| `attentionGrabber` | string |
+| `attentionGrabber` | null |
 | `make` | string |
 | `model` | string |
 | `vehicleCategory` | string |

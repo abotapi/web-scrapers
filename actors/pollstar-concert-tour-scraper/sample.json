@@ -1,8 +1,8 @@
 [
   {
     "kind": "event",
-    "recordId": "2004756",
-    "eventId": "5044921",
+    "recordId": "0505187",
+    "eventId": "0634188",
     "url": "https://www.pollstar.com/example/55319",
     "title": "Example title",
     "playDate": "2026-01-15T10:00:00Z",
@@ -11,42 +11,42 @@
     "hasBoxOfficeReport": false,
     "announcedHoursAgo": 89283,
     "note": null,
-    "venueId": "773552240",
+    "venueId": "844917",
     "venueName": "Example venue name",
     "venueUrl": "https://www.pollstar.com/example/58148",
     "venueTypes": [
-      "Example venue types"
+      "Casino"
     ],
-    "venueMarket": null,
+    "venueMarket": "Example venue market",
     "venueStreet": "Example venue street",
     "venueCity": "Example venue city",
     "venueState": "NV",
     "venueStateName": "Example venue state name",
-    "venuePostalCode": "76090",
+    "venuePostalCode": "03029",
     "venueCountry": "Example venue country",
-    "venueLatitude": 33.93,
-    "venueLongitude": -105.96,
-    "venuePhone": null,
+    "venueLatitude": 33.95,
+    "venueLongitude": -105.95,
+    "venuePhone": "+1 555 0100",
     "venueEmail": null,
-    "venueWebsite": "Example venue website",
+    "venueWebsite": "Example venue website: mock text standing in for the real value. Same field and type, made-up content.",
     "headlineArtist": "Example headline artist",
-    "headlineArtistId": "082944",
+    "headlineArtistId": "06786",
     "headlineArtistUrl": "https://www.pollstar.com/example/91374",
-    "headlineArtistType": "Example headline artist type",
+    "headlineArtistType": "Band",
     "genres": [
-      "Theatrical"
+      "Example genres"
     ],
     "supportActs": [],
     "artists": [
       {
-        "artistId": "130802",
+        "artistId": "76382",
         "name": "Example name",
         "url": "https://www.pollstar.com/example/55319",
         "isHeadline": true,
         "genres": [
-          "Theatrical"
+          "Example genres"
         ],
-        "artistType": "Example artist type",
+        "artistType": "Band",
         "sequence": 5
       }
     ],

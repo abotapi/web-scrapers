@@ -54,7 +54,7 @@ Full details on the [scraper page](https://apify.com/abotapi/spacex-com?utm_sour
 | `endDate` | null |
 | `endTime` | null |
 | `title` | string |
-| `shortTitle` | string |
+| `shortTitle` | null |
 | `link` | string |
 | `callToAction` | string |
 | `missionStatus` | string |
@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/spacex-com?utm_sour
 | `ongoingMissionImageMobile` | null |
 | `videoDesktop` | null |
 | `videoMobile` | null |
-| `override` | object |
+| `override` | null |
 | `missionId` | string |
 | `url` | string |
 | `launchDateTime` | string |

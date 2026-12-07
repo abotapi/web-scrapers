@@ -44,6 +44,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~carsensor-net-scraper/run
 | `changeScope` | string | What counts as a change (recurring upd |
 | `compactUpdates` | boolean | Short rows for updated cars (recurring |
 | `expireAfterMissedScans` | integer | Missed scans before a car is marked go |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

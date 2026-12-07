@@ -52,52 +52,6 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hepsiemlak-com-scraper/ru
 
 Full details on the [scraper page](https://apify.com/abotapi/hepsiemlak-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo).
 
-## Sample output
-
-[`sample.json`](sample.json) is **mock data**: the same fields and types as real output, with made-up values.
-
-| Field | Type |
-| --- | --- |
-| `recordType` | string |
-| `listingId` | string |
-| `url` | string |
-| `title` | string |
-| `price` | integer |
-| `currency` | string |
-| `grossSqm` | integer |
-| `rooms` | integer |
-| `bedrooms` | integer |
-| `propertyTypes` | list |
-| `imageUrl` | string |
-| `city` | string |
-| `country` | string |
-| `descriptionSnippet` | string |
-| `sellerName` | string |
-| `sellerOfficeUrl` | string |
-| `position` | integer |
-| `county` | string |
-| `district` | string |
-| `mainCategory` | string |
-| `subCategory` | string |
-| `category` | string |
-| `createDate` | string |
-| `updatedDate` | string |
-| `listingUpdatedDate` | string |
-| `startDate` | string |
-| `buildingAge` | integer |
-| `floorName` | string |
-| `images` | list |
-| `imageCount` | integer |
-| `latitude` | float |
-| `longitude` | float |
-| `mapLocation` | object |
-| `roomCount` | integer |
-| `livingRoomCount` | integer |
-| `roomPlan` | string |
-| `sellerType` | string |
-| `netAreaSqm` | integer |
-| `owner` | object |
-| `firm` | object |
 
 ---
 

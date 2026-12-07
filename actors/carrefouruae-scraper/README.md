@@ -75,12 +75,12 @@ Full details on the [scraper page](https://apify.com/abotapi/carrefouruae-scrape
 | `sellingPrice` | float |
 | `markedPrice` | float |
 | `currency` | string |
-| `discountPercentage` | integer |
-| `discountValue` | integer |
-| `discountText` | string |
+| `discountPercentage` | null |
+| `discountValue` | null |
+| `discountText` | null |
 | `promotionTag` | string |
 | `badges` | list |
-| `unitPrice` | integer |
+| `unitPrice` | float |
 | `unitPriceMeasureText` | string |
 | `packSize` | string |
 | `stockLevelStatus` | string |

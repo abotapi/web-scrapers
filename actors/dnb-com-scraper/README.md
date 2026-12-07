@@ -67,14 +67,11 @@ Full details on the [scraper page](https://apify.com/abotapi/dnb-com-scraper?utm
 | `employeesThisSiteValue` | integer |
 | `employeesThisSiteScope` | string |
 | `employeesThisSiteReliability` | string |
-| `revenueFormatted` | string |
 | `sales` | integer |
 | `revenueReliability` | string |
 | `revenueYear` | string |
 | `salesCurrency` | string |
 | `fiscalPeriodEnd` | string |
-| `annualRevenues` | list |
-| `financialHistory` | list |
 | `keyPrincipal` | string |
 | `principals` | list |
 | `keyPrincipalPosition` | string |
@@ -82,10 +79,13 @@ Full details on the [scraper page](https://apify.com/abotapi/dnb-com-scraper?utm
 | `totalContactsOnFile` | string |
 | `phone` | string |
 | `website` | string |
-| `stockExchange` | string |
-| `stockTicker` | string |
 | `tradeStyleName` | string |
 | `industries` | list |
+| `parentIndustry` | string |
+| `secondaryIndustry` | string |
+| `ownershipType` | string |
+| `entityType` | string |
+| `isPrivate` | boolean |
 
 ---
 

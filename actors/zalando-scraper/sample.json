@@ -1,6 +1,6 @@
 [
   {
-    "sku": "wg883c7ko-q01",
+    "sku": "an490c6bd-q99",
     "name": "Example name",
     "brand": "Example brand",
     "url": "https://www.zalando.co.uk/example/60791",
@@ -10,7 +10,7 @@
     "shortDescription": null,
     "condition": null,
     "price": 23,
-    "originalPrice": 54.99,
+    "originalPrice": 33.99,
     "promotionalPrice": 73,
     "discountPercentage": 70,
     "currency": "GBP",
@@ -23,27 +23,27 @@
       }
     ],
     "sizes": [
-      "07",
-      "23"
+      "XS",
+      "S"
     ],
     "sizeSkus": [
       {
-        "size": "71",
-        "sku": "wg415c3ko-q875787598"
+        "size": "XS",
+        "sku": "an746c5bd-q0581xs240"
       },
       {
-        "size": "30",
-        "sku": "wg569c9ko-q491451861"
+        "size": "S",
+        "sku": "an516c3bd-q82099s021"
       }
     ],
     "image": "https://img01.ztat.net/example/71618.jpg",
     "images": [
       "https://img01.ztat.net/example/32976.jpg",
-      "https://img01.ztat.net/example/83109.jpg"
+      "https://video01.ztat.net/example/83109.jpg"
     ],
     "rating": null,
     "available": true,
-    "variantCount": 0,
+    "variantCount": null,
     "inWishlist": false,
     "benefits": [],
     "priceTrackingKey": "Example price tracking key: mock text standing in for the real value. Same field and type, made-up content.",
@@ -59,7 +59,7 @@
     "lowerPriceLabel": null,
     "item": {
       "id": "Example id",
-      "sku": "wg883c7ko-q01",
+      "sku": "an490c6bd-q99",
       "name": "Example name",
       "navigationTargetGroup": "WOMEN",
       "silhouette": "DRESS",
@@ -94,23 +94,19 @@
         {
           "gallerySmall": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           },
           "galleryMedium": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           },
           "galleryLarge": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           },
           "galleryExtraLarge": {
             "__typename": "Example __typename",
-            "uri": "https://img01.ztat.net/example/44324.jpg",
-            "alternativeText": "Example alternative text: mock text standing in for the real value. Same field and type, made-up content."
+            "uri": "https://video01.ztat.net/example/44324"
           }
         }
       ],
@@ -168,7 +164,7 @@
       },
       "displayPrice": {
         "trackingCurrentAmount": 87,
-        "trackingDiscountAmount": 6.53,
+        "trackingDiscountAmount": 5.44,
         "promotional": {
           "amount": 6414
         },
@@ -180,12 +176,12 @@
       },
       "simples": [
         {
-          "size": "71",
-          "sku": "wg415c3ko-q875787598"
+          "size": "XS",
+          "sku": "an746c5bd-q0581xs240"
         },
         {
-          "size": "30",
-          "sku": "wg569c9ko-q491451861"
+          "size": "S",
+          "sku": "an516c3bd-q82099s021"
         }
       ],
       "defaultMediaInfo": {
@@ -254,6 +250,6 @@
       }
     },
     "title": "Example title",
-    "wasPrice": 65.44
+    "wasPrice": 40.45
   }
 ]

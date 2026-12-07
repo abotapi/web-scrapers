@@ -39,6 +39,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~castorama-fr-scraper/run-
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per keyword / category / lin |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -60,6 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/castorama-fr-scrape
 | `discountAmount` | integer |
 | `discountPercentage` | integer |
 | `isOnSpecial` | boolean |
+| `promotionLabel` | string |
 | `sellerName` | string |
 | `soldByCastorama` | boolean |
 | `categoryPath` | list |
@@ -69,10 +76,6 @@ Full details on the [scraper page](https://apify.com/abotapi/castorama-fr-scrape
 | `images` | list |
 | `url` | string |
 | `image` | string |
-| `specifications` | list |
-| `description` | string |
-| `manuals` | list |
-| `manufacturerRaw` | object |
 | `searchMode` | string |
 | `name` | string |
 | `scrapedAt` | string |

@@ -95,8 +95,8 @@ Full details on the [scraper page](https://apify.com/abotapi/kaspi-kz-scraper?ut
 | `image` | string |
 | `images` | list |
 | `galleryImages` | list |
-| `rating` | float |
-| `avgRating` | float |
+| `rating` | integer |
+| `avgRating` | integer |
 | `reviewsQuantity` | integer |
 | `reviewsCount` | integer |
 

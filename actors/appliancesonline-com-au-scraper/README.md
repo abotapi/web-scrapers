@@ -72,12 +72,12 @@ Full details on the [scraper page](https://apify.com/abotapi/appliancesonline-co
 | `inStock` | boolean |
 | `stockStatus` | integer |
 | `stockByWarehouse` | object |
-| `available` | null |
+| `available` | boolean |
 | `featured` | boolean |
 | `featuredLabel` | null |
 | `ribbonType` | null |
 | `popularity` | integer |
-| `badges` | null |
+| `badges` | list |
 | `isGreenProduct` | boolean |
 | `carePlans` | list |
 | `associatedFreeProducts` | null |
@@ -86,16 +86,16 @@ Full details on the [scraper page](https://apify.com/abotapi/appliancesonline-co
 | `images` | list |
 | `media` | list |
 | `dimensions` | null |
-| `specs` | null |
+| `specs` | object |
 | `keySpecs` | null |
 | `attr` | object |
-| `warrantyNote` | null |
+| `warrantyNote` | string |
 | `modelNumber` | null |
 | `manufacturerNumber` | null |
 | `origin` | string |
-| `energyCalculatorEnabled` | null |
-| `features` | null |
-| `manuals` | null |
+| `energyCalculatorEnabled` | boolean |
+| `features` | list |
+| `manuals` | list |
 | `delivery` | null |
 | `questions` | null |
 

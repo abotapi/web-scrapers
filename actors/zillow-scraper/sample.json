@@ -32,6 +32,7 @@
     "isUndisclosedAddress": false,
     "has3dTour": true,
     "hasVideo": false,
+    "openHouse": "Example open house",
     "heroImage": "https://photos.zillowstatic.com/example/81692.jpg",
     "photos": [
       "https://photos.zillowstatic.com/example/25432.jpg",
@@ -40,10 +41,10 @@
     "cardType": "home",
     "isValid": true,
     "hasImage": true,
-    "marketingTagline": "Showcase",
+    "marketingTagline": "Example marketing tagline",
     "listingSubType": {
-      "isFSBA": true
-    },
-    "sourceSearchUrl": "https://www.zillow.com/example/77685"
+      "isFSBA": true,
+      "isOpenHouse": true
+    }
   }
 ]

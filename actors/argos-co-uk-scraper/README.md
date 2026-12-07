@@ -63,11 +63,11 @@ Full details on the [scraper page](https://apify.com/abotapi/argos-co-uk-scraper
 | `productId` | string |
 | `name` | string |
 | `brand` | string |
-| `price` | float |
-| `wasPrice` | integer |
+| `price` | integer |
+| `wasPrice` | null |
 | `currency` | string |
-| `discountPercent` | float |
-| `specialOfferText` | string |
+| `discountPercent` | null |
+| `specialOfferText` | null |
 | `avgRating` | float |
 | `reviewsCount` | integer |
 | `deliveryCost` | float |

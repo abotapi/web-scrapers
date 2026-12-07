@@ -99,6 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `isUndisclosedAddress` | boolean |
 | `has3dTour` | boolean |
 | `hasVideo` | boolean |
+| `openHouse` | string |
 | `heroImage` | string |
 | `photos` | list |
 | `cardType` | string |
@@ -106,7 +107,6 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `hasImage` | boolean |
 | `marketingTagline` | string |
 | `listingSubType` | object |
-| `sourceSearchUrl` | string |
 
 ---
 

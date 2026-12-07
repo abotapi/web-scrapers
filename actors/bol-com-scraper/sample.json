@@ -1,8 +1,8 @@
 [
   {
-    "productId": "0157045246828438",
-    "product_id": "5897550122924025",
-    "id": "5972574815811366",
+    "productId": "7458563605440753",
+    "product_id": "6348655376716722",
+    "id": "8493380303202636",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.bol.com/example/1503",
     "sourceUrl": "https://www.bol.com/example/69845",
@@ -12,7 +12,7 @@
     "category": "Example category",
     "categories": [
       "Example categories",
-      "Laptops"
+      "Example categories"
     ],
     "categoryHierarchy": [
       [
@@ -24,26 +24,25 @@
         "Laptops"
       ]
     ],
-    "price": 633,
-    "list_price": 809,
+    "price": 7833,
+    "list_price": 6209,
     "currency": "EUR",
     "price_currency": "EUR",
     "discount_percentage": null,
     "priceRange": {
-      "min": 665.76,
-      "max": 773
+      "min": 9545,
+      "max": 8873
     },
     "buyBoxPriceRange": {
-      "min": 665.76,
-      "max": 773
+      "min": 9545,
+      "max": 8873
     },
     "alternative_prices": [
-      640,
-      553.63
+      6940
     ],
     "isOnSpecial": true,
-    "originalPrice": 701,
-    "savingsAmount": 78,
+    "originalPrice": 7901,
+    "savingsAmount": 258,
     "savingsPercent": null,
     "promoLabel": null,
     "specialsCategory": null,
@@ -60,6 +59,68 @@
     "isbn13": null,
     "image": null,
     "images": null,
-    "rating": 3.1
+    "rating": 3.46
+  },
+  {
+    "productId": "0775702798871000",
+    "product_id": "7343483974635304",
+    "id": "3321371835205140",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://www.bol.com/example/59722",
+    "sourceUrl": "https://www.bol.com/example/33341",
+    "type": "Product",
+    "mode": "search",
+    "brand": "Lenovo",
+    "category": "Example category",
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "categoryHierarchy": [
+      [
+        "Computer",
+        "Laptops"
+      ],
+      [
+        "Computer",
+        "Laptops"
+      ]
+    ],
+    "price": 305,
+    "list_price": null,
+    "currency": "EUR",
+    "price_currency": "EUR",
+    "discount_percentage": null,
+    "priceRange": {
+      "min": 766,
+      "max": 753
+    },
+    "buyBoxPriceRange": {
+      "min": 766,
+      "max": 753
+    },
+    "alternative_prices": [
+      174
+    ],
+    "isOnSpecial": false,
+    "originalPrice": null,
+    "savingsAmount": null,
+    "savingsPercent": null,
+    "promoLabel": null,
+    "specialsCategory": null,
+    "condition": "new",
+    "availability": "Example availability",
+    "in_stock": true,
+    "delivery": "Example delivery",
+    "delivery_text": "Example delivery_text",
+    "has_refurbished": false,
+    "has_select_deal": true,
+    "ean": null,
+    "ean13": null,
+    "gtin13": null,
+    "isbn13": null,
+    "image": null,
+    "images": null,
+    "rating": 3.43
   }
 ]

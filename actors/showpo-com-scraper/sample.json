@@ -1,11 +1,11 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "34378072169796",
+    "productId": "17461142855254",
     "url": "https://www.showpo.com/example/37663",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": "Example brand",
-    "color": "Olive",
+    "color": "Black",
     "attributes": [
       {
         "name": "Example name",
@@ -16,14 +16,14 @@
         "value": "Example value"
       }
     ],
-    "price": 80.75,
-    "listPrice": 90.34,
+    "price": 121.15,
+    "listPrice": 135.54,
     "compareAtPrice": null,
     "onSale": false,
     "discountPercent": 0,
     "currency": "EUR",
     "availableForSale": true,
-    "inventoryLevel": 58,
+    "inventoryLevel": 598,
     "gtin": null,
     "condition": null,
     "categories": [
@@ -36,8 +36,8 @@
       "https://cdn.shopify.com/example/17404.jpg",
       "https://cdn.shopify.com/example/34758.jpg"
     ],
-    "ratingValue": null,
-    "reviewCount": null,
+    "ratingValue": 3,
+    "reviewCount": 7,
     "sizesAvailable": [
       "Example sizes available",
       "Example sizes available"
@@ -61,12 +61,12 @@
     ],
     "variants": [
       {
-        "variantId": "29822633060162",
+        "variantId": "41495280206054",
         "title": "Example title",
-        "sku": "sd05234001-306",
+        "sku": "sd52931083-690",
         "size": "Example size",
-        "price": 80.75,
-        "compareAtPrice": 75.15,
+        "price": 121.15,
+        "compareAtPrice": 112.75,
         "onSale": false,
         "availableForSale": true,
         "quantityAvailable": 73,
@@ -74,12 +74,12 @@
         "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
       },
       {
-        "variantId": "09783709521890",
+        "variantId": "93595923512100",
         "title": "Example title",
-        "sku": "sd09744735-834",
+        "sku": "sd91693857-457",
         "size": "Example size",
-        "price": 71.16,
-        "compareAtPrice": 59.96,
+        "price": 106.76,
+        "compareAtPrice": 89.96,
         "onSale": false,
         "availableForSale": true,
         "quantityAvailable": 71,
@@ -89,17 +89,28 @@
     ],
     "swatches": [
       {
-        "handle": "Example handle",
+        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
         "image": "https://cdn.shopify.com/example/87340.jpg",
-        "pdpColor": "Olive",
+        "pdpColor": "Black",
+        "plpSwatchColor": "Example plp swatch color"
+      },
+      {
+        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
+        "image": "https://cdn.shopify.com/example/68273.jpg",
+        "pdpColor": "Wine",
         "plpSwatchColor": "Example plp swatch color"
       }
     ],
     "colorways": [
       {
-        "handle": "Example handle",
-        "color": "Olive",
+        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
+        "color": "Black",
         "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
+      },
+      {
+        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
+        "color": "Wine",
+        "imageUrl": "https://cdn.shopify.com/example/49999.jpg"
       }
     ],
     "tags": [

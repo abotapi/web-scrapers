@@ -83,10 +83,10 @@ Full details on the [scraper page](https://apify.com/abotapi/booking-com-scraper
 | `summary` | null |
 | `starRating` | integer |
 | `starRatingSymbol` | string |
-| `reviewScore` | integer |
+| `reviewScore` | float |
 | `reviewScoreLabel` | string |
 | `reviewCount` | integer |
-| `secondaryReviewScore` | integer |
+| `secondaryReviewScore` | float |
 | `externalReviewScore` | null |
 | `externalReviewCount` | null |
 | `address` | string |
@@ -98,7 +98,7 @@ Full details on the [scraper page](https://apify.com/abotapi/booking-com-scraper
 | `distanceFromSearchCentre` | string |
 | `distanceMetres` | null |
 | `isCentrallyLocated` | boolean |
-| `publicTransportDistance` | string |
+| `publicTransportDistance` | null |
 | `beachDistance` | null |
 | `mainPhoto` | string |
 | `thumbnailPhoto` | string |

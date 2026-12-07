@@ -1,6 +1,6 @@
 [
   {
-    "id": "1629723525",
+    "id": "9544674072",
     "url": "https://www.avito.ru/example/56190",
     "title": "Example title",
     "price": 5158333,
@@ -25,8 +25,8 @@
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://c60.img.avito.st/example/23086.jpg",
-      "https://b00.img.avito.st/example/40490.jpg"
+      "https://50.img.avito.st/example/23086.jpg",
+      "https://c80.img.avito.st/example/40490.jpg"
     ],
     "photoCount": 50,
     "badges": [
@@ -36,19 +36,34 @@
     "isVerified": false,
     "realtyBenefit": "",
     "sellerName": "Example seller name",
-    "sellerType": "",
+    "sellerType": "Example seller type",
     "sellerRating": null,
     "sellerReviewsCount": null,
-    "sellerSince": "",
-    "viewsCount": null,
-    "todayViews": null,
-    "postedDateFull": "",
-    "attributes": {},
-    "lat": null,
-    "lng": null
+    "sellerSince": "Example seller since",
+    "viewsCount": 7668,
+    "todayViews": 10,
+    "postedDateFull": "Example posted date full",
+    "attributes": {
+      "Год выпуска": "3210",
+      "Поколение": "Example поколение",
+      "Пробег": "Example пробег",
+      "История пробега": "Example история пробега",
+      "Состояние": "Example состояние",
+      "Модификация": "Example модификация",
+      "Объём двигателя": "Example объём двигателя",
+      "Тип двигателя": "Example тип двигателя",
+      "Коробка передач": "Example коробка передач",
+      "Привод": "Example привод",
+      "Тип кузова": "Example тип кузова",
+      "Цвет": "Example цвет",
+      "Руль": "Example руль",
+      "VIN или номер кузова": "Example v i n или номер кузова"
+    },
+    "lat": 55.89,
+    "lng": 43.48
   },
   {
-    "id": "7097198545",
+    "id": "1999100065",
     "url": "https://www.avito.ru/example/88617",
     "title": "Example title",
     "price": 4775428,
@@ -73,8 +88,8 @@
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://30.img.avito.st/example/22066.jpg",
-      "https://30.img.avito.st/example/54330.jpg"
+      "https://b10.img.avito.st/example/22066.jpg",
+      "https://b00.img.avito.st/example/54330.jpg"
     ],
     "photoCount": 72,
     "badges": [
@@ -84,15 +99,30 @@
     "isVerified": false,
     "realtyBenefit": "",
     "sellerName": "Example seller name",
-    "sellerType": "",
+    "sellerType": "Example seller type",
     "sellerRating": null,
     "sellerReviewsCount": null,
-    "sellerSince": "",
-    "viewsCount": null,
-    "todayViews": null,
-    "postedDateFull": "",
-    "attributes": {},
-    "lat": null,
-    "lng": null
+    "sellerSince": "Example seller since",
+    "viewsCount": 4760,
+    "todayViews": 81,
+    "postedDateFull": "Example posted date full",
+    "attributes": {
+      "Год выпуска": "0781",
+      "Поколение": "Example поколение",
+      "Пробег": "Example пробег",
+      "История пробега": "Example история пробега",
+      "Состояние": "Example состояние",
+      "Модификация": "Example модификация",
+      "Объём двигателя": "Example объём двигателя",
+      "Тип двигателя": "Example тип двигателя",
+      "Коробка передач": "Example коробка передач",
+      "Привод": "Example привод",
+      "Тип кузова": "Example тип кузова",
+      "Цвет": "Example цвет",
+      "Руль": "Example руль",
+      "VIN или номер кузова": "Example v i n или номер кузова"
+    },
+    "lat": 54.21,
+    "lng": 30.74
   }
 ]

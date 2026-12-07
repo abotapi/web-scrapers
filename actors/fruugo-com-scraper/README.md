@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/fruugo-com-scraper?
 | `priceCurrency` | string |
 | `priceText` | string |
 | `listPrice` | float |
-| `discountPercent` | null |
+| `discountPercent` | float |
 | `availability` | string |
 | `inStock` | boolean |
 | `merchantName` | string |
@@ -73,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/fruugo-com-scraper?
 | `shippingPrice` | float |
 | `shippingText` | string |
 | `description` | string |
-| `ean` | null |
+| `ean` | string |
 | `gtin` | string |
 | `sku` | string |
 | `imageUrl` | string |

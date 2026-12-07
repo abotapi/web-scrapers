@@ -56,12 +56,11 @@ Full details on the [scraper page](https://apify.com/abotapi/curtsy-app-scraper?
 | `title` | string |
 | `url` | string |
 | `detailUrl` | string |
-| `route` | string |
 | `brand` | string |
 | `brandId` | string |
 | `price` | integer |
-| `retailPrice` | float |
-| `suggestedPrice` | integer |
+| `retailPrice` | null |
+| `suggestedPrice` | null |
 | `priceWithFees` | integer |
 | `shippingPrice` | float |
 | `shippingCost` | float |
@@ -69,6 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/curtsy-app-scraper?
 | `sizeCategory` | string |
 | `category` | string |
 | `color` | string |
+| `style` | string |
 | `condition` | string |
 | `isNWT` | boolean |
 | `sold` | boolean |

@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/truthsocial-com-scr
 | `contentHtml` | string |
 | `createdAt` | string |
 | `editedAt` | null |
-| `language` | null |
+| `language` | string |
 | `repliesCount` | integer |
 | `reTruthsCount` | integer |
 | `likesCount` | integer |

@@ -63,8 +63,8 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `wasPrice` | integer |
 | `discountPercent` | integer |
 | `currency` | string |
-| `rating` | null |
-| `reviewCount` | null |
+| `rating` | float |
+| `reviewCount` | integer |
 | `likeCount` | integer |
 | `soldOutCard` | boolean |
 | `imageUrl` | string |
@@ -79,8 +79,8 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `descriptionImages` | list |
 | `membersOnly` | boolean |
 | `soldOut` | boolean |
-| `reviewsAverage` | null |
-| `reviewsCount` | null |
+| `reviewsAverage` | float |
+| `reviewsCount` | integer |
 | `reviews` | list |
 | `sourceKind` | string |
 | `sourceLabel` | string |

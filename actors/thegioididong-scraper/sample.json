@@ -1,7 +1,7 @@
 [
   {
     "code": "935946",
-    "productCode": "7798111592123",
+    "productCode": "9859950350536",
     "name": "Example name",
     "url": "https://www.thegioididong.com/example/8691",
     "brand": "Apple",
@@ -55,9 +55,11 @@
       "Đèn pin": "Example đèn pin",
       "Độ phân giải camera trước": "Example độ phân giải camera trước",
       "Dày": "Example dày",
+      "Dung lượng khả dụng": "228",
       "Khối lượng máy": "Example khối lượng máy",
+      "Thẻ nhớ": "7",
       "Dung lượng lưu trữ": "Example dung lượng lưu trữ",
-      "Tính năng đặc biệt": "Example tính năng đặc biệt",
+      "Tính năng đặc biệt": "Example tính năng đặc biệt: mock text standing in for the real value. Same field and type, made-up content.",
       "Bảo mật": "Example bảo mật",
       "Dung lượng pin": "Example dung lượng pin",
       "Cổng tai nghe, headphone": "+1 555 0100",
@@ -68,25 +70,23 @@
       "Hỗ trợ sạc tối đa": "Example hỗ trợ sạc tối đa",
       "Độ phân giải màn hình": "Example độ phân giải màn hình",
       "Kết nối": "NFC",
-      "Cổng sạc": "Example cổng sạc",
-      "Loại pin": "Example loại pin",
-      "Tính năng camera sau": "Example tính năng camera sau: mock text standing in for the real value. Same field and type, made-up content."
+      "Cổng sạc": "Example cổng sạc"
     },
     "variants": [
       {
         "name": "Example name",
-        "sku": "1799020651292",
+        "sku": "8448663464500",
         "price": 72729634,
         "availability": "Example availability"
       },
       {
         "name": "Example name",
-        "sku": "5005285012933",
+        "sku": "5610602895092",
         "price": 87575407,
         "availability": "Example availability"
       }
     ],
-    "sku": "6487982005096",
+    "sku": "8448663464500",
     "categoryPath": [
       "Example category path",
       "Example category path"

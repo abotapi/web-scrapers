@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/drom-auto-listings-
 | `fuel` | string |
 | `gearbox` | string |
 | `drivetrain` | string |
-| `mileageKm` | integer |
+| `mileageKm` | null |
 | `city` | string |
 | `bullId` | integer |
 | `minimalPrice` | integer |
@@ -73,11 +73,11 @@ Full details on the [scraper page](https://apify.com/abotapi/drom-auto-listings-
 | `images` | object |
 | `frameType` | integer |
 | `showPlaceholder` | boolean |
-| `dealType` | integer |
+| `dealType` | null |
 | `sold` | boolean |
 | `marks` | list |
 | `info` | null |
-| `dealerName` | null |
+| `dealerName` | string |
 | `hasDealerName` | boolean |
 | `subtitle` | string |
 | `attributes` | list |

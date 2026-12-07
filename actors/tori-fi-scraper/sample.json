@@ -1,8 +1,8 @@
 [
   {
     "recordType": "listing",
-    "adId": "13572666",
-    "id": "66878943",
+    "adId": "56904567",
+    "id": "93484559",
     "url": "https://www.tori.fi/example/29977",
     "canonicalUrl": "https://www.tori.fi/example/39707",
     "title": "Example title",
@@ -12,44 +12,37 @@
     "tradeType": "Example trade type",
     "adType": 90,
     "flags": [
-      "private"
+      "retailer"
     ],
     "labels": [
       {
-        "id": "private",
+        "id": "retailer",
         "text": "Example text",
         "type": "SECONDARY"
       }
     ],
     "sellerType": "Example seller type",
-    "condition": "Example condition",
-    "organisationName": null,
-    "brand": "Helkama",
+    "condition": "Uusi",
+    "organisationName": "Example organisation name",
+    "brand": null,
     "location": "Example location",
-    "postalCode": "45046",
+    "postalCode": "29386",
     "postalName": "Example postal name",
-    "lat": 68.2,
-    "lng": 19.3,
+    "lat": 68.03,
+    "lng": 19.18,
     "coordinateAccuracy": 3,
     "publishedAt": "2026-01-15T10:00:00Z",
     "editedAt": "2026-01-15T10:00:00Z",
     "imageUrl": "https://img.tori.net/example/93943.jpg",
     "imageUrls": [
-      "https://img.tori.net/example/68361.jpg",
-      "https://img.tori.net/example/53712.jpg"
+      "https://img.tori.net/example/68361.jpg"
     ],
     "images": [
       {
         "url": "https://img.tori.net/example/29977.jpg",
-        "width": 3346,
-        "height": 7443,
-        "description": "Example description"
-      },
-      {
-        "url": "https://img.tori.net/example/59443.jpg",
-        "width": 912,
-        "height": 470,
-        "description": "Example description"
+        "width": null,
+        "height": null,
+        "description": null
       }
     ],
     "categoryId": 531,
@@ -65,10 +58,107 @@
         "valueId": 3
       },
       {
-        "id": "bikes_brand",
+        "id": "bike_wheel_size",
         "label": "Example label",
         "value": "Example value",
-        "valueId": 969
+        "valueId": 9969
+      }
+    ],
+    "isInactive": false,
+    "buyNow": false,
+    "sellerPaysShipping": false,
+    "eligibleForShipping": false,
+    "isWebstore": true,
+    "ownerId": 9626598,
+    "availability": "Example availability",
+    "shop": {
+      "organisationId": 8230461,
+      "name": "Example name",
+      "address": "Example address",
+      "zip": "45047",
+      "city": "Example city",
+      "phoneNumber": "+1 555 0100",
+      "profilePageUrl": "https://www.tori.fi/example/37289",
+      "profileImageUrl": "https://img.tori.net/example/70890.jpg",
+      "companyRegistrationNumberUrl": "https://tietopalvelu.ytj.fi/example/4502",
+      "websiteUrl": "https://www.fillarix.com/example/92416",
+      "usps": [
+        "Example usps",
+        "Example usps"
+      ]
+    },
+    "matchCount": 62347
+  },
+  {
+    "recordType": "listing",
+    "adId": "01308988",
+    "id": "01996702",
+    "url": "https://www.tori.fi/example/76694",
+    "canonicalUrl": "https://www.tori.fi/example/49866",
+    "title": "Example title",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "price": 182,
+    "currency": "EUR",
+    "tradeType": "Example trade type",
+    "adType": 42,
+    "flags": [
+      "private"
+    ],
+    "labels": [
+      {
+        "id": "private",
+        "text": "Example text",
+        "type": "SECONDARY"
+      }
+    ],
+    "sellerType": "Example seller type",
+    "condition": "Example condition",
+    "organisationName": null,
+    "brand": "Tunturi",
+    "location": "Example location",
+    "postalCode": "91350",
+    "postalName": "Example postal name",
+    "lat": 72.43,
+    "lng": 21.56,
+    "coordinateAccuracy": 9,
+    "publishedAt": "2026-01-15T10:00:00Z",
+    "editedAt": "2026-01-15T10:00:00Z",
+    "imageUrl": "https://img.tori.net/example/50876.jpg",
+    "imageUrls": [
+      "https://img.tori.net/example/19743.jpg",
+      "https://img.tori.net/example/50768.jpg"
+    ],
+    "images": [
+      {
+        "url": "https://img.tori.net/example/76694.jpg",
+        "width": 3527,
+        "height": 2639,
+        "description": null
+      },
+      {
+        "url": "https://img.tori.net/example/8266.jpg",
+        "width": 9937,
+        "height": 1484,
+        "description": null
+      }
+    ],
+    "categoryId": 923,
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "attributes": [
+      {
+        "id": "condition",
+        "label": "Example label",
+        "value": "Example value",
+        "valueId": 4
+      },
+      {
+        "id": "bike_frame_size",
+        "label": "Example label",
+        "value": "Example value",
+        "valueId": 2428
       }
     ],
     "isInactive": false,
@@ -76,9 +166,9 @@
     "sellerPaysShipping": false,
     "eligibleForShipping": true,
     "isWebstore": false,
-    "ownerId": 441626598,
+    "ownerId": 406924116,
     "availability": "Example availability",
     "shop": null,
-    "matchCount": 62347
+    "matchCount": 12350
   }
 ]

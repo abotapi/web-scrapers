@@ -3,27 +3,168 @@
     "recordType": "game",
     "gameId": 9375316,
     "title": "Example title",
-    "url": "https://coolom-games.itch.io/example/81213",
-    "slug": "id7848147",
+    "url": "https://pantaloon-io.itch.io/example/81213",
+    "slug": "puzzletrunk",
     "developerName": "Example developer name",
-    "developerUrl": "https://coolom-games.itch.io/example/72055",
+    "developerUrl": "https://pantaloon-io.itch.io/example/72055",
     "developerSlug": "Example developer slug",
-    "developerId": 978461,
-    "shortText": "Example short text: mock text standing in for the real value. Same field and type, made-up content.",
+    "developerId": 9078461,
+    "shortText": "Example short text",
     "coverImageUrl": "https://img.itch.zone/example/83966.jpg",
-    "genre": "Example genre",
+    "genre": "Puzzle",
     "platforms": [
-      "Windows",
-      "Linux"
+      "Windows"
     ],
-    "rating": null,
-    "ratingCount": null,
+    "rating": 3.48,
+    "ratingCount": 80,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "sourceUrl": "https://itch.io/example/74802",
-    "priceUsd": null,
+    "priceUsd": 5.99,
+    "priceLabel": "Example price label",
+    "isOnSale": false,
+    "salePercent": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "status": "Released",
+    "publishedAt": null,
+    "updatedAt": null,
+    "tags": [
+      "Example tags",
+      "pantaloon"
+    ],
+    "madeWith": [
+      "Example made with"
+    ],
+    "languages": [
+      "English"
+    ],
+    "inputs": [
+      "Example inputs",
+      "Example inputs"
+    ],
+    "accessibility": [],
+    "averageSession": "Example average session",
+    "files": [
+      {
+        "name": "Example name",
+        "sizeText": "Example size text",
+        "platforms": [
+          "Windows"
+        ]
+      }
+    ],
+    "isBrowserPlayable": false,
+    "hasDevlog": true,
+    "hasDemo": false,
+    "updateTitle": "Example update title",
+    "updatePublishedAt": "2026-01-15T10:00:00Z",
+    "updateUrl": "https://pantaloon-io.itch.io/example/63525",
+    "reviews": [
+      {
+        "reviewId": 54547331,
+        "url": "https://itch.io/example/81213",
+        "authorName": "bismuth_942",
+        "authorUrl": "https://itch.io/example/70589",
+        "authorSlug": "id46582299",
+        "authorId": 6020422,
+        "postedAt": "2026-01-15T10:00:00Z",
+        "postedAgo": "Example posted ago",
+        "body": "Example body",
+        "isReply": false,
+        "replyDepth": 0,
+        "parentReviewId": null,
+        "isDeveloperReply": false
+      },
+      {
+        "reviewId": 41645953,
+        "url": "https://itch.io/example/67662",
+        "authorName": "Example author name",
+        "authorUrl": "https://itch.io/example/55080",
+        "authorSlug": "Example author slug",
+        "authorId": 88829872,
+        "postedAt": "2026-01-15T10:00:00Z",
+        "postedAgo": "Example posted ago",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "isReply": false,
+        "replyDepth": 0,
+        "parentReviewId": null,
+        "isDeveloperReply": false
+      }
+    ],
+    "reviewsReturned": 72
+  },
+  {
+    "recordType": "game",
+    "gameId": 1523425,
+    "title": "Example title",
+    "url": "https://sylvie.itch.io/example/12071",
+    "slug": "Example slug",
+    "developerName": "Example developer name",
+    "developerUrl": "https://sylvie.itch.io/example/3365",
+    "developerSlug": "sylvie",
+    "developerId": 86691,
+    "shortText": "Example short text",
+    "coverImageUrl": "https://img.itch.zone/example/68730.jpg",
+    "genre": null,
+    "platforms": [
+      "HTML5"
+    ],
+    "rating": 5.93,
+    "ratingCount": 92,
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "sourceUrl": "https://itch.io/example/91167",
+    "priceUsd": 0,
     "priceLabel": null,
     "isOnSale": false,
     "salePercent": null,
-    "recordId": "id54832223"
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "status": "Released",
+    "publishedAt": null,
+    "updatedAt": null,
+    "tags": [],
+    "madeWith": [],
+    "languages": [],
+    "inputs": [],
+    "accessibility": [],
+    "averageSession": null,
+    "files": [],
+    "isBrowserPlayable": true,
+    "hasDevlog": false,
+    "hasDemo": false,
+    "updateTitle": null,
+    "updatePublishedAt": null,
+    "updateUrl": null,
+    "reviews": [
+      {
+        "reviewId": 14416609,
+        "url": "https://itch.io/example/12071",
+        "authorName": "Example author name",
+        "authorUrl": "https://itch.io/example/93043",
+        "authorSlug": "Example author slug",
+        "authorId": 51149327,
+        "postedAt": "2026-01-15T10:00:00Z",
+        "postedAgo": "Example posted ago",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "isReply": false,
+        "replyDepth": 0,
+        "parentReviewId": null,
+        "isDeveloperReply": false
+      },
+      {
+        "reviewId": 10384030,
+        "url": "https://itch.io/example/56741",
+        "authorName": "Example author name",
+        "authorUrl": "https://itch.io/example/82107",
+        "authorSlug": "Example author slug",
+        "authorId": 7177622,
+        "postedAt": "2026-01-15T10:00:00Z",
+        "postedAgo": "Example posted ago",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "isReply": false,
+        "replyDepth": 0,
+        "parentReviewId": null,
+        "isDeveloperReply": false
+      }
+    ],
+    "reviewsReturned": 48
   }
 ]

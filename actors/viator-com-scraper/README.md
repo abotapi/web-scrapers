@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/viator-com-scraper?
 | `locationName` | string |
 | `addressLocality` | string |
 | `addressCountryName` | string |
-| `offerPrice` | float |
+| `offerPrice` | integer |
 | `offerCurrency` | string |
 | `availability` | string |
 | `priceValidUntil` | string |

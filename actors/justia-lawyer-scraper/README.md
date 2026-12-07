@@ -76,9 +76,9 @@ Full details on the [scraper page](https://apify.com/abotapi/justia-lawyer-scrap
 | `liiPlatinum` | boolean |
 | `hasSocialMedia` | boolean |
 | `biography` | string |
-| `practiceAreas` | list |
-| `additionalPracticeAreas` | list |
-| `videoConferencing` | list |
+| `practiceAreas` | null |
+| `additionalPracticeAreas` | null |
+| `videoConferencing` | null |
 | `fees` | list |
 | `contingentFees` | boolean |
 | `jurisdictions` | list |

@@ -1,13 +1,13 @@
 [
   {
     "kind": "product",
-    "productId": "716276151",
+    "productId": "605427097",
     "url": "https://www.mvideo.ru/example/6201",
-    "name": "Example name",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "nameTranslit": "id17076864",
     "brandName": "Example brand name",
-    "brandId": "9124",
-    "modelName": "h41m83gux",
+    "brandId": "3597",
+    "modelName": "Example model name",
     "categoryId": "1229",
     "categoryName": "Example category name",
     "categoryPath": [
@@ -42,13 +42,7 @@
         "properties": [
           {
             "name": "Example name",
-            "value": "M90",
-            "measure": null,
-            "description": null
-          },
-          {
-            "name": "Example name",
-            "value": "h67m32gux",
+            "value": "Example value",
             "measure": null,
             "description": null
           }
@@ -63,7 +57,7 @@
       },
       {
         "name": "Example name",
-        "value": "73",
+        "value": "11",
         "measure": "Example measure"
       }
     ],
@@ -83,11 +77,11 @@
     "availableOnlyInRetailStore": false,
     "showCase": false,
     "isPrepayment": false,
-    "ratingStar": 1,
-    "ratingCount": 2,
-    "weightKg": 32.5,
-    "sellerId": null,
-    "sellerName": null,
+    "ratingStar": 5.35,
+    "ratingCount": 47,
+    "weightKg": 6.45,
+    "sellerId": "k125349361",
+    "sellerName": "Example seller name",
     "certificates": [
       "https://img.mvideo.ru/example/26172.jpg"
     ],
@@ -96,8 +90,99 @@
     ],
     "videos": [],
     "currency": "RUB",
-    "basePrice": 545156,
+    "basePrice": 95156,
     "salePrice": 22505,
     "basePromoPrice": 19357
+  },
+  {
+    "kind": "product",
+    "productId": "703394350",
+    "url": "https://www.mvideo.ru/example/17195",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "nameTranslit": "id65553686",
+    "brandName": "Example brand name",
+    "brandId": "7470",
+    "modelName": "Example model name",
+    "categoryId": "2289",
+    "categoryName": "Example category name",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "categoryPathIds": [
+      "6",
+      "20"
+    ],
+    "description": null,
+    "specifications": [
+      {
+        "group": "Example group",
+        "properties": [
+          {
+            "name": "Example name",
+            "value": "Example value",
+            "measure": null,
+            "description": null
+          },
+          {
+            "name": "Example name",
+            "value": "Example value",
+            "measure": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "group": "Example group",
+        "properties": [
+          {
+            "name": "Example name",
+            "value": "Example value",
+            "measure": null,
+            "description": null
+          }
+        ]
+      }
+    ],
+    "keySpecs": [
+      {
+        "name": "Example name",
+        "value": "Example value",
+        "measure": null
+      },
+      {
+        "name": "Example name",
+        "value": "30",
+        "measure": "Example measure"
+      }
+    ],
+    "image": "https://img.mvideo.ru/example/86208.jpg",
+    "images": [
+      "https://img.mvideo.ru/example/5945.jpg",
+      "https://img.mvideo.ru/example/12110.jpg"
+    ],
+    "images3d": [],
+    "variants": [],
+    "usedProductType": null,
+    "productType": "ZCON",
+    "isPreorder": false,
+    "soldOut": false,
+    "inStock": true,
+    "cityName": "Example city name",
+    "availableOnlyInRetailStore": false,
+    "showCase": false,
+    "isPrepayment": false,
+    "ratingStar": 3.99,
+    "ratingCount": 10,
+    "weightKg": 3.87,
+    "sellerId": "k789610446",
+    "sellerName": "Example seller name",
+    "certificates": [],
+    "instructions": [],
+    "videos": [],
+    "currency": "RUB",
+    "basePrice": 86264,
+    "salePrice": 53751,
+    "basePromoPrice": 93403
   }
 ]

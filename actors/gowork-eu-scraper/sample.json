@@ -7,9 +7,9 @@
     "statusCode": 481,
     "siteLocale": "+1 555 0100",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "pageTitle": "Example page title",
+    "pageTitle": "Example page title: mock text standing in for the real value. Same field and type, made-up content.",
     "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
-    "ogTitle": "Example og title",
+    "ogTitle": "Example og title: mock text standing in for the real value. Same field and type, made-up content.",
     "ogDescription": "Example og description: mock text standing in for the real value. Same field and type, made-up content.",
     "ogImage": "https://gowork.fr/example/31174.jpg",
     "ogUrl": "https://gowork.fr/example/88186",
@@ -69,15 +69,15 @@
     },
     "org_name": "Example org_name",
     "org_telephone": "+1 555 0100",
-    "org_tax_id": "094233311",
+    "org_tax_id": "803844591",
     "org_description": null,
-    "org_founding_date": "51608933",
+    "org_founding_date": "53293472",
     "org_street_address": "Example org_street_address",
     "org_address_locality": "Example org_address_locality",
     "org_address_region": "Example org_address_region",
     "org_address_country": "Example org_address_country",
-    "postalCode": "78238",
-    "org_rating_value": 3.11,
+    "postalCode": "95676",
+    "org_rating_value": 1.18,
     "org_rating_count": 38,
     "org_review_count": 50,
     "org_review_blocks": 7,
@@ -86,6 +86,95 @@
     "longName": "Example long name",
     "altName": "Example alt name",
     "status": 6,
+    "dataStatus": 0
+  },
+  {
+    "source": "gowork_detail",
+    "listingId": "Example listing id",
+    "slug": "Example slug",
+    "url": "https://gowork.fr/example/68207",
+    "statusCode": 617,
+    "siteLocale": "+1 555 0100",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "pageTitle": "Example page title: mock text standing in for the real value. Same field and type, made-up content.",
+    "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
+    "ogTitle": "Example og title: mock text standing in for the real value. Same field and type, made-up content.",
+    "ogDescription": "Example og description: mock text standing in for the real value. Same field and type, made-up content.",
+    "ogImage": "https://gowork.fr/example/9046.jpg",
+    "ogUrl": "https://gowork.fr/example/11922",
+    "canonicalUrl": "https://gowork.fr/example/3666",
+    "h1": "Example h1",
+    "htmlLang": "fr-FR",
+    "reviewCountFromTitle": 43,
+    "jsonLd": [
+      {
+        "@context": "https://schema.org/example/76599",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://gowork.fr/example/92513",
+            "name": "Example name",
+            "url": "https://gowork.fr/example/68207",
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://gowork.fr/example/92513.jpg",
+              "url": "https://gowork.fr/example/68207.jpg"
+            },
+            "sameAs": [
+              "https://www.facebook.com/example/61760",
+              "https://www.linkedin.com/example/86123"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://gowork.fr/example/23270",
+            "url": "https://gowork.fr/example/18889",
+            "name": "Example name",
+            "description": "Example description",
+            "publisher": {
+              "@id": "https://gowork.fr/example/23270"
+            },
+            "inLanguage": "fr-FR",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://gowork.fr/example/31166"
+                },
+                "query-input": "Example query-input"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "isUpstreamChallenge": false,
+    "parseMeta": {
+      "mode": "detail",
+      "detailPageUrl": "https://gowork.fr/example/33362",
+      "hasNuxtPayload": true,
+      "hasJsonLd": true
+    },
+    "org_name": "Example org_name",
+    "org_telephone": null,
+    "org_tax_id": null,
+    "org_description": null,
+    "org_founding_date": null,
+    "org_street_address": "Example org_street_address",
+    "org_address_locality": "Example org_address_locality",
+    "org_address_region": "Example org_address_region",
+    "org_address_country": "Example org_address_country",
+    "postalCode": "02245",
+    "org_rating_value": 2.38,
+    "org_rating_count": 20,
+    "org_review_count": 20,
+    "org_review_blocks": 2,
+    "companyLogoUrl": "https://gowork.fr/example/6028.jpg",
+    "companyId": "id99877158",
+    "longName": null,
+    "altName": null,
+    "status": 7,
     "dataStatus": 0
   }
 ]

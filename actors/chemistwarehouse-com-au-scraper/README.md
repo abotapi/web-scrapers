@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~chemistwarehouse-com-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["vitamin c"], "sort": "relevance", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "vertical": "au", "queries": ["vitamin c"], "sort": "relevance", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -25,6 +25,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~chemistwarehouse-com-au-s
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` | string | Mode |
+| `vertical` | string | Catalog (AU or NZ) |
 | `queries` | array | Search keywords |
 | `brand` | string | Brand |
 | `category` | string | Category |
@@ -35,6 +36,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~chemistwarehouse-com-au-s
 | `inStockOnly` | boolean | In-stock only |
 | `sort` | string | Sort |
 | `fetchReviews` | boolean | Fetch reviews |
+| `fetchDetails` | boolean | Fetch product details (NZ) |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages |
@@ -59,37 +61,37 @@ Full details on the [scraper page](https://apify.com/abotapi/chemistwarehouse-co
 | `title` | string |
 | `slug` | string |
 | `url` | string |
-| `brand` | string |
+| `brand` | null |
 | `manufacturer` | string |
-| `productType` | string |
+| `productType` | null |
 | `price` | float |
 | `rrp` | float |
 | `wasPrice` | float |
 | `savingsAmount` | integer |
 | `savingsPercent` | float |
-| `discountPercent` | float |
+| `discountPercent` | null |
 | `isOnSpecial` | boolean |
-| `promoLabel` | string |
+| `promoLabel` | null |
 | `currency` | string |
 | `isInStock` | boolean |
-| `isClickAndCollect` | boolean |
-| `isFastDelivery` | boolean |
-| `isInternationalShipping` | boolean |
-| `isMarketplace` | boolean |
-| `isShippable` | boolean |
-| `isExpressDeliveryOnly` | boolean |
-| `prescriptionType` | string |
-| `schedule` | string |
-| `isAppendixH` | boolean |
+| `isClickAndCollect` | null |
+| `isFastDelivery` | null |
+| `isInternationalShipping` | null |
+| `isMarketplace` | null |
+| `isShippable` | null |
+| `isExpressDeliveryOnly` | null |
+| `prescriptionType` | null |
+| `schedule` | null |
+| `isAppendixH` | null |
 | `isInstantConsult` | null |
 | `purchaseLimit` | null |
 | `transactionLimit` | null |
-| `isAdultProduct` | boolean |
-| `isGenericBrand` | boolean |
-| `quantity` | integer |
-| `multipackQty` | integer |
-| `rating` | float |
-| `reviewCount` | integer |
+| `isAdultProduct` | null |
+| `isGenericBrand` | null |
+| `quantity` | null |
+| `multipackQty` | null |
+| `rating` | null |
+| `reviewCount` | null |
 
 ---
 

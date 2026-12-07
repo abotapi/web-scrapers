@@ -2,50 +2,48 @@
   {
     "recordType": "product",
     "productKey": "Example product key",
-    "productId": "6872699",
+    "productId": "035565",
     "name": "Example name",
     "brand": "Gap",
     "brandCode": "gap",
     "url": "https://www.gap.com/example/81962",
     "currency": "USD",
-    "price": 43.59,
-    "priceMax": 87.44,
-    "regularPrice": 67.15,
+    "price": 79,
+    "priceMax": 62.44,
+    "regularPrice": 43.15,
     "discountPercent": 90,
-    "discountAmount": 24.87,
+    "discountAmount": 19.05,
     "onSale": true,
-    "priceType": "Clearance",
-    "rating": 3.61,
+    "priceType": "Sale",
+    "rating": 4.02,
     "reviewCount": 31,
     "colorCount": 1,
     "colors": [
       {
-        "colorId": "806685558",
+        "colorId": "155472555",
         "colorName": "Example color name",
         "colorGroup": "White",
-        "price": 43.59,
-        "regularPrice": 67.15,
+        "price": 79,
+        "regularPrice": 43.15,
         "discountPercent": 90,
-        "priceType": "Clearance",
+        "priceType": "Sale",
         "stockStatus": "Example stock status",
-        "inventoryCount": 16,
+        "inventoryCount": 7666,
         "imageUrl": "https://content.gapinc.com/example/45653.jpg",
-        "badges": [
-          "Example badges"
-        ],
         "promoFlags": [
           "Example promo flags"
         ]
       },
       {
-        "colorId": "9597025752",
+        "colorId": "0091007525",
         "colorName": "Example color name",
-        "colorGroup": "Blue",
-        "price": 75.55,
-        "regularPrice": 67.15,
-        "priceType": "Regular",
+        "colorGroup": "Green",
+        "price": 18,
+        "regularPrice": 38.35,
+        "discountPercent": 98,
+        "priceType": "Sale",
         "stockStatus": "Example stock status",
-        "inventoryCount": 688,
+        "inventoryCount": 2488,
         "imageUrl": "https://content.gapinc.com/example/71161.jpg",
         "promoFlags": [
           "Example promo flags"
@@ -53,15 +51,15 @@
       }
     ],
     "inStock": true,
-    "totalInventory": 1029,
+    "totalInventory": 46029,
     "freeShipping": false,
     "excludedFromPromotion": false,
     "productType": "Example product type",
     "promoFlags": [
-      "Example promo flags",
       "Example promo flags"
     ],
     "badges": [
+      "Example badges",
       "Example badges"
     ],
     "imageUrl": "https://content.gapinc.com/example/45653.jpg",

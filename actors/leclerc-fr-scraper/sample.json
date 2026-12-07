@@ -32,12 +32,12 @@
     "onPromotion": false,
     "reviews": [
       {
-        "reviewId": "5744151725",
+        "reviewId": "2440325214",
         "reviewer": "Example reviewer",
         "reviewRating": 2,
         "reviewDate": "2026-01-15",
         "reviewTitle": "Example review title",
-        "reviewText": "Example review text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewText": "Example review text",
         "reviewVerifiedBuyer": true,
         "reviewRecommended": true,
         "reviewSource": null,

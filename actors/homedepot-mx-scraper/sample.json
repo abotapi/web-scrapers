@@ -1,0 +1,154 @@
+[
+  {
+    "productId": "449216",
+    "itemId": "3689055",
+    "parentId": "8314347",
+    "sku": "662553",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "RYOBI",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://www.homedepot.com.mx/example/83111",
+    "price": 115,
+    "listPrice": null,
+    "discountPercent": null,
+    "currency": "MXN",
+    "inStock": true,
+    "storeStock": 783,
+    "onlineStock": 1619,
+    "storeId": "0648",
+    "buyable": true,
+    "buyableAtStore": true,
+    "fulfillmentType": "Store",
+    "deliveryLeadTimeDays": 9,
+    "sameDayDelivery": null,
+    "promotions": [],
+    "rating": null,
+    "reviewCount": 0,
+    "recommendationCount": 0,
+    "color": "Verde",
+    "unitOfMeasure": "EA",
+    "categoryIds": [
+      "46681",
+      "89101"
+    ],
+    "imageUrl": "https://www.homedepot.com.mx/example/85075.jpg",
+    "images": [
+      "https://www.homedepot.com.mx/example/17828.jpg",
+      "https://www.homedepot.com.mx/example/77854.jpg"
+    ],
+    "documents": [
+      "https://www.homedepot.com.mx/example/30920",
+      "https://www.homedepot.com.mx/example/29769"
+    ],
+    "productType": "item",
+    "position": 4,
+    "page": 3,
+    "query": "taladro",
+    "sourceUrl": "https://www.homedepot.com.mx/example/99162",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detail": {
+      "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
+      "specifications": {
+        "Acabado": "Example acabado",
+        "Alto": "Example alto",
+        "Ancho": "Example ancho",
+        "Color": "Verde",
+        "Garantía proveedor": "Example garantía proveedor",
+        "Largo": "Example largo",
+        "Material": "Example material",
+        "Medida del broquero": "Example medida del broquero",
+        "Modelo": "tvd44k",
+        "Peso": "Example peso",
+        "Potencia": "Example potencia",
+        "Voltaje de la herramienta": "Example voltaje de la herramienta"
+      },
+      "model": "tvd00k",
+      "warranty": "Example warranty",
+      "upc": "2540324136018",
+      "storeAisle": "92",
+      "storeBay": "776",
+      "storeSection": "Example store section",
+      "fullImageUrl": "https://www.homedepot.com.mx/example/8588.jpg",
+      "images": [
+        "https://www.homedepot.com.mx/example/17828.jpg",
+        "https://www.homedepot.com.mx/example/77854.jpg"
+      ],
+      "documents": [
+        "https://www.homedepot.com.mx/example/30920",
+        "https://www.homedepot.com.mx/example/29769"
+      ]
+    }
+  },
+  {
+    "productId": "140733",
+    "itemId": "9134313",
+    "parentId": "7701835",
+    "sku": "511215",
+    "name": "Example name",
+    "brand": "RYOBI",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://www.homedepot.com.mx/example/43659",
+    "price": 713,
+    "listPrice": 520,
+    "discountPercent": 43,
+    "currency": "MXN",
+    "inStock": true,
+    "storeStock": 75,
+    "onlineStock": 157,
+    "storeId": "6248",
+    "buyable": true,
+    "buyableAtStore": true,
+    "fulfillmentType": "Store",
+    "deliveryLeadTimeDays": 8,
+    "sameDayDelivery": null,
+    "promotions": [],
+    "rating": 3.85,
+    "reviewCount": 202,
+    "recommendationCount": 7,
+    "color": "Negro",
+    "unitOfMeasure": "BX",
+    "categoryIds": [
+      "92226",
+      "54681"
+    ],
+    "imageUrl": "https://www.homedepot.com.mx/example/81837.jpg",
+    "images": [
+      "https://www.homedepot.com.mx/example/99267.jpg",
+      "https://www.homedepot.com.mx/example/30770.jpg"
+    ],
+    "documents": [
+      "https://www.homedepot.com.mx/example/94695",
+      "https://www.homedepot.com.mx/example/22363"
+    ],
+    "productType": "item",
+    "position": 6,
+    "page": 9,
+    "query": "taladro",
+    "sourceUrl": "https://www.homedepot.com.mx/example/53658",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detail": {
+      "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
+      "specifications": {
+        "Color": "Negro",
+        "Garantía proveedor": "Example garantía proveedor",
+        "Modelo": "fvd95k",
+        "Torque": "Example torque"
+      },
+      "model": "fvd05k",
+      "warranty": "Example warranty",
+      "upc": "0730465927085",
+      "storeAisle": "40",
+      "storeBay": "195",
+      "storeSection": "Example store section",
+      "fullImageUrl": "https://www.homedepot.com.mx/example/10361.jpg",
+      "images": [
+        "https://www.homedepot.com.mx/example/99267.jpg",
+        "https://www.homedepot.com.mx/example/30770.jpg"
+      ],
+      "documents": [
+        "https://www.homedepot.com.mx/example/94695",
+        "https://www.homedepot.com.mx/example/22363"
+      ]
+    }
+  }
+]

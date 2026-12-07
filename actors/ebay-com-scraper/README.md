@@ -51,6 +51,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~ebay-com-scraper/run-sync
 | `maxItems` | integer | Max listings |
 | `maxPages` | integer | Max result pages per category, seller  |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -64,44 +70,44 @@ Full details on the [scraper page](https://apify.com/abotapi/ebay-com-scraper?ut
 | --- | --- |
 | `itemId` | string |
 | `url` | string |
+| `marketplace` | string |
 | `title` | string |
-| `subtitle` | null |
+| `sourceUrl` | string |
+| `pageNumber` | integer |
+| `sellerUsername` | string |
+| `images` | list |
+| `itemSpecifics` | object |
+| `categoryPath` | list |
+| `paymentMethods` | list |
+| `mpn` | string |
+| `model` | string |
+| `color` | string |
+| `gtin` | null |
+| `availability` | string |
+| `quantityAvailable` | null |
+| `quantitySold` | integer |
+| `listedAt` | string |
+| `updatedAt` | string |
+| `shippingDetails` | string |
+| `returnPolicy` | string |
+| `description` | string |
+| `sellerNotes` | string |
+| `listPrice` | float |
+| `categoryId` | string |
+| `descriptionIframeSrc` | string |
+| `brand` | string |
 | `condition` | string |
 | `conditionId` | string |
-| `brand` | string |
-| `marketplace` | string |
 | `price` | float |
-| `priceMax` | null |
-| `priceText` | string |
 | `currency` | string |
+| `sellerName` | string |
+| `sellerFeedbackPercent` | float |
+| `sellerFeedbackCount` | integer |
 | `originalPrice` | float |
-| `discountPercent` | float |
-| `listingType` | string |
-| `bidCount` | null |
-| `timeLeft` | null |
-| `shippingCost` | integer |
-| `shippingText` | string |
-| `freeShipping` | boolean |
-| `itemLocation` | null |
-| `returnsText` | null |
-| `freeReturns` | null |
-| `soldCount` | integer |
-| `sellerName` | null |
-| `sellerUrl` | null |
-| `sellerFeedbackPercent` | null |
-| `sellerFeedbackCount` | null |
-| `badges` | list |
-| `imageUrl` | string |
-| `attributes` | list |
-| `pageNumber` | integer |
-| `sourceUrl` | string |
-| `sellerUsername` | null |
-| `images` | null |
-| `itemSpecifics` | null |
-| `categoryPath` | null |
-| `paymentMethods` | null |
-| `mpn` | null |
-| `model` | null |
+| `searchQuery` | null |
+| `scrapedAt` | string |
+| `marketplaceDomain` | string |
+| `keyword` | null |
 
 ---
 

@@ -75,13 +75,13 @@ Full details on the [scraper page](https://apify.com/abotapi/jobs-nhs-uk-scraper
 | `addressLine1` | string |
 | `addressLine2` | string |
 | `addressTown` | string |
-| `addressCounty` | string |
+| `addressCounty` | null |
 | `addressLines` | list |
 | `salary` | string |
 | `salaryQualifier` | null |
-| `salaryMin` | integer |
-| `salaryMax` | integer |
-| `salaryPeriod` | string |
+| `salaryMin` | null |
+| `salaryMax` | null |
+| `salaryPeriod` | null |
 | `payScheme` | string |
 | `grade` | null |
 | `contractType` | string |
@@ -96,7 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jobs-nhs-uk-scraper
 | `contactName` | string |
 | `contactJobTitle` | string |
 | `contactEmail` | string |
-| `contactPhone` | null |
+| `contactPhone` | string |
 | `contactDetails` | object |
 | `employerDetails` | object |
 | `jobOverviewHtml` | string |

@@ -1,9 +1,9 @@
 [
   {
     "hotelId": "+1 555 0100",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "name": "Example name",
     "starRating": 7,
-    "reviewScore": 11.44,
+    "reviewScore": 10.7,
     "reviewScoreLabel": "Example review score label",
     "reviewCount": 9839,
     "reviewTags": [
@@ -11,12 +11,12 @@
       "Example review tags"
     ],
     "address": "Example address",
-    "lat": 43.36,
-    "lng": 152.34,
-    "priceCurrent": 25,
+    "lat": 43.47,
+    "lng": 152.31,
+    "priceCurrent": 925,
     "priceOriginal": 856,
     "priceTotalWithTaxes": 753,
-    "discountPercent": 36,
+    "discountPercent": 9,
     "discountLabel": "Example discount label",
     "currency": "USD",
     "images": [
@@ -28,7 +28,7 @@
       "Example badges",
       "Example badges"
     ],
-    "medal": null,
+    "medal": "7",
     "propertyTag": "Hotel",
     "detailUrl": "https://www.trip.com/example/60637",
     "amenities": [
@@ -43,12 +43,12 @@
     "nearbyPlaces": [
       {
         "name": "Example name",
-        "type": "airport",
+        "type": "station",
         "distance": "Example distance"
       },
       {
         "name": "Example name",
-        "type": "station",
+        "type": "scenic",
         "distance": "Example distance"
       }
     ],
@@ -58,13 +58,13 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "rooms": [
       {
-        "roomId": "8177404953",
+        "roomId": "5181024101",
         "roomName": "Example room name",
         "mealInfo": null,
         "cancelInfo": "Example cancel info",
         "guestCountInfo": "Example guest count info",
         "roomPrice": {
-          "current": 96,
+          "current": 726,
           "original": 776,
           "currency": "USD",
           "taxesAndFeesTotal": 977
@@ -83,19 +83,19 @@
     "confirmInfo": null,
     "reviews": [
       {
-        "reviewId": "4301306989",
-        "reviewRatingOverall": 11.4,
+        "reviewId": "9747578241",
+        "reviewRatingOverall": 10.2,
         "reviewRatingLocation": 48,
-        "reviewRatingFacility": 48,
+        "reviewRatingFacility": 3,
         "reviewRatingService": 8,
         "reviewRatingRoom": 57,
-        "reviewCommentLevel": "Amazing",
+        "reviewCommentLevel": "Example review comment level",
         "reviewContent": "Example review content: mock text standing in for the real value. Same field and type, made-up content.",
         "reviewLanguage": "zh",
         "reviewTranslatedContent": "Example review translated content: mock text standing in for the real value. Same field and type, made-up content.",
         "reviewCreateDate": "2026-01-15T10:00:00Z",
         "reviewCheckinDate": "2026-01-15T10:00:00Z",
-        "reviewTravelType": "Family",
+        "reviewTravelType": "Example review travel type",
         "reviewRecommend": true,
         "reviewImages": [
           "https://ak-d.tripcdn.com/example/52246.jpg",
@@ -111,7 +111,7 @@
         "reviewOwnerReply": null,
         "reviewHotelId": "+1 555 0100",
         "reviewRoomName": "Example review room name",
-        "reviewerCommentCount": 95,
+        "reviewerCommentCount": 0,
         "reviewSubScores": [
           {
             "name": "Example name",
@@ -119,23 +119,23 @@
           },
           {
             "name": "Example name",
-            "score": 76
+            "score": 4
           }
         ],
-        "reviewReplyContent": "Example review reply content: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewReplyContent": null,
         "reviewReplyTranslatedContent": null,
-        "reviewReplyLanguage": "zh",
-        "reviewReplyDate": "2026-01-15T10:00:00Z"
+        "reviewReplyLanguage": null,
+        "reviewReplyDate": null
       }
     ],
     "reviewCount_pushed": 5,
     "aggregateTotalReviewCount": 6732,
     "aggregateRatingBreakdown": {
-      "overall": 11.9,
-      "location": 7.1,
-      "facility": 6.64,
-      "service": 1,
-      "room": 7.79
+      "overall": 11.14,
+      "location": 6.81,
+      "facility": 5.99,
+      "service": 6.46,
+      "room": 7.22
     },
     "aggregateCommentTags": [
       "Example aggregate comment tags",

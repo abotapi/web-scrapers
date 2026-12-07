@@ -56,6 +56,12 @@
             "values": [
               "Example values"
             ]
+          },
+          {
+            "name": "Example name",
+            "values": [
+              "Example values"
+            ]
           }
         ]
       },
@@ -65,13 +71,7 @@
           {
             "name": "Example name",
             "values": [
-              "https://samsungbrshop.vteximg.com.br/example/27944.jpg"
-            ]
-          },
-          {
-            "name": "Example name",
-            "values": [
-              "https://samsungbrshop.vteximg.com.br/example/78963.jpg"
+              "Example values"
             ]
           }
         ]

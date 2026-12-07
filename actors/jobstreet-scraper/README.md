@@ -78,10 +78,10 @@ Full details on the [scraper page](https://apify.com/abotapi/jobstreet-scraper?u
 | `contentSections` | list |
 | `bulletPoints` | list |
 | `companyName` | string |
-| `companyId` | null |
-| `companyUrl` | null |
-| `companyNameSlug` | null |
-| `companyOverview` | null |
+| `companyId` | string |
+| `companyUrl` | string |
+| `companyNameSlug` | string |
+| `companyOverview` | string |
 | `advertiserId` | string |
 | `advertiserName` | string |
 | `locationLabel` | string |
@@ -92,8 +92,8 @@ Full details on the [scraper page](https://apify.com/abotapi/jobstreet-scraper?u
 | `workTypes` | list |
 | `workArrangements` | list |
 | `workArrangementLabels` | list |
-| `salaryLabel` | null |
-| `salary` | null |
+| `salaryLabel` | string |
+| `salary` | string |
 | `salaryCurrency` | null |
 | `phoneNumber` | null |
 | `phoneNumbers` | list |
@@ -104,7 +104,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jobstreet-scraper?u
 | `listingDateDisplay` | string |
 | `expiresAt` | string |
 | `isVerified` | boolean |
-| `roleId` | null |
+| `roleId` | string |
 | `tags` | list |
 
 ---

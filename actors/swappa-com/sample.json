@@ -13,21 +13,21 @@
       {
         "soldDateLabel": "+1 555 0100",
         "soldDate": "2026-01-15",
-        "condition": "Good",
+        "condition": "Mint",
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 722,
-        "listingId": "lamw30333",
+        "listingId": "lzev04440",
         "listingUrl": "https://swappa.com/example/75805"
       },
       {
         "soldDateLabel": "+1 555 0100",
         "soldDate": "2026-01-15",
-        "condition": "Good",
+        "condition": "Mint",
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 400,
-        "listingId": "lamu24785",
+        "listingId": "lyfa72377",
         "listingUrl": "https://swappa.com/example/79425"
       }
     ],
@@ -36,7 +36,7 @@
     "salesHistoryTo": "2026-01-15",
     "soldPriceMin": 984,
     "soldPriceMax": 188,
-    "soldPriceAvg": 473,
+    "soldPriceAvg": 399.19,
     "priceTrend": [
       {
         "storage": "Example storage",
@@ -106,7 +106,7 @@
         "reviewer": "Example reviewer",
         "rating": 9,
         "date": "2026-01-15",
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
+        "text": "Example text"
       }
     ]
   }

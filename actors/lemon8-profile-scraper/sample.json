@@ -39,11 +39,14 @@
         "savedCount": "4892",
         "likesCount": "1311",
         "commentsCount": "02",
-        "viewsCount": "018147"
+        "viewsCount": "637513"
       },
       "galleryImages": [],
       "searchQuery": null,
-      "relatedTopics": [],
+      "relatedTopics": [
+        "Example related topics",
+        "Example related topics"
+      ],
       "isVideo": true,
       "videoData": {
         "posterUrl": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/example/67775.jpg",

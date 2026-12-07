@@ -1,6 +1,6 @@
 [
   {
-    "id": "2500267949",
+    "id": "7390867977",
     "slug": "id99746436",
     "url": "https://www.depop.com/example/42284",
     "status": "STATUS_ONSALE",
@@ -19,16 +19,16 @@
     "pictureCount": 6,
     "sizes": [
       {
-        "id": 38,
+        "id": 2,
         "name": "Example name",
         "quantity": 9,
         "status": "STATUS_ONSALE"
       }
     ],
-    "variantSetId": 7,
+    "variantSetId": 43,
     "variants": [
       {
-        "variantId": 58,
+        "variantId": 4,
         "quantity": 9
       }
     ],
@@ -36,13 +36,13 @@
     "isBoosted": false,
     "boostedAt": "2026-01-15T10:00:00Z",
     "isSold": null,
-    "price": 8,
-    "totalPrice": 7.26,
+    "price": 80,
+    "totalPrice": 62,
     "buyerFee": 0,
-    "tax": 1.23,
-    "taxType": "EU_IMPORT_VAT",
-    "shippingCost": 6.89,
-    "shippingBoundary": "INTERNATIONAL",
+    "tax": 0,
+    "taxType": "Example tax type",
+    "shippingCost": 0,
+    "shippingBoundary": "NATIONAL",
     "shippingId": "USPS",
     "nationalShippingCost": null,
     "nationalShippingType": null,
@@ -52,65 +52,8 @@
     "discountPercentage": null,
     "originalPriceBeforeDiscount": null,
     "hasBuyerFee": false,
-    "hasTax": true,
+    "hasTax": false,
     "hasShippingPrice": false,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
-  },
-  {
-    "id": "4638985422",
-    "slug": "id50609007",
-    "url": "https://www.depop.com/example/96081",
-    "status": "STATUS_ONSALE",
-    "isOnSale": true,
-    "brandId": "017",
-    "brandName": "Example brand name",
-    "countryCode": "US",
-    "hasVideo": false,
-    "likeCount": 35,
-    "isLiked": false,
-    "pictures": [
-      "https://media-photos.depop.com/example/47873.jpg",
-      "https://media-photos.depop.com/example/86352.jpg"
-    ],
-    "mainPicture": "https://media-photos.depop.com/example/44883.jpg",
-    "pictureCount": 9,
-    "sizes": [
-      {
-        "id": 4,
-        "name": "Example name",
-        "quantity": 2,
-        "status": "STATUS_ONSALE"
-      }
-    ],
-    "variantSetId": 46,
-    "variants": [
-      {
-        "variantId": 1,
-        "quantity": 2
-      }
-    ],
-    "sku": null,
-    "isBoosted": false,
-    "boostedAt": "2026-01-15T10:00:00Z",
-    "isSold": null,
-    "price": 4,
-    "totalPrice": 6.76,
-    "buyerFee": 0,
-    "tax": 1.6,
-    "taxType": "EU_IMPORT_VAT",
-    "shippingCost": 7.13,
-    "shippingBoundary": "INTERNATIONAL",
-    "shippingId": "USPS",
-    "nationalShippingCost": null,
-    "nationalShippingType": null,
-    "priceType": null,
-    "currency": "USD",
-    "isReduced": false,
-    "discountPercentage": null,
-    "originalPriceBeforeDiscount": null,
-    "hasBuyerFee": false,
-    "hasTax": true,
-    "hasShippingPrice": false,
-    "description": "Example description"
   }
 ]

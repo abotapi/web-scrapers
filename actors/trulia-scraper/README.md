@@ -78,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/trulia-scraper?utm_
 | `bathrooms` | integer |
 | `bathroomsFormatted` | string |
 | `floorSpace` | string |
-| `lotSize` | null |
+| `lotSize` | string |
 | `currentStatus` | object |
 | `tags` | list |
 | `priceChange` | null |

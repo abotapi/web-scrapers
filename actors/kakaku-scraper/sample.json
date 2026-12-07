@@ -1,11 +1,11 @@
 [
   {
     "recordType": "product",
-    "item_id": "j1984256001",
-    "model_id": "m7255014309",
+    "item_id": "j1900222280",
+    "model_id": "m6941847772",
     "url": "https://kakaku.com/example/12711",
     "name": "Example name",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": "Example description",
     "maker": "Apple",
     "category": "Example category",
     "category_path": [
@@ -32,10 +32,10 @@
     "price_highest_yen": 646803,
     "msrp_yen": null,
     "release_date": "2026-01-15",
-    "rating": 4.55,
+    "rating": 4.53,
     "review_count": 77,
     "bbs_count": 673,
-    "ranking_position": 2,
+    "ranking_position": 11,
     "ranking_total": 4928,
     "shop_count": 16,
     "specs": {
@@ -54,13 +54,13 @@
     "maker_site_url": "https://www.apple.com/example/56297",
     "variants": [
       {
-        "item_id": "k8758780737",
+        "item_id": "k3427838577",
         "name": "Example name",
         "url": "https://kakaku.com/example/12711",
         "image": "https://img1.kakaku.k-img.com/example/21582.jpg"
       },
       {
-        "item_id": "k5674907306",
+        "item_id": "k8982545498",
         "name": "Example name",
         "url": "https://kakaku.com/example/4834",
         "image": "https://img1.kakaku.k-img.com/example/5731.jpg"
@@ -68,7 +68,7 @@
     ],
     "reviews": [
       {
-        "review_id": "2414631",
+        "review_id": "7019461",
         "title": "Example title",
         "rating": 6,
         "sub_ratings": {
@@ -81,13 +81,30 @@
         },
         "posted_date": "2026-01-15",
         "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-        "helpful_count": 7,
+        "helpful_count": 16,
         "url": "https://review.kakaku.com/example/12711"
+      },
+      {
+        "review_id": "0789229",
+        "title": "Example title",
+        "rating": 9,
+        "sub_ratings": {
+          "デザイン": 9,
+          "携帯性": 9,
+          "レスポンス": 3,
+          "画面表示": 7,
+          "バッテリー": 5,
+          "カメラ": 7
+        },
+        "posted_date": "2026-01-15",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "helpful_count": 3,
+        "url": "https://review.kakaku.com/example/4834"
       }
     ],
     "shops": [
       {
-        "shop_id": "9520",
+        "shop_id": "2092",
         "shop_name": "Example shop_name",
         "shop_url": "https://kakaku.com/example/3217",
         "price_yen": 511934,
@@ -102,7 +119,7 @@
         "rank": 7
       },
       {
-        "shop_id": "83591",
+        "shop_id": "2537",
         "shop_name": "Example shop_name",
         "shop_url": "https://kakaku.com/example/47967",
         "price_yen": 549220,
@@ -115,6 +132,144 @@
         "region": "Example region",
         "comment": null,
         "rank": 2
+      }
+    ],
+    "is_ad": false,
+    "scraped_at": "2026-01-15T10:00:00Z"
+  },
+  {
+    "recordType": "product",
+    "item_id": "j4235976301",
+    "model_id": "m0197709326",
+    "url": "https://kakaku.com/example/13326",
+    "name": "Example name",
+    "description": "Example description",
+    "maker": "Apple",
+    "category": "Example category",
+    "category_path": [
+      "Example category_path",
+      "Example category_path"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Example name",
+        "url": "https://kakaku.com/example/13326"
+      },
+      {
+        "name": "Example name",
+        "url": "https://kakaku.com/example/15280"
+      }
+    ],
+    "image": "https://img1.kakaku.k-img.com/example/44293.jpg",
+    "images": [
+      "https://img1.kakaku.k-img.com/example/31770.jpg",
+      "https://img1.kakaku.k-img.com/example/43310.jpg"
+    ],
+    "price_lowest_yen": 679182,
+    "price_text": "Example price_text",
+    "price_highest_yen": 913818,
+    "msrp_yen": null,
+    "release_date": "2026-01-15",
+    "rating": 3.56,
+    "review_count": 165,
+    "bbs_count": 649,
+    "ranking_position": 88,
+    "ranking_total": 3818,
+    "shop_count": 47,
+    "specs": {
+      "発売日": "Example 発売日",
+      "画面サイズ": "Example 画面サイズ",
+      "重量": "Example 重量",
+      "対応SIM": "Example 対応 s i m",
+      "メーカーサイト": "Example メーカーサイト",
+      "キャリアサイト": "Example キャリアサイト"
+    },
+    "spec_summary_tags": [
+      "Example spec_summary_tags",
+      "Example spec_summary_tags"
+    ],
+    "price_history": null,
+    "maker_site_url": "https://www.apple.com/example/2092",
+    "variants": [
+      {
+        "item_id": "k5647087937",
+        "name": "Example name",
+        "url": "https://kakaku.com/example/13326",
+        "image": "https://img1.kakaku.k-img.com/example/44293.jpg"
+      },
+      {
+        "item_id": "k9294176874",
+        "name": "Example name",
+        "url": "https://kakaku.com/example/15280",
+        "image": "https://img1.kakaku.k-img.com/example/81017.jpg"
+      }
+    ],
+    "reviews": [
+      {
+        "review_id": "2535286",
+        "title": "Example title",
+        "rating": 1,
+        "sub_ratings": {
+          "デザイン": 5,
+          "携帯性": 6,
+          "レスポンス": 8,
+          "画面表示": 5,
+          "バッテリー": 6,
+          "カメラ": 9
+        },
+        "posted_date": "2026-01-15",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "helpful_count": 0,
+        "url": "https://review.kakaku.com/example/13326"
+      },
+      {
+        "review_id": "4865702",
+        "title": "Example title",
+        "rating": 9,
+        "sub_ratings": {
+          "デザイン": 7,
+          "携帯性": 6,
+          "レスポンス": 6,
+          "画面表示": 7,
+          "バッテリー": 8,
+          "カメラ": 9
+        },
+        "posted_date": "2026-01-15",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "helpful_count": 5,
+        "url": "https://review.kakaku.com/example/15280"
+      }
+    ],
+    "shops": [
+      {
+        "shop_id": "8065",
+        "shop_name": "Example shop_name",
+        "shop_url": "https://kakaku.com/example/93692",
+        "price_yen": 855055,
+        "shipping": "Example shipping",
+        "stock": "Example stock",
+        "payment": [
+          "Example payment",
+          "Example payment"
+        ],
+        "region": "Example region",
+        "comment": null,
+        "rank": 6
+      },
+      {
+        "shop_id": "4743",
+        "shop_name": "Example shop_name",
+        "shop_url": "https://kakaku.com/example/40173",
+        "price_yen": 772549,
+        "shipping": "Example shipping",
+        "stock": "Example stock",
+        "payment": [
+          "Example payment",
+          "Example payment"
+        ],
+        "region": "Example region",
+        "comment": null,
+        "rank": 8
       }
     ],
     "is_ad": false,

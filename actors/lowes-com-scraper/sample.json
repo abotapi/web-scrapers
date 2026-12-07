@@ -18,20 +18,29 @@
     "pickupEligible": false,
     "parcelEligible": true,
     "freeShipping": true,
-    "storeNumber": null,
+    "storeNumber": "2365",
     "marketingBullets": [
       "Example marketing bullets: mock text standing in for the real value. Same field and type, made-up content.",
       "Example marketing bullets: mock text standing in for the real value. Same field and type, made-up content."
     ],
-    "brandId": null,
+    "brandId": "38",
     "groups": [
       {
         "id": "gr_14822",
         "type": "PCR_GROUP",
         "url": "https://www.lowes.com/example/83545"
+      },
+      {
+        "id": "gr_69468",
+        "type": "PCR_GROUP",
+        "url": "https://www.lowes.com/example/58490"
       }
     ],
-    "collection": null,
+    "collection": {
+      "id": "gr_14822",
+      "type": "PCR_GROUP",
+      "url": "https://www.lowes.com/example/83545"
+    },
     "categories": [
       {
         "id": "409395",
@@ -50,7 +59,82 @@
       "assortment": "35631",
       "assortmentDescription": "Example assortment description"
     },
-    "measurements": null,
+    "measurements": {
+      "depth": {
+        "uom": "Example uom",
+        "value": "69",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "33.70",
+            "system": "Example system"
+          },
+          {
+            "uom": "Example uom",
+            "value": "768.4",
+            "system": "Example system"
+          }
+        ]
+      },
+      "width": {
+        "uom": "Example uom",
+        "value": "9.53",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "6.826",
+            "system": "Example system"
+          },
+          {
+            "uom": "Example uom",
+            "value": "80.18",
+            "system": "Example system"
+          }
+        ]
+      },
+      "height": {
+        "uom": "Example uom",
+        "value": "1",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "71.86",
+            "system": "Example system"
+          },
+          {
+            "uom": "Example uom",
+            "value": "885.3",
+            "system": "Example system"
+          }
+        ]
+      },
+      "grossWeight": {
+        "uom": "Example uom",
+        "value": "9",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "0.855",
+            "system": "Example system"
+          }
+        ]
+      },
+      "cube": {
+        "uom": "Example uom",
+        "value": "2.962247",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "8.3657",
+            "system": "Example system"
+          }
+        ]
+      },
+      "netContent": {
+        "uom": "Example uom",
+        "value": "2"
+      }
+    },
     "guides": [],
     "images": [
       "https://mobileimages.lowes.com/example/74876.jpg",
@@ -65,9 +149,9 @@
         "durationMs": 57143
       }
     ],
-    "status": null,
-    "lowesExclusive": null,
-    "energyStar": null,
+    "status": "ACTIVE",
+    "lowesExclusive": false,
+    "energyStar": false,
     "priceInfo": {
       "type": "NETWORK",
       "displayType": "REGULAR",
@@ -76,7 +160,7 @@
       "wasPrice": null,
       "totalSaving": null,
       "totalPercentage": null,
-      "isContractor": false,
+      "isContractor": null,
       "saleStartsAt": null,
       "saleEndsAt": null,
       "rows": [
@@ -98,8 +182,8 @@
     "saleEndsAt": null,
     "promotions": [
       {
-        "kind": "shipping",
-        "promoId": "526682604943",
+        "kind": "finance",
+        "promoId": "3324192615831359126",
         "promoType": "Example promo type",
         "promoName": "Example promo name",
         "promoGroupCode": "Example promo group code",
@@ -116,41 +200,62 @@
         "financeAnualPercentRate": null,
         "financePrice": null,
         "pricePerMonth": null,
-        "offerPrice": null,
+        "offerPrice": 106.28,
         "percentOff": null,
         "itemXQuantity": null,
         "itemYQuantity": null,
-        "description": "Example description"
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
       },
       {
-        "kind": "shipping",
-        "promoId": "692159491872",
+        "kind": "offer",
+        "promoId": "0364702338495328563",
         "promoType": "Example promo type",
         "promoName": "Example promo name",
         "promoGroupCode": "Example promo group code",
         "startDateTime": "2026-01-15T10:00:00Z",
         "endDateTime": "2026-01-15T10:00:00Z",
-        "bannerName": null,
+        "bannerName": "lac-8-off",
         "financeTermType": null,
         "financeTermId": null,
-        "displayPriority": null,
-        "financeTypeId": null,
-        "financeThresholdAmount": null,
-        "financeMonths": null,
-        "financePromoPercent": null,
-        "financeAnualPercentRate": null,
+        "displayPriority": 0,
+        "financeTypeId": 0,
+        "financeThresholdAmount": 0,
+        "financeMonths": 0,
+        "financePromoPercent": 0,
+        "financeAnualPercentRate": 0,
         "financePrice": null,
         "pricePerMonth": null,
-        "offerPrice": null,
-        "percentOff": null,
+        "offerPrice": 82.76,
+        "percentOff": 1,
         "itemXQuantity": null,
         "itemYQuantity": null,
-        "description": "Example description"
+        "description": null
       }
     ],
-    "inventory": [],
+    "inventory": [
+      {
+        "method": "parcel",
+        "deliveryMethodName": "Example delivery method name",
+        "availabilityStatus": "Available",
+        "isAvailable": true,
+        "availableQuantity": 83,
+        "leadTimeDays": 7,
+        "leadTime": "2026-01-15T10:00:00Z",
+        "leadTimeTimestamp": 5153721063936
+      },
+      {
+        "method": "pickup",
+        "deliveryMethodName": "Example delivery method name",
+        "availabilityStatus": "Example availability status",
+        "isAvailable": false,
+        "availableQuantity": 50,
+        "leadTimeDays": 0,
+        "leadTime": "Example lead time",
+        "leadTimeTimestamp": null
+      }
+    ],
     "storeInfo": null,
-    "barcode": null
+    "barcode": "108018476531"
   },
   {
     "recordId": "Example record id",
@@ -171,20 +276,29 @@
     "pickupEligible": false,
     "parcelEligible": true,
     "freeShipping": true,
-    "storeNumber": null,
+    "storeNumber": "9060",
     "marketingBullets": [
       "Example marketing bullets: mock text standing in for the real value. Same field and type, made-up content.",
       "Example marketing bullets: mock text standing in for the real value. Same field and type, made-up content."
     ],
-    "brandId": null,
+    "brandId": "018",
     "groups": [
       {
         "id": "gr_72165",
         "type": "PCR_GROUP",
         "url": "https://www.lowes.com/example/90894"
+      },
+      {
+        "id": "gr_84360",
+        "type": "PCR_GROUP",
+        "url": "https://www.lowes.com/example/71944"
       }
     ],
-    "collection": null,
+    "collection": {
+      "id": "gr_72165",
+      "type": "PCR_GROUP",
+      "url": "https://www.lowes.com/example/90894"
+    },
     "categories": [
       {
         "id": "529830",
@@ -203,8 +317,101 @@
       "assortment": "38892",
       "assortmentDescription": "Example assortment description"
     },
-    "measurements": null,
-    "guides": [],
+    "measurements": {
+      "depth": {
+        "uom": "Example uom",
+        "value": "9.58",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "01.698",
+            "system": "Example system"
+          },
+          {
+            "uom": "Example uom",
+            "value": "092.64",
+            "system": "Example system"
+          }
+        ]
+      },
+      "width": {
+        "uom": "Example uom",
+        "value": "2.08",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "30.0994",
+            "system": "Example system"
+          },
+          {
+            "uom": "Example uom",
+            "value": "210.079",
+            "system": "Example system"
+          }
+        ]
+      },
+      "height": {
+        "uom": "Example uom",
+        "value": "6.52",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "13.3089",
+            "system": "Example system"
+          },
+          {
+            "uom": "Example uom",
+            "value": "429.564",
+            "system": "Example system"
+          }
+        ]
+      },
+      "grossWeight": {
+        "uom": "Example uom",
+        "value": "6.2",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "4.5962",
+            "system": "Example system"
+          }
+        ]
+      },
+      "netWeight": {
+        "uom": "Example uom",
+        "value": "6.2",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "4.5962",
+            "system": "Example system"
+          }
+        ]
+      },
+      "cube": {
+        "uom": "Example uom",
+        "value": "6.329974",
+        "conversions": [
+          {
+            "uom": "Example uom",
+            "value": "9.6388",
+            "system": "Example system"
+          }
+        ]
+      },
+      "netContent": {
+        "uom": "Example uom",
+        "value": "5"
+      }
+    },
+    "guides": [
+      {
+        "type": "ca_prop_86_guide",
+        "guideTitle": "Example guide title",
+        "mimeType": "Example mime type",
+        "url": "https://pdf.lowes.com/example/90894"
+      }
+    ],
     "images": [
       "https://mobileimages.lowes.com/example/18658.jpg",
       "https://mobileimages.lowes.com/example/66809.jpg"
@@ -218,9 +425,9 @@
         "durationMs": 36115
       }
     ],
-    "status": null,
-    "lowesExclusive": null,
-    "energyStar": null,
+    "status": "ACTIVE",
+    "lowesExclusive": false,
+    "energyStar": false,
     "priceInfo": {
       "type": "NETWORK",
       "displayType": "REGULAR",
@@ -229,7 +436,7 @@
       "wasPrice": null,
       "totalSaving": null,
       "totalPercentage": null,
-      "isContractor": false,
+      "isContractor": null,
       "saleStartsAt": null,
       "saleEndsAt": null,
       "rows": [
@@ -251,8 +458,8 @@
     "saleEndsAt": null,
     "promotions": [
       {
-        "kind": "shipping",
-        "promoId": "680729593862",
+        "kind": "finance",
+        "promoId": "7206921858505721689",
         "promoType": "Example promo type",
         "promoName": "Example promo name",
         "promoGroupCode": "Example promo group code",
@@ -269,40 +476,61 @@
         "financeAnualPercentRate": null,
         "financePrice": null,
         "pricePerMonth": null,
-        "offerPrice": null,
+        "offerPrice": 67.26,
         "percentOff": null,
         "itemXQuantity": null,
         "itemYQuantity": null,
-        "description": "Example description"
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
       },
       {
-        "kind": "shipping",
-        "promoId": "915308808727",
+        "kind": "offer",
+        "promoId": "8151742097049390126",
         "promoType": "Example promo type",
         "promoName": "Example promo name",
         "promoGroupCode": "Example promo group code",
         "startDateTime": "2026-01-15T10:00:00Z",
         "endDateTime": "2026-01-15T10:00:00Z",
-        "bannerName": null,
+        "bannerName": "lac-8-off",
         "financeTermType": null,
         "financeTermId": null,
-        "displayPriority": null,
-        "financeTypeId": null,
-        "financeThresholdAmount": null,
-        "financeMonths": null,
-        "financePromoPercent": null,
-        "financeAnualPercentRate": null,
+        "displayPriority": 0,
+        "financeTypeId": 0,
+        "financeThresholdAmount": 0,
+        "financeMonths": 0,
+        "financePromoPercent": 0,
+        "financeAnualPercentRate": 0,
         "financePrice": null,
         "pricePerMonth": null,
-        "offerPrice": null,
-        "percentOff": null,
+        "offerPrice": 65.02,
+        "percentOff": 4,
         "itemXQuantity": null,
         "itemYQuantity": null,
-        "description": "Example description"
+        "description": null
       }
     ],
-    "inventory": [],
+    "inventory": [
+      {
+        "method": "parcel",
+        "deliveryMethodName": "Example delivery method name",
+        "availabilityStatus": "Available",
+        "isAvailable": true,
+        "availableQuantity": 17,
+        "leadTimeDays": 1,
+        "leadTime": "2026-01-15T10:00:00Z",
+        "leadTimeTimestamp": 3208106290605
+      },
+      {
+        "method": "pickup",
+        "deliveryMethodName": "Example delivery method name",
+        "availabilityStatus": "Example availability status",
+        "isAvailable": false,
+        "availableQuantity": 25,
+        "leadTimeDays": 0,
+        "leadTime": "Example lead time",
+        "leadTimeTimestamp": null
+      }
+    ],
     "storeInfo": null,
-    "barcode": null
+    "barcode": "756964377914"
   }
 ]

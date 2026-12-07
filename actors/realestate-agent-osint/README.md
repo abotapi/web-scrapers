@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-agent-os
 | `licenceCandidates` | list |
 | `score` | object |
 | `network` | object |
-| `matchConfidence` | integer |
+| `matchConfidence` | float |
 | `matchEvidence` | list |
 | `sources` | list |
 | `country` | string |

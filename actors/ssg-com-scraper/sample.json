@@ -1,0 +1,42 @@
+[
+  {
+    "recordType": "product",
+    "itemId": "6872452361821",
+    "itemName": "Example item name",
+    "brandName": "Example brand name",
+    "brandEngNm": null,
+    "mallName": "Example mall name",
+    "siteNo": "1558",
+    "salestrNo": "4946",
+    "url": "https://www.ssg.com/example/33068",
+    "imageUrl": "https://sitem.ssgcdn.com/example/12471.jpg",
+    "imageUrls": [
+      "https://sitem.ssgcdn.com/example/53800.jpg"
+    ],
+    "price": 6112193,
+    "originalPrice": 0,
+    "discountPercent": null,
+    "currency": "KRW",
+    "reviewCount": null,
+    "stockQty": 3,
+    "isSoldOut": false,
+    "stockStatusText": null,
+    "deliveryFee": 0,
+    "deliveryText": "Example delivery text",
+    "deliveryEtaText": null,
+    "isAd": false,
+    "isFreebie": false,
+    "hashTags": [],
+    "shppTypeCode": "79",
+    "rankIndex": 0,
+    "modelInfo": "Example model info",
+    "advertisingBadge": null,
+    "reviews": [],
+    "detailFetched": false,
+    "reviewsFetched": false,
+    "changeType": "NEW",
+    "changedFields": [],
+    "firstSeenAt": null,
+    "lastSeenAt": null
+  }
+]

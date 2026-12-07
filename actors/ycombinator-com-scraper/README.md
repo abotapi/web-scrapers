@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ycombinator-com-scr
 | `regions` | list |
 | `allLocations` | string |
 | `teamSize` | integer |
-| `yearFounded` | null |
+| `yearFounded` | integer |
 | `launchedAt` | integer |
 | `isHiring` | boolean |
 | `topCompany` | boolean |
@@ -91,12 +91,12 @@ Full details on the [scraper page](https://apify.com/abotapi/ycombinator-com-scr
 | `hasDemoDayVideo` | boolean |
 | `hasQuestionAnswers` | boolean |
 | `formerNames` | list |
-| `logoUrl` | null |
+| `logoUrl` | string |
 | `smallLogoUrl` | string |
-| `location` | null |
-| `city` | null |
-| `cityTag` | null |
-| `country` | null |
+| `location` | string |
+| `city` | string |
+| `cityTag` | string |
+| `country` | string |
 | `linkedinUrl` | null |
 | `twitterUrl` | null |
 | `facebookUrl` | null |

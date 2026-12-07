@@ -78,7 +78,6 @@ Full details on the [scraper page](https://apify.com/abotapi/realtor-ca-scraper?
 | `tags` | list |
 | `media` | object |
 | `agents` | list |
-| `openHouse` | list |
 
 ---
 

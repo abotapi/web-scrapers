@@ -1,18 +1,18 @@
 [
   {
-    "id": "376310195",
+    "id": "661019892",
     "url": "https://auto.drom.ru/example/19131",
     "title": "Example title",
     "make": "Audi",
-    "model": "A4",
-    "year": "1294",
+    "model": "Q3",
+    "year": "6682",
     "price": 8795893,
     "currency": "RUB",
     "engine": "Example engine",
     "fuel": "Example fuel",
     "gearbox": "Example gearbox",
     "drivetrain": "Example drivetrain",
-    "mileageKm": 866506,
+    "mileageKm": null,
     "city": "Example city",
     "bullId": 273855734,
     "minimalPrice": 0,
@@ -21,29 +21,33 @@
       "total": 33,
       "items": [
         {
-          "src": "https://s12.auto.drom.ru/example/82918.jpg",
-          "src2x": "https://s12.auto.drom.ru/example/5304.jpg",
+          "src": "https://s31.auto.drom.ru/example/82918.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/5304.jpg",
           "width": 930,
           "height": 546,
-          "alt": "Example alt"
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
         },
         {
-          "src": "https://s12.auto.drom.ru/example/14082.jpg",
-          "src2x": "https://s12.auto.drom.ru/example/82133.jpg",
+          "src": "https://s31.auto.drom.ru/example/14082.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/82133.jpg",
           "width": 540,
           "height": 334,
-          "alt": "Example alt"
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
         }
       ]
     },
-    "frameType": 79,
+    "frameType": 7,
     "showPlaceholder": false,
-    "dealType": 3,
+    "dealType": null,
     "sold": false,
-    "marks": [],
+    "marks": [
+      {
+        "type": 9
+      }
+    ],
     "info": null,
-    "dealerName": null,
-    "hasDealerName": false,
+    "dealerName": "Example dealer name",
+    "hasDealerName": true,
     "subtitle": "Example subtitle",
     "attributes": [
       {
@@ -61,14 +65,90 @@
     "carState": [],
     "region": "moscow",
     "category": "auto",
-    "engineVolume": 1.33,
+    "engineVolume": 1.42,
     "powerHp": 664,
     "photos": [
-      "https://s31.auto.drom.ru/example/19516.jpg",
-      "https://s31.auto.drom.ru/example/47880.jpg"
+      "https://s12.auto.drom.ru/example/19516.jpg",
+      "https://s12.auto.drom.ru/example/47880.jpg"
     ],
     "photoCount": 42,
-    "imageUrl": "https://s31.auto.drom.ru/example/22959.jpg",
+    "imageUrl": "https://s12.auto.drom.ru/example/22959.jpg",
+    "recordType": "listing"
+  },
+  {
+    "id": "009542733",
+    "url": "https://auto.drom.ru/example/92957",
+    "title": "Example title",
+    "make": "Audi",
+    "model": "Q3",
+    "year": "1859",
+    "price": 7724523,
+    "currency": "RUB",
+    "engine": "Example engine",
+    "fuel": "Example fuel",
+    "gearbox": "Example gearbox",
+    "drivetrain": "Example drivetrain",
+    "mileageKm": null,
+    "city": "Example city",
+    "bullId": 790341633,
+    "minimalPrice": 0,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "images": {
+      "total": 54,
+      "items": [
+        {
+          "src": "https://s31.auto.drom.ru/example/53357.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/83958.jpg",
+          "width": 805,
+          "height": 113,
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+        },
+        {
+          "src": "https://s31.auto.drom.ru/example/60991.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/29752.jpg",
+          "width": 998,
+          "height": 465,
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+        }
+      ]
+    },
+    "frameType": 2,
+    "showPlaceholder": false,
+    "dealType": null,
+    "sold": false,
+    "marks": [
+      {
+        "type": 6
+      }
+    ],
+    "info": null,
+    "dealerName": "Example dealer name",
+    "hasDealerName": true,
+    "subtitle": "Example subtitle",
+    "attributes": [
+      {
+        "type": "plain",
+        "payload": "Example payload"
+      },
+      {
+        "type": "plain",
+        "payload": "Example payload"
+      }
+    ],
+    "promotionStatus": 2,
+    "date": "Example date",
+    "location": "Example location",
+    "carState": [],
+    "region": "moscow",
+    "category": "auto",
+    "engineVolume": 1.84,
+    "powerHp": 836,
+    "photos": [
+      "https://s12.auto.drom.ru/example/53052.jpg",
+      "https://s12.auto.drom.ru/example/82867.jpg"
+    ],
+    "photoCount": 40,
+    "imageUrl": "https://s12.auto.drom.ru/example/32049.jpg",
     "recordType": "listing"
   }
 ]

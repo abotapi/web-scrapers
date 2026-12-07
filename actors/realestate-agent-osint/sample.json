@@ -3,7 +3,7 @@
     "recordType": "agent",
     "source": [
       "rma",
-      "domain"
+      "reiwa"
     ],
     "sourceUrl": "https://www.ratemyagent.com.au/example/92684",
     "fetchedAt": "2026-01-15T10:00:00Z",
@@ -32,10 +32,10 @@
       },
       {
         "agencyName": "Example agency name",
-        "agencyId": "40447",
-        "start": null,
+        "agencyId": "210925-5",
+        "start": "2026-01-15",
         "end": null,
-        "source": "domain"
+        "source": "reiwa"
       }
     ],
     "suburbs": [
@@ -45,11 +45,10 @@
     "region": "Example region",
     "profileUrls": [
       "https://www.ratemyagent.com.au/example/99393",
-      "https://www.domain.com.au/example/46396"
+      "https://reiwa.com.au/example/46396"
     ],
     "sourceIds": {
       "rma": "Example rma",
-      "domain": "4914857",
       "reiwa": "37379"
     },
     "soldSummary": {
@@ -60,7 +59,7 @@
       "volumeAll": 70612014,
       "sources": [
         "rma",
-        "domain"
+        "reiwa"
       ]
     },
     "soldAnalysis": {
@@ -111,7 +110,7 @@
             "count": 83
           }
         ],
-        "medianGapDays": 7,
+        "medianGapDays": 43,
         "topMonth": "Example top month",
         "last12mShare": 5
       },
@@ -141,19 +140,6 @@
       "rmaProfileSlug": "id28040399",
       "rmaAgentProfileId": 956944,
       "agencyCode": "Example agency code",
-      "domainContactId": 7006509,
-      "domainAgentIdV2": "a022803",
-      "domainJobCategory": "Example domain job category",
-      "domainProfileTier": "branded",
-      "domainReviewCount": 0,
-      "domainStarRating": null,
-      "domainTotalForSale": 3,
-      "domainTotalSold": 5,
-      "domainTotalForRent": 0,
-      "domainTotalLeased": 0,
-      "domainAverageDaysOnMarket": 84.67,
-      "domainAverageSoldPrice": 5291623,
-      "domainHasEmail": true,
       "reiwaAgentId": "18616",
       "reiwaMembershipLevel": "FullMember",
       "reiwaAccredited": false,
@@ -344,7 +330,7 @@
       "listingsAnalysed": 47,
       "htmlKey": "Example html key"
     },
-    "matchConfidence": 7,
+    "matchConfidence": 0.93,
     "matchEvidence": [
       {
         "rule": "Example rule",
@@ -354,12 +340,12 @@
       {
         "rule": "Example rule",
         "detail": "Example detail: mock text standing in for the real value. Same field and type, made-up content.",
-        "confidence": 0.73
+        "confidence": 0
       }
     ],
     "sources": [
       "rma",
-      "domain"
+      "reiwa"
     ],
     "country": "au",
     "soldHistory": [

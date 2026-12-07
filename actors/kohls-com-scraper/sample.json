@@ -7,10 +7,10 @@
     "title": "Example title",
     "brand": "Example brand",
     "priceLabel": null,
-    "price": 19.67,
-    "priceMax": 19.43,
+    "price": 18.44,
+    "priceMax": 18.22,
     "wasPrice": 73,
-    "wasPriceMax": 51,
+    "wasPriceMax": null,
     "discountPercent": 93,
     "currency": "USD",
     "imageUrl": "https://media.kohlsimg.com/example/9493.jpg",
@@ -23,10 +23,10 @@
     ],
     "position": 0,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "sku": "48584172",
+    "sku": "39248574",
     "skus": [
-      "09118589",
-      "50749475"
+      "00572063",
+      "22319645"
     ],
     "availability": "Example availability",
     "sellers": [
@@ -48,8 +48,8 @@
     "category": "Clothing",
     "subcategory": "Bottoms",
     "colorsOutOfStock": [
-      "Olive",
-      "Stonewood"
+      "Frisco",
+      "Black"
     ],
     "sizes": [
       "Example sizes",
@@ -79,20 +79,20 @@
     ],
     "reviews": [
       {
-        "id": "130332412",
-        "productId": "5242170",
+        "id": "180824805",
+        "productId": "7236938",
         "rating": 9,
-        "title": null,
+        "title": "Example title",
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "author": null,
-        "location": null,
+        "location": "Example location",
         "submissionTime": "2026-01-15T10:00:00Z",
         "lastModifiedTime": "2026-01-15T10:00:00Z",
         "verifiedPurchaser": true,
-        "isRecommended": null,
+        "isRecommended": true,
         "helpfulVotes": 0,
         "comments": [],
-        "fit": null,
+        "fit": "0/2",
         "size": null
       }
     ],

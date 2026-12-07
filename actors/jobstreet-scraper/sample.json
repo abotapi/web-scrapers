@@ -1,6 +1,6 @@
 [
   {
-    "id": "40272990",
+    "id": "40215217",
     "url": "https://my.jobstreet.com/example/9512",
     "jobLink": "https://my.jobstreet.com/example/29476",
     "applyLink": "https://my.jobstreet.com/example/4091",
@@ -11,19 +11,18 @@
     "contentText": "Example content text: mock text standing in for the real value. Same field and type, made-up content.",
     "contentSections": [
       "Example content sections",
-      "Example content sections"
+      "Example content sections: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "bulletPoints": [],
     "companyName": "Example company name",
-    "companyId": null,
-    "companyUrl": null,
-    "companyNameSlug": null,
-    "companyOverview": null,
-    "advertiserId": "09118726",
+    "companyId": "582595162753787",
+    "companyUrl": "https://my.jobstreet.com/example/24179",
+    "companyNameSlug": "id87958169",
+    "companyOverview": "Example company overview: mock text standing in for the real value. Same field and type, made-up content.",
+    "advertiserId": "68920232",
     "advertiserName": "Example advertiser name",
     "locationLabel": "Example location label",
     "locationSeoHierarchy": [
-      "Example location seo hierarchy",
       "Example location seo hierarchy"
     ],
     "countryCode": "MY",
@@ -53,8 +52,8 @@
     "workArrangementLabels": [
       "Example work arrangement labels"
     ],
-    "salaryLabel": null,
-    "salary": null,
+    "salaryLabel": "Example salary label",
+    "salary": "Example salary",
     "salaryCurrency": null,
     "phoneNumber": null,
     "phoneNumbers": [],
@@ -64,8 +63,8 @@
     "listingDate": "2026-01-15T10:00:00Z",
     "listingDateDisplay": "Example listing date display",
     "expiresAt": "2026-01-15T10:00:00Z",
-    "isVerified": false,
-    "roleId": null,
+    "isVerified": true,
+    "roleId": "Example role id",
     "tags": [
       {
         "type": "EARLY_APPLICANT",

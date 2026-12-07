@@ -1,33 +1,35 @@
 [
   {
-    "id": 59947,
-    "idMal": 3,
+    "id": 419947,
+    "idMal": 89778,
     "url": "https://anilist.co/example/96452",
     "titleRomaji": "Example title romaji",
     "titleEnglish": "Example title english",
     "titleNative": "Example title native",
-    "format": "MANGA",
-    "status": "RELEASING",
-    "episodes": null,
+    "format": "TV",
+    "status": "FINISHED",
+    "episodes": 87,
     "chapters": null,
     "volumes": null,
-    "durationMin": null,
+    "durationMin": 45,
     "averageScore": 81,
     "meanScore": 45,
     "popularity": 550735,
     "favourites": 90881,
     "genres": [
-      "Action",
-      "Adventure"
+      "Adventure",
+      "Drama"
     ],
     "countryOfOrigin": "JP",
     "isAdult": false,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "season": null,
-    "seasonYear": null,
+    "season": "FALL",
+    "seasonYear": 2140,
     "startDate": "2026-01-15",
-    "endDate": null,
-    "studios": [],
+    "endDate": "2026-01-15",
+    "studios": [
+      "MADHOUSE"
+    ],
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "coverImage": "https://s4.anilist.co/example/64725.jpg",
@@ -35,12 +37,12 @@
     "coverUrl": "https://s4.anilist.co/example/37790",
     "anilistUrl": "https://anilist.co/example/89804",
     "genresText": "Example genres text",
-    "studiosText": null,
+    "studiosText": "MADHOUSE",
     "synonyms": [
       "Example synonyms",
       "Example synonyms"
     ],
-    "source": "ORIGINAL",
+    "source": "MANGA",
     "hashtag": "Example hashtag",
     "trending": 22,
     "tags": [
@@ -65,7 +67,7 @@
         "context": "Example context"
       },
       {
-        "rank": 3,
+        "rank": 48,
         "type": "POPULAR",
         "allTime": true,
         "season": null,
@@ -77,74 +79,76 @@
   },
   {
     "id": 307754,
-    "idMal": 692682,
+    "idMal": 62682,
     "url": "https://anilist.co/example/39423",
-    "titleRomaji": "Example title romaji: mock text standing in for the real value. Same field and type, made-up content.",
-    "titleEnglish": "Example title english",
+    "titleRomaji": "Example title romaji",
+    "titleEnglish": null,
     "titleNative": "Example title native",
-    "format": "MANGA",
-    "status": "RELEASING",
+    "format": "TV",
+    "status": "NOT_YET_RELEASED",
     "episodes": null,
     "chapters": null,
     "volumes": null,
     "durationMin": null,
-    "averageScore": 58,
-    "meanScore": 42,
+    "averageScore": null,
+    "meanScore": null,
     "popularity": 99707,
     "favourites": 346,
     "genres": [
-      "Action",
-      "Adventure"
+      "Adventure",
+      "Drama"
     ],
     "countryOfOrigin": "JP",
     "isAdult": false,
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "season": null,
-    "seasonYear": null,
+    "description": "Example description",
+    "season": "FALL",
+    "seasonYear": 5564,
     "startDate": "2026-01-15",
     "endDate": null,
-    "studios": [],
+    "studios": [
+      "MADHOUSE"
+    ],
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "coverImage": "https://s4.anilist.co/example/71892.jpg",
-    "bannerImage": "https://s4.anilist.co/example/86588.jpg",
+    "bannerImage": null,
     "coverUrl": "https://s4.anilist.co/example/90187",
     "anilistUrl": "https://anilist.co/example/87814",
     "genresText": "Example genres text",
-    "studiosText": null,
+    "studiosText": "MADHOUSE",
     "synonyms": [
-      "Example synonyms: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example synonyms",
       "Example synonyms"
     ],
-    "source": "LIGHT_NOVEL",
-    "hashtag": null,
+    "source": "MANGA",
+    "hashtag": "Example hashtag",
     "trending": 4,
     "tags": [
       {
         "name": "Example name",
-        "rank": 90,
+        "rank": 450,
         "isSpoiler": false
       },
       {
         "name": "Example name",
-        "rank": 83,
+        "rank": 263,
         "isSpoiler": false
       }
     ],
     "rankings": [
       {
-        "rank": 450,
-        "type": "POPULAR",
-        "allTime": true,
-        "season": null,
-        "year": null,
-        "context": "Example context"
-      },
-      {
-        "rank": 83,
+        "rank": 9,
         "type": "POPULAR",
         "allTime": false,
         "season": null,
+        "year": 3651,
+        "context": "Example context"
+      },
+      {
+        "rank": 2,
+        "type": "POPULAR",
+        "allTime": false,
+        "season": "FALL",
         "year": 6029,
         "context": "Example context"
       }

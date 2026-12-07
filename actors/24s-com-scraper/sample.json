@@ -1,11 +1,11 @@
 [
   {
-    "id": "mni9yg26bck",
-    "shortSku": "mni4yg77bck",
-    "model": "mni9yg70",
+    "id": "ima7q02ubck",
+    "shortSku": "ima3q09ubck",
+    "model": "ima6q19u",
     "name": "Example name",
     "title": "Example title",
-    "brand": "MARNI",
+    "brand": "Example brand",
     "color": "Black",
     "price": 448,
     "discountPrice": null,
@@ -27,20 +27,26 @@
     "sizes": [
       {
         "label": "Example label",
-        "sku": "mni7yg90bckuza0a64",
+        "sku": "ima1q60ubck5466978",
         "inStock": true
       },
       {
         "label": "Example label",
-        "sku": "mni0yg27bckja92a88",
+        "sku": "ima3q50ubckna1aa39",
         "inStock": true
       }
     ],
     "skus": [
-      "mni0yg15bckuza7a78",
-      "mni6yg75bckja40a03"
+      "ima1q94ubcku4a9a99",
+      "ima1q80ubck2934317"
     ],
-    "otherColors": [],
+    "otherColors": [
+      {
+        "label": "Example label",
+        "shortSku": "ima2q39ubei",
+        "image": "https://www.24s.com/example/66538.jpg"
+      }
+    ],
     "images": [
       "https://www.24s.com/example/26363.jpg",
       "https://www.24s.com/example/15741.jpg"

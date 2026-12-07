@@ -1,8 +1,8 @@
-# Yahoo Auctions Japan Scraper
+# Yahoo Japan Scraper
 
-Scrape Yahoo Auctions Japan (yahoo.co.jp): current and final prices, bids, watchers, end times, condition, shipping, categories, brands, full image galleries, descriptions and seller ratings. Search open or sold auctions by keyword, or paste search, category, seller and auction links.
+Scrape Yahoo Japan Auctions and Shopping by keyword or URL. Extract current and final prices, bids, watchers, shipping, condition, PayPay points, brands, stores, images, descriptions and seller ratings. Supports active and sold auctions, filters and API export.
 
-**[Open Yahoo Auctions Japan Scraper on Apify](https://apify.com/abotapi/yahoo-co-jp-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Yahoo Japan Scraper on Apify](https://apify.com/abotapi/yahoo-co-jp-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,13 +17,14 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~yahoo-co-jp-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["nintendo switch"], "auctionStatus": "open", "sortBy": "relevance", "listingFormat": "any", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"vertical": "auctions", "mode": "search", "searchTerms": ["nintendo switch"], "auctionStatus": "open", "sortBy": "relevance", "listingFormat": "any", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
+| `vertical` | string | Catalog (auctions or shopping) |
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search keywords |
 | `auctionStatus` | string | Auctions to search |

@@ -50,6 +50,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~immoweb-scraper/run-sync-
 | `maxItems` | integer | Maximum Listings |
 | `maxPagesPerUrl` | integer | Maximum Pages per URL |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -71,6 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/immoweb-scraper?utm
 | `displayPrice` | string |
 | `price_per_sqm` | integer |
 | `bedrooms` | integer |
+| `rooms` | integer |
 | `livingArea` | integer |
 | `landArea` | integer |
 | `street` | string |

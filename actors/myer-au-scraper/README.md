@@ -55,9 +55,9 @@ Full details on the [scraper page](https://apify.com/abotapi/myer-au-scraper?utm
 | `brand` | string |
 | `url` | string |
 | `seoToken` | string |
-| `price` | integer |
-| `priceTo` | integer |
-| `listPrice` | integer |
+| `price` | float |
+| `priceTo` | float |
+| `listPrice` | float |
 | `wasPrice` | null |
 | `savedAmount` | null |
 | `savingsPercent` | null |
@@ -67,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/myer-au-scraper?utm
 | `currency` | string |
 | `isAvailable` | boolean |
 | `isBuyable` | boolean |
-| `supplierColour` | null |
+| `supplierColour` | string |
 | `hasMoreColours` | boolean |
 | `colourVariants` | list |
 | `mfPartNumber` | string |

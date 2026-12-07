@@ -9,7 +9,7 @@
     "logoUrl": "https://image-service-cdn.seek.com.au/example/58885.jpg",
     "coverImageUrl": "https://image-service-cdn.seek.com.au/example/7873.jpg",
     "brandId": "id98054914",
-    "totalJobs": 9,
+    "totalJobs": 0,
     "overviewText": "Example overview text: mock text standing in for the real value. Same field and type, made-up content.",
     "overviewParagraphs": [
       "Example overview paragraphs: mock text standing in for the real value. Same field and type, made-up content.",
@@ -83,156 +83,9 @@
         "createdAt": "Example created at",
         "upvotes": 5,
         "hasBeenFlagged": false
-      },
-      {
-        "reviewId": "848773045565068",
-        "companyId": "056349",
-        "schemaVersion": "7.0.2",
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "pros": "Example pros: mock text standing in for the real value. Same field and type, made-up content.",
-        "cons": "Example cons",
-        "overallExperienceDetails": null,
-        "jobTitle": "Example job title",
-        "workLocation": "Example work location",
-        "employmentStatus": "Example employment status",
-        "salarySummary": "Example salary summary",
-        "recommended": true,
-        "recommendedLabel": "Example recommended label",
-        "ratings": [
-          {
-            "category": "Example category",
-            "rating": 4
-          },
-          {
-            "category": "Example category",
-            "rating": 2
-          }
-        ],
-        "overallRating": 6,
-        "createdAt": "Example created at",
-        "upvotes": null,
-        "hasBeenFlagged": false
       }
     ],
     "topReviewCount": 8,
-    "scrapedAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "id": "250907208836772",
-    "slug": "id27544833",
-    "url": "https://au.seek.com/example/68711",
-    "region": "AU",
-    "name": "Example name",
-    "isClaimed": true,
-    "logoUrl": "https://image-service-cdn.seek.com.au/example/82793.jpg",
-    "coverImageUrl": "https://image-service-cdn.seek.com.au/example/9579.jpg",
-    "brandId": "id66075249",
-    "totalJobs": 0,
-    "overviewText": "Example overview text: mock text standing in for the real value. Same field and type, made-up content.",
-    "overviewParagraphs": [
-      "Example overview paragraphs: mock text standing in for the real value. Same field and type, made-up content.",
-      "Example overview paragraphs: mock text standing in for the real value. Same field and type, made-up content."
-    ],
-    "website": {
-      "url": "http://norwestexploration.com.au/example/68711",
-      "displayName": "Example display name"
-    },
-    "size": "21-71",
-    "primaryLocation": "Example primary location",
-    "specialities": [
-      "Example specialities",
-      "Example specialities"
-    ],
-    "organisationId": "616348",
-    "ratingOverall": 3.55,
-    "reviewCount": 99,
-    "salaryRating": 558,
-    "recommendedPercent": 239,
-    "ratingBreakdown": {
-      "companyRating1StarCount": 0,
-      "companyRating1StarPercentage": 0,
-      "companyRating2StarCount": 0,
-      "companyRating2StarPercentage": 0,
-      "companyRating3StarCount": 0,
-      "companyRating3StarPercentage": 0,
-      "companyRating4StarCount": 8,
-      "companyRating4StarPercentage": 83,
-      "companyRating5StarCount": 7,
-      "companyRating5StarPercentage": 95
-    },
-    "categoryRatings": [
-      {
-        "description": "Example description",
-        "rating": 5.49,
-        "count": 87
-      },
-      {
-        "description": "Example description",
-        "rating": 5.76,
-        "count": 4
-      }
-    ],
-    "topReviews": [
-      {
-        "reviewId": "604262111309833",
-        "companyId": "460010759731782",
-        "schemaVersion": "0.4.7",
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "pros": "Example pros: mock text standing in for the real value. Same field and type, made-up content.",
-        "cons": "Example cons: mock text standing in for the real value. Same field and type, made-up content.",
-        "overallExperienceDetails": null,
-        "jobTitle": "Example job title",
-        "workLocation": "Example work location",
-        "employmentStatus": "Example employment status",
-        "salarySummary": "Example salary summary",
-        "recommended": true,
-        "recommendedLabel": "Example recommended label",
-        "ratings": [
-          {
-            "category": "Example category",
-            "rating": 4
-          },
-          {
-            "category": "Example category",
-            "rating": 2
-          }
-        ],
-        "overallRating": 7,
-        "createdAt": "Example created at",
-        "upvotes": null,
-        "hasBeenFlagged": false
-      },
-      {
-        "reviewId": "856744716152576",
-        "companyId": "148779442989056",
-        "schemaVersion": "8.4.9",
-        "title": "Example title",
-        "pros": "Example pros: mock text standing in for the real value. Same field and type, made-up content.",
-        "cons": "Example cons",
-        "overallExperienceDetails": null,
-        "jobTitle": "Example job title",
-        "workLocation": "Example work location",
-        "employmentStatus": "Example employment status",
-        "salarySummary": "Example salary summary",
-        "recommended": true,
-        "recommendedLabel": "Example recommended label",
-        "ratings": [
-          {
-            "category": "Example category",
-            "rating": 2
-          },
-          {
-            "category": "Example category",
-            "rating": 4
-          }
-        ],
-        "overallRating": 9,
-        "createdAt": "Example created at",
-        "upvotes": null,
-        "hasBeenFlagged": false
-      }
-    ],
-    "topReviewCount": 71,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

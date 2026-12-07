@@ -1,33 +1,27 @@
 [
   {
     "mode": "search",
-    "vrboId": "36914761",
+    "vrboId": "1252490",
     "listingUrl": "https://www.vrbo.com/example/9384",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "propertyType": "House",
     "sleeps": null,
     "bedrooms": 2,
     "bathrooms": null,
     "pricePerNight": 547,
     "priceFormatted": "Example price formatted",
-    "priceStrikeout": "Example price strikeout",
+    "priceStrikeout": null,
     "priceCurrency": "USD",
-    "rating": 12.64,
+    "rating": 12.38,
     "ratingScale": 20,
     "ratingLabel": "Example rating label",
-    "reviewCount": 23,
+    "reviewCount": null,
     "latitude": null,
     "longitude": null,
-    "image": "https://media.vrbo.com/example/48080.jpg",
-    "images": [
-      "https://media.vrbo.com/example/4108.jpg",
-      "https://media.vrbo.com/example/17990.jpg"
-    ],
-    "imagesCount": 38,
-    "badges": [
-      "Example badges",
-      "Example badges"
-    ],
+    "image": null,
+    "images": [],
+    "imagesCount": 0,
+    "badges": [],
     "description": null,
     "address": null,
     "city": null,
@@ -37,49 +31,6 @@
     "checkIn": "2026-01-15",
     "checkOut": "2026-01-15",
     "adults": 8,
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "extra": {
-      "starRating": null
-    }
-  },
-  {
-    "mode": "search",
-    "vrboId": "643705900",
-    "listingUrl": "https://www.vrbo.com/example/72332",
-    "title": "Example title",
-    "propertyType": "Resort",
-    "sleeps": null,
-    "bedrooms": 1,
-    "bathrooms": null,
-    "pricePerNight": 305,
-    "priceFormatted": "Example price formatted",
-    "priceStrikeout": "Example price strikeout",
-    "priceCurrency": "USD",
-    "rating": 6.95,
-    "ratingScale": 59,
-    "ratingLabel": "Example rating label",
-    "reviewCount": 95,
-    "latitude": null,
-    "longitude": null,
-    "image": "https://media.vrbo.com/example/8976.jpg",
-    "images": [
-      "https://media.vrbo.com/example/41766.jpg",
-      "https://media.vrbo.com/example/35175.jpg"
-    ],
-    "imagesCount": 18,
-    "badges": [
-      "Example badges",
-      "Example badges"
-    ],
-    "description": null,
-    "address": null,
-    "city": null,
-    "country": null,
-    "provider": "vrbo",
-    "searchLocation": "Example search location",
-    "checkIn": "2026-01-15",
-    "checkOut": "2026-01-15",
-    "adults": 3,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "extra": {
       "starRating": null

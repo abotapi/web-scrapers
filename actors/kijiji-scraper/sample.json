@@ -1,12 +1,12 @@
 [
   {
-    "id": "1880448353",
+    "id": "3675672514",
     "listingType": "StandardListing",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.kijiji.ca/example/21350",
     "categoryId": 279,
-    "adSource": "ORGANIC",
+    "adSource": "TOP_AD",
     "activationDate": "2026-01-15T10:00:00Z",
     "sortingDate": "2026-01-15T10:00:00Z",
     "imageCount": 7,
@@ -15,25 +15,25 @@
     ],
     "price": null,
     "priceRaw": null,
-    "priceType": "CONTACT",
+    "priceType": "GIVE_AWAY",
     "originalPrice": null,
     "currency": "CAD",
     "locationId": 7280147,
     "locationName": "Example location name",
     "address": "Example address",
     "nearestIntersection": null,
-    "latitude": 48.18,
+    "latitude": 48.14,
     "longitude": -68.3,
-    "posterId": "4972544058",
+    "posterId": "1804835685",
     "posterRating": null,
     "posterVerified": false,
     "sellerType": "Example seller type",
     "posterInfo": {
       "__typename": "Example __typename",
-      "posterId": "4972544058",
+      "posterId": "1804835685",
       "sellerType": "Example seller type",
       "websiteUrl": null,
-      "phoneNumber": "+1 555 0100",
+      "phoneNumber": null,
       "verified": false
     },
     "isTopAd": true,
@@ -50,29 +50,29 @@
       "isPromotionProvTopAd": null,
       "isPromotionTopAd": true
     },
-    "attr_forsaleby": "delr",
     "attr_phonecarrier": "+1 555 0100",
+    "attr_payment": "cashaccepted",
     "attr_phonebrand": "+1 555 0100",
-    "attr_srpLogoUrl": "https://media.kijiji.ca/example/68429.jpg",
+    "attr_forsaleby": "ownr",
     "attributesRaw": [
       {
         "__typename": "listingattributev9",
         "canonicalName": "Example canonical name",
         "canonicalValues": [
-          "delr"
+          "other"
         ]
       },
       {
         "__typename": "listingattributev8",
         "canonicalName": "Example canonical name",
         "canonicalValues": [
-          "unlck"
+          "cashaccepted"
         ]
       }
     ],
     "street_address": "Example street_address",
     "locality": "Example locality",
-    "region": "ON",
+    "region": null,
     "country": "CA"
   }
 ]

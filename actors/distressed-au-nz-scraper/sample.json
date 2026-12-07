@@ -192,5 +192,200 @@
       "listing-sub-type": "House",
       "listing-no": "7942054"
     }
+  },
+  {
+    "recordId": "Example record id",
+    "country": "nz",
+    "source": "realestate.co.nz",
+    "title": "Example title",
+    "distressType": "mortgagee-sale",
+    "url": "https://www.realestate.co.nz/example/61337",
+    "portalId": "6946328",
+    "publishedAt": "2026-01-15T10:00:00Z",
+    "location": {
+      "address": "Example address",
+      "city": "Roseneath",
+      "region": "Wellington",
+      "country": "NZ"
+    },
+    "valueText": "Example value text",
+    "status": "active",
+    "parties": [
+      {
+        "role": "agent",
+        "name": "Example name",
+        "url": "https://www.bayleys.co.nz/example/61337"
+      },
+      {
+        "role": "agent",
+        "name": "Example name",
+        "url": "https://www.bayleys.co.nz/example/57776"
+      }
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "attachments": [
+      {
+        "label": "photo",
+        "url": "https://www.realestate.co.nz/example/61337"
+      },
+      {
+        "label": "photo",
+        "url": "https://www.realestate.co.nz/example/57776"
+      }
+    ],
+    "details": {
+      "listingType": "House",
+      "bedrooms": 4,
+      "bathrooms": 8,
+      "parking": 4,
+      "landArea": "Example land area",
+      "floorArea": "Example floor area",
+      "priceCode": 1,
+      "photoCount": 74,
+      "isMortgageeSale": true,
+      "openHomeCount": 2,
+      "schoolCount": 99,
+      "geopoint": "-89.1288137,541.6098594",
+      "detailPath": "Example detail path"
+    },
+    "raw": {
+      "title-type": 5,
+      "parking-garage-count": 7,
+      "study-count": 0,
+      "videos": [],
+      "is-new-construction": false,
+      "other-features": [],
+      "photos": [
+        {
+          "small": "Example small",
+          "base-url": "Example base-url",
+          "square": "Example square",
+          "thumbnail": "Example thumbnail",
+          "large": "Example large",
+          "id": 700459362,
+          "medium": "Example medium",
+          "uuid": "id59534357",
+          "md5": "id94814084",
+          "order": 6
+        },
+        {
+          "small": "Example small",
+          "base-url": "Example base-url",
+          "square": "Example square",
+          "thumbnail": "Example thumbnail",
+          "large": "Example large",
+          "id": 108996796,
+          "medium": "Example medium",
+          "uuid": "id59081160",
+          "md5": "id5594878",
+          "order": 8
+        }
+      ],
+      "is-featured": true,
+      "is-private-listing": false,
+      "living-area-count": 0,
+      "features": {
+        "garages": 0,
+        "bedrooms": 0,
+        "storey-count": 0,
+        "bathroom-wc-count": 0,
+        "pool": false,
+        "carports": 0,
+        "ensuite": 0,
+        "bathrooms": 0,
+        "other-features": {},
+        "carpark-other": 0
+      },
+      "virtual-walkthroughs": [],
+      "floor-area-unit": "sqm",
+      "listing-type": 3,
+      "bathrooms-total-count": 9,
+      "is-refresh": true,
+      "child-cares": [
+        {
+          "in-zone": false,
+          "school-id": 4410,
+          "has-zone": false,
+          "short-id": "Example short-id",
+          "geo-radius": "Example geo-radius",
+          "slug": "Example slug",
+          "organization-name": "Example organization-name",
+          "geo-point": [
+            211.49,
+            -37.15
+          ]
+        },
+        {
+          "in-zone": false,
+          "school-id": 1152,
+          "has-zone": false,
+          "short-id": "Example short-id",
+          "geo-radius": "Example geo-radius",
+          "slug": "Example slug",
+          "organization-name": "Example organization-name",
+          "geo-point": [
+            157.28,
+            -35.09
+          ]
+        }
+      ],
+      "floorplans": [],
+      "bathroom-wc-count": 0,
+      "has-swimming-pool": false,
+      "additional-websites": [
+        {
+          "title": "here",
+          "type": "Example type",
+          "url": "https://www.bayleys.co.nz/example/61337",
+          "order": 0
+        }
+      ],
+      "broadbands": [],
+      "auction-date": "2026-01-15T10:00:00Z",
+      "schools": [
+        {
+          "in-zone": true,
+          "school-id": 4410,
+          "has-zone": true,
+          "short-id": "6hkn9jqstdc",
+          "geo-radius": "Example geo-radius",
+          "slug": "Example slug",
+          "organization-name": "Example organization-name",
+          "geo-point": [
+            211.51,
+            -37.17
+          ]
+        },
+        {
+          "in-zone": true,
+          "school-id": 252,
+          "has-zone": true,
+          "short-id": "gwlm9tqssh",
+          "geo-radius": "Example geo-radius",
+          "slug": "Example slug",
+          "organization-name": "Example organization-name",
+          "geo-point": [
+            157.31,
+            -35.11
+          ]
+        }
+      ],
+      "property-short-id": "id93425595",
+      "call-to-action-links": [],
+      "parking-covered-count": 0,
+      "header": "Example header",
+      "auction-time": "2026-01-15T10:00:00Z",
+      "land-area": 400,
+      "website-full-url": "https://www.realestate.co.nz/example/13166",
+      "listing-category-code": "res_sale",
+      "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+      "parking-other-count": 4,
+      "is-showcased": true,
+      "published-date": "2026-01-15T10:00:00Z",
+      "bedroom-count": 4,
+      "deferred-share-url": "https://realestateconz.smart.link/example/76829",
+      "listing-sub-type": "House",
+      "listing-no": "4026424"
+    }
   }
 ]

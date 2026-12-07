@@ -13,22 +13,22 @@
     "creatorProfileUrl": "https://suno.com/example/2378",
     "creatorAvatarImageUrl": "https://cdn2.suno.ai/example/21684.jpg",
     "creatorIsVerified": false,
-    "playCount": 8530,
+    "playCount": 430,
     "upvoteCount": 13,
     "dislikeCount": null,
     "commentCount": 9,
     "flagCount": 0,
-    "durationSeconds": 170.31,
+    "durationSeconds": 248.64,
     "styleTags": "Example style tags: mock text standing in for the real value. Same field and type, made-up content.",
     "displayTags": [
-      "Afropop",
-      "Example display tags"
+      "Cosmicwave",
+      "etherea"
     ],
     "lyrics": "Example lyrics: mock text standing in for the real value. Same field and type, made-up content.",
     "modelName": "Example model name",
     "modelVersion": "v6",
     "isInstrumental": false,
-    "isRemix": false,
+    "isRemix": true,
     "canRemix": false,
     "hasStems": false,
     "generationType": "gen",
@@ -49,6 +49,12 @@
         "encoding": "7.7.6"
       }
     ],
-    "albums": []
+    "albums": [
+      {
+        "id": "id34956720",
+        "name": "Example name",
+        "image_url": "https://cdn2.suno.ai/example/53685.jpg"
+      }
+    ]
   }
 ]

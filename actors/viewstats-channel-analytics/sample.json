@@ -69,7 +69,7 @@
         "subscribersDelta": -6726785,
         "estimatedRevenueLowUsd": 1252539,
         "estimatedRevenueHighUsd": 4591385,
-        "estimatedRevenueDelta": -6689811
+        "estimatedRevenueDelta": -389811
       },
       "quarterly": {
         "views": 3840353843,
@@ -144,21 +144,21 @@
       }
     },
     "featuredVideo": {
-      "id": "1c-xmynz_rc",
+      "id": "99zsuyqn_w8",
       "channelId": "ucx2oq0dkcsbyne1h4uqquva",
       "channelName": "Example channel name",
       "channelAvatarUrl": "https://yt3.ggpht.com/example/5755.jpg",
       "channelHandle": "Example channel handle",
       "title": "Example title",
-      "description": "user22@example.com",
-      "viewCount": 36752661,
-      "likeCount": 7363328,
-      "commentCount": 21096,
+      "description": "Example description",
+      "viewCount": 9752661,
+      "likeCount": 73328,
+      "commentCount": 3096,
       "uploadDate": "2026-01-15T10:00:00Z",
-      "duration": 8727,
+      "duration": 87,
       "shorts": false,
-      "viewsPerHour": 5294094,
-      "outlierScore": 1.38
+      "viewsPerHour": 794094,
+      "outlierScore": 0.19
     },
     "shortVideos": [
       {
@@ -170,11 +170,11 @@
         "description": "",
         "viewCount": 36752661,
         "likeCount": 7363328,
-        "commentCount": 3096,
+        "commentCount": 21096,
         "uploadDate": "2026-01-15T10:00:00Z",
         "duration": 87,
         "shorts": true,
-        "outlierScore": 1.18,
+        "outlierScore": 1.93,
         "averageViews": 96692134
       },
       {
@@ -184,35 +184,35 @@
         "channelAvatarUrl": "https://yt3.ggpht.com/example/66698.jpg",
         "title": "Example title",
         "description": "",
-        "viewCount": 88371696,
+        "viewCount": 808371696,
         "likeCount": 9252255,
         "commentCount": 16293,
         "uploadDate": "2026-01-15T10:00:00Z",
         "duration": 56,
         "shorts": true,
-        "outlierScore": 1.81,
+        "outlierScore": 1.96,
         "averageViews": 94890996
       }
     ],
     "longVideos": [
       {
-        "id": "1c-xmynz_rc",
+        "id": "99zsuyqn_w8",
         "channelId": "ucx2oq0dkcsbyne1h4uqquva",
         "channelName": "Example channel name",
         "channelAvatarUrl": "https://yt3.ggpht.com/example/5755.jpg",
         "title": "Example title",
-        "description": "user22@example.com",
-        "viewCount": 36752661,
-        "likeCount": 7363328,
-        "commentCount": 21096,
+        "description": "Example description",
+        "viewCount": 9752661,
+        "likeCount": 73328,
+        "commentCount": 3096,
         "uploadDate": "2026-01-15T10:00:00Z",
-        "duration": 8727,
+        "duration": 87,
         "shorts": false,
-        "outlierScore": 1.38,
-        "averageViews": 96692134
+        "outlierScore": 0.19,
+        "averageViews": 6692134
       },
       {
-        "id": "q1fgvvmdpgy",
+        "id": "4c-xmynz_rc",
         "channelId": "ucx5oq2dkcsbyne0h4uqquva",
         "channelName": "Example channel name",
         "channelAvatarUrl": "https://yt3.ggpht.com/example/66698.jpg",
@@ -224,7 +224,7 @@
         "uploadDate": "2026-01-15T10:00:00Z",
         "duration": 1586,
         "shorts": false,
-        "outlierScore": 0.94,
+        "outlierScore": 1.04,
         "averageViews": 94890996
       }
     ],

@@ -69,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/wildberries-marketp
 | `hasDiscount` | boolean |
 | `currency` | string |
 | `rating` | integer |
-| `reviewRating` | float |
+| `reviewRating` | integer |
 | `feedbacksCount` | integer |
 | `stock` | integer |
 | `volume` | integer |

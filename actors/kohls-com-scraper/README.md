@@ -56,7 +56,7 @@ Full details on the [scraper page](https://apify.com/abotapi/kohls-com-scraper?u
 | `price` | float |
 | `priceMax` | float |
 | `wasPrice` | integer |
-| `wasPriceMax` | integer |
+| `wasPriceMax` | null |
 | `discountPercent` | integer |
 | `currency` | string |
 | `imageUrl` | string |

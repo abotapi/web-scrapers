@@ -99,7 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/tesco-com-scraper?u
 | `url` | string |
 | `region` | string |
 | `reviewCount` | integer |
-| `overallRating` | integer |
+| `overallRating` | float |
 | `reviews` | list |
 | `listingTotal` | integer |
 

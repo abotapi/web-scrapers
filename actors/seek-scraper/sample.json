@@ -1,6 +1,6 @@
 [
   {
-    "id": "25097784",
+    "id": "54178957",
     "url": "https://www.seek.com.au/example/2155",
     "jobLink": "https://www.seek.com.au/example/10066",
     "applyLink": "https://www.seek.com.au/example/90096",
@@ -8,38 +8,35 @@
     "teaser": "Example teaser: mock text standing in for the real value. Same field and type, made-up content.",
     "jobHook": "Example job hook: mock text standing in for the real value. Same field and type, made-up content.",
     "abstract": "Example abstract: mock text standing in for the real value. Same field and type, made-up content.",
-    "content": "user76@example.com",
-    "contentText": "user76@example.com",
+    "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
+    "contentText": "Example content text: mock text standing in for the real value. Same field and type, made-up content.",
     "contentSections": [
       "Example content sections",
       "Example content sections: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "bulletPoints": [
-      "Example bullet points",
-      "Example bullet points: mock text standing in for the real value. Same field and type, made-up content."
+      "Example bullet points: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example bullet points"
     ],
     "companyName": "Example company name",
-    "companyId": "753918576413745",
-    "companyUrl": "https://au.seek.com/example/89226",
-    "companyNameSlug": "id2464305",
-    "companyProfileId": 617384,
-    "companyOverview": "Example company overview: mock text standing in for the real value. Same field and type, made-up content.",
-    "companyIndustry": "Example company industry",
-    "companySize": "Example company size",
-    "companyWebsite": "http://kitchencentre.com.au/example/29772",
-    "companySpecialities": [
-      "Example company specialities",
-      "Example company specialities"
-    ],
-    "companyPrimaryLocation": "Example company primary location",
-    "companyLogo": "https://image-service-cdn.seek.com.au/example/68877.jpg",
+    "companyId": null,
+    "companyUrl": null,
+    "companyNameSlug": null,
+    "companyProfileId": null,
+    "companyOverview": null,
+    "companyIndustry": null,
+    "companySize": null,
+    "companyWebsite": null,
+    "companySpecialities": [],
+    "companyPrimaryLocation": null,
+    "companyLogo": null,
     "companyCoverImage": null,
     "companyRating": null,
     "companyReviewCount": null,
     "companySalaryRating": null,
     "companyPerks": [],
     "companyAwards": [],
-    "advertiserId": "01224626",
+    "advertiserId": "Example advertiser id",
     "advertiserName": "Example advertiser name",
     "locationLabel": "Example location label",
     "locationSeoHierarchy": [
@@ -49,17 +46,17 @@
     "countryCode": "AU",
     "classifications": [
       {
-        "id": "4429",
+        "id": "4723",
         "label": "Example label",
-        "subId": "2386",
+        "subId": "8638",
         "subLabel": "Example sub label"
       }
     ],
     "classificationInfo": {
       "classification": "Example classification",
       "subClassification": "Example sub classification",
-      "classificationId": "1412",
-      "subClassificationId": "6666"
+      "classificationId": "3787",
+      "subClassificationId": "5335"
     },
     "workTypes": [
       "Example work types"

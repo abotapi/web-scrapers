@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/falabella-marketpla
 | `price` | integer |
 | `priceDisplay` | string |
 | `oldPrice` | integer |
-| `discountPercent` | integer |
+| `discountPercent` | null |
 | `ratingAverage` | float |
 | `ratingCount` | integer |
 | `sellerId` | string |
@@ -72,7 +72,7 @@ Full details on the [scraper page](https://apify.com/abotapi/falabella-marketpla
 | `market` | string |
 | `marketHost` | string |
 | `offering_id` | string |
-| `discount_label` | string |
+| `discount_label` | null |
 | `badges` | list |
 | `promotions` | list |
 | `category_id` | string |

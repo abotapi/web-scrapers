@@ -1,20 +1,20 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "gm7187796692986",
+    "productId": "gm6749906266785",
     "url": "https://www.ssfshop.com/example/99354",
     "title": "Example title",
-    "brand": "Theory",
+    "brand": "Example brand",
     "brandName": "Example brand name",
-    "brandId": "TF",
-    "designGroupNo": "tf4423s75",
-    "price": 5038959,
-    "wasPrice": 9586082,
-    "discountPercent": 3,
+    "brandId": "QPBE",
+    "designGroupNo": "qp9y27og5",
+    "price": 538959,
+    "wasPrice": 586082,
+    "discountPercent": 66,
     "currency": "KRW",
-    "rating": null,
-    "reviewCount": null,
-    "likeCount": 21,
+    "rating": 3.64,
+    "reviewCount": 2,
+    "likeCount": 3,
     "soldOutCard": false,
     "imageUrl": "https://img.ssfshop.com/example/43001.jpg",
     "hoverImageUrl": "https://img.ssfshop.com/example/81350.jpg",
@@ -25,56 +25,101 @@
     "color": "Example color",
     "colors": [],
     "sizes": [
-      "Example sizes",
-      "Example sizes"
+      "096",
+      "151"
     ],
     "sizesUnavailable": [],
     "options": [
       {
-        "size": "Example size",
+        "size": "584",
         "status": null,
-        "itemNo": "it167019745378039",
+        "itemNo": "it909443325202576",
         "lowStockCount": null
       },
       {
-        "size": "Example size",
+        "size": "178",
         "status": null,
-        "itemNo": "it695372249407833",
+        "itemNo": "it147619786344551",
         "lowStockCount": null
       }
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionImages": [
-      "https://img.ssfshop.com/example/92551.jpg",
-      "https://img.ssfshop.com/example/46857.jpg"
+      "https://img.ssfshop.com/example/92551.jpg"
     ],
     "membersOnly": false,
     "soldOut": false,
-    "reviewsAverage": null,
-    "reviewsCount": null,
-    "reviews": [],
-    "sourceKind": "listing",
-    "sourceLabel": "https://www.ssfshop.com/example/64616",
+    "reviewsAverage": 3.24,
+    "reviewsCount": 5,
+    "reviews": [
+      {
+        "godNo": "gm7017213591779",
+        "reviewSeq": 2,
+        "rating": 3,
+        "options": [
+          {
+            "label": "Example label",
+            "value": "Example value"
+          },
+          {
+            "label": "Example label",
+            "value": "Example value"
+          }
+        ],
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewer": "user0@example.com",
+        "date": "2472.88.37",
+        "bestReview": false,
+        "photoUrls": [
+          "https://img.ssfshop.com/example/91644.jpg",
+          "https://img.ssfshop.com/example/25111.jpg"
+        ],
+        "position": 7
+      },
+      {
+        "godNo": "gm8951342843281",
+        "reviewSeq": 6,
+        "rating": 4,
+        "options": [
+          {
+            "label": "Example label",
+            "value": "Example value"
+          },
+          {
+            "label": "Example label",
+            "value": "Example value"
+          }
+        ],
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewer": "user95@example.com",
+        "date": "7249.67.87",
+        "bestReview": false,
+        "photoUrls": [],
+        "position": 1
+      }
+    ],
+    "sourceKind": "search",
+    "sourceLabel": "Example source label",
     "position": 7,
-    "listName": "https://www.ssfshop.com/example/59",
+    "listName": "Example list name",
     "detailFetched": true,
     "scrapedAt": "2026-01-15T10:00:00Z"
   },
   {
     "recordId": "Example record id",
-    "productId": "gm6360333108426",
+    "productId": "gm1566065841290",
     "url": "https://www.ssfshop.com/example/51757",
-    "title": "Example title",
-    "brand": "Theory",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Example brand",
     "brandName": "Example brand name",
-    "brandId": "TF",
-    "designGroupNo": "tf8206s01",
+    "brandId": "QPBE",
+    "designGroupNo": "qp7804og2",
     "price": 783456,
     "wasPrice": 848082,
-    "discountPercent": 4,
+    "discountPercent": 58,
     "currency": "KRW",
-    "rating": null,
-    "reviewCount": null,
+    "rating": 3.19,
+    "reviewCount": 73,
     "likeCount": 49,
     "soldOutCard": false,
     "imageUrl": "https://img.ssfshop.com/example/91305.jpg",
@@ -86,38 +131,86 @@
     "color": "Example color",
     "colors": [],
     "sizes": [
-      "Example sizes",
-      "S"
+      "454",
+      "988"
     ],
     "sizesUnavailable": [],
     "options": [
       {
-        "size": "Example size",
+        "size": "139",
         "status": null,
-        "itemNo": "it937591678756976",
+        "itemNo": "it183897106753309",
         "lowStockCount": null
       },
       {
-        "size": "S",
+        "size": "370",
         "status": null,
-        "itemNo": "it526508722802602",
+        "itemNo": "it329522577722975",
         "lowStockCount": null
       }
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionImages": [
-      "https://img.ssfshop.com/example/35311.jpg",
-      "https://img.ssfshop.com/example/41696.jpg"
+      "https://img.ssfshop.com/example/35311.jpg"
     ],
     "membersOnly": false,
     "soldOut": false,
-    "reviewsAverage": null,
-    "reviewsCount": null,
-    "reviews": [],
-    "sourceKind": "listing",
-    "sourceLabel": "https://www.ssfshop.com/example/73499",
+    "reviewsAverage": 3.38,
+    "reviewsCount": 15,
+    "reviews": [
+      {
+        "godNo": "gm8083227486124",
+        "reviewSeq": 4,
+        "rating": 8,
+        "options": [
+          {
+            "label": "Example label",
+            "value": "Example value"
+          },
+          {
+            "label": "Example label",
+            "value": "Example value"
+          }
+        ],
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewer": "Example reviewer",
+        "date": "8992.16.07",
+        "bestReview": false,
+        "photoUrls": [
+          "https://img.ssfshop.com/example/97760.jpg",
+          "https://img.ssfshop.com/example/40624.jpg"
+        ],
+        "position": 8
+      },
+      {
+        "godNo": "gm5576533176857",
+        "reviewSeq": 1,
+        "rating": 4,
+        "options": [
+          {
+            "label": "Example label",
+            "value": "Example value"
+          },
+          {
+            "label": "Example label",
+            "value": "Example value"
+          }
+        ],
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewer": "user40@example.com",
+        "date": "3272.17.57",
+        "bestReview": false,
+        "photoUrls": [
+          "https://img.ssfshop.com/example/40624.jpg",
+          "https://img.ssfshop.com/example/96839.jpg"
+        ],
+        "position": 4
+      }
+    ],
+    "sourceKind": "search",
+    "sourceLabel": "Example source label",
     "position": 8,
-    "listName": "https://www.ssfshop.com/example/95584",
+    "listName": "Example list name",
     "detailFetched": true,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

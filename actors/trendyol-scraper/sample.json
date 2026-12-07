@@ -13,20 +13,20 @@
       "name": "Example name"
     },
     "price": {
-      "current": 81376.36,
-      "original": 80510.66,
+      "current": 986524,
+      "original": 524223,
       "recommendedRetail": null,
       "discountPercent": 0,
       "currency": "TRY"
     },
     "rating": {
-      "score": 3.98,
+      "score": 3.99,
       "totalRatings": 775,
       "totalComments": 702,
       "breakdown": null
     },
     "seller": {
-      "id": 425,
+      "id": 419825,
       "name": "Example name"
     },
     "image": "https://cdn.dsmcdn.com/example/21479.jpg",
@@ -36,13 +36,13 @@
     ],
     "stock": null,
     "inStock": true,
-    "boutiqueId": 736495,
-    "campaignId": 421555,
+    "boutiqueId": 25,
+    "campaignId": 85,
     "listingId": "id41061362",
     "itemNumber": 5685868933,
     "variantValue": "Example variant value",
     "variantId": "Example variant id",
-    "freeCargo": false,
+    "freeCargo": true,
     "fastDelivery": false,
     "officialSeller": true,
     "sameDayShipping": false,
@@ -57,7 +57,14 @@
     "stripBadge": null,
     "promotions": [],
     "stamps": {},
-    "badges": [],
+    "badges": [
+      {
+        "type": "FREE_CARGO",
+        "title": "Example title",
+        "icon": "https://cdn.dsmcdn.com/example/20256.jpg",
+        "color": "Example color"
+      }
+    ],
     "socialProof": [
       {
         "key": "Example key",

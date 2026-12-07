@@ -19,26 +19,91 @@
     "originalPrice": 497,
     "onSale": true,
     "discountPercent": 21.07,
-    "brand": null,
+    "brand": "Nokia",
     "imageUrl": "https://cdn.example.com/example/87350.jpg",
     "hasGenius": true,
     "isMarketplace": false,
-    "description": null,
-    "manufacturer": null,
-    "sku": null,
-    "mpn": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "manufacturer": "Example manufacturer",
+    "sku": "d0k1j1ybm",
+    "mpn": "sp06z73z3371y",
     "ean": null,
-    "itemCondition": null,
-    "keywords": [],
-    "badges": [],
-    "breadcrumbUrls": [],
-    "imageUrls": [],
-    "inStock": null,
-    "sellerName": null,
-    "sellerId": null,
-    "sellerSef": null,
-    "sellerRating": null,
-    "sellerPositiveShare": null,
-    "vendorType": null
+    "itemCondition": "NewCondition",
+    "keywords": [
+      "telefon",
+      "mobil"
+    ],
+    "badges": [
+      "badge-genius",
+      "badge-discount"
+    ],
+    "breadcrumbUrls": [
+      "https://www.emag.ro/example/34896",
+      "https://www.emag.ro/example/37664"
+    ],
+    "imageUrls": [
+      "https://cdn.example.com/example/37154.jpg",
+      "https://cdn.example.com/example/45658.jpg"
+    ],
+    "inStock": true,
+    "sellerName": "Example seller name",
+    "sellerId": 3650,
+    "sellerSef": "Example seller sef",
+    "sellerRating": 4.51,
+    "sellerPositiveShare": 41,
+    "vendorType": 1
+  },
+  {
+    "recordId": "Example record id",
+    "rowType": "product",
+    "store": "ro",
+    "pnk": "DTHYVBMBM",
+    "productId": "17860116",
+    "offerId": "71095310",
+    "url": "https://www.emag.ro/example/2312",
+    "title": "Example title",
+    "position": 3,
+    "searchTerm": "telefon",
+    "categoryId": "20",
+    "category": "Example category",
+    "categoryTrail": "Example category trail: mock text standing in for the real value. Same field and type, made-up content.",
+    "price": 65,
+    "priceText": "Example price text",
+    "currency": "Lei",
+    "originalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "brand": "Nokia",
+    "imageUrl": "https://cdn.example.com/example/16918.jpg",
+    "hasGenius": true,
+    "isMarketplace": false,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "manufacturer": "Example manufacturer",
+    "sku": "DTHYVBMBM",
+    "mpn": "kxg2300751",
+    "ean": null,
+    "itemCondition": "NewCondition",
+    "keywords": [
+      "telefon",
+      "mobil"
+    ],
+    "badges": [
+      "badge-genius"
+    ],
+    "breadcrumbUrls": [
+      "https://www.emag.ro/example/825",
+      "https://www.emag.ro/example/28645"
+    ],
+    "imageUrls": [
+      "https://cdn.example.com/example/20375.jpg",
+      "https://cdn.example.com/example/26994.jpg"
+    ],
+    "inStock": true,
+    "sellerName": "Example seller name",
+    "sellerId": 1362,
+    "sellerSef": "Example seller sef",
+    "sellerRating": 3,
+    "sellerPositiveShare": 28,
+    "vendorType": 6
   }
 ]

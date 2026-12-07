@@ -1,4 +1,4 @@
-"""Yahoo Auctions Japan Scraper: minimal example. Docs: https://apify.com/abotapi/yahoo-co-jp-scraper
+"""Yahoo Japan Scraper: minimal example. Docs: https://apify.com/abotapi/yahoo-co-jp-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -12,6 +12,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 
 run = client.actor("abotapi/yahoo-co-jp-scraper").call(
     run_input={
+        "vertical": "auctions",
         "mode": "search",
         "searchTerms": ["nintendo switch"],
         "auctionStatus": "open",

@@ -21,23 +21,21 @@
         "seats": 6,
         "stops": 0,
         "airlines": [
-          "AA",
-          "BA"
+          "AA"
         ]
       },
       "premium": {
         "miles": 23509,
-        "taxes": 437.47,
+        "taxes": 4.59,
         "seats": 6,
         "stops": 0,
         "airlines": [
-          "AA",
-          "BA"
+          "AA"
         ]
       },
       "business": {
         "miles": 23509,
-        "taxes": 601.47,
+        "taxes": 82,
         "seats": 6,
         "stops": 0,
         "airlines": [
@@ -54,25 +52,23 @@
       "seats": 6,
       "stops": 0,
       "airlineCodes": [
-        "AA",
-        "BA"
+        "AA"
       ],
       "available": true
     },
     "premiumEconomy": {
       "miles": 23509,
-      "tax": 586.85,
+      "tax": 6.16,
       "seats": 6,
       "stops": 0,
       "airlineCodes": [
-        "AA",
-        "BA"
+        "AA"
       ],
       "available": true
     },
     "business": {
       "miles": 23509,
-      "tax": 806.85,
+      "tax": 80,
       "seats": 6,
       "stops": 0,
       "airlineCodes": [

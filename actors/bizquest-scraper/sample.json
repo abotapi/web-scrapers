@@ -9,8 +9,8 @@
     "images": [
       "https://images.bizquest.com/example/96136.jpg"
     ],
-    "askingPrice": 99407,
-    "cashFlow": null,
+    "askingPrice": 189407,
+    "cashFlow": 457763,
     "ebitda": null,
     "leaseRateDuration": 32,
     "leaseRatePerSquareFoot": null,
@@ -42,12 +42,12 @@
     "isFranchise": false,
     "categoryDetails": null,
     "brokerName": "Example broker name",
-    "brokerCompany": "Example broker company",
+    "brokerCompany": null,
     "brokerPhone": "+1 555 0100",
-    "tpnPhone": "+1 555 0100",
+    "tpnPhone": null,
     "tpnPhoneExt": null,
-    "brokerPhoto": "https://images.bizquest.com/example/16997.jpg",
-    "brokerProfileUrl": "Example broker profile url",
+    "brokerPhoto": null,
+    "brokerProfileUrl": null,
     "brokerCertifications": null,
     "contactInfo": {
       "contactInfoPersonId": 9835645,
@@ -55,16 +55,16 @@
       "contactPhoneNumber": {
         "telephone": "+1 555 0100",
         "phoneCountryCode": null,
-        "tpnPhone": "+1 555 0100",
-        "tpnPhoneExt": ""
+        "tpnPhone": null,
+        "tpnPhoneExt": null
       },
-      "contactPhoto": "https://images.bizquest.com/example/21529.jpg",
-      "brokerCompany": "Example broker company",
-      "brokerProfileUrl": "Example broker profile url"
+      "contactPhoto": null,
+      "brokerCompany": null,
+      "brokerProfileUrl": null
     },
     "hotProperty": false,
-    "recentlyAdded": false,
-    "recentlyUpdated": true,
+    "recentlyAdded": true,
+    "recentlyUpdated": false,
     "listingPriceReduced": false,
     "adLevelId": 3
   }

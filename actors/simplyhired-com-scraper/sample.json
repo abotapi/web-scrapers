@@ -1,32 +1,35 @@
 [
   {
-    "id": "d3euwqaqzsfgzdhlgml27klcyxnbgtfz7xkx5j-uh1kp4fcibcjdsg",
+    "id": "iyyt9rp3o8qsn6lvuykfcslipjo3so9ujeetzf3ud_ly_urhb1cyjq",
     "url": "https://www.simplyhired.com/example/1985",
     "title": "Example title",
     "displayTitle": "Example display title",
     "normalizedTitle": "Example normalized title",
     "company": "Example company",
-    "companyRating": null,
+    "companyRating": 4.51,
     "companyPageUrl": null,
-    "employerLogoUrl": null,
+    "employerLogoUrl": "https://d2q79iu7y748jz.cloudfront.net/example/77690.jpg",
     "employerHomepage": null,
     "location": "Example location",
-    "formattedLocation": "Remote",
-    "city": "Remote",
-    "state": null,
-    "latitude": 95,
-    "longitude": -74,
+    "formattedLocation": "Example formatted location",
+    "city": "Casper",
+    "state": "WY",
+    "latitude": 40.72,
+    "longitude": -110.57,
     "country": "us",
     "jobTypes": [
+      "Part-time",
       "Full-time"
     ],
     "workSettings": [],
-    "remoteAttributes": [],
+    "remoteAttributes": [
+      "Example remote attributes"
+    ],
     "salary": "Example salary",
-    "salaryMin": 161682,
-    "salaryMax": 345333,
+    "salaryMin": 42,
+    "salaryMax": 633,
     "salaryCurrency": "USD",
-    "salaryPeriod": "year",
+    "salaryPeriod": "hour",
     "compensation": null,
     "snippet": "Example snippet: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
@@ -40,7 +43,6 @@
       "Example qualifications"
     ],
     "benefits": [
-      "Example benefits",
       "Example benefits"
     ],
     "skillsAll": [
@@ -52,7 +54,7 @@
     "dateOnIndeed": 1298711750719,
     "applyUrl": "https://www.simplyhired.com/example/53111",
     "mobileApplyUrl": "https://www.simplyhired.com/example/25721",
-    "indeedApply": false,
+    "indeedApply": true,
     "sponsored": true
   }
 ]

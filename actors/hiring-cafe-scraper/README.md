@@ -92,19 +92,19 @@ Full details on the [scraper page](https://apify.com/abotapi/hiring-cafe-scraper
 | `company_website` | string |
 | `company_tagline` | string |
 | `company_industry` | string |
-| `min_years_experience` | integer |
-| `education_required` | list |
-| `technical_tools` | list |
+| `salary_transparent` | boolean |
+| `salary_min` | integer |
+| `salary_max` | integer |
+| `salary_frequency` | string |
 | `languages` | list |
 | `security_clearance` | string |
+| `schedule` | list |
 | `physical_requirements` | object |
 | `company_employees` | integer |
 | `company_founded` | integer |
 | `company_hq_country` | string |
 | `company_funding` | object |
-| `company_stock` | object |
 | `views_on_site` | integer |
-| `workplace_cities` | list |
 
 ---
 

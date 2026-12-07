@@ -36,7 +36,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~shein-product-scraper/run
 | `categories` | array | Categories |
 | `maxItems` | integer | Maximum products |
 | `maxPages` | integer | Maximum listing pages per URL |
-| `enableLegacyBrowserLane` | boolean | Enable legacy browser lane |
+| `enableLegacyBrowserLane` | boolean | Retired option (no effect) |
 | `proxy` | object | Connection |
 
 `*` required
@@ -57,9 +57,9 @@ Full details on the [scraper page](https://apify.com/abotapi/shein-product-scrap
 | `category` | string |
 | `categoryId` | string |
 | `price` | float |
-| `originalPrice` | null |
-| `discountPercent` | null |
-| `discountAmount` | null |
+| `originalPrice` | float |
+| `discountPercent` | integer |
+| `discountAmount` | float |
 | `isOnSale` | boolean |
 | `currency` | string |
 | `priceUsd` | float |
@@ -76,14 +76,14 @@ Full details on the [scraper page](https://apify.com/abotapi/shein-product-scrap
 | `images` | list |
 | `scrapedAt` | string |
 | `priceFormatted` | string |
-| `originalPriceFormatted` | null |
+| `originalPriceFormatted` | string |
 | `currencyCode` | string |
 | `country` | string |
 | `estimatedPrice` | null |
-| `reviewsCountText` | null |
+| `reviewsCountText` | string |
 | `fit` | object |
 | `soldCountText` | string |
-| `rankLabel` | string |
+| `rankLabel` | null |
 | `badges` | list |
 | `dealEndsAt` | null |
 | `promotions` | list |

@@ -32,7 +32,7 @@
     "pointCount": 52,
     "pointBaseMultiplier": 8,
     "pointItemMultiplier": 3,
-    "pointShopMultiplier": null,
+    "pointShopMultiplier": 26,
     "pointDealMultiplier": null,
     "isSuperDeal": false,
     "isSponsored": true,

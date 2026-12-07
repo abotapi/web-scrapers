@@ -73,7 +73,6 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-my-scr
 | `is_developer_listing` | boolean |
 | `agent_name` | string |
 | `agent_id` | integer |
-| `agent_license` | string |
 | `state` | string |
 | `region` | string |
 | `city` | string |
@@ -94,7 +93,8 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-my-scr
 | `nearby_mrts` | list |
 | `nearby_schools` | list |
 | `facilities` | list |
-| `amenities` | list |
+| `images_full` | list |
+| `property_type_text` | string |
 
 ---
 

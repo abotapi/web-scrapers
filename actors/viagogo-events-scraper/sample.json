@@ -2,9 +2,9 @@
   {
     "kind": "event",
     "recordId": "id18077924",
-    "eventId": "516654031",
+    "eventId": "526467067",
     "url": "https://www.viagogo.com/example/42331",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "dayOfWeek": "Example day of week",
     "formattedDate": "Example formatted date",
     "formattedTime": "Example formatted time",
@@ -15,22 +15,21 @@
     "isTbd": false,
     "isMultidayEvent": false,
     "isParkingEvent": false,
-    "venueTimeZoneOffsetHours": 5,
     "eventState": 2,
     "hasListings": false,
     "allowPublicPurchase": true,
     "isUnderHundred": false,
     "venueId": 48944,
     "venueName": "Example venue name",
-    "venueCity": "Nienburg",
+    "venueCity": "Birmingham",
     "venueLocation": "Example venue location",
-    "countryCode": "DE",
+    "countryCode": "GB",
     "countryName": "Example country name",
     "searchKeyword": "Example search keyword",
     "raw": {
       "eventId": 441661088,
       "indexName": "id78649415",
-      "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+      "name": "Example name",
       "url": "https://www.viagogo.com/example/42331",
       "dayOfWeek": "Example day of week",
       "formattedDate": "Example formatted date",
@@ -45,14 +44,13 @@
       "venueName": "Example venue name",
       "allowPublicPurchase": true,
       "formattedVenueLocation": "Example formatted venue location",
-      "countryCode": "DE",
+      "countryCode": "GB",
       "hasActiveListings": false,
-      "venueCity": "Nienburg",
+      "venueCity": "Birmingham",
       "isParkingEvent": false,
       "countryName": "Example country name",
       "eventMetadata": {
         "common": {
-          "venueTimeZoneOffset": "9386012",
           "eventStartDateTime": 8839682435643
         }
       },
@@ -74,17 +72,16 @@
     "notificationModalContent": {
       "hasValue": true,
       "eventGridItemMessage": "Example event grid item message",
-      "notificationModalFormContent": "Example notification modal form content: mock text standing in for the real value. Same field and type, made-up content.",
+      "notificationModalFormContent": "Example notification modal form content",
       "notificationModalConfirmationContent": "Example notification modal confirmation content",
       "featureTrackingKey": "id91884695"
     },
     "isFavorite": false,
     "aggregateFavorites": 0,
-    "userDistanceFromVenue": "4875448.8775",
+    "userDistanceFromVenue": "3135827.4857",
     "isRefetchedGlobalEvent": false,
     "eventMetadata": {
       "common": {
-        "venueTimeZoneOffset": "9386012",
         "eventStartDateTime": 8839682435643
       }
     }

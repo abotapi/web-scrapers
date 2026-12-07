@@ -85,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jobkorea-job-scrape
 | `nearbySubway` | null |
 | `workSchedule` | object |
 | `applyChannels` | list |
-| `hrContactName` | string |
+| `hrContactName` | null |
 | `hrContactDepartment` | null |
 
 ---

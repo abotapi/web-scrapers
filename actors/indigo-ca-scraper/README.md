@@ -76,7 +76,7 @@ Full details on the [scraper page](https://apify.com/abotapi/indigo-ca-scraper?u
 | `isbn10` | string |
 | `upc` | string |
 | `sku` | string |
-| `price` | float |
+| `price` | integer |
 | `compareAtPrice` | null |
 | `currency` | string |
 | `availability` | string |

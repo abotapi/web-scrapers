@@ -67,27 +67,27 @@ Full details on the [scraper page](https://apify.com/abotapi/emag-com-scraper?ut
 | `originalPrice` | integer |
 | `onSale` | boolean |
 | `discountPercent` | float |
-| `brand` | null |
+| `brand` | string |
 | `imageUrl` | string |
 | `hasGenius` | boolean |
 | `isMarketplace` | boolean |
-| `description` | null |
-| `manufacturer` | null |
-| `sku` | null |
-| `mpn` | null |
+| `description` | string |
+| `manufacturer` | string |
+| `sku` | string |
+| `mpn` | string |
 | `ean` | null |
-| `itemCondition` | null |
+| `itemCondition` | string |
 | `keywords` | list |
 | `badges` | list |
 | `breadcrumbUrls` | list |
 | `imageUrls` | list |
-| `inStock` | null |
-| `sellerName` | null |
-| `sellerId` | null |
-| `sellerSef` | null |
-| `sellerRating` | null |
-| `sellerPositiveShare` | null |
-| `vendorType` | null |
+| `inStock` | boolean |
+| `sellerName` | string |
+| `sellerId` | integer |
+| `sellerSef` | string |
+| `sellerRating` | float |
+| `sellerPositiveShare` | integer |
+| `vendorType` | integer |
 
 ---
 

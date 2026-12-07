@@ -1,6 +1,6 @@
 [
   {
-    "id": "70437919",
+    "id": "29782220",
     "name": "Example name",
     "url": "https://www.zomato.com/example/58440",
     "cuisines": [
@@ -16,33 +16,27 @@
     "costForTwoText": "Example cost for two text",
     "costText": "Example cost text",
     "rating": {
-      "aggregate": 6,
-      "text": "5.8",
+      "aggregate": 4.68,
+      "text": "4.4",
       "subtitle": "Example subtitle",
       "votes": 4181,
-      "color": "2ba375"
+      "color": "1acd44"
     },
     "ratingsByVertical": {
       "DINING": {
-        "rating": 8,
-        "reviewCount": 1758,
+        "rating": 3.33,
+        "reviewCount": 858,
         "subtitle": "DINING"
       },
       "DELIVERY": {
-        "rating": 4.31,
-        "reviewCount": null,
+        "rating": 4.21,
+        "reviewCount": 1758,
         "subtitle": "DELIVERY"
       }
     },
     "timing": {
-      "text": null,
-      "isOpenNow": null,
-      "description": [
-        {
-          "timing": "Example timing",
-          "days": "Example days"
-        }
-      ]
+      "text": "",
+      "color": ""
     },
     "thumbnail": "https://b.zmtcdn.com/example/78564.jpg",
     "deliveryTime": "Example delivery time",
@@ -54,27 +48,57 @@
     "promoOffer": "",
     "hasPromo": true,
     "source": "search",
-    "detailScraped": true,
-    "statusText": "Example status text",
-    "isDeliveryOnly": false,
-    "isPermanentlyClosed": false,
-    "isTemporarilyClosed": false,
-    "isOpeningSoon": 0,
-    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
-    "city": "Example city",
-    "cityId": 5,
-    "country": "India",
-    "zipcode": "",
-    "latitude": 25.19,
-    "longitude": 54.83,
-    "mapImageUrl": "https://maps.zomato.com/example/64868.jpg",
-    "isDarkKitchen": false,
-    "phones": [
-      "+1 555 0100",
-      "+1 555 0100"
+    "detailScraped": false
+  },
+  {
+    "id": "702",
+    "name": "Example name",
+    "url": "https://www.zomato.com/example/44346",
+    "cuisines": [
+      "Example cuisines",
+      "Example cuisines"
     ],
-    "chainName": "Example chain name",
-    "chainUrl": "https://www.zomato.com/example/26370",
-    "establishments": null
+    "cuisineString": "Example cuisine string",
+    "locality": {
+      "name": "Example name",
+      "address": "Example address",
+      "localityUrl": "Example locality url"
+    },
+    "costForTwoText": "Example cost for two text",
+    "costText": "Example cost text",
+    "rating": {
+      "aggregate": 3.98,
+      "text": "1.9",
+      "subtitle": "Example subtitle",
+      "votes": null,
+      "color": "6ba864"
+    },
+    "ratingsByVertical": {
+      "DINING": {
+        "rating": 3.84,
+        "reviewCount": 689,
+        "subtitle": "DINING"
+      },
+      "DELIVERY": {
+        "rating": 4.44,
+        "reviewCount": null,
+        "subtitle": "DELIVERY"
+      }
+    },
+    "timing": {
+      "text": "",
+      "color": ""
+    },
+    "thumbnail": "https://b.zmtcdn.com/example/73202.jpg",
+    "deliveryTime": "Example delivery time",
+    "hasOnlineOrdering": true,
+    "isServiceable": true,
+    "hasGold": null,
+    "distance": "Example distance",
+    "isPromoted": false,
+    "promoOffer": "",
+    "hasPromo": false,
+    "source": "search",
+    "detailScraped": false
   }
 ]

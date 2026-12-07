@@ -1,6 +1,6 @@
 [
   {
-    "rowId": "62669646",
+    "rowId": "82879306",
     "recordType": "event",
     "eventId": 43978575,
     "url": "https://fon.bet/example/88393",
@@ -9,7 +9,7 @@
     "tournamentName": "Example tournament name",
     "startTimeIso": "2026-01-15T10:00:00Z",
     "isLive": true,
-    "oddsCount": 79,
+    "oddsCount": 7,
     "subEventCount": 0,
     "sport": {
       "id": 3,
@@ -21,11 +21,11 @@
     "tournament": {
       "id": 64695,
       "name": "Example name",
-      "tournamentInfoId": null,
-      "caption": null,
+      "tournamentInfoId": 990,
+      "caption": "Example caption",
       "icon": null,
       "sportCategoryId": null,
-      "geoCategoryId": 669,
+      "geoCategoryId": 39,
       "regionId": 935
     },
     "event": {
@@ -52,31 +52,31 @@
       ],
       "matchOfTheDay": false,
       "willStartSoon": false,
-      "statisticsTypes": null,
-      "state": "blocked",
+      "statisticsTypes": "Example statistics types",
+      "state": null,
       "info": null,
       "url": "https://fon.bet/example/88393"
     },
     "live": {
-      "timer": "86:89",
+      "timer": "07:40",
       "timerSeconds": 7104,
       "scoreFunction": "Example score function",
-      "scoreComment": "(3-4)",
+      "scoreComment": "(2-1)",
       "scores": [
         [
           {
-            "c1": "8",
-            "c2": "8"
+            "c1": "6",
+            "c2": "1"
           }
         ],
         [
           {
-            "c1": "3",
-            "c2": "7",
+            "c1": "8",
+            "c2": "2",
             "title": "Example title"
           },
           {
-            "c1": "4",
+            "c1": "2",
             "c2": "5",
             "title": "Example title"
           }
@@ -89,259 +89,36 @@
       "scoreCommentHead": null,
       "scoreCommentTail": null,
       "tvLink": null,
-      "score1": 6,
+      "score1": 0,
       "score2": 4
     },
     "odds": [
       {
         "eventId": 43978575,
         "factorId": 445,
-        "value": 8,
-        "param": -906,
-        "paramText": "-6.0",
+        "value": 5.54,
+        "param": 906,
+        "paramText": "+2.4",
         "marketName": "Example market name",
         "outcome": "0",
-        "countAll": 71,
+        "countAll": 8,
         "isMain": true
       },
       {
         "eventId": 62941397,
         "factorId": 814,
-        "value": 1.38,
-        "param": 496,
-        "paramText": "+2.5",
+        "value": 0.83,
+        "param": -496,
+        "paramText": "-9.7",
         "marketName": "Example market name",
         "outcome": "1",
-        "countAll": 51,
+        "countAll": 6,
         "isMain": true
       }
     ],
     "subEvents": [],
     "publicPromos": [
       "6"
-    ],
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "changeType": null,
-    "changedFields": null,
-    "firstSeenAt": null,
-    "lastSeenAt": null,
-    "expiredAt": null
-  },
-  {
-    "rowId": "53693756",
-    "recordType": "event",
-    "eventId": 49419193,
-    "url": "https://fon.bet/example/62871",
-    "title": "Example title",
-    "sportName": "Example sport name",
-    "tournamentName": "Example tournament name",
-    "startTimeIso": "2026-01-15T10:00:00Z",
-    "isLive": true,
-    "oddsCount": 804,
-    "subEventCount": 4,
-    "sport": {
-      "id": 5,
-      "parentId": null,
-      "kind": "sport",
-      "name": "Example name",
-      "alias": "football"
-    },
-    "tournament": {
-      "id": 23954,
-      "name": "Example name",
-      "tournamentInfoId": 625,
-      "caption": "Example caption",
-      "icon": "Example icon",
-      "sportCategoryId": null,
-      "geoCategoryId": 137,
-      "regionId": 315
-    },
-    "event": {
-      "id": 77873954,
-      "parentId": null,
-      "level": 2,
-      "num": 52891,
-      "sportId": 92795,
-      "kind": 7,
-      "rootKind": 6,
-      "team1Id": 338375,
-      "team2Id": 880823,
-      "team1": "Example team1",
-      "team2": "Example team2",
-      "team1RegionId": null,
-      "team2RegionId": null,
-      "name": "",
-      "startTime": 5545573987,
-      "place": "live",
-      "priority": 5,
-      "hasPromos": [],
-      "tv": [
-        8,
-        5
-      ],
-      "matchOfTheDay": false,
-      "willStartSoon": false,
-      "statisticsTypes": "Example statistics types",
-      "state": null,
-      "info": null,
-      "url": "https://fon.bet/example/62871"
-    },
-    "live": {
-      "timer": "93:90",
-      "timerSeconds": 5116,
-      "scoreFunction": "Example score function",
-      "scoreComment": "(7-0)",
-      "scores": [
-        [
-          {
-            "c1": "0",
-            "c2": "2"
-          }
-        ],
-        [
-          {
-            "c1": "4",
-            "c2": "6",
-            "title": "Example title"
-          },
-          {
-            "c1": "8",
-            "c2": "8",
-            "title": "Example title"
-          }
-        ]
-      ],
-      "liveDelay": 1,
-      "timerDirection": 4,
-      "finished": null,
-      "subscores": [
-        {
-          "kindId": "759660",
-          "kindName": "Example kind name",
-          "alias": "Example alias",
-          "c1": "0",
-          "c2": "5",
-          "comment": "(2-8 0-7)"
-        },
-        {
-          "kindId": "382987",
-          "kindName": "Example kind name",
-          "alias": "Example alias",
-          "c1": "8",
-          "c2": "0",
-          "comment": "(2-4)"
-        }
-      ],
-      "scoreCommentHead": null,
-      "scoreCommentTail": null,
-      "tvLink": null,
-      "score1": 3,
-      "score2": 0
-    },
-    "odds": [
-      {
-        "eventId": 49419193,
-        "factorId": 147,
-        "value": 2.2,
-        "param": null,
-        "paramText": null,
-        "marketName": "Example market name",
-        "outcome": "Example outcome",
-        "countAll": 566,
-        "isMain": false
-      },
-      {
-        "eventId": 82540855,
-        "factorId": 512,
-        "value": 1.9,
-        "param": null,
-        "paramText": null,
-        "marketName": "Example market name",
-        "outcome": "Example outcome",
-        "countAll": 783,
-        "isMain": false
-      }
-    ],
-    "subEvents": [
-      {
-        "id": 77873954,
-        "parentId": 71187359,
-        "level": 2,
-        "num": 52891,
-        "kind": 557881,
-        "rootKind": 157677,
-        "name": "Example name",
-        "startTime": 5545573987,
-        "priority": 5,
-        "place": "live",
-        "sportId": 92795,
-        "state": null,
-        "odds": [
-          {
-            "eventId": 49419193,
-            "factorId": 147,
-            "value": 1.94,
-            "param": null,
-            "paramText": null,
-            "marketName": "Example market name",
-            "outcome": "Example outcome",
-            "countAll": 26,
-            "isMain": false
-          },
-          {
-            "eventId": 82540855,
-            "factorId": 512,
-            "value": 2.13,
-            "param": null,
-            "paramText": null,
-            "marketName": "Example market name",
-            "outcome": "Example outcome",
-            "countAll": 63,
-            "isMain": false
-          }
-        ]
-      },
-      {
-        "id": 55296528,
-        "parentId": 38517092,
-        "level": 9,
-        "num": 69686,
-        "kind": 586148,
-        "rootKind": 271235,
-        "name": "Example name",
-        "startTime": 4141464012,
-        "priority": 5,
-        "place": "live",
-        "sportId": 11310,
-        "state": null,
-        "odds": [
-          {
-            "eventId": 82540855,
-            "factorId": 512,
-            "value": 9.77,
-            "param": 0,
-            "paramText": "1",
-            "marketName": "Example market name",
-            "outcome": "9",
-            "countAll": 63,
-            "isMain": true
-          },
-          {
-            "eventId": 79792418,
-            "factorId": 947,
-            "value": 0.75,
-            "param": 0,
-            "paramText": "8",
-            "marketName": "Example market name",
-            "outcome": "8",
-            "countAll": 49,
-            "isMain": true
-          }
-        ]
-      }
-    ],
-    "publicPromos": [
-      "2"
     ],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "changeType": null,

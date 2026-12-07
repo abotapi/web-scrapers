@@ -9,7 +9,7 @@
     "shortDescription": null,
     "imageUrl": "https://i5.walmartimages.com/example/99777.jpg",
     "price": 865,
-    "wasPrice": null,
+    "wasPrice": 271,
     "priceRangeLow": 216,
     "priceRangeHigh": null,
     "currency": "USD",
@@ -44,7 +44,7 @@
     "priceInfo": {
       "price": 865,
       "priceDisplay": "Example price display",
-      "wasPrice": null,
+      "wasPrice": 271,
       "unitPrice": null
     }
   }

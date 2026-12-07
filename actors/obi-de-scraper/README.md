@@ -67,10 +67,10 @@ Full details on the [scraper page](https://apify.com/abotapi/obi-de-scraper?utm_
 | `url` | string |
 | `price` | float |
 | `currency` | string |
-| `originalPrice` | null |
-| `originalPriceType` | null |
-| `discountAmount` | null |
-| `discountPercent` | null |
+| `originalPrice` | float |
+| `originalPriceType` | string |
+| `discountAmount` | float |
+| `discountPercent` | integer |
 | `isOnSpecial` | boolean |
 | `unitPrice` | null |
 | `unitPriceUnit` | null |

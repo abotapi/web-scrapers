@@ -1,49 +1,49 @@
 [
   {
     "recordType": "series",
-    "collection_id": "5286540516213130688",
+    "collection_id": "3978333127134994670",
     "title": "Example title",
-    "cover_url": "https://p19-common-sign.tiktokcdn.com/example/98614",
+    "cover_url": "https://p16-common-sign.tiktokcdn.com/example/98614",
     "cover_uri": "Example cover_uri",
     "cover_width": 235,
     "cover_height": 658,
     "episode_count": 52,
-    "watched_count": 413446281,
+    "watched_count": 53446281,
     "categories": [
       "CEO",
-      "Workplace"
+      "Example categories"
     ],
     "theme_tags": [
       "CEO",
-      "Workplace"
+      "Example theme_tags"
     ],
     "theme_tag_ids": [
       "6525033796346331821",
-      "5948975592387078612"
+      "2064048492203836072"
     ],
     "category": 6,
     "is_limited_free": true,
     "is_safety_selected": false,
     "label_hot": true,
     "label_new": false,
-    "language_code": "pt",
+    "language_code": "en",
     "scene": 4,
     "category_filters": [
       {
-        "category_id": "6085647214636614302",
+        "category_id": "7878300609627835757",
         "name": "Example name",
         "name_en": "Example name_en"
       }
     ],
     "keyword": "CEO",
-    "video_id": "2761492102722494281",
-    "creator_id": "8671463823544266957",
+    "video_id": "2272953495891304596",
+    "creator_id": "6314635677463882030",
     "short_cut_num": 52,
     "episodes": [
       {
         "episode_number": 5,
         "sequence_id": 4,
-        "video_id": "2761492102722494281",
+        "video_id": "2272953495891304596",
         "is_intro": false,
         "is_paid": false,
         "is_limited_free": true,
@@ -52,7 +52,7 @@
       {
         "episode_number": 7,
         "sequence_id": 9,
-        "video_id": "4571038611697918922",
+        "video_id": "4263550500643957633",
         "is_intro": false,
         "is_paid": false,
         "is_limited_free": true,

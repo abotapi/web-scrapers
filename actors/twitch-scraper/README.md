@@ -27,7 +27,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~twitch-scraper/run-sync-g
 | `mode` * | string | Mode |
 | `channels` | array | Channel logins |
 | `clipPeriod` | string | Clips period (clips mode) |
-| `gameSlug` | string | Game slug |
+| `gameSlug` | string | Game or category |
 | `streamSort` | string | Stream sort |
 | `searchQuery` | string | Search query |
 | `keywords` | array | Keywords (multi-query search) |
@@ -81,20 +81,15 @@ Full details on the [scraper page](https://apify.com/abotapi/twitch-scraper?utm_
 | `lastBroadcastTitle` | string |
 | `lastBroadcastStartedAt` | string |
 | `lastBroadcastGameName` | string |
-| `socialMedias` | list |
+| `socialMedias` | null |
 | `scrapedAt` | string |
 | `channelId` | string |
 | `profileImageURL` | string |
-| `stream` | object |
+| `stream` | null |
 | `latestVideo` | object |
 | `topClip` | object |
 | `nextSchedule` | object |
 | `keyword` | null |
-| `streamId` | string |
-| `title` | string |
-| `viewersCount` | integer |
-| `streamStartedAt` | string |
-| `streamLanguage` | string |
 
 ---
 

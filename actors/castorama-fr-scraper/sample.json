@@ -10,6 +10,7 @@
     "discountAmount": 85,
     "discountPercentage": 10,
     "isOnSpecial": true,
+    "promotionLabel": "Example promotion label",
     "sellerName": "Example seller name",
     "soldByCastorama": true,
     "categoryPath": [
@@ -40,39 +41,63 @@
     ],
     "url": "https://www.castorama.fr/example/76136",
     "image": "https://media.castorama.fr/example/97615.jpg",
-    "specifications": [
-      {
-        "name": "Example name",
-        "value": "Example value"
-      },
-      {
-        "name": "Example name",
-        "value": "Example value"
-      }
-    ],
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "manuals": [
-      {
-        "friendlyName": "Example friendly name",
-        "url": "https://media.castorama.fr/example/76136",
-        "type": "Example type"
-      }
-    ],
-    "manufacturerRaw": {
-      "contactDetails": {
-        "gpsrManufacturerName": "Example gpsr manufacturer name",
-        "gpsr2023FullyCompliant": false
-      },
-      "contentUrls": [],
-      "safetyManuals": [],
-      "warnings": []
-    },
     "searchMode": "search",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "inStock": true,
     "rating": 2,
     "reviewCount": 5,
+    "reviews": []
+  },
+  {
+    "productId": "6228873200959",
+    "ean": "2806537972157",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Nemura",
+    "price": 67.19,
+    "currency": "EUR",
+    "originalPrice": 104.99,
+    "discountAmount": 71,
+    "discountPercentage": 13,
+    "isOnSpecial": true,
+    "promotionLabel": "Example promotion label",
+    "sellerId": "1495",
+    "sellerName": "Example seller name",
+    "soldByCastorama": false,
+    "categoryPath": [
+      {
+        "name": "Example name",
+        "path": "Example path"
+      },
+      {
+        "name": "Example name",
+        "path": "Example path: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    ],
+    "category": "Example category",
+    "categoryNames": [
+      "Example category names",
+      "Example category names"
+    ],
+    "availability": {
+      "status": "Available",
+      "purchasable": true,
+      "homeDelivery": "Example home delivery",
+      "clickAndCollect": false,
+      "inStore": false
+    },
+    "images": [
+      "https://media.castorama.fr/example/66566.jpg",
+      "https://media.castorama.fr/example/6460.jpg"
+    ],
+    "url": "https://www.castorama.fr/example/6866",
+    "image": "https://media.castorama.fr/example/90067.jpg",
+    "searchMode": "search",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "inStock": true,
+    "rating": 5.32,
+    "reviewCount": 1,
     "reviews": []
   }
 ]

@@ -32,13 +32,7 @@
       "Example hashtags",
       "Example hashtags"
     ],
-    "ratingBreakdown": {
-      "1": 75,
-      "2": 7,
-      "3": 5,
-      "4": 24,
-      "5": 5867
-    },
+    "ratingBreakdown": null,
     "variants": [
       {
         "sku": "8695183901",
@@ -83,7 +77,7 @@
     "otherSellersMinPrice": 97563,
     "buyboxSellers": [
       {
-        "sellerId": "1756768",
+        "sellerId": "9778856",
         "name": "Example name",
         "link": "https://www.ozon.ru/example/95958",
         "legalName": null,
@@ -97,10 +91,10 @@
         "authorizedSeller": "Example authorized seller",
         "coverImage": "https://ir.ozone.ru/example/30364.jpg",
         "productLink": "https://www.ozon.ru/example/74682",
-        "productSku": "9759340660"
+        "productSku": "5535218396"
       },
       {
-        "sellerId": "1104489",
+        "sellerId": "0144316",
         "name": "Example name",
         "link": "https://www.ozon.ru/example/85295",
         "legalName": null,
@@ -114,51 +108,10 @@
         "authorizedSeller": "Example authorized seller",
         "coverImage": "https://ir.ozone.ru/example/77078.jpg",
         "productLink": "https://www.ozon.ru/example/51109",
-        "productSku": "6665879124"
+        "productSku": "1578266081"
       }
     ],
-    "reviews": [
-      {
-        "sku": "8630937418",
-        "reviewId": "id72935659",
-        "authorName": "Example author name",
-        "score": 9,
-        "comment": "Example comment: mock text standing in for the real value. Same field and type, made-up content.",
-        "positive": null,
-        "negative": null,
-        "photos": [
-          "https://ir.ozone.ru/example/4651.jpg",
-          "https://ir.ozone.ru/example/97056.jpg"
-        ],
-        "videos": [
-          "https://ir.ozone.ru/example/42162"
-        ],
-        "usefulUp": 19,
-        "usefulDown": 0,
-        "commentsCount": 7,
-        "status": "Example status",
-        "publishedAt": 5004301245
-      },
-      {
-        "sku": "0478017128",
-        "reviewId": "id34185725",
-        "authorName": "Example author name",
-        "score": 6,
-        "comment": "Example comment: mock text standing in for the real value. Same field and type, made-up content.",
-        "positive": null,
-        "negative": null,
-        "photos": [
-          "https://ir.ozone.ru/example/97056.jpg",
-          "https://ir.ozone.ru/example/64413.jpg"
-        ],
-        "videos": [],
-        "usefulUp": 0,
-        "usefulDown": 0,
-        "commentsCount": 0,
-        "status": "Example status",
-        "publishedAt": 7135539384
-      }
-    ],
+    "reviews": [],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "mainImage": "https://ir.ozone.ru/example/90279.jpg",
     "priceString": "Example price string",
@@ -195,28 +148,28 @@
     "questionsCount": 7426
   },
   {
-    "sku": "1176524634",
+    "sku": "5111178502",
     "url": "https://www.ozon.ru/example/56583",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "brand": "Apple",
     "price": 64110,
-    "originalPrice": 722284,
+    "originalPrice": 92284,
     "discountPercent": 73,
     "currency": "RUB",
     "rating": 4.75,
     "reviewCount": 1920,
-    "questionCount": 2673,
+    "questionCount": 873,
     "availability": "Example availability",
     "coverImage": "https://ir.ozone.ru/example/92347.jpg",
     "images": [
       "https://ir.ozone.ru/example/77437.jpg",
       "https://ir.ozone.ru/example/11663.jpg"
     ],
-    "description": null,
+    "description": "Example description",
     "specs": [
       {
         "name": "Example name",
-        "value": "0108004559"
+        "value": "7731653867"
       },
       {
         "name": "Example name",
@@ -227,16 +180,10 @@
       "Example hashtags",
       "Example hashtags"
     ],
-    "ratingBreakdown": {
-      "1": 51,
-      "2": 5,
-      "3": 8,
-      "4": 80,
-      "5": 4039
-    },
+    "ratingBreakdown": null,
     "variants": [
       {
-        "sku": "1176524634",
+        "sku": "1083910236",
         "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
         "price": 64110,
         "aspectName": "Example aspect name",
@@ -245,8 +192,8 @@
         "link": "https://www.ozon.ru/example/94829"
       },
       {
-        "sku": "6282694641",
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "sku": "9519069197",
+        "title": "Example title",
         "price": 64250,
         "aspectName": "Example aspect name",
         "value": "Example value",
@@ -256,9 +203,9 @@
     ],
     "categoryPath": "Example category path",
     "sellerName": "Example seller name",
-    "sellerId": "5659206",
+    "sellerId": "1966526",
     "seller": {
-      "sellerId": "5659206",
+      "sellerId": "1966526",
       "name": "Example name",
       "link": "https://www.ozon.ru/example/94829",
       "legalName": null,
@@ -274,54 +221,35 @@
       "productLink": null,
       "productSku": null
     },
-    "otherSellersCount": 0,
-    "otherSellersMinPrice": null,
-    "buyboxSellers": [],
-    "reviews": [
+    "otherSellersCount": 7,
+    "otherSellersMinPrice": 80151,
+    "buyboxSellers": [
       {
-        "sku": "1176524634",
-        "reviewId": "id75335788",
-        "authorName": "Example author name",
-        "score": 7,
-        "comment": "Example comment: mock text standing in for the real value. Same field and type, made-up content.",
-        "positive": null,
-        "negative": null,
-        "photos": [
-          "https://ir.ozone.ru/example/35379.jpg"
-        ],
-        "videos": [],
-        "usefulUp": 0,
-        "usefulDown": 0,
-        "commentsCount": 0,
-        "status": "Example status",
-        "publishedAt": 5762680990
-      },
-      {
-        "sku": "5305607489",
-        "reviewId": "id81401340",
-        "authorName": "Example author name",
-        "score": 7,
-        "comment": "Example comment",
-        "positive": null,
-        "negative": null,
-        "photos": [
-          "https://ir.ozone.ru/example/82070.jpg"
-        ],
-        "videos": [],
-        "usefulUp": 7,
-        "usefulDown": 0,
-        "commentsCount": 0,
-        "status": "Example status",
-        "publishedAt": 5810382611
+        "sellerId": "3643830",
+        "name": "Example name",
+        "link": "https://www.ozon.ru/example/94829",
+        "legalName": null,
+        "registryNumber": null,
+        "rating": null,
+        "ordersCount": null,
+        "isPremium": false,
+        "price": null,
+        "originalPrice": null,
+        "deliveryText": "Example delivery text",
+        "authorizedSeller": "Example authorized seller",
+        "coverImage": "https://ir.ozone.ru/example/92347.jpg",
+        "productLink": "https://www.ozon.ru/example/86512",
+        "productSku": "6215669987"
       }
     ],
+    "reviews": [],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "mainImage": "https://ir.ozone.ru/example/80605.jpg",
     "priceString": "Example price string",
     "originalPriceString": "Example original price string",
     "videos": [],
     "sellerInfo": {
-      "sellerId": "5659206",
+      "sellerId": "1966526",
       "name": "Example name",
       "link": "https://www.ozon.ru/example/94829",
       "legalName": null,
@@ -340,7 +268,7 @@
     "specifications": [
       {
         "name": "Example name",
-        "value": "0108004559"
+        "value": "7731653867"
       },
       {
         "name": "Example name",
@@ -348,6 +276,6 @@
       }
     ],
     "reviewsCount": 2414,
-    "questionsCount": 2419
+    "questionsCount": 619
   }
 ]

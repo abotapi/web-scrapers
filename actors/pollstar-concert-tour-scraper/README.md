@@ -64,7 +64,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pollstar-concert-to
 | `venueName` | string |
 | `venueUrl` | string |
 | `venueTypes` | list |
-| `venueMarket` | null |
+| `venueMarket` | string |
 | `venueStreet` | string |
 | `venueCity` | string |
 | `venueState` | string |
@@ -73,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pollstar-concert-to
 | `venueCountry` | string |
 | `venueLatitude` | float |
 | `venueLongitude` | float |
-| `venuePhone` | null |
+| `venuePhone` | string |
 | `venueEmail` | null |
 | `venueWebsite` | string |
 | `headlineArtist` | string |

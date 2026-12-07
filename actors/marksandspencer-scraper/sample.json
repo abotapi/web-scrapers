@@ -1,16 +1,16 @@
 [
   {
     "recordType": "product",
-    "id": "p97062462",
-    "productId": "p78959688",
-    "productExternalId": "p13557554",
-    "listingId": "73646030",
+    "id": "p60169340",
+    "productId": "p79072887",
+    "productExternalId": "p86003825",
+    "listingId": "12323384",
     "url": "https://www.marksandspencer.com/example/98453",
     "productUrl": "https://www.marksandspencer.com/example/99922",
     "title": "Example title",
     "name": "Example name",
     "brand": "Autograph",
-    "strokeId": "t473392",
+    "strokeId": "t368258a",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "price": 82,
     "priceDetails": {
@@ -29,44 +29,44 @@
     "previousPrice": null,
     "unitPrice": null,
     "currency": "GBP",
-    "averageRating": 0,
-    "reviewCount": 0,
+    "averageRating": 3.55,
+    "reviewCount": 822,
     "images": [
       "https://assets.digitalcontent.marksandspencer.app/example/75171.jpg",
       "https://assets.digitalcontent.marksandspencer.app/example/63624.jpg"
     ],
     "colours": [
-      "Example colours",
+      "TEAK",
       "BLACK"
     ],
     "sizes": [
       "Example sizes",
-      "Small"
+      "Example sizes"
     ],
     "variants": [
       {
-        "id": "05756325",
+        "id": "99292364",
         "assets": [
           {
             "type": "ALTERNATIVE",
-            "assetId": "sd_79_t05_9726_we_x_ec_5"
+            "assetId": "sd_60_t43_1614a_h8_x_ec_4"
           },
           {
             "type": "ALTERNATIVE",
-            "assetId": "sd_27_t47_2785_we_x_ec_4"
+            "assetId": "sd_10_t29_7855a_h8_x_ec_7"
           }
         ],
         "skus": [
           {
-            "id": "12398553644",
+            "id": "60873776926",
             "inventory": {
               "quantity": 44,
               "quantityOnHand": 94,
               "quantityAdvised": 0
             },
             "size": {
-              "primarySize": "Example primary size",
-              "secondarySize": "",
+              "primarySize": "S",
+              "secondarySize": "Regular",
               "primarySizePosition": "",
               "secondarySizePosition": ""
             },
@@ -74,7 +74,7 @@
             "price": {
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 45,
-              "mfPartnumber": "66346263",
+              "mfPartnumber": "36452692",
               "offerText": "",
               "previousPrice": 0,
               "unitPrice": "",
@@ -88,15 +88,15 @@
             }
           },
           {
-            "id": "23407251164",
+            "id": "29808465985",
             "inventory": {
               "quantity": 543,
               "quantityOnHand": 184,
               "quantityAdvised": 0
             },
             "size": {
-              "primarySize": "Small",
-              "secondarySize": "",
+              "primarySize": "M",
+              "secondarySize": "Regular",
               "primarySizePosition": "",
               "secondarySizePosition": ""
             },
@@ -104,7 +104,7 @@
             "price": {
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 40,
-              "mfPartnumber": "53870696",
+              "mfPartnumber": "32199725",
               "offerText": "",
               "previousPrice": 0,
               "unitPrice": "",
@@ -118,14 +118,14 @@
             }
           }
         ],
-        "colour": "Example colour",
+        "colour": "TEAK",
         "colourSwatchImageUrl": "https://assets.digitalcontent.marksandspencer.app/example/33829.jpg",
-        "colourSwatchAssetId": "sd_43_t04_5772_we_x_ec_26",
-        "exactColourForBeauty": "Example exact colour for beauty",
+        "colourSwatchAssetId": "sd_53_t75_5291a_h7_x_ec_81",
+        "exactColourForBeauty": "Teak",
         "colourSequenceNumber": "",
         "modelDetails": {
           "height": "Example height",
-          "size": "7"
+          "size": "Medium"
         },
         "images": [
           "https://assets.digitalcontent.marksandspencer.app/example/75171.jpg",
@@ -133,28 +133,28 @@
         ]
       },
       {
-        "id": "41591555",
+        "id": "63918158",
         "assets": [
           {
             "type": "ALTERNATIVE",
-            "assetId": "sd_15_t96_1138_y7_x_ec_9"
+            "assetId": "sd_47_t10_9177a_y2_x_ec_9"
           },
           {
             "type": "ALTERNATIVE",
-            "assetId": "sd_84_t64_4814_y0_x_ec_5"
+            "assetId": "sd_63_t14_2805a_y8_x_ec_2"
           }
         ],
         "skus": [
           {
-            "id": "15133824655",
+            "id": "50164621086",
             "inventory": {
-              "quantity": 3,
-              "quantityOnHand": 4,
+              "quantity": 93,
+              "quantityOnHand": 94,
               "quantityAdvised": 0
             },
             "size": {
-              "primarySize": "Example primary size",
-              "secondarySize": "",
+              "primarySize": "S",
+              "secondarySize": "Regular",
               "primarySizePosition": "",
               "secondarySizePosition": ""
             },
@@ -162,7 +162,7 @@
             "price": {
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 40,
-              "mfPartnumber": "30185893",
+              "mfPartnumber": "57182561",
               "offerText": "",
               "previousPrice": 0,
               "unitPrice": "",
@@ -176,15 +176,15 @@
             }
           },
           {
-            "id": "90738564905",
+            "id": "01210622923",
             "inventory": {
-              "quantity": 6,
-              "quantityOnHand": 4,
+              "quantity": 735,
+              "quantityOnHand": 571,
               "quantityAdvised": 0
             },
             "size": {
-              "primarySize": "Small",
-              "secondarySize": "",
+              "primarySize": "M",
+              "secondarySize": "Regular",
               "primarySizePosition": "",
               "secondarySizePosition": ""
             },
@@ -192,7 +192,7 @@
             "price": {
               "currencyPrefix": "Example currency prefix",
               "currentPrice": 77,
-              "mfPartnumber": "39869522",
+              "mfPartnumber": "18425647",
               "offerText": "",
               "previousPrice": 0,
               "unitPrice": "",
@@ -208,12 +208,12 @@
         ],
         "colour": "BLACK",
         "colourSwatchImageUrl": "https://assets.digitalcontent.marksandspencer.app/example/4807.jpg",
-        "colourSwatchAssetId": "sd_40_t64_0921_y9_x_ec_09",
+        "colourSwatchAssetId": "sd_53_t20_4350a_y4_x_ec_09",
         "exactColourForBeauty": "Black",
         "colourSequenceNumber": "",
         "modelDetails": {
           "height": "Example height",
-          "size": "S"
+          "size": "Medium"
         },
         "images": [
           "https://assets.digitalcontent.marksandspencer.app/example/63624.jpg",
@@ -223,8 +223,8 @@
     ],
     "fetchedDetails": true,
     "listingData": {
-      "id": "05756325",
-      "productExternalId": "p13557554",
+      "id": "99292364",
+      "productExternalId": "p86003825",
       "strokeId": "Example stroke id",
       "brand": "Autograph",
       "title": "Example title",
@@ -234,61 +234,61 @@
       "productDefinition": "Example product definition",
       "variants": [
         {
-          "colour": "Example colour",
-          "skuId": "55782514034",
-          "upc": "04747268",
+          "colour": "TEAK",
+          "skuId": "71508744506",
+          "upc": "00601546",
           "size": "Example size",
           "servingSize": null,
-          "partNumber": "44753161447",
+          "partNumber": "79301747845",
           "price": 82,
           "mediaAssets": [
             {
-              "assetId": "sd_79_t05_9726_we_x_ec_5",
+              "assetId": "sd_60_t43_1614a_h8_x_ec_4",
               "isLandscapeImage": false,
               "type": "Alternative"
             },
             {
-              "assetId": "sd_27_t47_2785_we_x_ec_4",
+              "assetId": "sd_10_t29_7855a_h8_x_ec_7",
               "isLandscapeImage": false,
               "type": "Alternative"
             }
           ],
           "swatchAsset": {
-            "assetId": "sd_19_t37_9638_we_x_ec_13",
+            "assetId": "sd_40_t32_0201a_h9_x_ec_81",
             "isLandscapeImage": false,
             "type": "Fabric"
           }
         },
         {
-          "colour": "CONKER",
-          "skuId": "76103885933",
-          "upc": "59461128",
+          "colour": "Example colour",
+          "skuId": "49682319634",
+          "upc": "28663345",
           "size": "Example size",
           "servingSize": null,
-          "partNumber": "16316466584",
+          "partNumber": "42798951828",
           "price": 47,
           "mediaAssets": [
             {
-              "assetId": "sd_03_t30_6237_we_x_ec_3",
+              "assetId": "sd_68_t65_4132a_h9_x_ec_4",
               "isLandscapeImage": false,
               "type": "Alternative"
             },
             {
-              "assetId": "sd_08_t68_0987_we_x_ec_0",
+              "assetId": "sd_39_t85_8213a_h1_x_ec_4",
               "isLandscapeImage": false,
               "type": "Alternative"
             }
           ],
           "swatchAsset": {
-            "assetId": "sd_45_t20_9191_oo_x_ec_05",
+            "assetId": "sd_43_t88_9774a_vh_x_ec_40",
             "isLandscapeImage": false,
             "type": "Fabric"
           }
         }
       ],
       "reviews": {
-        "averageRating": 0,
-        "totalReviewCount": 0
+        "averageRating": 3.55,
+        "totalReviewCount": 659
       },
       "price": {
         "unitPrice": null,
@@ -300,21 +300,14 @@
       },
       "dietaryInformation": [],
       "isRanged": false,
-      "labels": [
-        {
-          "name": "Example name",
-          "values": [
-            "Example values"
-          ]
-        }
-      ],
+      "labels": [],
       "onlineOnly": false,
       "sparksOffers": [
         {
           "loyaltyPromotionCode": "87784"
         },
         {
-          "loyaltyPromotionCode": "72521"
+          "loyaltyPromotionCode": "34195"
         }
       ],
       "stockLevelIndicator": "M"
@@ -330,21 +323,14 @@
     "searchIndex": 9,
     "imageUrl": "https://assets.digitalcontent.marksandspencer.app/example/67448.jpg",
     "dietaryInformation": [],
-    "labels": [
-      {
-        "name": "Example name",
-        "values": [
-          "Example values"
-        ]
-      }
-    ],
+    "labels": [],
     "onlineOnly": false,
     "sparksOffers": [
       {
         "loyaltyPromotionCode": "87784"
       },
       {
-        "loyaltyPromotionCode": "72521"
+        "loyaltyPromotionCode": "34195"
       }
     ],
     "stockLevelIndicator": "M",

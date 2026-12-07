@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~seloger-france-scraper/ru
 | `maxPages` | integer | Max Pages (per location) |
 | `getDetails` | boolean | Get Full Details |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -75,12 +81,14 @@ Full details on the [scraper page](https://apify.com/abotapi/seloger-france-scra
 | `key_facts` | list |
 | `agency_legal_info` | list |
 | `agency_website` | string |
+| `agency_fee_url` | string |
 | `country` | string |
 | `transport` | list |
 | `energy_class` | string |
 | `agent_name` | string |
 | `agent_phone` | string |
 | `agent_address` | string |
+| `is_exclusive` | boolean |
 | `has_3d_visit` | boolean |
 | `is_new` | boolean |
 | `publisher_type` | string |
@@ -89,8 +97,6 @@ Full details on the [scraper page](https://apify.com/abotapi/seloger-france-scra
 | `image_count` | integer |
 | `url` | string |
 | `portal` | string |
-| `created_at` | string |
-| `updated_at` | string |
 
 ---
 

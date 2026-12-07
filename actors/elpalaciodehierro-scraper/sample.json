@@ -5,15 +5,15 @@
     "name": "Example name",
     "brand": "Nautica",
     "url": "https://www.elpalaciodehierro.com/example/79184",
-    "price": 847.79,
+    "price": 706.5,
     "listPrice": 8573,
     "discountPercent": 30,
     "currency": "MXN",
-    "priceMin": 881.37,
-    "priceMax": 847.79,
+    "priceMin": 734.47,
+    "priceMax": 706.5,
     "inStock": true,
     "stockStatus": "IN_STOCK",
-    "stockQuantity": 77,
+    "stockQuantity": 5,
     "gtin": null,
     "sizes": [
       "CH",
@@ -29,7 +29,7 @@
         "size2": null,
         "color": "AZUL",
         "gtin": null,
-        "price": 847.79,
+        "price": 706.5,
         "listPrice": 8573,
         "stockStatus": "IN_STOCK",
         "available": true,
@@ -41,7 +41,7 @@
         "size2": null,
         "color": "AZUL",
         "gtin": null,
-        "price": 747.07,
+        "price": 622.55,
         "listPrice": 6916,
         "stockStatus": "IN_STOCK",
         "available": true,
@@ -57,23 +57,22 @@
     "department": "Example department",
     "categories": [
       "Example categories",
-      "Example categories"
+      "Hombre"
     ],
     "categoryIds": [
-      "7663538451",
-      "768287"
+      "063",
+      "06113"
     ],
     "categoryPaths": [
       {
-        "id": "5109409537",
+        "id": "654",
         "name": "Example name",
         "path": [
-          "HOMBRE",
           "Example path"
         ]
       },
       {
-        "id": "881946",
+        "id": "26860",
         "name": "Example name",
         "path": [
           "Example path",
@@ -98,6 +97,107 @@
     "images": [
       "https://www.elpalaciodehierro.com/example/90530.jpg",
       "https://www.elpalaciodehierro.com/example/94383.jpg"
+    ],
+    "rating": null
+  },
+  {
+    "productId": "58752917",
+    "variantId": "54928287",
+    "name": "Example name",
+    "brand": "Example brand",
+    "url": "https://www.elpalaciodehierro.com/example/13011",
+    "price": 748.46,
+    "listPrice": 4359,
+    "discountPercent": 97,
+    "currency": "MXN",
+    "priceMin": 881.37,
+    "priceMax": 706.5,
+    "inStock": true,
+    "stockStatus": "IN_STOCK",
+    "stockQuantity": 5,
+    "gtin": "0992029903777",
+    "sizes": [
+      "66 0/6",
+      "12"
+    ],
+    "colors": [
+      "MULTICOLOR"
+    ],
+    "variants": [
+      {
+        "variantId": "07673244",
+        "size": "40 6/6",
+        "size2": "2/5",
+        "color": "MULTICOLOR",
+        "gtin": "3051604022726",
+        "price": 748.46,
+        "listPrice": 4359,
+        "stockStatus": "IN_STOCK",
+        "available": true,
+        "url": "https://www.elpalaciodehierro.com/example/13011"
+      },
+      {
+        "variantId": "27776622",
+        "size": "68",
+        "size2": "8/1",
+        "color": "MULTICOLOR",
+        "gtin": "4455754293648",
+        "price": 503.64,
+        "listPrice": 7227,
+        "stockStatus": "IN_STOCK",
+        "available": true,
+        "url": "https://www.elpalaciodehierro.com/example/46257"
+      }
+    ],
+    "gender": "Hombre",
+    "material": "Example material",
+    "fit": "Example fit",
+    "collection": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "division": "CABALLEROS",
+    "department": "Example department",
+    "categories": [
+      "Hombre",
+      "Example categories"
+    ],
+    "categoryIds": [
+      "10969",
+      "776"
+    ],
+    "categoryPaths": [
+      {
+        "id": "12789",
+        "name": "Example name",
+        "path": [
+          "Example path",
+          "Example path"
+        ]
+      },
+      {
+        "id": "430",
+        "name": "Example name",
+        "path": [
+          "Example path"
+        ]
+      }
+    ],
+    "badges": [
+      "Example badges"
+    ],
+    "promotions": [
+      "Example promotions"
+    ],
+    "isOutlet": false,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "isPreorder": false,
+    "backorderAllowed": false,
+    "productType": "master",
+    "imageUrl": "https://www.elpalaciodehierro.com/example/83053.jpg",
+    "images": [
+      "https://www.elpalaciodehierro.com/example/53608.jpg",
+      "https://www.elpalaciodehierro.com/example/62994.jpg"
     ],
     "rating": null
   }

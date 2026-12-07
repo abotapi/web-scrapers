@@ -91,9 +91,9 @@ Full details on the [scraper page](https://apify.com/abotapi/auction-com-scraper
 | `propertyValuation` | null |
 | `startingBid` | integer |
 | `auctionType` | string |
-| `auctionStartDate` | null |
-| `auctionEndDate` | null |
-| `auctionVisibleStartDate` | null |
+| `auctionStartDate` | string |
+| `auctionEndDate` | string |
+| `auctionVisibleStartDate` | string |
 | `isOnline` | boolean |
 | `nosAmount` | null |
 | `estimatedValue` | null |

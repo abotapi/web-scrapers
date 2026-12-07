@@ -34,6 +34,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~careerbuilder-scraper/run
 | `fetchDetails` | boolean | Fetch full job details |
 | `maxItems` | integer | Max jobs |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -58,7 +64,7 @@ Full details on the [scraper page](https://apify.com/abotapi/careerbuilder-scrap
 | `company` | string |
 | `companyLogo` | null |
 | `companyWebsite` | null |
-| `companyDescription` | null |
+| `companyDescription` | string |
 | `companySize` | null |
 | `companyFoundingDate` | null |
 | `companyLocation` | null |
@@ -66,16 +72,16 @@ Full details on the [scraper page](https://apify.com/abotapi/careerbuilder-scrap
 | `city` | string |
 | `state` | string |
 | `country` | string |
-| `postalCode` | null |
-| `latitude` | null |
-| `longitude` | null |
+| `postalCode` | string |
+| `latitude` | string |
+| `longitude` | string |
 | `isRemote` | boolean |
 | `jobLocationType` | string |
-| `employmentType` | null |
-| `salary` | null |
-| `salaryMin` | null |
-| `salaryMax` | null |
-| `salaryCurrency` | null |
+| `employmentType` | string |
+| `salary` | string |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
+| `salaryCurrency` | string |
 | `salaryUnit` | string |
 | `isSalaryExtracted` | null |
 | `snippet` | string |

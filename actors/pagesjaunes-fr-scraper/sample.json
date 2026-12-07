@@ -1,22 +1,21 @@
 [
   {
-    "clientId": "11229520",
+    "clientId": "30913641",
     "name": "Example name",
     "detailUrl": "https://www.pagesjaunes.fr/example/86621",
     "activities": [
       "plombiers"
     ],
     "address": "Example address",
-    "rating": 4.59,
-    "reviewCount": 85,
+    "rating": 5.83,
+    "reviewCount": 4,
     "phone": "+1 555 0100",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "paymentAccepted": "Example payment accepted",
-    "businessType": "Example business type: mock text standing in for the real value. Same field and type, made-up content.",
+    "businessType": "Example business type",
     "fullAddress": {
       "street": "Example street",
       "locality": "Example locality",
-      "postalCode": "88720",
+      "postalCode": "51059",
       "country": "FR"
     },
     "openingHours": [
@@ -28,6 +27,12 @@
       {
         "author": "id60720448",
         "rating": 1,
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "date": "2026-01-15"
+      },
+      {
+        "author": "id868519",
+        "rating": 7,
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "date": "2026-01-15"
       }
@@ -42,13 +47,70 @@
     ],
     "products": [
       "Example products",
-      "chape"
+      "Example products"
     ],
-    "website": "http://www.sdr-serrurerie.fr/example/96652",
+    "website": "http://www.pco-plomberie.fr/example/96652",
     "photos": [
       "https://www.pagesjaunes.fr/example/82501.jpg",
       "https://www.pagesjaunes.fr/example/6767.jpg"
     ],
+    "latitude": 35.67,
+    "longitude": 2.91,
+    "searchTerms": "plombier",
+    "searchLocation": "Example search location",
+    "detailFetched": true
+  },
+  {
+    "clientId": "64664740",
+    "name": "Example name",
+    "detailUrl": "https://www.pagesjaunes.fr/example/12848",
+    "activities": [
+      "plombiers"
+    ],
+    "address": "Example address",
+    "rating": 2,
+    "reviewCount": 7,
+    "phone": "+1 555 0100",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "paymentAccepted": "Example payment accepted: mock text standing in for the real value. Same field and type, made-up content.",
+    "businessType": "Example business type",
+    "fullAddress": {
+      "street": "Example street",
+      "locality": "Example locality",
+      "postalCode": "54584",
+      "country": "FR"
+    },
+    "openingHours": [
+      "Example opening hours",
+      "Example opening hours"
+    ],
+    "imageUrl": "https://www.pagesjaunes.fr/example/73842.jpg",
+    "reviews": [
+      {
+        "author": "Example author",
+        "rating": 2,
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "date": "2026-01-15"
+      }
+    ],
+    "breadcrumb": [
+      "Example breadcrumb",
+      "Example breadcrumb"
+    ],
+    "services": [
+      "Example services",
+      "Example services"
+    ],
+    "products": [
+      "Example products",
+      "Example products"
+    ],
+    "photos": [
+      "https://www.pagesjaunes.fr/example/8364.jpg",
+      "https://www.pagesjaunes.fr/example/61518.jpg"
+    ],
+    "latitude": 55.74,
+    "longitude": 2.45,
     "searchTerms": "plombier",
     "searchLocation": "Example search location",
     "detailFetched": true

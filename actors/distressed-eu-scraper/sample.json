@@ -4,9 +4,9 @@
     "stateName": "Example state name",
     "objectType": "Example object type",
     "propertyType": "Eigentumswohnung",
-    "areaSqm": 35.49,
+    "areaSqm": 75.33,
     "areaBasis": "living",
-    "pricePerSqmEur": 4672.11,
+    "pricePerSqmEur": 4088.3,
     "daysUntilAuction": 4,
     "isNewSinceLastRun": null,
     "recordId": "Example record id",
@@ -26,7 +26,7 @@
     },
     "valueAmount": 348563,
     "valueCurrency": "EUR",
-    "valueText": "840.502,37",
+    "valueText": "603.811,85",
     "status": "scheduled",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "parties": [
@@ -42,14 +42,14 @@
       }
     ],
     "raw": {
-      "zvgId": "96379",
+      "zvgId": "89635",
       "landAbk": "be",
       "aktenzeichen": "Example aktenzeichen",
-      "updatedAt": "63-68-6884 69:69",
+      "updatedAt": "75-68-7461 80:83",
       "court": "Example court",
       "objectLage": "Example object lage",
       "address": "Example address",
-      "verkehrswert": "200.791,83",
+      "verkehrswert": "024.286,87",
       "termin": "Example termin",
       "attachments": [
         {
@@ -65,7 +65,89 @@
       "grundbuch": "Example grundbuch",
       "objektLage": "Example objekt lage: mock text standing in for the real value. Same field and type, made-up content.",
       "beschreibung": "Example beschreibung: mock text standing in for the real value. Same field and type, made-up content.",
-      "verkehrswert": "200.791,83",
+      "verkehrswert": "024.286,87",
+      "termin": "Example termin",
+      "ortDerVersteigerung": "Example ort der versteigerung: mock text standing in for the real value. Same field and type, made-up content.",
+      "gericht": null,
+      "attachments": [
+        {
+          "label": "Example label",
+          "url": "Example url"
+        },
+        {
+          "label": "Example label",
+          "url": "Example url"
+        }
+      ]
+    }
+  },
+  {
+    "court": "Example court",
+    "stateName": "Example state name",
+    "objectType": "Example object type",
+    "propertyType": "Example property type",
+    "areaSqm": null,
+    "areaBasis": null,
+    "pricePerSqmEur": null,
+    "daysUntilAuction": 9,
+    "isNewSinceLastRun": null,
+    "recordId": "Example record id",
+    "country": "de",
+    "source": "zvg",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "distressType": "Example distress type",
+    "url": "https://www.zvg-portal.de/example/1222",
+    "caseNumber": "Example case number",
+    "publishedAt": "2026-01-15T10:00:00Z",
+    "auctionDate": "2026-01-15T10:00:00Z",
+    "location": {
+      "address": "Example address",
+      "city": "Berlin",
+      "region": "BE",
+      "country": "de"
+    },
+    "valueAmount": 59834685,
+    "valueCurrency": "EUR",
+    "valueText": "Example value text",
+    "status": "scheduled",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "parties": [
+      {
+        "role": "court",
+        "name": "Example name"
+      }
+    ],
+    "attachments": [
+      {
+        "label": "Example label",
+        "url": "https://www.zvg-portal.de/example/1222"
+      }
+    ],
+    "raw": {
+      "zvgId": "59773",
+      "landAbk": "be",
+      "aktenzeichen": "Example aktenzeichen",
+      "updatedAt": "02-75-4604 42:09",
+      "court": "Example court",
+      "objectLage": "Example object lage",
+      "address": "Example address",
+      "verkehrswert": "Example verkehrswert",
+      "termin": "Example termin",
+      "attachments": [
+        {
+          "label": "Example label",
+          "url": "Example url"
+        }
+      ]
+    },
+    "details": {
+      "courtName": "Example court name",
+      "aktenzeichen": "Example aktenzeichen",
+      "artDerVersteigerung": "Example art der versteigerung",
+      "grundbuch": "Example grundbuch",
+      "objektLage": "Example objekt lage: mock text standing in for the real value. Same field and type, made-up content.",
+      "beschreibung": "Example beschreibung: mock text standing in for the real value. Same field and type, made-up content.",
+      "verkehrswert": "Example verkehrswert",
       "termin": "Example termin",
       "ortDerVersteigerung": "Example ort der versteigerung: mock text standing in for the real value. Same field and type, made-up content.",
       "gericht": null,

@@ -46,53 +46,5 @@
     "parking": null,
     "airConditioning": null,
     "washmachine": true
-  },
-  {
-    "recordId": "Example record id",
-    "kind": "listing",
-    "objectId": 4537,
-    "hotelId": null,
-    "hotelTitle": null,
-    "hotelType": null,
-    "hotelStars": null,
-    "title": "Example title",
-    "typeTitle": "Example type title",
-    "url": "https://sutochno.ru/example/45229",
-    "pricePerNight": 3459,
-    "priceFull": 4105,
-    "priceWithoutDiscounts": 6478,
-    "currency": "RUB",
-    "rating": 4.09,
-    "countReviews": 92,
-    "bookingNow": true,
-    "mediaUrls": [
-      "https://static.sutochno.ru/example/58164",
-      "https://static.sutochno.ru/example/60482"
-    ],
-    "photoCount": 24,
-    "address": "Example address",
-    "cityId": 835325,
-    "cityTitle": "Example city title",
-    "lat": 49.14,
-    "lng": 28.5,
-    "area": 60,
-    "bedrooms": 9,
-    "beds": 9,
-    "countBeds": 2,
-    "guests": 6,
-    "isChildrenAllowed": true,
-    "partyAllowed": false,
-    "forCouple": true,
-    "ownerId": 7402,
-    "metroStations": [
-      "Example metro stations",
-      "Example metro stations"
-    ],
-    "hotSale": false,
-    "externalReviews": [],
-    "wifi": true,
-    "parking": null,
-    "airConditioning": null,
-    "washmachine": true
   }
 ]

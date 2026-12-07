@@ -82,12 +82,12 @@ Full details on the [scraper page](https://apify.com/abotapi/francetravail-fr-sc
 | `updatedAt` | string |
 | `validThrough` | null |
 | `description` | string |
-| `salary` | null |
-| `salaryCurrency` | null |
-| `salaryMin` | null |
-| `salaryMax` | null |
-| `salaryUnit` | null |
-| `salaryText` | null |
+| `salary` | integer |
+| `salaryCurrency` | string |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
+| `salaryUnit` | string |
+| `salaryText` | string |
 | `employmentType` | null |
 | `workHours` | string |
 | `experienceRequirements` | list |
@@ -98,7 +98,7 @@ Full details on the [scraper page](https://apify.com/abotapi/francetravail-fr-sc
 | `companySize` | null |
 | `recruiterName` | string |
 | `recruiterDescription` | string |
-| `employerPageUrl` | null |
+| `employerPageUrl` | string |
 | `employerLogoUrl` | null |
 | `employerPhone` | null |
 

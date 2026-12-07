@@ -1,13 +1,13 @@
 [
   {
-    "id": 54986,
+    "id": 3924986,
     "position": 7,
     "publicUrl": "https://preply.com/example/93417",
     "canonicalUrl": "https://preply.com/example/23828",
     "fullName": "Example full name",
     "firstName": "Example first name",
     "avatarUrl": "https://avatars.preply.com/example/93472.jpg",
-    "isOnline": true,
+    "isOnline": false,
     "lastSeen": "2026-01-15T10:00:00Z",
     "dateJoined": "2026-01-15T10:00:00Z",
     "timezone": "Example timezone",
@@ -17,8 +17,8 @@
     "countryCode": "US",
     "countryFlagUrl": "https://static.preply.com/example/13042",
     "teachingType": "PROFESSIONAL",
-    "isSuperTutor": true,
-    "isProfessionalTutor": true,
+    "isSuperTutor": false,
+    "isProfessionalTutor": false,
     "verifiedTutor": true,
     "isVolunteer": false,
     "attributes": [
@@ -33,16 +33,16 @@
         "description": null
       }
     ],
-    "averageScore": 4.52,
+    "averageScore": 1,
     "lessonRatingAverageScore": 8,
-    "numberReviews": 440,
+    "numberReviews": 80,
     "activeStudentsCount": 40,
-    "totalLessons": 27793,
+    "totalLessons": 9793,
     "yearsOfExperience": 1,
     "preplyTenureYears": 3,
-    "responseTime": 4.12,
+    "responseTime": 0.19,
     "lessonsBookedLast48h": 69,
-    "recentLeadsAmount": 2,
+    "recentLeadsAmount": 74,
     "hasAvailability": true,
     "price": 33,
     "currencyCode": "USD",
@@ -53,18 +53,14 @@
         "alias": "english",
         "name": "Example name",
         "languageCode": "en",
-        "topLessonsBadge": "TOP_5",
+        "topLessonsBadge": "top_80",
         "retentionTier": null,
-        "retentionTypicalLessons": 69,
-        "popularityBookings": 15,
-        "popularityWindowHours": 27
+        "retentionTypicalLessons": null,
+        "popularityBookings": null,
+        "popularityWindowHours": null
       }
     ],
-    "subjectPopularityNudge": {
-      "alias": "english",
-      "numberOfRecentBookings": 42,
-      "windowHours": 99
-    },
-    "topLessonsBadge": "TOP_5"
+    "subjectPopularityNudge": null,
+    "topLessonsBadge": "top_80"
   }
 ]

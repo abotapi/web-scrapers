@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jarir-scraper?utm_s
 | `currency` | string |
 | `price` | integer |
 | `originalPrice` | null |
-| `priceExVat` | integer |
+| `priceExVat` | float |
 | `discountPercent` | null |
 | `isOnSale` | boolean |
 | `specialPriceFrom` | null |
@@ -92,7 +92,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jarir-scraper?utm_s
 | `videoUrl` | null |
 | `description` | null |
 | `shortDescription` | string |
-| `promoTagline` | null |
+| `promoTagline` | string |
 | `maxSaleQuantity` | integer |
 
 ---

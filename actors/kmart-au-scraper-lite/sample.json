@@ -54,7 +54,7 @@
     "currency": "AUD",
     "onSale": false,
     "clearance": false,
-    "averageRating": 3.36,
+    "averageRating": 3.29,
     "reviewCount": 831,
     "colour": "Blue",
     "secondaryColour": "Ocean",
@@ -62,6 +62,71 @@
     "seller": "Example seller",
     "isMarketplace": false,
     "merchDepartment": 10,
+    "merchClass": "TOWELS"
+  },
+  {
+    "kind": "product",
+    "id": "62417765",
+    "productId": "p_99590662",
+    "name": "Example name",
+    "title": "Example title",
+    "url": "https://www.kmart.com.au/example/10453",
+    "brand": "Anko",
+    "apn": 6843732023790,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionSummary": "Example description summary: mock text standing in for the real value. Same field and type, made-up content.",
+    "features": null,
+    "specifications": {
+      "Dimensions/Size": "Example dimensions/ size",
+      "Material": "Example material",
+      "Colour": "White",
+      "Care instructions": "Example care instructions"
+    },
+    "careInstructions": [
+      "Example care instructions"
+    ],
+    "additionalInfo": [
+      "Example additional info: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "warnings": null,
+    "manuals": null,
+    "detailSections": [
+      {
+        "heading": "Example heading",
+        "items": [
+          "Example items",
+          "Example items"
+        ]
+      },
+      {
+        "heading": "Example heading",
+        "items": [
+          "Example items: mock text standing in for the real value. Same field and type, made-up content."
+        ]
+      }
+    ],
+    "price": 1.93,
+    "currentPrice": 2.88,
+    "listPrice": 2.88,
+    "promoPrice": 1.8,
+    "wasPrice": null,
+    "savingsAmount": null,
+    "savingsPercent": null,
+    "isOnSpecial": false,
+    "promoLabel": null,
+    "variantBadges": null,
+    "currency": "AUD",
+    "onSale": false,
+    "clearance": false,
+    "averageRating": 5.75,
+    "reviewCount": 876,
+    "colour": "White",
+    "secondaryColour": "White",
+    "size": "Example size",
+    "seller": "Example seller",
+    "isMarketplace": false,
+    "merchDepartment": 30,
     "merchClass": "TOWELS"
   }
 ]

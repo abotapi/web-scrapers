@@ -16,10 +16,10 @@
     "metroLineId": 9,
     "metroLineColor": "a8a1b6",
     "roomsCount": 3,
-    "totalArea": 60.14,
-    "livingArea": 36.89,
+    "totalArea": 49.06,
+    "livingArea": 20.62,
     "kitchenArea": 0,
-    "floorNumber": 46,
+    "floorNumber": 1,
     "floorsCount": 67,
     "buildYear": null,
     "materialType": "monolith",
@@ -32,8 +32,8 @@
     "phoneNumbers": [
       "+1 555 0100"
     ],
-    "latitude": 68.52,
-    "longitude": 30.47,
+    "latitude": 68.64,
+    "longitude": 30.43,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "formattedFullInfo": "Example formatted full info",
     "imageUrls": [
@@ -44,55 +44,6 @@
       "full": "https://images.cdn-cian.ru/example/96862.jpg"
     },
     "siteUrl": "https://www.cian.ru/example/26535",
-    "formattedAddress": "Example formatted address: mock text standing in for the real value. Same field and type, made-up content.",
-    "formattedFullPrice": "Example formatted full price",
-    "ceilingHeight": 0
-  },
-  {
-    "id": 635325284,
-    "url": "https://www.cian.ru/example/54739",
-    "sourceUrl": "https://www.cian.ru/example/85448",
-    "title": "Example title",
-    "jkName": null,
-    "price": "Example price",
-    "priceValue": 72042248,
-    "pricePerMeter": 541945,
-    "currency": "rur",
-    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
-    "district": "Example district",
-    "metro": "Example metro",
-    "metroTime": 48,
-    "metroLineId": 1,
-    "metroLineColor": "ffdf11",
-    "roomsCount": 2,
-    "totalArea": 54.72,
-    "livingArea": 65,
-    "kitchenArea": 8.55,
-    "floorNumber": 9,
-    "floorsCount": 1,
-    "buildYear": 9337,
-    "materialType": "brick",
-    "dealType": "sale",
-    "category": "flatSale",
-    "offerType": "flat",
-    "isFromDeveloper": false,
-    "isPremium": false,
-    "isApartments": false,
-    "phoneNumbers": [
-      "+1 555 0100"
-    ],
-    "latitude": 60.17,
-    "longitude": 45.77,
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "formattedFullInfo": "Example formatted full info",
-    "imageUrls": [
-      "https://images.cdn-cian.ru/example/4170.jpg",
-      "https://images.cdn-cian.ru/example/30973.jpg"
-    ],
-    "mainImage": {
-      "full": "https://images.cdn-cian.ru/example/593.jpg"
-    },
-    "siteUrl": "https://www.cian.ru/example/13486",
     "formattedAddress": "Example formatted address: mock text standing in for the real value. Same field and type, made-up content.",
     "formattedFullPrice": "Example formatted full price",
     "ceilingHeight": 0

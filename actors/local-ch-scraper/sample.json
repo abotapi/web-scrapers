@@ -1,8 +1,8 @@
 [
   {
-    "id": "yavfe8qykrxhfkspygpqyg",
+    "id": "rps06jlymk2zudlczlm7ma",
     "name": "Example name",
-    "subtitle": null,
+    "subtitle": "Example subtitle",
     "language": "de",
     "entryType": "BUSINESS",
     "schemaOrgType": "LocalBusiness",
@@ -11,22 +11,22 @@
     "professionalTitle": null,
     "address": "Example address",
     "street": "Example street",
-    "zipCode": "2100",
+    "zipCode": "6338",
     "city": "Example city",
     "canton": "ZH",
     "country": "CH",
-    "latitude": 53.53,
-    "longitude": 10.76,
+    "latitude": 53.54,
+    "longitude": 10.75,
     "phone": "+1 555 0100",
     "phoneAlt": null,
     "mobile": null,
     "fax": null,
     "email": "user15@example.com",
     "emailAlt": null,
-    "website": "https://www.oldfashionbar.ch/example/56312",
+    "website": "http://www.restaurant-milano.ch/example/56312",
     "whatsapp": null,
-    "facebook": null,
-    "instagram": "https://www.instagram.com/example/95196",
+    "facebook": "https://www.facebook.com/example/64446",
+    "instagram": null,
     "linkedin": null,
     "twitter": null,
     "tiktok": null,
@@ -41,7 +41,7 @@
       "user34@example.com"
     ],
     "socialMediaUrls": [
-      "https://www.instagram.com/example/56370"
+      "https://www.facebook.com/example/56370"
     ],
     "refusesAdvertising": false,
     "poBoxZipCode": null,

@@ -13,6 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/chemistwarehouse-com-au-scraper").call(
     run_input={
         "mode": "search",
+        "vertical": "au",
         "queries": ["vitamin c"],
         "sort": "relevance",
         "maxReviewsPerProduct": 10,

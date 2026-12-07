@@ -1,25 +1,25 @@
 [
   {
-    "recordId": "20897463",
+    "recordId": "13125307",
     "rowType": "product",
-    "productId": "12690713",
+    "productId": "87194253",
     "url": "https://www.ssense.com/example/68156",
     "title": "Example title",
     "brand": "Example brand",
-    "brandId": "731",
-    "sku": "822096m425046",
+    "brandId": "291",
+    "sku": "829157m420293",
     "gender": "men",
     "categoryIds": [
       "7",
       "882"
     ],
-    "price": 685,
-    "regularPrice": 433,
-    "onSale": true,
-    "discountPercent": 19.93,
+    "price": 1585,
+    "regularPrice": 4933,
+    "onSale": false,
+    "discountPercent": null,
     "currency": "USD",
     "inStock": true,
-    "imageUrl": "https://res.cloudinary.com/example/28857.jpg",
+    "imageUrl": "https://img.ssensemedia.com/example/28857.jpg",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "category": "low-top-sneakers",
     "images": [
@@ -29,17 +29,17 @@
     "sizes": [
       {
         "name": "Example name",
-        "sku": "525915m57780435",
+        "sku": "949580m11758066",
         "inStock": false
       },
       {
         "name": "Example name",
-        "sku": "327898m89134889",
+        "sku": "949762m92629165",
         "inStock": true
       }
     ],
     "composition": "Example composition",
-    "countryOfOrigin": "Example country of origin",
+    "countryOfOrigin": "Italy",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

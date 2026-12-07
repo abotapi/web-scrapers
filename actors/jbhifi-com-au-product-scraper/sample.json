@@ -1,35 +1,35 @@
 [
   {
     "recordType": "product",
-    "recordId": "4179140177991",
-    "sku": "020299",
-    "objectID": "495431",
+    "recordId": "3132849495498",
+    "sku": "230172",
+    "objectID": "177126",
     "handle": "id42535872",
     "url": "https://www.jbhifi.com.au/example/55460",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "secondaryTitle": null,
-    "brand": "APPLE",
-    "brandLogoUrl": null,
-    "category": "COMMUNICATIONS",
+    "brand": "SONY",
+    "brandLogoUrl": "https://brand-images.jbhifi.com.au/example/94406.jpg",
+    "category": "AUDIO",
     "categoryHierarchy": [
       "Example category hierarchy",
-      "Example category hierarchy"
+      "Headphones"
     ],
-    "department": "COMMUNICATIONS",
+    "department": "AUDIO",
     "productGroup": "Example product group",
     "collectionHandles": [
-      "id47770508",
+      "Example collection handles",
       "Example collection handles"
     ],
     "collectionHierarchy": null,
     "currency": "AUD",
-    "price": 5394,
-    "priceExGst": 2011.98,
-    "taxGst": 179.11,
-    "wasPrice": null,
-    "saveAmount": -143,
+    "price": 894,
+    "priceExGst": 289.98,
+    "taxGst": 25.81,
+    "wasPrice": 550,
+    "saveAmount": 8,
     "cashbackAmount": 0,
-    "coreTicketPrice": 3435,
+    "coreTicketPrice": 735,
     "perksPrice": null,
     "availability": "Example availability",
     "canBuyOnline": true,
@@ -37,8 +37,8 @@
     "deliveryStatus": "InStock",
     "clickNCollectStatus": "InStock",
     "inStockStoreCount": 428,
-    "rating": 5.1,
-    "reviewCount": 60,
+    "rating": 5.11,
+    "reviewCount": 2130,
     "releaseDate": "2026-01-15T10:00:00Z",
     "publishedAt": "2026-01-15T10:00:00Z",
     "updatedAt": "2026-01-15T10:00:00Z",
@@ -47,9 +47,58 @@
       "https://cdn.shopify.com/example/57987.jpg",
       "https://s3.us-east-1.amazonaws.com/example/14183.jpg"
     ],
+    "onPromotion": true,
+    "promoTags": null
+  },
+  {
+    "recordType": "product",
+    "recordId": "1872000637710",
+    "sku": "073748",
+    "objectID": "238919",
+    "handle": "id50028835",
+    "url": "https://www.jbhifi.com.au/example/99953",
+    "title": "Example title",
+    "secondaryTitle": null,
+    "brand": "SONY",
+    "brandLogoUrl": "https://brand-images.jbhifi.com.au/example/5217.jpg",
+    "category": "AUDIO",
+    "categoryHierarchy": [
+      "Example category hierarchy",
+      "Headphones"
+    ],
+    "department": "AUDIO",
+    "productGroup": "Example product group",
+    "collectionHandles": [
+      "Example collection handles",
+      "Example collection handles"
+    ],
+    "collectionHierarchy": null,
+    "currency": "AUD",
+    "price": 98,
+    "priceExGst": 45.79,
+    "taxGst": 5.83,
+    "wasPrice": null,
+    "saveAmount": -16,
+    "cashbackAmount": 0,
+    "coreTicketPrice": 64,
+    "perksPrice": null,
+    "availability": "Example availability",
+    "canBuyOnline": true,
+    "canPreOrder": false,
+    "deliveryStatus": "InStock",
+    "clickNCollectStatus": "InStock",
+    "inStockStoreCount": 408,
+    "rating": 3.29,
+    "reviewCount": 701,
+    "releaseDate": "2026-01-15T10:00:00Z",
+    "publishedAt": "2026-01-15T10:00:00Z",
+    "updatedAt": "2026-01-15T10:00:00Z",
+    "imageUrl": "https://cdn.shopify.com/example/11108.jpg",
+    "imageUrls": [
+      "https://cdn.shopify.com/example/6363.jpg",
+      "https://s3.us-east-1.amazonaws.com/example/4176.jpg"
+    ],
     "onPromotion": false,
-    "promoTags": [
-      "Example promo tags"
-    ]
+    "promoTags": null
   }
 ]

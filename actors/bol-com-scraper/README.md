@@ -40,10 +40,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bol-com-scraper/run-sync-
 | `fetchDetails` | boolean | Fetch full product details |
 | `maxReviews` | integer | Max reviews per product |
 | `maxPages` | integer | Max pages per search |
-| `totalPages` | integer | Total pages (alias of Max pages) |
+| `totalPages` | integer | Total pages (alias of Max pages per se |
 | `maxListings` | integer | Max items |
 | `proxy` | object | Proxy configuration |
-| `residentialCountries` | array | Preferred exit countries |
+| `residentialCountries` | array | Preferred countries |
 | `backupProxyUrl` | string | Backup proxy URL |
 | `maxResidentialRequests` | integer | Request cap |
 | `trafficBudgetMb` | integer | Traffic budget (MB) |

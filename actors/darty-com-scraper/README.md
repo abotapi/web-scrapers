@@ -64,14 +64,14 @@ Full details on the [scraper page](https://apify.com/abotapi/darty-com-scraper?u
 | `name` | string |
 | `brand` | string |
 | `category` | string |
-| `price` | integer |
+| `price` | float |
 | `currency` | string |
 | `originalPrice` | null |
 | `discountAmount` | null |
 | `discountPercent` | null |
 | `isOnSpecial` | boolean |
 | `promoLabel` | null |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
 | `inStock` | boolean |
 | `condition` | string |

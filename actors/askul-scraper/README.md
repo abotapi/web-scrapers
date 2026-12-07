@@ -69,11 +69,11 @@ Full details on the [scraper page](https://apify.com/abotapi/askul-scraper?utm_s
 | `images` | list |
 | `priceTaxIncl` | integer |
 | `priceTaxExcl` | integer |
-| `unitPrice` | float |
-| `unitPriceLabel` | string |
+| `unitPrice` | null |
+| `unitPriceLabel` | null |
 | `currency` | string |
 | `salesUnit` | string |
-| `ratingValue` | integer |
+| `ratingValue` | float |
 | `ratingCount` | integer |
 | `purchaseCountText` | string |
 | `stockStatus` | string |
@@ -91,7 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/askul-scraper?utm_s
 | `variationAxes` | list |
 | `variationCount` | integer |
 | `badges` | list |
-| `isSponsored` | boolean |
+| `isSponsored` | null |
 | `position` | integer |
 | `query` | string |
 | `sourceUrl` | null |

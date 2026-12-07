@@ -47,6 +47,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~roblox-scraper/run-sync-g
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -88,13 +94,13 @@ Full details on the [scraper page](https://apify.com/abotapi/roblox-scraper?utm_
 | `universeAvatarType` | string |
 | `isContentRestricted` | boolean |
 | `iconUrl` | string |
-| `sampledServerCount` | integer |
-| `sampledServerPlayers` | integer |
-| `avgServerFps` | float |
-| `avgServerPing` | float |
-| `mediaImageCount` | integer |
-| `mediaVideoCount` | integer |
-| `badges` | list |
+| `sampledServerCount` | null |
+| `sampledServerPlayers` | null |
+| `avgServerFps` | null |
+| `avgServerPing` | null |
+| `mediaImageCount` | null |
+| `mediaVideoCount` | null |
+| `badges` | null |
 | `scrapedAt` | string |
 
 ---

@@ -7,12 +7,12 @@
     "region": "SA",
     "language": "en",
     "cur": "SAR",
-    "price": 234.76,
-    "originalPrice": 175.61,
+    "price": 219.41,
+    "originalPrice": 164.12,
     "display_discount_price_text": "Example display_discount_price_text",
-    "display_discount_price_nocur_text": "799.89",
+    "display_discount_price_nocur_text": "364.13",
     "display_original_price_text": "Example display_original_price_text",
-    "realOriginalPrice": "181.31",
+    "realOriginalPrice": "566.21",
     "discount": 3,
     "isDiscount": false,
     "discountTimerSeconds": 0,
@@ -52,8 +52,7 @@
         "https://s3.forcloudcdn.com/example/76835.jpg"
       ],
       "detailDescPics": [
-        "https://s3.forcloudcdn.com/example/11660.jpg",
-        "https://s3.forcloudcdn.com/example/23646.jpg"
+        "https://s3.forcloudcdn.com/example/11660.jpg"
       ]
     },
     "videoUrl": null,
@@ -64,7 +63,7 @@
       },
       {
         "key": "Example key",
-        "value": "style7"
+        "value": "Example value"
       }
     ],
     "specifications": [
@@ -77,11 +76,11 @@
       {
         "id": 279065776,
         "attr": [
-          "97011:338960",
+          "12280:20",
           "00263:362725"
         ],
         "stock": 74,
-        "calcPrice": 221.82,
+        "calcPrice": 211.46,
         "calcWeight": 131,
         "image": "https://s3.forcloudcdn.com/example/78990.jpg",
         "status": 2,
@@ -90,11 +89,11 @@
       {
         "id": 917719999,
         "attr": [
-          "43486:534096",
+          "54483:35",
           "14177:833000"
         ],
-        "stock": 0,
-        "calcPrice": 238.46,
+        "stock": 57,
+        "calcPrice": 227.32,
         "calcWeight": 211,
         "image": "https://s3.forcloudcdn.com/example/67990.jpg",
         "status": 5,
@@ -107,9 +106,14 @@
         "type": 7,
         "values": [
           {
-            "key": "97491:712265",
-            "value": "style9",
-            "enValue": "style2"
+            "key": "52586:60",
+            "value": "Example value",
+            "enValue": "Example en value"
+          },
+          {
+            "key": "20367:6952",
+            "value": "Example value",
+            "enValue": "Example en value"
           }
         ]
       },
@@ -140,24 +144,24 @@
         {
           "left": "Example left",
           "right": [
-            "69.8",
-            "16.1"
+            "90.8",
+            "71.5"
           ],
           "value": [
-            "04.7",
-            "92.2"
+            "54.7",
+            "96.2"
           ],
           "key": "Example key"
         },
         {
           "left": "Example left",
           "right": [
-            "67.7",
-            "56.2"
+            "82.3",
+            "49.0"
           ],
           "value": [
-            "34.4",
-            "81.7"
+            "79.4",
+            "23.2"
           ],
           "key": "Example key"
         }
@@ -166,24 +170,24 @@
         {
           "left": "Example left",
           "right": [
-            "25",
-            "440"
+            "66",
+            "370"
           ],
           "value": [
-            "64",
-            "911"
+            "19",
+            "208"
           ],
           "key": "Example key"
         },
         {
           "left": "Example left",
           "right": [
-            "492",
-            "832"
+            "01",
+            "221"
           ],
           "value": [
-            "218",
-            "401"
+            "96",
+            "156"
           ],
           "key": "Example key"
         }
@@ -204,6 +208,7 @@
       "clothMeasureTitle": "Example cloth measure title",
       "skuAttr2SizePos": {
         "11049:365015": 0,
+        "11049:187974": 1,
         "11049:365018": 2,
         "11049:365017": 4,
         "11049:365016": 6
@@ -224,6 +229,232 @@
       "summaryTitle": "Example summary title"
     },
     "shipExpectTime": "https://h5.fordeal.com/example/33960",
+    "regionCanSale": true
+  },
+  {
+    "kind": "product",
+    "id": 97080968,
+    "title": "Example title",
+    "url": "https://www.fordeal.com/example/61326",
+    "region": "SA",
+    "language": "en",
+    "cur": "SAR",
+    "price": 284.57,
+    "originalPrice": 228.89,
+    "display_discount_price_text": "Example display_discount_price_text",
+    "display_discount_price_nocur_text": "037.25",
+    "display_original_price_text": "Example display_original_price_text",
+    "realOriginalPrice": "875.40",
+    "discount": 8,
+    "isDiscount": false,
+    "discountTimerSeconds": 0,
+    "inStock": true,
+    "status": 4,
+    "sellNum": 645,
+    "sevenDaySales": 0,
+    "orderNumber": 6650,
+    "likeNum": 279,
+    "shopId": 8593106,
+    "catPath": [
+      53,
+      13287185
+    ],
+    "newCatId": 37950685,
+    "category_name": null,
+    "categoryId": null,
+    "categoryPath": null,
+    "display_image": "https://s3.forcloudcdn.com/example/89305.jpg",
+    "imageUrls": [
+      "https://s3.forcloudcdn.com/example/93714.jpg",
+      "https://s3.forcloudcdn.com/example/26863.jpg"
+    ],
+    "images": {
+      "materialDTOS": [
+        {
+          "materialType": 0,
+          "name": "Example name",
+          "materialUrls": [
+            "https://s3.forcloudcdn.com/example/77825.jpg",
+            "https://s3.forcloudcdn.com/example/73473.jpg"
+          ]
+        }
+      ],
+      "headPics": [
+        "https://s3.forcloudcdn.com/example/99853.jpg",
+        "https://s3.forcloudcdn.com/example/89051.jpg"
+      ],
+      "detailDescPics": [
+        "https://s3.forcloudcdn.com/example/97665.jpg",
+        "https://s3.forcloudcdn.com/example/79012.jpg"
+      ]
+    },
+    "videoUrl": null,
+    "detail": [
+      {
+        "key": "Example key",
+        "value": "Example value"
+      },
+      {
+        "key": "Example key",
+        "value": "Example value"
+      }
+    ],
+    "specifications": [
+      {
+        "key": "Example key",
+        "value": "Example value"
+      }
+    ],
+    "skus": [
+      {
+        "id": 637080968,
+        "attr": [
+          "70576:86",
+          "16312:483035"
+        ],
+        "stock": 0,
+        "calcPrice": 269.1,
+        "calcWeight": 540,
+        "image": "https://s3.forcloudcdn.com/example/80779.jpg",
+        "status": 4,
+        "display_discount_price_text": "Example display_discount_price_text"
+      },
+      {
+        "id": 635262532,
+        "attr": [
+          "67043:97",
+          "56063:876154"
+        ],
+        "stock": 0,
+        "calcPrice": 346.43,
+        "calcWeight": 792,
+        "image": "https://s3.forcloudcdn.com/example/90164.jpg",
+        "status": 9,
+        "display_discount_price_text": "Example display_discount_price_text"
+      }
+    ],
+    "skuAttrs": [
+      {
+        "title": "Example title",
+        "type": 8,
+        "values": [
+          {
+            "key": "37823:55",
+            "value": "Example value",
+            "enValue": "Example en value"
+          }
+        ]
+      },
+      {
+        "title": "Example title",
+        "type": 3,
+        "values": [
+          {
+            "key": "21337:120551",
+            "value": "Example value",
+            "enValue": "Example en value"
+          },
+          {
+            "key": "56992:373233",
+            "value": "Example value",
+            "enValue": "Example en value"
+          }
+        ]
+      }
+    ],
+    "sizeChartDTO": {
+      "sizePicLocationEnum": "right",
+      "sizeChartInchHeader": [
+        "Example size chart inch header",
+        "Example size chart inch header"
+      ],
+      "sizeChartInchContent": [
+        {
+          "left": "Example left",
+          "right": [
+            "37.2",
+            "62.6"
+          ],
+          "value": [
+            "36.2",
+            "70.6"
+          ],
+          "key": "Example key"
+        },
+        {
+          "left": "Example left",
+          "right": [
+            "66.2",
+            "24.0"
+          ],
+          "value": [
+            "67.5",
+            "80.2"
+          ],
+          "key": "Example key"
+        }
+      ],
+      "sizeChartContent": [
+        {
+          "left": "Example left",
+          "right": [
+            "74",
+            "256"
+          ],
+          "value": [
+            "55",
+            "018"
+          ],
+          "key": "Example key"
+        },
+        {
+          "left": "Example left",
+          "right": [
+            "66",
+            "109"
+          ],
+          "value": [
+            "73",
+            "223"
+          ],
+          "key": "Example key"
+        }
+      ],
+      "sizeChartHeader": [
+        "Example size chart header",
+        "Example size chart header"
+      ],
+      "measurePic": "http://s3.forcloudcdn.com/example/22012",
+      "clothMeasureDesc": [
+        "Example cloth measure desc: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "measureDesc": [
+        "Example measure desc: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "measureTitle": "Example measure title",
+      "clothMeasurePic": "https://s3.forcloudcdn.com/example/63546",
+      "clothMeasureTitle": "Example cloth measure title",
+      "skuAttr2SizePos": {
+        "11049:365015": 0,
+        "11049:365017": 5,
+        "11049:365016": 9
+      },
+      "suggestTitle": [
+        "Example suggest title",
+        "Example suggest title: mock text standing in for the real value. Same field and type, made-up content."
+      ]
+    },
+    "freeReturn": {
+      "returnTitle": "Example return title",
+      "freeTitle": "Example free title",
+      "freeDesc": "Example free desc",
+      "returnDesc": [
+        "Example return desc: mock text standing in for the real value. Same field and type, made-up content.",
+        "Example return desc: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "summaryTitle": "Example summary title"
+    },
+    "shipExpectTime": "https://h5.fordeal.com/example/6181",
     "regionCanSale": true
   }
 ]

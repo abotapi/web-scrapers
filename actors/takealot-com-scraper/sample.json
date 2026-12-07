@@ -46,55 +46,19 @@
     "promotionLabel": null,
     "slug": "id68645116",
     "estimatedDelivery": "Example estimated delivery",
-    "estimatedDeliveryType": "next_day"
-  },
-  {
-    "kind": "product",
-    "recordId": "plid354191284",
-    "plid": 366962738,
-    "url": "https://www.takealot.com/example/73185",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "subtitle": "Example subtitle: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "ASUS",
-    "price": 6023,
-    "priceMax": 9366,
-    "prettyPrice": "Example pretty price",
-    "listingPrice": null,
-    "savingPercent": 14,
-    "currency": "ZAR",
-    "starRating": 4.51,
-    "reviewCount": 81,
-    "ratingDistribution": {
-      "star5": 43,
-      "star4": 6,
-      "star3": 0,
-      "star2": 0,
-      "star1": 0
+    "estimatedDeliveryType": "next_day",
+    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
+    "specs": {
+      "CPU Type": "Example c p u  type",
+      "Is Backlit": "Example is  backlit",
+      "Screen Size": "Example screen  size",
+      "Model": "tk-e701",
+      "Is Certified Pre-Owned": "Example is  certified  pre- owned",
+      "Device Operating Systems": "Example device  operating  systems",
+      "Touchscreen Enabled ": "Example touchscreen  enabled",
+      "Device Storage Capacity": "Example device  storage  capacity"
     },
-    "inStock": true,
-    "stockStatus": "Example stock status",
-    "isImportedItem": false,
-    "distributionCentres": [
-      "CPT",
-      "DBN"
-    ],
-    "isPreorder": false,
-    "addToCartAvailable": false,
-    "isDeal": true,
-    "badges": [
-      "Example badges"
-    ],
-    "imageUrl": "https://media.takealot.com/example/90790.jpg",
-    "imageCount": 3,
-    "shippingMessage": "Example shipping message",
-    "shippingCode": "takealotmore",
-    "isPromotion": false,
-    "tsin": 323745232,
-    "productId": 494316771,
-    "hasMoreColours": false,
-    "promotionLabel": null,
-    "slug": "id68556970",
-    "estimatedDelivery": "Example estimated delivery",
-    "estimatedDeliveryType": "next_day"
+    "boxContents": "Example box contents"
   }
 ]

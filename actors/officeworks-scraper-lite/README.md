@@ -84,8 +84,8 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `wasPrice` | null |
 | `savingsAmount` | null |
 | `savingsPercent` | null |
-| `rating` | float |
-| `reviewCount` | integer |
+| `rating` | null |
+| `reviewCount` | null |
 | `imageUrl` | string |
 | `images` | list |
 | `searchMode` | string |

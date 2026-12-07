@@ -96,6 +96,10 @@ Full details on the [scraper page](https://apify.com/abotapi/takealot-com-scrape
 | `slug` | string |
 | `estimatedDelivery` | string |
 | `estimatedDeliveryType` | string |
+| `descriptionHtml` | string |
+| `descriptionText` | string |
+| `specs` | object |
+| `boxContents` | string |
 
 ---
 

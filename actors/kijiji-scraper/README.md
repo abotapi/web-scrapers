@@ -35,6 +35,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kijiji-scraper/run-sync-g
 | `maxPages` | integer | Max pages per search |
 | `maxListings` | integer | Max listings |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -77,14 +83,14 @@ Full details on the [scraper page](https://apify.com/abotapi/kijiji-scraper?utm_
 | `isPriceDrop` | boolean |
 | `hasVirtualTour` | null |
 | `flags` | object |
-| `attr_forsaleby` | string |
 | `attr_phonecarrier` | string |
+| `attr_payment` | string |
 | `attr_phonebrand` | string |
-| `attr_srpLogoUrl` | string |
+| `attr_forsaleby` | string |
 | `attributesRaw` | list |
 | `street_address` | string |
 | `locality` | string |
-| `region` | string |
+| `region` | null |
 | `country` | string |
 
 ---

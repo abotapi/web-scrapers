@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pccomponentes-com-s
 | `condition` | null |
 | `conditionType` | string |
 | `availability` | string |
-| `availabilityLocations` | list |
+| `availabilityLocations` | null |
 | `seller` | string |
 | `mpn` | string |
 | `specs` | object |
@@ -77,8 +77,8 @@ Full details on the [scraper page](https://apify.com/abotapi/pccomponentes-com-s
 | `url` | string |
 | `price` | integer |
 | `currency` | string |
-| `originalPrice` | float |
-| `discountAmount` | float |
+| `originalPrice` | integer |
+| `discountAmount` | integer |
 | `discountPercent` | integer |
 | `isOnSpecial` | boolean |
 | `image` | string |
@@ -86,7 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pccomponentes-com-s
 | `reviewCount` | integer |
 | `onlineAvailable` | boolean |
 | `freeShipping` | boolean |
-| `priceOld` | float |
+| `priceOld` | integer |
 | `discount` | integer |
 | `query` | string |
 | `scraped_at` | string |

@@ -7,12 +7,13 @@
     "slug": "Example slug",
     "name": "Example name",
     "telephones": [
+      "+1 555 0100",
       "+1 555 0100"
     ],
     "firstName": "Example first name",
     "lastName": "Example last name",
     "freeConsultation": false,
-    "topRated": true,
+    "topRated": false,
     "profileImage": "https://justatic.com/example/28498.jpg",
     "servingLocationText": null,
     "scrapedAt": "2026-01-15T10:00:00Z",
@@ -20,7 +21,7 @@
     "jobTitles": [
       "Example job titles"
     ],
-    "yearsOfExperience": 6,
+    "yearsOfExperience": 42,
     "headerFacts": [],
     "primaryPhone": "+1 555 0100",
     "emailContactUrl": "https://lawyers.justia.com/example/20217",
@@ -30,36 +31,15 @@
       "Example badges"
     ],
     "claimedProfile": true,
-    "offersVideoConferencing": true,
+    "offersVideoConferencing": false,
     "connectPro": false,
     "liiPlatinum": false,
     "hasSocialMedia": true,
     "biography": "Example biography: mock text standing in for the real value. Same field and type, made-up content.",
-    "practiceAreas": [
-      {
-        "area": "Example area",
-        "subAreas": [
-          "Example sub areas",
-          "Example sub areas"
-        ]
-      },
-      {
-        "area": "Example area",
-        "subAreas": [
-          "Example sub areas",
-          "Example sub areas"
-        ]
-      }
-    ],
-    "additionalPracticeAreas": [
-      "Example additional practice areas"
-    ],
-    "videoConferencing": [
-      "Example video conferencing",
-      "Example video conferencing"
-    ],
+    "practiceAreas": null,
+    "additionalPracticeAreas": null,
+    "videoConferencing": null,
     "fees": [
-      "Example fees",
       "Example fees"
     ],
     "contingentFees": false,
@@ -67,24 +47,24 @@
       {
         "name": "Example name",
         "organization": null,
-        "idNumber": "316939",
-        "since": "6028"
-      },
-      {
-        "name": "Example name",
-        "organization": null,
         "idNumber": null,
-        "since": "4390"
+        "since": "1231"
       }
     ],
     "languages": [
       {
         "language": "English",
-        "modalities": null
+        "modalities": [
+          "Example modalities",
+          "Example modalities"
+        ]
       },
       {
-        "language": "Armenian",
-        "modalities": null
+        "language": "Russian",
+        "modalities": [
+          "Example modalities",
+          "Example modalities"
+        ]
       }
     ],
     "experience": [
@@ -97,13 +77,13 @@
       {
         "role": "Example role",
         "organization": "Example organization",
-        "startDate": "6912",
-        "endDate": "8580"
+        "startDate": "0904",
+        "endDate": "9918"
       }
     ],
     "education": [
       {
-        "school": "Example school",
+        "school": "Example school: mock text standing in for the real value. Same field and type, made-up content.",
         "degree": "Example degree: mock text standing in for the real value. Same field and type, made-up content.",
         "field": null,
         "startDate": null,
@@ -112,23 +92,18 @@
       },
       {
         "school": "Example school",
-        "degree": "Example degree",
+        "degree": "Example degree: mock text standing in for the real value. Same field and type, made-up content.",
         "field": null,
         "startDate": null,
-        "endDate": "9403",
+        "endDate": null,
         "honors": null
       }
     ],
     "awards": [
       {
         "title": "Example title",
-        "organization": "Example organization: mock text standing in for the real value. Same field and type, made-up content.",
-        "year": "5297"
-      },
-      {
-        "title": "Example title",
-        "organization": "Example organization: mock text standing in for the real value. Same field and type, made-up content.",
-        "year": "6222"
+        "organization": "Example organization",
+        "year": "3196"
       }
     ],
     "associations": [
@@ -143,7 +118,12 @@
     ],
     "speakingEngagements": [
       {
-        "title": "Example title",
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "date": "Example date",
+        "description": null
+      },
+      {
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
         "date": "Example date",
         "description": null
       }

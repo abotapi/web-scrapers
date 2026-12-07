@@ -92,7 +92,7 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-ichiba-scra
 | `pointCount` | integer |
 | `pointBaseMultiplier` | integer |
 | `pointItemMultiplier` | integer |
-| `pointShopMultiplier` | null |
+| `pointShopMultiplier` | integer |
 | `pointDealMultiplier` | null |
 | `isSuperDeal` | boolean |
 | `isSponsored` | boolean |

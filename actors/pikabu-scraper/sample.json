@@ -1,29 +1,29 @@
 [
   {
     "kind": "story",
-    "id": "38026186",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "id": "80950470",
+    "title": "Example title",
     "url": "https://pikabu.ru/example/13859",
     "author": {
-      "id": "64924018",
-      "name": "Example name",
+      "id": "44194761",
+      "name": "id85903170",
       "url": "https://pikabu.ru/example/13859",
-      "avatar": null,
+      "avatar": "https://cs20.pikabu.ru/example/83699.jpg",
       "subscribers": 0
     },
     "community": null,
     "tags": [
       "Example tags",
-      "Steam"
+      "Example tags"
     ],
     "tagUrls": [
       "https://pikabu.ru/example/16974",
       "https://pikabu.ru/example/68139"
     ],
-    "rating": -1,
+    "rating": 1,
     "pluses": null,
     "minuses": null,
-    "commentsCount": 2,
+    "commentsCount": 0,
     "createdAtHuman": "Example created at human",
     "publishedAt": "2026-01-15T10:00:00Z",
     "timestamp": 7956211956,
@@ -32,40 +32,70 @@
     "isPinned": false,
     "blocks": [
       {
-        "type": "text",
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "links": []
+        "type": "image",
+        "url": "https://cs5.pikabu.ru/example/13859",
+        "previewUrl": "https://cs5.pikabu.ru/example/72131",
+        "alt": "",
+        "width": 918,
+        "height": 936,
+        "caption": null
       },
       {
-        "type": "text",
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "links": []
+        "type": "video",
+        "url": "https://www.youtube.com/example/61774",
+        "sources": [],
+        "poster": null,
+        "duration": 109,
+        "width": null,
+        "height": null,
+        "videoId": null,
+        "pageUrl": null,
+        "format": "video",
+        "webmUrl": null,
+        "hlsUrl": null,
+        "fileSize": null
       }
     ],
-    "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+    "text": "user83@example.com",
     "images": [
-      "https://cs3.pikabu.ru/example/63959.jpg",
-      "https://cs5.pikabu.ru/example/92252.jpg"
+      "https://cs5.pikabu.ru/example/63959.jpg",
+      "https://cs4.pikabu.ru/example/92252.jpg"
     ],
-    "videos": [],
+    "videos": [
+      {
+        "type": "video",
+        "url": "https://www.youtube.com/example/13859",
+        "sources": [],
+        "poster": null,
+        "duration": 788,
+        "width": null,
+        "height": null,
+        "videoId": null,
+        "pageUrl": null,
+        "format": "video",
+        "webmUrl": null,
+        "hlsUrl": null,
+        "fileSize": null
+      }
+    ],
     "media": {
       "images": 9,
-      "videos": 0
+      "videos": 8
     },
     "detailFetched": true,
     "channel": null,
-    "views": 9810,
-    "storyId": "96819223",
+    "views": 810,
+    "storyId": "95096214",
     "searchUrl": "https://pikabu.ru/example/23479",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
+    "content": "user50@example.com",
     "detailPageUrl": "https://pikabu.ru/example/21364",
     "createdAt": "2026-01-15T10:00:00Z",
-    "coverImage": "https://cs3.pikabu.ru/example/58431.jpg",
-    "authorId": "00658313",
-    "authorName": "Example author name",
+    "coverImage": "https://cs5.pikabu.ru/example/58431.jpg",
+    "authorId": "59821409",
+    "authorName": "id38100590",
     "authorLink": "https://pikabu.ru/example/38272",
-    "authorAvatar": null,
+    "authorAvatar": "https://cs20.pikabu.ru/example/51045.jpg",
     "communityName": null,
     "communityLink": null
   }

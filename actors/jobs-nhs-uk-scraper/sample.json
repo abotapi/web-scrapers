@@ -1,27 +1,27 @@
 [
   {
-    "id": "e3081-87-0123",
+    "id": "m5173-39-24563",
     "url": "https://www.jobs.nhs.uk/example/79900",
     "title": "Example title",
-    "referenceNumber": "487796",
+    "referenceNumber": "0055",
     "employer": "Example employer",
-    "employerWebsite": "https://jobs.priorygroup.com/example/79734",
+    "employerWebsite": "https://www.inhealthgroup.com/example/79734",
     "employerLogoDataUri": "Example employer logo data uri: mock text standing in for the real value. Same field and type, made-up content.",
     "location": "Example location",
     "postcode": "Example postcode",
     "addressLine1": "Example address line1",
     "addressLine2": "Example address line2",
     "addressTown": "Example address town",
-    "addressCounty": "Example address county",
+    "addressCounty": null,
     "addressLines": [
       "Example address lines",
       "Example address lines"
     ],
     "salary": "Example salary",
     "salaryQualifier": null,
-    "salaryMin": 64058,
-    "salaryMax": 64402,
-    "salaryPeriod": "Example salary period",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryPeriod": null,
     "payScheme": "Example pay scheme",
     "grade": null,
     "contractType": "Permanent",
@@ -36,24 +36,82 @@
     "contactName": "Example contact name",
     "contactJobTitle": "Example contact job title",
     "contactEmail": "user60@example.com",
-    "contactPhone": null,
+    "contactPhone": "+1 555 0100",
     "contactDetails": {
       "jobTitle": "Example job title",
       "name": "Example name",
       "email": "user83@example.com",
-      "phone": null
+      "phone": "+1 555 0100"
     },
     "employerDetails": {
       "name": "Example name",
-      "website": "https://jobs.priorygroup.com/example/77336",
+      "website": "https://www.inhealthgroup.com/example/77336",
       "address": [
         "Example address",
         "Example address"
       ],
       "postcode": "Example postcode"
     },
-    "jobOverviewHtml": "Example job overview html",
-    "jobOverviewText": "Example job overview text",
+    "jobOverviewHtml": "Example job overview html: mock text standing in for the real value. Same field and type, made-up content.",
+    "jobOverviewText": "Example job overview text: mock text standing in for the real value. Same field and type, made-up content.",
+    "mainDutiesHtml": "",
+    "mainDutiesText": null
+  },
+  {
+    "id": "a7504-38-1020",
+    "url": "https://www.jobs.nhs.uk/example/73114",
+    "title": "Example title",
+    "referenceNumber": null,
+    "employer": "Example employer",
+    "employerWebsite": "https://www.maidenheadpcn.nhs.uk/example/40980",
+    "employerLogoDataUri": "Example employer logo data uri: mock text standing in for the real value. Same field and type, made-up content.",
+    "location": "Example location",
+    "postcode": "Example postcode",
+    "addressLine1": "Example address line1",
+    "addressLine2": null,
+    "addressTown": "Example address town",
+    "addressCounty": "Example address county",
+    "addressLines": [
+      "Example address lines",
+      "Example address lines"
+    ],
+    "salary": "Example salary",
+    "salaryQualifier": "WTE",
+    "salaryMin": 38041,
+    "salaryMax": 14647,
+    "salaryPeriod": "Example salary period",
+    "payScheme": "Example pay scheme",
+    "grade": null,
+    "contractType": "Permanent",
+    "contractDuration": null,
+    "workingPattern": "Example working pattern",
+    "datePosted": "Example date posted",
+    "datePostedIso": "2026-01-15",
+    "closingDate": "Example closing date",
+    "closingDateIso": "2026-01-15",
+    "interviewDate": null,
+    "applyUrl": "https://www.jobs.nhs.uk/example/7827",
+    "contactName": "Example contact name",
+    "contactJobTitle": "Example contact job title",
+    "contactEmail": "user21@example.com",
+    "contactPhone": null,
+    "contactDetails": {
+      "jobTitle": "HR",
+      "name": "Example name",
+      "email": "user19@example.com",
+      "phone": null
+    },
+    "employerDetails": {
+      "name": "Example name",
+      "website": "https://www.maidenheadpcn.nhs.uk/example/92165",
+      "address": [
+        "Example address",
+        "Example address"
+      ],
+      "postcode": "Example postcode"
+    },
+    "jobOverviewHtml": "Example job overview html: mock text standing in for the real value. Same field and type, made-up content.",
+    "jobOverviewText": "Example job overview text: mock text standing in for the real value. Same field and type, made-up content.",
     "mainDutiesHtml": "",
     "mainDutiesText": null
   }

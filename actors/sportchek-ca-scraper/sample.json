@@ -1,0 +1,365 @@
+[
+  {
+    "kind": "product",
+    "code": "18857736f",
+    "title": "Example title",
+    "name": "Example name",
+    "url": "https://www.sportchek.ca/example/36179",
+    "canonicalUrl": "https://www.sportchek.ca/example/36823",
+    "brand": "Example brand",
+    "brandUrl": "https://www.sportchek.ca/example/74752",
+    "rating": 3.07,
+    "ratingsCount": 83,
+    "price": 63.35,
+    "wasPrice": 73.23,
+    "priceMax": 112.19,
+    "isOnSale": true,
+    "discountPercent": 28.3,
+    "currency": "CAD",
+    "shortDescription": "Example short description",
+    "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
+    "featureBullets": [
+      "Example feature bullets",
+      "Example feature bullets: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "specifications": [
+      {
+        "code": "gender_cd",
+        "label": "Example label",
+        "value": "Example value"
+      },
+      {
+        "code": "Example code",
+        "label": "Example label",
+        "value": "Example value"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "label": "Example label",
+        "url": "https://www.sportchek.ca/example/36179",
+        "categoryId": "dc1009524"
+      },
+      {
+        "label": "Example label",
+        "url": "https://www.sportchek.ca/example/87519",
+        "categoryId": "dc8252175"
+      }
+    ],
+    "categoryId": "dc7269660",
+    "categoryName": "Example category name",
+    "images": [
+      "https://media-www.sportchek.ca/example/23484.jpg",
+      "https://media-www.sportchek.ca/example/35233.jpg"
+    ],
+    "videoList": null,
+    "badges": [
+      "CLEARANCE"
+    ],
+    "colours": [
+      {
+        "colourId": "Example colour id",
+        "colourName": "Example colour name",
+        "colourSwatchImage": "https://media-www.sportchek.ca/example/93277.jpg",
+        "colourPrice": 91.29,
+        "colourWasPrice": null,
+        "colourIsOnSale": false,
+        "colourSaleEndDate": null,
+        "colourSalePercent": null,
+        "colourInStock": true,
+        "skuCodes": [
+          "662919936",
+          "182430028"
+        ],
+        "images": [
+          "https://media-www.sportchek.ca/example/23484.jpg",
+          "https://media-www.sportchek.ca/example/35233.jpg"
+        ],
+        "badges": [],
+        "promoMessage": null,
+        "pdpUrl": "https://www.sportchek.ca/example/75142"
+      },
+      {
+        "colourId": "Example colour id",
+        "colourName": "Example colour name",
+        "colourSwatchImage": "https://media-www.sportchek.ca/example/99997.jpg",
+        "colourPrice": 46.39,
+        "colourWasPrice": 69.93,
+        "colourIsOnSale": true,
+        "colourSaleEndDate": null,
+        "colourSalePercent": 22.94,
+        "colourInStock": true,
+        "skuCodes": [
+          "535556140",
+          "441721774"
+        ],
+        "images": [
+          "https://media-www.sportchek.ca/example/35233.jpg",
+          "https://media-www.sportchek.ca/example/9664.jpg"
+        ],
+        "badges": [
+          "CLEARANCE"
+        ],
+        "promoMessage": "Example promo message",
+        "pdpUrl": "https://www.sportchek.ca/example/19773"
+      }
+    ],
+    "skuCodes": [
+      "841713990",
+      "604253304"
+    ],
+    "skus": [
+      {
+        "code": "801534482",
+        "colourId": "Example colour id",
+        "size": "30",
+        "width": "Example width",
+        "marketingColour": "Example marketing colour",
+        "styleCode": "717090917",
+        "sellable": true,
+        "isBopisOnly": false,
+        "isEcommOnly": false,
+        "isUrgentLowStock": false,
+        "variantStatus": "ACTIVE"
+      },
+      {
+        "code": "319631072",
+        "colourId": "Example colour id",
+        "size": "58",
+        "width": "Example width",
+        "marketingColour": "Example marketing colour",
+        "styleCode": "024314039",
+        "sellable": true,
+        "isBopisOnly": false,
+        "isEcommOnly": false,
+        "isUrgentLowStock": false,
+        "variantStatus": "ACTIVE"
+      }
+    ],
+    "sizes": [
+      "2",
+      "5"
+    ],
+    "availableSizes": [
+      "1",
+      "7"
+    ],
+    "width": [
+      "Example width"
+    ],
+    "marketingColour": [
+      "Example marketing colour",
+      "Example marketing colour"
+    ],
+    "styleCode": [
+      "717090917",
+      "024314039"
+    ],
+    "gender": "Male",
+    "options": [
+      {
+        "descriptor": "SHOE_SIZE_US_CD",
+        "label": "Example label",
+        "values": [
+          "4",
+          "3"
+        ]
+      },
+      {
+        "descriptor": "SHOE_WIDTH_CD",
+        "label": "Example label",
+        "values": [
+          "Example values"
+        ]
+      }
+    ],
+    "sellable": true,
+    "isBopisOnly": false,
+    "isEcommOnly": false,
+    "isUrgentLowStock": false
+  },
+  {
+    "kind": "product",
+    "code": "36173527f",
+    "title": "Example title",
+    "name": "Example name",
+    "url": "https://www.sportchek.ca/example/55347",
+    "canonicalUrl": "https://www.sportchek.ca/example/3010",
+    "brand": "ASICS",
+    "brandUrl": "https://www.sportchek.ca/example/55282",
+    "rating": 4.67,
+    "ratingsCount": 45,
+    "price": 53.41,
+    "wasPrice": 127.4,
+    "priceMax": 359,
+    "isOnSale": true,
+    "discountPercent": 64.82,
+    "currency": "CAD",
+    "shortDescription": "Example short description",
+    "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
+    "featureBullets": [
+      "Example feature bullets",
+      "Example feature bullets"
+    ],
+    "specifications": [
+      {
+        "code": "gender_cd",
+        "label": "Example label",
+        "value": "Example value"
+      },
+      {
+        "code": "Example code",
+        "label": "Example label",
+        "value": "Example value"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "label": "Example label",
+        "url": "https://www.sportchek.ca/example/55347",
+        "categoryId": "dc4408204"
+      },
+      {
+        "label": "Example label",
+        "url": "https://www.sportchek.ca/example/41064",
+        "categoryId": "dc3072643"
+      }
+    ],
+    "categoryId": "dc3437324",
+    "categoryName": "Example category name",
+    "images": [
+      "https://media-www.sportchek.ca/example/45609.jpg",
+      "https://media-www.sportchek.ca/example/9933.jpg"
+    ],
+    "videoList": null,
+    "badges": [
+      "TOPRATED"
+    ],
+    "colours": [
+      {
+        "colourId": "Example colour id",
+        "colourName": "Example colour name",
+        "colourSwatchImage": "https://media-www.sportchek.ca/example/62424.jpg",
+        "colourPrice": 81.79,
+        "colourWasPrice": 126.32,
+        "colourIsOnSale": true,
+        "colourSaleEndDate": null,
+        "colourSalePercent": 13.94,
+        "colourInStock": true,
+        "skuCodes": [
+          "306532936",
+          "663305948"
+        ],
+        "images": [
+          "https://media-www.sportchek.ca/example/45609.jpg",
+          "https://media-www.sportchek.ca/example/9933.jpg"
+        ],
+        "badges": [
+          "CLEARANCE",
+          "TOPRATED"
+        ],
+        "promoMessage": "Example promo message",
+        "pdpUrl": "https://www.sportchek.ca/example/27291"
+      },
+      {
+        "colourId": "Example colour id",
+        "colourName": "Example colour name",
+        "colourSwatchImage": "https://media-www.sportchek.ca/example/37892.jpg",
+        "colourPrice": 116,
+        "colourWasPrice": null,
+        "colourIsOnSale": false,
+        "colourSaleEndDate": null,
+        "colourSalePercent": null,
+        "colourInStock": true,
+        "skuCodes": [
+          "743704579",
+          "022420648"
+        ],
+        "images": [
+          "https://media-www.sportchek.ca/example/9933.jpg",
+          "https://media-www.sportchek.ca/example/87670.jpg"
+        ],
+        "badges": [
+          "TOPRATED"
+        ],
+        "promoMessage": null,
+        "pdpUrl": "https://www.sportchek.ca/example/11119"
+      }
+    ],
+    "skuCodes": [
+      "886390155",
+      "972189068"
+    ],
+    "skus": [
+      {
+        "code": "831099926",
+        "colourId": "Example colour id",
+        "size": "11",
+        "width": "Example width",
+        "marketingColour": "Example marketing colour",
+        "styleCode": "180588162",
+        "sellable": true,
+        "isBopisOnly": false,
+        "isEcommOnly": false,
+        "isUrgentLowStock": false,
+        "variantStatus": "ACTIVE"
+      },
+      {
+        "code": "844179846",
+        "colourId": "Example colour id",
+        "size": "51",
+        "width": "Example width",
+        "marketingColour": "Example marketing colour",
+        "styleCode": "837927082",
+        "sellable": true,
+        "isBopisOnly": false,
+        "isEcommOnly": false,
+        "isUrgentLowStock": false,
+        "variantStatus": "ACTIVE"
+      }
+    ],
+    "sizes": [
+      "8",
+      "0.9"
+    ],
+    "availableSizes": [
+      "7",
+      "8.4"
+    ],
+    "width": [
+      "Example width",
+      "Example width"
+    ],
+    "marketingColour": [
+      "Example marketing colour",
+      "Example marketing colour"
+    ],
+    "styleCode": [
+      "180588162",
+      "837927082"
+    ],
+    "gender": "Male",
+    "options": [
+      {
+        "descriptor": "SHOE_SIZE_US_CD",
+        "label": "Example label",
+        "values": [
+          "0",
+          "1.8"
+        ]
+      },
+      {
+        "descriptor": "SHOE_WIDTH_CD",
+        "label": "Example label",
+        "values": [
+          "Example values",
+          "Example values"
+        ]
+      }
+    ],
+    "sellable": true,
+    "isBopisOnly": false,
+    "isEcommOnly": false,
+    "isUrgentLowStock": false
+  }
+]

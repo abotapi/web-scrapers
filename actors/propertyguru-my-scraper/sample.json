@@ -12,20 +12,19 @@
     "price_psf": "Example price_psf",
     "bedrooms": 4,
     "bathrooms": 5,
-    "floor_area": 2776,
+    "floor_area": 976,
     "tenure": "Example tenure",
     "developer": "Example developer",
     "is_developer_listing": false,
     "agent_name": "Example agent_name",
-    "agent_id": 11737528,
-    "agent_license": "ren14248",
+    "agent_id": 641737528,
     "state": "Example state",
     "region": "Example region",
     "city": "Example city",
     "nearby_mrt": "Example nearby_mrt",
     "badges": [
       "Example badges",
-      "Condominium"
+      "Example badges"
     ],
     "posted_date": "Example posted_date",
     "posted_unix": 2767167919,
@@ -40,34 +39,43 @@
     "agency_name": "Example agency_name",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "headline": "Example headline",
-    "latitude": 2.45,
-    "longitude": 106.76,
+    "latitude": 2.51,
+    "longitude": 106.8,
     "nearby_mrts": [
       {
-        "id": "SP19",
+        "id": "Example id",
         "name": "Example name",
-        "latitude": 2.45,
-        "longitude": 106.75,
-        "distance_m": 9594,
+        "latitude": 2.51,
+        "longitude": 106.81,
+        "distance_m": 594,
+        "distance_text": "Example distance_text",
+        "duration_text": "Example duration_text"
+      },
+      {
+        "id": "Example id",
+        "name": "Example name",
+        "latitude": 3.62,
+        "longitude": 88.49,
+        "distance_m": 584,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text"
       }
     ],
     "nearby_schools": [
       {
-        "id": "97998",
+        "id": "58970",
         "name": "Example name",
-        "latitude": 2.45,
-        "longitude": 106.76,
+        "latitude": 2.52,
+        "longitude": 106.8,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
       },
       {
-        "id": "12773",
+        "id": "66438",
         "name": "Example name",
-        "latitude": 3.52,
-        "longitude": 88.45,
+        "latitude": 3.61,
+        "longitude": 88.49,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
@@ -75,24 +83,24 @@
     ],
     "facilities": [
       "Example facilities",
-      "Example facilities"
+      "BBQ"
     ],
-    "amenities": [
-      "Example amenities",
-      "Example amenities"
-    ]
+    "images_full": [
+      "https://my1-cdn.pgimgs.com/example/66676.jpg",
+      "https://my1-cdn.pgimgs.com/example/26210.jpg"
+    ],
+    "property_type_text": "Example property_type_text"
   },
   {
     "id": 293896177,
     "title": "Example title",
-    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
+    "address": "Example address",
     "listing_type": "sale",
     "property_type": "Condo",
     "property_type_group": "N",
     "price": 0,
     "price_formatted": "Example price_formatted",
     "currency": "MYR",
-    "price_psf": "Example price_psf",
     "bedrooms": 3,
     "bathrooms": 8,
     "tenure": "Example tenure",
@@ -100,12 +108,11 @@
     "is_developer_listing": true,
     "agent_name": "Example agent_name",
     "agent_id": 86877222,
-    "state": "Selangor",
-    "region": "Selangor",
-    "city": "Example city",
-    "nearby_mrt": "Example nearby_mrt",
+    "state": "Example state",
+    "region": "Example region",
+    "city": "Setapak",
     "badges": [
-      "Freehold",
+      "Leasehold",
       "Example badges"
     ],
     "posted_date": "2026-01-15T10:00:00Z",
@@ -127,13 +134,15 @@
       "https://my1-cdn.pgimgs.com/example/54977.jpg"
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "headline": "Example headline",
-    "latitude": 3.35,
-    "longitude": 98.53,
-    "postal_code": "05472",
+    "headline": "Example headline: mock text standing in for the real value. Same field and type, made-up content.",
+    "latitude": 3.57,
+    "longitude": 98.68,
+    "postal_code": "30798",
     "project_name": "Example project_name",
-    "project_id": "onikkp",
+    "project_id": "id94270990",
     "project_legacy_id": 27425,
-    "project_status_code": "Example project_status_code"
+    "project_status_code": "Example project_status_code",
+    "total_units": 5950,
+    "tenure_detail": "Example tenure_detail"
   }
 ]

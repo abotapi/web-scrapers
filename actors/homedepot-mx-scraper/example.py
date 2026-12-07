@@ -1,4 +1,4 @@
-"""Ip Location Check Scraper: minimal example. Docs: https://apify.com/abotapi/ip-location-check
+"""Home Depot Mexico Scraper: minimal example. Docs: https://apify.com/abotapi/homedepot-mx-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -10,10 +10,15 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 
-run = client.actor("abotapi/ip-location-check").call(
+run = client.actor("abotapi/homedepot-mx-scraper").call(
     run_input={
-        "ipAddresses": ["8.8.8.8", "81.2.69.142", "2a02:26f0:1700::1"],
-        "language": "en",
+        "mode": "search",
+        "searchTerms": ["taladro"],
+        "sortBy": "relevance",
+        "maxPages": 1,
+        "maxItems": 10,
+        "proxy": {"useApifyProxy": True},
+        "changeScope": "all",
     },
     logger=None,  # don't stream the run log to your console
 )

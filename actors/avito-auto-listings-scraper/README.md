@@ -25,15 +25,15 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~avito-auto-listings-scrap
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` | string | Mode |
-| `regions` | array | Cities (search mode) |
+| `regions` | array | Cities |
 | `dealType` | string | Deal type |
 | `make` | string | Make |
-| `minPrice` | integer | Min price (RUB) |
-| `maxPrice` | integer | Max price (RUB) |
+| `minPrice` | integer | Min price (rubles) |
+| `maxPrice` | integer | Max price (rubles) |
 | `query` | string | Keyword |
 | `sortBy` | string | Sort |
 | `ownerOnly` | boolean | Private owners only |
-| `urls` | array | Links (url mode) |
+| `urls` | array | Avito links |
 | `maxListings` | integer | Max items |
 | `maxPages` | integer | Max pages per search |
 | `fetchDetails` | boolean | Fetch detail pages |
@@ -83,12 +83,12 @@ Full details on the [scraper page](https://apify.com/abotapi/avito-auto-listings
 | `sellerRating` | null |
 | `sellerReviewsCount` | null |
 | `sellerSince` | string |
-| `viewsCount` | null |
-| `todayViews` | null |
+| `viewsCount` | integer |
+| `todayViews` | integer |
 | `postedDateFull` | string |
 | `attributes` | object |
-| `lat` | null |
-| `lng` | null |
+| `lat` | float |
+| `lng` | float |
 
 ---
 

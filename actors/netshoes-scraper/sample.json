@@ -1,8 +1,8 @@
 [
   {
-    "sku": "fb5-7000-488",
+    "sku": "fba-3500-689",
     "variantSku": null,
-    "productCode": "fb7-0209",
+    "productCode": "fba-5122",
     "title": "Example title",
     "brand": "Adidas",
     "brandSlug": null,
@@ -10,70 +10,40 @@
     "productType": "Example product type",
     "genders": [],
     "categoryPath": [
-      "Casual",
+      "Basquete",
       "Example category path"
     ],
     "breadcrumb": [],
     "url": "https://www.netshoes.com.br/example/70008",
     "currency": "BRL",
-    "price": 232.29,
-    "originalPrice": 405.99,
-    "priceBeforePaymentDiscount": 234.59,
+    "price": 254.51,
+    "originalPrice": 579.99,
+    "priceBeforePaymentDiscount": 257.03,
     "paymentMethod": null,
     "paymentMethodPrice": null,
     "discountAmount": 955,
     "discountPercent": 90,
     "onSale": true,
-    "installments": {
-      "count": 3,
-      "amountEach": null,
-      "total": null,
-      "interestFree": null
-    },
+    "installments": null,
     "installmentPlans": [],
     "sellerName": null,
     "soldByStore": null,
     "inStock": true,
-    "sizes": [
-      "17",
-      "91"
-    ],
+    "sizes": [],
     "sizesInStock": null,
     "variants": null,
     "color": null,
-    "colorVariants": [
-      {
-        "sku": "fb7-3836-901",
-        "colorName": null,
-        "url": "https://www.netshoes.com.br/example/70008",
-        "image": "https://static.netshoes.com.br/example/30195.jpg",
-        "available": null,
-        "price": null,
-        "originalPrice": null
-      },
-      {
-        "sku": "fb4-2210-188",
-        "colorName": null,
-        "url": "https://www.netshoes.com.br/example/29077",
-        "image": "https://static.netshoes.com.br/example/60955.jpg",
-        "available": null,
-        "price": null,
-        "originalPrice": null
-      }
-    ],
+    "colorVariants": [],
     "freeShipping": null,
-    "fastFulfilment": true,
+    "fastFulfilment": false,
     "additionalDeliveryDays": null,
     "preSale": null,
-    "badges": [
-      "NetsGO"
-    ],
+    "badges": [],
     "featuredImage": "https://static.netshoes.com.br/example/86384.jpg",
     "images": [
-      "https://static.netshoes.com.br/example/312.jpg",
-      "https://static.netshoes.com.br/example/67091.jpg"
+      "https://static.netshoes.com.br/example/312.jpg"
     ],
     "videos": [],
-    "rating": 4.86
+    "rating": 4.87
   }
 ]

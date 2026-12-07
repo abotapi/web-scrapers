@@ -2,16 +2,16 @@
   {
     "recordType": "listing",
     "market": "uae",
-    "externalID": "90201324",
+    "externalID": "33656761",
     "id": 15275549,
-    "objectID": "40435442",
+    "objectID": "32249958",
     "ownerID": 8148913,
-    "userExternalID": "0101613",
+    "userExternalID": "2825275",
     "url": "https://www.bayut.com/example/26156",
     "slug": "id53652381",
     "purpose": "Example purpose",
     "propertyType": "property",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "titleArabic": null,
     "titleL2": null,
     "titleL3": null,
@@ -19,9 +19,9 @@
     "currency": "AED",
     "priceHidden": false,
     "rentFrequency": null,
-    "rooms": 0,
+    "rooms": 5,
     "baths": 5,
-    "area": 52.52,
+    "area": 47.36,
     "areaUnit": "sqm",
     "plotArea": null,
     "furnishingStatus": "unfurnished",
@@ -32,8 +32,8 @@
     "city": "Dubai",
     "neighbourhood": "Example neighbourhood",
     "building": "Example building",
-    "latitude": 19.57,
-    "longitude": 65.83,
+    "latitude": 19.61,
+    "longitude": 65.93,
     "geoExact": null,
     "locationPath": "Example location path: mock text standing in for the real value. Same field and type, made-up content.",
     "locationDetails": [
@@ -50,7 +50,7 @@
         "slug": "Example slug"
       }
     ],
-    "locationPurposeTier": 1,
+    "locationPurposeTier": 0,
     "isVerified": true,
     "verificationStatus": "verified"
   }

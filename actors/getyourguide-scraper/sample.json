@@ -2,29 +2,27 @@
   {
     "type": "activity",
     "source": "getyourguide.com",
-    "activityId": 458708,
-    "title": "Example title",
+    "activityId": 4958708,
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.getyourguide.com/example/97101",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "priceFrom": 58.29,
-    "originalPrice": null,
+    "priceFrom": 18.96,
+    "originalPrice": 21.38,
     "priceFromFormatted": "Example price from formatted",
-    "discountPercent": 0,
+    "discountPercent": 19.99,
     "priceCurrency": "USD",
     "priceUnit": "Example price unit",
-    "rating": 3.9,
-    "reviewCount": 78542,
+    "rating": 3.7,
+    "reviewCount": 6542,
     "duration": "Example duration",
     "durationText": "Example duration text",
-    "freeCancellation": true,
+    "freeCancellation": false,
     "skipTheLine": false,
     "mustBookOnline": false,
-    "badges": [
-      "Example badges",
-      "Example badges"
-    ],
+    "badges": [],
     "categories": [
-      "entryTicket"
+      "entryTicket",
+      "waterActivity"
     ],
     "highlights": [
       "Example highlights: mock text standing in for the real value. Same field and type, made-up content.",
@@ -39,7 +37,7 @@
       "https://cdn.getyourguide.com/example/3028.jpg",
       "https://cdn.getyourguide.com/example/80181.jpg"
     ],
-    "city": "Chessy",
+    "city": "Paris",
     "cityId": 87,
     "position": 1,
     "isBestseller": false,
@@ -47,8 +45,64 @@
     "bookedYesterdayText": "Example booked yesterday text",
     "audioGuide": null,
     "pickupAvailable": false,
-    "wheelchairAccessible": true,
+    "wheelchairAccessible": null,
     "privateGroup": false,
+    "searchQuery": "paris",
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "type": "activity",
+    "source": "getyourguide.com",
+    "activityId": 354022,
+    "title": "Example title",
+    "url": "https://www.getyourguide.com/example/80347.jpg",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "priceFrom": 66.27,
+    "originalPrice": 101.35,
+    "priceFromFormatted": "Example price from formatted",
+    "discountPercent": 82,
+    "priceCurrency": "USD",
+    "priceUnit": "Example price unit",
+    "rating": 5.28,
+    "reviewCount": 872,
+    "duration": "Example duration",
+    "durationText": "Example duration text",
+    "freeCancellation": true,
+    "skipTheLine": false,
+    "mustBookOnline": false,
+    "badges": [
+      "Example badges",
+      "Example badges"
+    ],
+    "categories": [
+      "privateTour"
+    ],
+    "highlights": [
+      "Example highlights: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example highlights"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "supplier": "Example supplier",
+    "availability": "Example availability",
+    "nextAvailableAt": "2026-01-15T10:00:00Z",
+    "imageUrl": "https://cdn.getyourguide.com/example/51540.jpg",
+    "images": [
+      "https://cdn.getyourguide.com/example/71481.jpg",
+      "https://cdn.getyourguide.com/example/22630.jpg"
+    ],
+    "city": "Paris",
+    "cityId": 90,
+    "position": 8,
+    "isBestseller": false,
+    "bookedIn24Hours": null,
+    "bookedYesterdayText": null,
+    "audioGuide": null,
+    "pickupAvailable": false,
+    "wheelchairAccessible": true,
+    "privateGroup": true,
     "searchQuery": "paris",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

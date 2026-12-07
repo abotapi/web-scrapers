@@ -37,6 +37,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~zomato-scraper/run-sync-g
 | `maxItems` | integer | Max restaurants |
 | `maxPages` | integer | Max pages per feed |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,24 +76,6 @@ Full details on the [scraper page](https://apify.com/abotapi/zomato-scraper?utm_
 | `hasPromo` | boolean |
 | `source` | string |
 | `detailScraped` | boolean |
-| `statusText` | string |
-| `isDeliveryOnly` | boolean |
-| `isPermanentlyClosed` | boolean |
-| `isTemporarilyClosed` | boolean |
-| `isOpeningSoon` | integer |
-| `address` | string |
-| `city` | string |
-| `cityId` | integer |
-| `country` | string |
-| `zipcode` | string |
-| `latitude` | float |
-| `longitude` | float |
-| `mapImageUrl` | string |
-| `isDarkKitchen` | boolean |
-| `phones` | list |
-| `chainName` | string |
-| `chainUrl` | string |
-| `establishments` | null |
 
 ---
 

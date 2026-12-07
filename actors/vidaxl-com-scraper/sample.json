@@ -1,52 +1,26 @@
 [
   {
-    "recordId": "7051392228702",
-    "productId": "3164847789617",
-    "ean": "5396516153474",
+    "recordId": "7948004496743",
+    "productId": "4472109772642",
+    "ean": "8338756731902",
     "url": null,
     "title": "Example title",
     "brand": "vidaXL",
-    "sku": "93727",
-    "masterProductId": "m4018989",
+    "sku": "72672793",
+    "masterProductId": "m304231",
     "categories": [
       "Furniture",
       "Example categories"
     ],
     "categoryPath": "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
     "variants": {
-      "color": "Example color"
+      "variationAttribute1": "7"
     },
-    "price": 93.44,
+    "price": 179.54,
     "oldPrice": null,
     "onSale": false,
     "currency": "EUR",
     "imageUrl": "https://www.vidaxl.de/example/61141.jpg",
-    "market": "de",
-    "marketHost": "www.vidaxl.de",
-    "scrapedAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "recordId": "3430355945605",
-    "productId": "5166508211527",
-    "ean": "9131720643505",
-    "url": null,
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "vidaXL",
-    "sku": "320181",
-    "masterProductId": "m4791855",
-    "categories": [
-      "Furniture",
-      "Example categories"
-    ],
-    "categoryPath": "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
-    "variants": {
-      "variationAttribute1": "2"
-    },
-    "price": 222.52,
-    "oldPrice": null,
-    "onSale": false,
-    "currency": "EUR",
-    "imageUrl": "https://www.vidaxl.de/example/39053.jpg",
     "market": "de",
     "marketHost": "www.vidaxl.de",
     "scrapedAt": "2026-01-15T10:00:00Z"

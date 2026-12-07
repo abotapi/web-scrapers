@@ -72,7 +72,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vinted-fr-scraper?u
 | `serviceFee` | float |
 | `totalPrice` | float |
 | `sellerId` | string |
-| `sellerPhoto` | string |
+| `sellerPhoto` | null |
 | `isBusinessSeller` | boolean |
 | `sellerUrl` | string |
 | `seller` | object |
@@ -83,7 +83,6 @@ Full details on the [scraper page](https://apify.com/abotapi/vinted-fr-scraper?u
 | `categoryPath` | string |
 | `category` | string |
 | `colors` | list |
-| `size` | string |
 | `color` | string |
 | `condition` | string |
 | `catalogId` | string |
@@ -92,6 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vinted-fr-scraper?u
 | `isHidden` | boolean |
 | `instantBuy` | boolean |
 | `canBuy` | boolean |
+| `brand` | object |
 
 ---
 

@@ -4,9 +4,9 @@
     "listingUrl": "https://www.view.com.au/example/23088",
     "address": {
       "full": "Example full",
-      "streetNumber": "83",
+      "streetNumber": "137",
       "streetName": "Example street name",
-      "unitNumber": "64",
+      "unitNumber": "1512",
       "suburb": "MELBOURNE",
       "state": "VIC",
       "postcode": "0759",
@@ -17,11 +17,8 @@
     "price": {
       "display": "Example display",
       "currency": "AUD",
-      "priceType": "range",
-      "isRange": true,
-      "min": 708705,
-      "max": 143180,
-      "value": 566296
+      "priceType": "contact_agent",
+      "isHidden": true
     },
     "features": {
       "bedrooms": 9,
@@ -51,20 +48,19 @@
         "lastName": "Example last name",
         "phone": "+1 555 0100",
         "mobile": "+1 555 0100",
-        "position": "Example position",
         "profileLink": "https://www.view.com.au/example/23218",
-        "photoUrl": "https://www.view.com.au/example/49630.jpg",
-        "numberOfSoldListings": 632,
-        "averageSoldPrice": 562769.73
+        "numberOfSoldListings": 92,
+        "averageSoldPrice": 529265.53
       },
       {
         "id": 328444,
         "firstName": "Example first name",
         "lastName": "Example last name",
+        "phone": "+1 555 0100",
         "mobile": "+1 555 0100",
         "profileLink": "https://www.view.com.au/example/70645",
         "numberOfSoldListings": 67,
-        "averageSoldPrice": 693489.74
+        "averageSoldPrice": 450212
       }
     ],
     "agency": {
@@ -74,15 +70,20 @@
       "address": "Example address",
       "profileLink": "https://www.view.com.au/example/23218",
       "logoUrl": "https://www.view.com.au/example/46321.jpg",
-      "brandColour": "id27067115"
+      "brandColour": "ffffff"
     },
     "location": {
       "lat": -27.98,
-      "lon": 184.11
+      "lon": 184.09
     },
     "inspections": [
       {
         "id": 50582427,
+        "startAt": "2026-01-15T10:00:00Z",
+        "endAt": "2026-01-15T10:00:00Z"
+      },
+      {
+        "id": 37228444,
         "startAt": "2026-01-15T10:00:00Z",
         "endAt": "2026-01-15T10:00:00Z"
       }
@@ -92,7 +93,7 @@
     "onMarketAt": "2026-01-15T10:00:00Z",
     "lgaName": "Example lga name",
     "region": "Melbourne",
-    "gnafId": "gavic375120755",
+    "gnafId": "gavic784873315",
     "listingSource": "VIEW",
     "isNewConstruction": false,
     "isHomeAndLand": false,
@@ -111,7 +112,7 @@
     "state": "VIC",
     "postcode": "0759",
     "priceDisplay": "Example price display",
-    "priceValue": 343360,
+    "priceValue": null,
     "bedrooms": 9,
     "bathrooms": 6,
     "carSpaces": 4,

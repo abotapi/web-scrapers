@@ -86,7 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/werk-nl-scraper?utm
 | `distanceKm` | null |
 | `contractType` | string |
 | `contractTypeCode` | integer |
-| `contractStartDate` | string |
+| `contractStartDate` | null |
 | `contractEndDate` | null |
 | `minHours` | integer |
 | `maxHours` | integer |
@@ -94,7 +94,7 @@ Full details on the [scraper page](https://apify.com/abotapi/werk-nl-scraper?utm
 | `studyLevel` | string |
 | `salaryTypeCode` | integer |
 | `salaryIndication` | string |
-| `termsOfEmployment` | null |
+| `termsOfEmployment` | string |
 | `functionName` | string |
 | `functionCode` | string |
 | `customDescription` | string |
