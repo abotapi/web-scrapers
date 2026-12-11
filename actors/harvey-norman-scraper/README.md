@@ -56,42 +56,27 @@ Full details on the [scraper page](https://apify.com/abotapi/harvey-norman-scrap
 | `sku` | string |
 | `uid` | null |
 | `name` | string |
-| `brand` | string |
+| `brand` | null |
 | `url` | string |
 | `imageUrl` | string |
 | `rating` | float |
 | `reviewCount` | integer |
-| `promotion` | string |
+| `promotion` | null |
 | `searchMode` | string |
 | `source` | string |
 | `price` | integer |
 | `currency` | string |
-| `wasPrice` | integer |
+| `wasPrice` | null |
 | `discountAmount` | integer |
-| `discountPercent` | float |
+| `discountPercent` | integer |
 | `urlKey` | string |
 | `urlSuffix` | string |
 | `hidePrice` | integer |
 | `smallImage` | object |
 | `offers` | object |
 | `priceRange` | object |
-| `promotionData` | object |
 | `title` | string |
 | `isOnSpecial` | boolean |
-| `brandUrl` | string |
-| `description` | string |
-| `shortDescription` | string |
-| `specifications` | object |
-| `images` | list |
-| `stockStatus` | string |
-| `gtin` | string |
-| `department` | string |
-| `category` | string |
-| `categoryPath` | string |
-| `categories` | list |
-| `dimensions` | object |
-| `specialToDate` | string |
-| `ratingDistribution` | object |
 
 ---
 

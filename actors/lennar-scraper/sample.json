@@ -59,7 +59,13 @@
             "__typename": "Example __typename"
           },
           {
-            "homesites": [],
+            "homesites": [
+              {
+                "isHotw": false,
+                "status": "Example status",
+                "__typename": "Example __typename"
+              }
+            ],
             "__typename": "Example __typename"
           }
         ],
@@ -158,7 +164,13 @@
               "__typename": "Example __typename"
             },
             {
-              "homesites": [],
+              "homesites": [
+                {
+                  "isHotw": false,
+                  "status": "Example status",
+                  "__typename": "Example __typename"
+                }
+              ],
               "__typename": "Example __typename"
             }
           ],

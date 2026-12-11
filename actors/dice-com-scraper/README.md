@@ -71,10 +71,10 @@ Full details on the [scraper page](https://apify.com/abotapi/dice-com-scraper?ut
 | `postalCode` | null |
 | `applicantLocationRequirements` | null |
 | `salary` | string |
-| `salaryMin` | null |
-| `salaryMax` | null |
-| `salaryCurrency` | null |
-| `salaryPeriod` | null |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
+| `salaryCurrency` | string |
+| `salaryPeriod` | string |
 | `employmentType` | string |
 | `employerType` | string |
 | `easyApply` | boolean |

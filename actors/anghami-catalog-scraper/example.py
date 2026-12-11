@@ -14,6 +14,7 @@ run = client.actor("abotapi/anghami-catalog-scraper").call(
     run_input={
         "mode": "search",
         "searchTerms": ["Sherine"],
+        "sortOrder": "desc",
         "maxItems": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True},

@@ -30,6 +30,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~dnb-com-scraper/run-sync-
 | `employeesMin` | integer | Minimum employees |
 | `employeesMax` | integer | Maximum employees |
 | `companyRole` | string | Company role |
+| `revenueMin` | integer | Minimum revenue (USD) |
+| `revenueMax` | integer | Maximum revenue (USD) |
+| `industries` | array | Industries |
+| `countries` | array | Countries (several) |
 | `urls` | array | Directory links |
 | `fetchDetails` | boolean | Enrich company details |
 | `maxPages` | integer | Max pages per scope |
@@ -53,6 +57,9 @@ Full details on the [scraper page](https://apify.com/abotapi/dnb-com-scraper?utm
 | `url` | string |
 | `companyRole` | string |
 | `industryName` | string |
+| `country` | string |
+| `addressCity` | string |
+| `addressRegion` | string |
 | `scopeKind` | string |
 | `scope` | string |
 | `searchQuery` | string |
@@ -67,11 +74,14 @@ Full details on the [scraper page](https://apify.com/abotapi/dnb-com-scraper?utm
 | `employeesThisSiteValue` | integer |
 | `employeesThisSiteScope` | string |
 | `employeesThisSiteReliability` | string |
+| `revenueFormatted` | string |
 | `sales` | integer |
 | `revenueReliability` | string |
 | `revenueYear` | string |
 | `salesCurrency` | string |
 | `fiscalPeriodEnd` | string |
+| `annualRevenues` | list |
+| `financialHistory` | list |
 | `keyPrincipal` | string |
 | `principals` | list |
 | `keyPrincipalPosition` | string |
@@ -79,13 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/dnb-com-scraper?utm
 | `totalContactsOnFile` | string |
 | `phone` | string |
 | `website` | string |
-| `tradeStyleName` | string |
-| `industries` | list |
-| `parentIndustry` | string |
-| `secondaryIndustry` | string |
-| `ownershipType` | string |
-| `entityType` | string |
-| `isPrivate` | boolean |
+| `stockExchange` | string |
 
 ---
 

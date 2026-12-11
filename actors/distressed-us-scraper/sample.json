@@ -6,7 +6,7 @@
     "title": "Example title",
     "distressType": "violation",
     "url": "https://data.cityofchicago.org/example/23610",
-    "portalId": "1304384",
+    "portalId": "1511748",
     "publishedAt": "2026-01-15T10:00:00Z",
     "location": {
       "address": "Example address",
@@ -18,115 +18,79 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "sourceDomain": "Example source domain",
     "datasetId": "id77952117",
-    "sourceRecordId": "4859670",
-    "latitude": 42.71,
+    "sourceRecordId": "3465997",
+    "latitude": 42.69,
     "longitude": -65.72,
     "city": "Chicago",
     "state": "IL",
     "details": {
       "dataset": "id91416341",
       "metro": "chicago",
-      "lat": 48.15,
+      "lat": 48.13,
       "lng": -108.65,
-      "violation_code": "nc8558",
-      "inspection_number": "23676416",
+      "violation_code": "cn578555",
+      "inspection_number": "30895365",
       "inspection_status": "FAILED",
-      "department_bureau": "CONSERVATION"
+      "department_bureau": "Example department_bureau"
     },
     "raw": {
-      "id": "3455996",
+      "id": "4789833",
       "violation_last_modified_date": "2026-01-15T10:00:00Z",
       "violation_date": "2026-01-15T10:00:00Z",
-      "violation_code": "nc8558",
+      "violation_code": "cn578555",
       "violation_status": "OPEN",
       "violation_description": "Example violation_description",
-      "violation_location": "Example violation_location",
       "violation_inspector_comments": "Example violation_inspector_comments: mock text standing in for the real value. Same field and type, made-up content.",
       "violation_ordinance": "Example violation_ordinance: mock text standing in for the real value. Same field and type, made-up content.",
-      "inspector_id": "409792",
-      "inspection_number": "23676416",
+      "inspector_id": "903863",
+      "inspection_number": "30895365",
       "inspection_status": "FAILED",
       "inspection_waived": "Example inspection_waived",
       "inspection_category": "PERIODIC",
-      "department_bureau": "CONSERVATION",
+      "department_bureau": "Example department_bureau",
       "address": "Example address",
-      "street_number": "5705",
+      "street_number": "6857",
       "street_direction": "Example street_direction",
       "street_name": "Example street_name",
       "street_type": "Example street_type",
-      "property_group": "85327",
-      "latitude": "38.1793744163",
-      "longitude": "-23.271041474",
+      "property_group": "52930",
+      "latitude": "68.7406477762",
+      "longitude": "-93.6559935963",
       "location": {
-        "latitude": "30.517499588312599",
-        "longitude": "-54.7262105493620",
+        "latitude": "03.347001308393569",
+        "longitude": "-73.76271043375840",
         "human_address": "Example human_address"
       }
-    }
-  },
-  {
-    "recordId": "Example record id",
-    "country": "us",
-    "source": "Example source",
-    "title": "Example title",
-    "distressType": "violation",
-    "url": "https://data.cityofchicago.org/example/95436",
-    "portalId": "9197187",
-    "publishedAt": "2026-01-15T10:00:00Z",
-    "location": {
-      "address": "Example address",
-      "city": "Chicago",
-      "region": "IL",
-      "country": "US"
     },
-    "status": "OPEN",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "sourceDomain": "Example source domain",
-    "datasetId": "id25049433",
-    "sourceRecordId": "2772198",
-    "latitude": 43.88,
-    "longitude": -105.19,
-    "city": "Chicago",
-    "state": "IL",
-    "details": {
-      "dataset": "id89382455",
-      "metro": "chicago",
-      "lat": 51.41,
-      "lng": -84.15,
-      "violation_code": "cn261093",
-      "inspection_number": "90977752",
-      "inspection_status": "FAILED",
-      "department_bureau": "CONSERVATION"
+    "sha256": "id28066598",
+    "mode": "search",
+    "payload": {
+      "output_shape": "signal",
+      "jurisdiction_id": "Example jurisdiction_id",
+      "cluster_id": "chicago",
+      "signal_types": [
+        "violation"
+      ],
+      "signal_count": 9,
+      "score": 6,
+      "distress_score": 8,
+      "days_since_oldest_signal": 8,
+      "material_hash": "id67595857",
+      "source_ids": [
+        "Example source_ids"
+      ],
+      "evidence": [
+        {
+          "source": "Example source",
+          "url": "https://data.cityofchicago.org/example/23610",
+          "datasetId": "id77952117",
+          "recordId": "Example record id",
+          "publishedAt": "2026-01-15T10:00:00Z",
+          "title": "Example title"
+        }
+      ]
     },
-    "raw": {
-      "id": "7512488",
-      "violation_last_modified_date": "2026-01-15T10:00:00Z",
-      "violation_date": "2026-01-15T10:00:00Z",
-      "violation_code": "cn261093",
-      "violation_status": "OPEN",
-      "violation_description": "Example violation_description",
-      "violation_location": "Example violation_location",
-      "violation_inspector_comments": "Example violation_inspector_comments",
-      "violation_ordinance": "Example violation_ordinance: mock text standing in for the real value. Same field and type, made-up content.",
-      "inspector_id": "36908",
-      "inspection_number": "90977752",
-      "inspection_status": "FAILED",
-      "inspection_waived": "Example inspection_waived",
-      "inspection_category": "COMPLAINT",
-      "department_bureau": "CONSERVATION",
-      "address": "Example address",
-      "street_number": "8229",
-      "street_direction": "Example street_direction",
-      "street_name": "Example street_name",
-      "street_type": "Example street_type",
-      "property_group": "206964",
-      "latitude": "21.8731902226",
-      "longitude": "-15.7361445217",
-      "location": {
-        "latitude": "22.37502036345146",
-        "longitude": "-70.71543670564511",
-        "human_address": "Example human_address"
-      }
-    }
+    "address": "Example address",
+    "signal_date": "2026-01-15T10:00:00Z"
   }
 ]

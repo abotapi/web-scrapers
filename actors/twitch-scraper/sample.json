@@ -18,27 +18,48 @@
     "isExtensionsDeveloper": false,
     "chanlets": null,
     "followersCount": 97977722,
-    "isLive": false,
-    "broadcastTitle": "Example broadcast title: mock text standing in for the real value. Same field and type, made-up content.",
+    "isLive": true,
+    "broadcastTitle": "Example broadcast title",
     "broadcastLanguage": "EN",
     "broadcastGameName": "Example broadcast game name",
     "broadcastGameSlug": "Example broadcast game slug",
-    "lastBroadcastTitle": "Example last broadcast title: mock text standing in for the real value. Same field and type, made-up content.",
+    "lastBroadcastTitle": "Example last broadcast title",
     "lastBroadcastStartedAt": "2026-01-15T10:00:00Z",
     "lastBroadcastGameName": "Example last broadcast game name",
-    "socialMedias": null,
+    "socialMedias": [
+      {
+        "name": "Example name",
+        "title": "Example title",
+        "url": "https://discord.gg/example/83490"
+      },
+      {
+        "name": "Example name",
+        "title": "Example title",
+        "url": "https://twitter.com/example/21742"
+      }
+    ],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "channelId": "88235306",
     "profileImageURL": "https://static-cdn.jtvnw.net/example/84900.jpg",
-    "stream": null,
-    "latestVideo": {
-      "id": "3645600965",
-      "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-      "url": "https://www.twitch.tv/example/83490",
-      "viewCount": 16539,
-      "lengthSeconds": 30912,
+    "stream": {
+      "id": "483175856941",
+      "title": "Example title",
+      "type": "live",
+      "viewersCount": 2749,
       "createdAt": "2026-01-15T10:00:00Z",
+      "language": "EN",
+      "gameName": "Example game name",
+      "gameSlug": "Example game slug",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/example/12214.jpg"
+    },
+    "latestVideo": {
+      "id": "1356689849",
+      "title": "Example title",
+      "url": "https://www.twitch.tv/example/83490",
+      "viewCount": 339,
+      "lengthSeconds": 3912,
+      "createdAt": "2026-01-15T10:00:00Z",
+      "thumbnailUrl": "https://vod-secure.twitch.tv/example/12214.jpg"
     },
     "topClip": {
       "id": "6501146401",
@@ -50,55 +71,12 @@
       "createdAt": "2026-01-15T10:00:00Z",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/example/12214.jpg"
     },
-    "nextSchedule": {
-      "id": "Example id: mock text standing in for the real value. Same field and type, made-up content.",
-      "title": null,
-      "startAt": "2026-01-15T10:00:00Z",
-      "endAt": "2026-01-15T10:00:00Z",
-      "categories": null
-    },
-    "keyword": null
-  },
-  {
-    "recordType": "clip",
-    "id": "7418250381",
-    "slug": "protectivehomelyantelopeamptroppunch-b0rwlmn9btskca9u",
+    "nextSchedule": null,
+    "keyword": null,
+    "streamId": "536138346850",
     "title": "Example title",
-    "url": "https://www.twitch.tv/example/29303",
-    "embedUrl": "https://clips.twitch.tv/example/70846",
-    "thumbnailUrl": "https://static-cdn.jtvnw.net/example/10096.jpg",
-    "viewCount": 4294,
-    "durationSeconds": 76,
-    "createdAt": "2026-01-15T10:00:00Z",
-    "login": "shroud",
-    "displayName": "Example display name",
-    "broadcasterLogin": "shroud",
-    "broadcasterDisplayName": "Example broadcaster display name",
-    "broadcasterId": "63764643",
-    "curatorLogin": "heviit",
-    "curatorDisplayName": "Example curator display name",
-    "gameName": "Example game name",
-    "gameSlug": "Example game slug",
-    "boxArtUrl": "https://static-cdn.jtvnw.net/example/81941",
-    "clipMp4Urls": {
-      "360": "https://d1ndex63qxojbr.cloudfront.net/example/77649",
-      "480": "https://d1ndex63qxojbr.cloudfront.net/example/43849",
-      "720": "https://d1ndex63qxojbr.cloudfront.net/example/99099",
-      "1080": "https://d1ndex63qxojbr.cloudfront.net/example/36446"
-    },
-    "qualities": [
-      {
-        "quality": "3663",
-        "frameRate": 37,
-        "sourceUrl": "https://d1ndex63qxojbr.cloudfront.net/example/4584"
-      },
-      {
-        "quality": "091",
-        "frameRate": 76.81,
-        "sourceUrl": "https://d1ndex63qxojbr.cloudfront.net/example/40704"
-      }
-    ],
-    "videoId": "0423819929",
-    "scrapedAt": "2026-01-15T10:00:00Z"
+    "viewersCount": 2749,
+    "streamStartedAt": "2026-01-15T10:00:00Z",
+    "streamLanguage": "EN"
   }
 ]

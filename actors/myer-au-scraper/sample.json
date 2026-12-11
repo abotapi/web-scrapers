@@ -1,13 +1,13 @@
 [
   {
-    "id": "id81121205",
+    "id": "940331923",
     "name": "Example name",
-    "brand": "Example brand",
+    "brand": "CHANEL",
     "url": "https://www.myer.com.au/example/44883",
-    "seoToken": "Example seo token",
-    "price": 34.79,
-    "priceTo": 224.99,
-    "listPrice": 41.19,
+    "seoToken": "id30509788",
+    "price": 657,
+    "priceTo": 645,
+    "listPrice": 553,
     "wasPrice": null,
     "savedAmount": null,
     "savingsPercent": null,
@@ -17,25 +17,21 @@
     "currency": "AUD",
     "isAvailable": true,
     "isBuyable": true,
-    "supplierColour": "White",
-    "hasMoreColours": true,
+    "supplierColour": null,
+    "hasMoreColours": false,
     "colourVariants": [
       {
-        "id": "303809016",
-        "colour": null
-      },
-      {
-        "id": "718169669",
+        "id": "225508977",
         "colour": null
       }
     ],
-    "mfPartNumber": "15174g239",
+    "mfPartNumber": "5433737",
     "productExclusive": null,
     "merchCategory": "Example merch category",
-    "category": "sheets",
+    "category": "chanel-no7",
     "categories": [
-      "home",
-      "bedding"
+      "beauty",
+      "Example categories"
     ],
     "imageUrl": "https://myer-media.com.au/example/86518.jpg",
     "images": [
@@ -45,7 +41,7 @@
     "searchMode": "search",
     "source": "myer.com.au",
     "sourceUrl": "https://www.myer.com.au/example/75560",
-    "internalId": 4299688,
+    "internalId": 40299688,
     "title": "Example title",
     "brandUrl": "Example brand url",
     "shortDescription": null,
@@ -54,63 +50,6 @@
     "isClearance": null,
     "afterPayEligible": true,
     "hummEligible": true,
-    "categoryUri": "Example category uri"
-  },
-  {
-    "id": "402093427",
-    "name": "Example name",
-    "brand": "Example brand",
-    "url": "https://www.myer.com.au/example/16582",
-    "seoToken": "id20670348",
-    "price": 38.39,
-    "priceTo": 248.99,
-    "listPrice": 50.79,
-    "wasPrice": null,
-    "savedAmount": null,
-    "savingsPercent": null,
-    "promoLabel": null,
-    "promoLabels": null,
-    "isOnSale": null,
-    "currency": "AUD",
-    "isAvailable": true,
-    "isBuyable": true,
-    "supplierColour": "Natural",
-    "hasMoreColours": true,
-    "colourVariants": [
-      {
-        "id": "045356048",
-        "colour": null
-      },
-      {
-        "id": "251509507",
-        "colour": null
-      }
-    ],
-    "mfPartNumber": "26822n577",
-    "productExclusive": null,
-    "merchCategory": "Example merch category",
-    "category": "sheets",
-    "categories": [
-      "home",
-      "bedding"
-    ],
-    "imageUrl": "https://myer-media.com.au/example/77195.jpg",
-    "images": [
-      "https://myer-media.com.au/example/53906.jpg",
-      "https://myer-media.com.au/example/57300.jpg"
-    ],
-    "searchMode": "search",
-    "source": "myer.com.au",
-    "sourceUrl": "https://www.myer.com.au/example/1255",
-    "internalId": 85237700,
-    "title": "Example title",
-    "brandUrl": "Example brand url",
-    "shortDescription": null,
-    "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
-    "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
-    "isClearance": null,
-    "afterPayEligible": true,
-    "hummEligible": true,
-    "categoryUri": "Example category uri"
+    "categoryUri": "Example category uri: mock text standing in for the real value. Same field and type, made-up content."
   }
 ]

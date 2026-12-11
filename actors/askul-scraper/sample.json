@@ -1,12 +1,12 @@
 [
   {
     "kind": "product",
-    "productCode": "591568",
+    "productCode": "7050159",
     "url": "https://www.askul.co.jp/example/83338",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "brand": "Example brand",
     "maker": "Example maker",
-    "jan": "9446900736833",
+    "jan": "5980062831299",
     "imageUrl": "https://cdn.askul.co.jp/example/66468.jpg",
     "images": [
       "https://cdn.askul.co.jp/example/49336.jpg",
@@ -14,12 +14,12 @@
     ],
     "priceTaxIncl": 6701,
     "priceTaxExcl": 8049,
-    "unitPrice": null,
-    "unitPriceLabel": null,
+    "unitPrice": 5.44,
+    "unitPriceLabel": "Example unit price label",
     "currency": "JPY",
     "salesUnit": "Example sales unit",
-    "ratingValue": 2.87,
-    "ratingCount": 9413,
+    "ratingValue": 2.94,
+    "ratingCount": 53,
     "purchaseCountText": "Example purchase count text",
     "stockStatus": "Example stock status",
     "availability": "Example availability",
@@ -42,11 +42,11 @@
     "description": "Example description",
     "specTable": {
       "ブランド名": "Example ブランド名",
-      "サイズ": "Example サイズ",
-      "材質": "Example 材質",
-      "枚数": "Example 枚数",
-      "環境対応": "Example 環境対応",
-      "用紙の種類": "Example 用紙の種類",
+      "対応プリンタ": "Example 対応プリンタ",
+      "CO2排出量 [kg-CO2]": "Example c o2排出量 [kg- c o2]",
+      "アスクル商品環境スコア": "52",
+      "穴間隔": "Example 穴間隔",
+      "タイプ": "Example タイプ",
       "紙厚": "Example 紙厚",
       "白色度": "Example 白色度",
       "ブランド": "Example ブランド"
@@ -76,6 +76,88 @@
     "badges": [],
     "isSponsored": null,
     "position": 8,
+    "query": "Example query",
+    "sourceUrl": null,
+    "detailFetched": true,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "kind": "product",
+    "productCode": "4264018",
+    "url": "https://www.askul.co.jp/example/58794",
+    "title": "Example title",
+    "brand": "Example brand",
+    "maker": "Example maker",
+    "jan": "5328589486798",
+    "imageUrl": "https://cdn.askul.co.jp/example/31407.jpg",
+    "images": [
+      "https://cdn.askul.co.jp/example/77397.jpg",
+      "https://cdn.askul.co.jp/example/42820.jpg"
+    ],
+    "priceTaxIncl": 2050,
+    "priceTaxExcl": 6002,
+    "unitPrice": 3.78,
+    "unitPriceLabel": "Example unit price label",
+    "currency": "JPY",
+    "salesUnit": "Example sales unit",
+    "ratingValue": 5.4,
+    "ratingCount": 46,
+    "purchaseCountText": "Example purchase count text",
+    "stockStatus": "Example stock status",
+    "availability": "Example availability",
+    "deliveryEstimate": "Example delivery estimate",
+    "deliveryOptions": [
+      {
+        "option": "Example option",
+        "label": "Example label",
+        "status": "Example status",
+        "price": 590
+      },
+      {
+        "option": "Example option",
+        "label": "Example label",
+        "status": "Example status",
+        "price": null
+      }
+    ],
+    "environmentScore": 87,
+    "description": "Example description",
+    "specTable": {
+      "ブランド名": "Example ブランド名",
+      "対応プリンタ": "Example 対応プリンタ",
+      "CO2排出量 [kg-CO2]": "Example c o2排出量 [kg- c o2]",
+      "アスクル商品環境スコア": "50",
+      "坪量": "Example 坪量",
+      "タイプ": "Example タイプ",
+      "紙厚": "Example 紙厚",
+      "白色度": "Example 白色度",
+      "ブランド": "Example ブランド"
+    },
+    "breadcrumb": [
+      {
+        "name": "Example name",
+        "url": "https://www.askul.co.jp/example/58794"
+      },
+      {
+        "name": "Example name",
+        "url": "https://www.askul.co.jp/example/11475"
+      }
+    ],
+    "categoryCodes": [
+      "81",
+      "9974"
+    ],
+    "categoryName": "Example category name",
+    "categoryItemCount": 2759,
+    "seriesUrl": "https://www.askul.co.jp/example/961",
+    "variationAxes": [
+      "Example variation axes",
+      "Example variation axes"
+    ],
+    "variationCount": 48,
+    "badges": [],
+    "isSponsored": null,
+    "position": 4,
     "query": "Example query",
     "sourceUrl": null,
     "detailFetched": true,

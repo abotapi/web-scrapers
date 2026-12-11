@@ -1,15 +1,15 @@
 [
   {
-    "id": "7390867977",
+    "id": "0864998229",
     "slug": "id99746436",
     "url": "https://www.depop.com/example/42284",
-    "status": "STATUS_ONSALE",
+    "status": "S",
     "isOnSale": true,
-    "brandId": "115",
+    "brandId": "947",
     "brandName": "Example brand name",
     "countryCode": "US",
     "hasVideo": false,
-    "likeCount": 4,
+    "likeCount": 0,
     "isLiked": false,
     "pictures": [
       "https://media-photos.depop.com/example/86176.jpg",
@@ -22,36 +22,88 @@
         "id": 2,
         "name": "Example name",
         "quantity": 9,
-        "status": "STATUS_ONSALE"
+        "status": null
       }
     ],
     "variantSetId": 43,
-    "variants": [
-      {
-        "variantId": 4,
-        "quantity": 9
-      }
-    ],
+    "variants": [],
     "sku": null,
-    "isBoosted": false,
-    "boostedAt": "2026-01-15T10:00:00Z",
+    "isBoosted": null,
+    "boostedAt": null,
     "isSold": null,
-    "price": 80,
-    "totalPrice": 62,
-    "buyerFee": 0,
+    "price": 32.99,
+    "totalPrice": 36.59,
+    "buyerFee": 2.49,
     "tax": 0,
     "taxType": "Example tax type",
-    "shippingCost": 0,
+    "shippingCost": 2.29,
     "shippingBoundary": "NATIONAL",
-    "shippingId": "USPS",
-    "nationalShippingCost": null,
-    "nationalShippingType": null,
-    "priceType": null,
+    "shippingId": "MANUAL",
+    "nationalShippingCost": 1.91,
+    "nationalShippingType": "DepopShipping",
+    "priceType": "Product",
     "currency": "USD",
     "isReduced": false,
     "discountPercentage": null,
     "originalPriceBeforeDiscount": null,
-    "hasBuyerFee": false,
+    "hasBuyerFee": true,
+    "hasTax": false,
+    "hasShippingPrice": false,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
+  },
+  {
+    "id": "0503931346",
+    "slug": "id50609007",
+    "url": "https://www.depop.com/example/96081",
+    "status": "STATUS_ONSALE",
+    "isOnSale": true,
+    "brandId": "017",
+    "brandName": "Example brand name",
+    "countryCode": "AU",
+    "hasVideo": false,
+    "likeCount": 0,
+    "isLiked": false,
+    "pictures": [
+      "https://media-photos.depop.com/example/47873.jpg",
+      "https://media-photos.depop.com/example/86352.jpg"
+    ],
+    "mainPicture": "https://media-photos.depop.com/example/44883.jpg",
+    "pictureCount": 9,
+    "sizes": [
+      {
+        "id": 31,
+        "name": "Example name",
+        "quantity": 2,
+        "status": "STATUS_ONSALE"
+      }
+    ],
+    "variantSetId": 406,
+    "variants": [
+      {
+        "variantId": 28,
+        "quantity": 2
+      }
+    ],
+    "sku": null,
+    "isBoosted": false,
+    "boostedAt": null,
+    "isSold": null,
+    "price": 40,
+    "totalPrice": 7.95,
+    "buyerFee": 1.25,
+    "tax": 0,
+    "taxType": "Example tax type",
+    "shippingCost": 10.1,
+    "shippingBoundary": "INTERNATIONAL",
+    "shippingId": "AUS_POST",
+    "nationalShippingCost": null,
+    "nationalShippingType": null,
+    "priceType": null,
+    "currency": "AUD",
+    "isReduced": false,
+    "discountPercentage": null,
+    "originalPriceBeforeDiscount": null,
+    "hasBuyerFee": true,
     "hasTax": false,
     "hasShippingPrice": false,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."

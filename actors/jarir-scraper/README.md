@@ -43,6 +43,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jarir-scraper/run-sync-ge
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -71,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jarir-scraper?utm_s
 | `currency` | string |
 | `price` | integer |
 | `originalPrice` | null |
-| `priceExVat` | float |
+| `priceExVat` | integer |
 | `discountPercent` | null |
 | `isOnSale` | boolean |
 | `specialPriceFrom` | null |

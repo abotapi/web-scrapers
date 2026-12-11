@@ -2,7 +2,7 @@
   {
     "recordType": "place",
     "id": "65232193538238391",
-    "fullId": "06667147491090590_glnqi35864g34h4788ig2gggz0npxa08g7g6793130129c28wpqt23a47j5a5g6g6j018j4jvhdvuv0c53968372729h9j4hhhg8h8579c",
+    "fullId": "88456610790904760_fh4h7w9831g35127070g359fto53je16g7g0g1i5g6i2g716wpqt9448ajg9801618gjijgjv8duuv6c1c73a36aj4h1hjj49",
     "name": "Example name",
     "fullName": "Example full name",
     "shortName": "Example short name",
@@ -44,21 +44,12 @@
     "latitude": 40.69,
     "longitude": 31.59,
     "timezoneOffset": 943,
-    "nearestStations": [
-      {
-        "id": "2314374336863008",
-        "distanceMeters": 202
-      },
-      {
-        "id": "3608909688297739",
-        "distanceMeters": 4563
-      }
-    ],
+    "nearestStations": [],
     "buildingName": null
   },
   {
     "recordType": "review",
-    "reviewId": "316929261",
+    "reviewId": "707364865",
     "placeId": "35332851994781102",
     "placeName": "Example place name",
     "rating": 5,
@@ -67,10 +58,10 @@
     "dateEdited": null,
     "reviewUrl": null,
     "authorName": "Example author name",
-    "authorId": "169868029",
+    "authorId": "41853415",
     "authorPublicId": "id12134406",
     "authorUrl": null,
-    "authorPhotoUrl": "https://i9.photo.2gis.com/example/77002.jpg",
+    "authorPhotoUrl": "https://i8.photo.2gis.com/example/77002.jpg",
     "authorReviewsCount": 5,
     "likesCount": 0,
     "commentsCount": 0,
@@ -79,8 +70,10 @@
     "hasOfficialAnswer": false,
     "provider": "Example provider",
     "source": null,
-    "photos": [],
-    "photoCount": 0,
+    "photos": [
+      "https://cachizer3.2gis.com/example/2204.jpg"
+    ],
+    "photoCount": 9,
     "officialAnswerText": null,
     "officialAnswerDate": null,
     "officialAnswerOrg": null

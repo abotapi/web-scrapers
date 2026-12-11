@@ -1,32 +1,32 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "5242170",
-    "webId": "2472781-8",
+    "productId": "2557350",
+    "webId": "3559484-0",
     "url": "https://www.kohls.com/example/55386",
     "title": "Example title",
     "brand": "Example brand",
     "priceLabel": null,
-    "price": 18.44,
-    "priceMax": 18.22,
-    "wasPrice": 73,
+    "price": 21.52,
+    "priceMax": 21.25,
+    "wasPrice": 29.19,
     "wasPriceMax": null,
     "discountPercent": 93,
     "currency": "USD",
     "imageUrl": "https://media.kohlsimg.com/example/9493.jpg",
-    "rating": 3.83,
-    "reviewsCount": 13943,
+    "rating": 9,
+    "reviewsCount": 4943,
     "badges": [],
     "colors": [
-      "Frisco",
-      "Black"
+      "Example colors",
+      "Example colors"
     ],
     "position": 0,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "sku": "39248574",
+    "sku": "86361773",
     "skus": [
-      "00572063",
-      "22319645"
+      "26736406",
+      "13644732"
     ],
     "availability": "Example availability",
     "sellers": [
@@ -48,8 +48,7 @@
     "category": "Clothing",
     "subcategory": "Bottoms",
     "colorsOutOfStock": [
-      "Frisco",
-      "Black"
+      "Example colors out of stock"
     ],
     "sizes": [
       "Example sizes",
@@ -65,27 +64,27 @@
         "value": "Example value"
       }
     ],
-    "reviewsAverage": 3.49,
-    "reviewsRecommended": 82300,
+    "reviewsAverage": 3.18,
+    "reviewsRecommended": 400,
     "ratingDistribution": [
       {
         "stars": 7,
-        "count": 18709
+        "count": 709
       },
       {
         "stars": 1,
-        "count": 8744
+        "count": 644
       }
     ],
     "reviews": [
       {
-        "id": "180824805",
-        "productId": "7236938",
+        "id": "665176667",
+        "productId": "2557350",
         "rating": 9,
-        "title": "Example title",
+        "title": null,
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "author": null,
-        "location": "Example location",
+        "author": "Example author",
+        "location": null,
         "submissionTime": "2026-01-15T10:00:00Z",
         "lastModifiedTime": "2026-01-15T10:00:00Z",
         "verifiedPurchaser": true,
@@ -96,7 +95,7 @@
         "size": null
       }
     ],
-    "reviewsTotal": 72890,
+    "reviewsTotal": 890,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

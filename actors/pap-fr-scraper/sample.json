@@ -1,6 +1,6 @@
 [
   {
-    "id": "142953654",
+    "id": "354014384",
     "url": "https://www.pap.fr/example/8178",
     "listingType": "Buy",
     "propertyType": "Apartment",
@@ -9,41 +9,39 @@
     "priceCurrency": "EUR",
     "priceDisplay": "Example price display",
     "rooms": 9,
-    "livingSpace": 43.05,
+    "livingSpace": 79,
     "bedrooms": 7,
     "floor": 8,
     "hoaChargesYearly": null,
     "propertyTaxYearly": null,
-    "heatingType": "Example heating type",
+    "heatingType": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "streetAddress": "Example street address",
     "city": "Example city",
-    "postcode": "22515",
+    "postcode": "74373",
     "arrondissement": "Example arrondissement",
     "department": "Example department",
     "region": "Example region",
     "departmentCode": "97",
-    "latitude": 60.58,
-    "longitude": 2.65,
+    "latitude": 60.6,
+    "longitude": 2.61,
     "energyClass": "Example energy class",
     "ghgClass": "Example ghg class",
     "isActive": true,
     "reference": "Example reference",
-    "sellerPhone": "+1 555 0100",
+    "sellerPhone": null,
     "seller": {
       "@type": "Person",
       "name": "Example name"
     },
     "refusesCommercialSolicitation": true,
     "propertyCategory": "appartement",
-    "badge": "negociation",
-    "isExclusive": false,
+    "badge": "exclusif",
+    "isExclusive": true,
     "isFeatured": false,
     "hasVirtualTour": false,
     "virtualTourUrl": null,
-    "phones": [
-      "+1 555 0100"
-    ],
+    "phones": [],
     "hasEmail": true
   }
 ]

@@ -56,6 +56,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~zillow-scraper/run-sync-g
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max reads per location |
 | `proxy` | object | Connection |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -99,7 +105,6 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `isUndisclosedAddress` | boolean |
 | `has3dTour` | boolean |
 | `hasVideo` | boolean |
-| `openHouse` | string |
 | `heroImage` | string |
 | `photos` | list |
 | `cardType` | string |
@@ -107,6 +112,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zillow-scraper?utm_
 | `hasImage` | boolean |
 | `marketingTagline` | string |
 | `listingSubType` | object |
+| `sourceSearchUrl` | string |
 
 ---
 

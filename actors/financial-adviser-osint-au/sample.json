@@ -1,10 +1,10 @@
 [
   {
-    "asicAdviserNumber": "6185187",
-    "asicAdviserNumberPadded": "899433961",
+    "asicAdviserNumber": "719217",
+    "asicAdviserNumberPadded": "592915956",
     "name": "Example name",
     "displayName": "Example display name",
-    "adviserAbn": "72467313062",
+    "adviserAbn": null,
     "adviserSubType": "Example adviser sub type",
     "firstProvidedAdviceYear": 5374,
     "status": "current",
@@ -12,7 +12,7 @@
     "locality": {
       "suburb": "Example suburb",
       "state": "NSW",
-      "postcode": "4782",
+      "postcode": "8436",
       "country": "Australia"
     },
     "localityBasis": "Example locality basis",
@@ -20,7 +20,7 @@
       {
         "suburb": "Example suburb",
         "state": "NSW",
-        "postcode": "4782",
+        "postcode": "8436",
         "country": "Australia"
       }
     ],
@@ -28,13 +28,13 @@
       {
         "status": "current",
         "licenseeName": "Example licensee name",
-        "afslNumber": "569303",
-        "licenseeAbn": "89407436396",
-        "licenseeControlledBy": null,
+        "afslNumber": "987560",
+        "licenseeAbn": "29982004435",
+        "licenseeControlledBy": "Example licensee controlled by",
         "authorisedBy": {
           "name": "Example name",
-          "number": "682258",
-          "abn": "35502745711"
+          "number": "1270020",
+          "abn": "54516704789"
         },
         "startDate": "2026-01-15",
         "registrationStatusUnderAfsl": "Registered",
@@ -43,7 +43,7 @@
         "locality": {
           "suburb": "Example suburb",
           "state": "NSW",
-          "postcode": "4782",
+          "postcode": "8436",
           "country": "Australia"
         },
         "authorisedProductCodes": [
@@ -69,13 +69,13 @@
       {
         "status": "current",
         "licenseeName": "Example licensee name",
-        "afslNumber": "569303",
-        "licenseeAbn": "89407436396",
-        "licenseeControlledBy": null,
+        "afslNumber": "987560",
+        "licenseeAbn": "29982004435",
+        "licenseeControlledBy": "Example licensee controlled by",
         "authorisedBy": {
           "name": "Example name",
-          "number": "682258",
-          "abn": "35502745711"
+          "number": "1270020",
+          "abn": "54516704789"
         },
         "startDate": "2026-01-15",
         "endDate": null
@@ -83,13 +83,13 @@
       {
         "status": "ceased",
         "licenseeName": "Example licensee name",
-        "afslNumber": "072189",
-        "licenseeAbn": "32542094934",
-        "licenseeControlledBy": "Example licensee controlled by: mock text standing in for the real value. Same field and type, made-up content.",
+        "afslNumber": "413193",
+        "licenseeAbn": "81837496777",
+        "licenseeControlledBy": "Example licensee controlled by",
         "authorisedBy": {
           "name": "Example name",
-          "number": "363234",
-          "abn": "44398607096"
+          "number": "636254",
+          "abn": "01454954840"
         },
         "startDate": "2026-01-15",
         "endDate": "2026-01-15"
@@ -102,10 +102,10 @@
       "Example qualifications: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "memberships": [
+      "Example memberships",
       "Example memberships"
     ],
     "furtherRestrictions": [
-      "Example further restrictions: mock text standing in for the real value. Same field and type, made-up content.",
       "Example further restrictions: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "cpdFailureYears": [],
@@ -134,7 +134,7 @@
       "far": "matched",
       "adviserratings": "matched",
       "farLive": "unavailable",
-      "faaa": "Example faaa",
+      "faaa": "matched",
       "adviserdirectory": "skipped"
     },
     "sourcesUnavailable": [
@@ -152,8 +152,22 @@
           "evidence": {
             "joinKey": "Example join key",
             "licenseeAgrees": true,
-            "postcodeAgrees": true,
-            "nameTokensAgree": false
+            "postcodeAgrees": false,
+            "nameTokensAgree": true
+          }
+        },
+        {
+          "source": "faaa",
+          "url": "https://find-a-planner.faaa.au/example/13249",
+          "joinKey": "Example join key",
+          "evidence": {
+            "joinKey": "Example join key",
+            "nameMatch": "Example name match",
+            "registerNumberShown": "962615",
+            "postcodeAgrees": false,
+            "suburbAgrees": true,
+            "companyAgrees": false,
+            "reason": "Example reason"
           }
         }
       ],
@@ -161,12 +175,12 @@
     },
     "adviserRatings": {
       "profileUrl": "https://www.adviserratings.com.au/example/77974",
-      "portalAdviserId": "5232853",
+      "portalAdviserId": "712955",
       "name": "Example name",
       "practiceName": "Example practice name",
-      "rating": null,
-      "reviewCount": 0,
-      "tier": "Gold",
+      "rating": 3.99,
+      "reviewCount": 47,
+      "tier": "Platinum",
       "yearsExperience": 92,
       "firstYearProvidingAdvice": 3395,
       "locationText": "Example location text",
@@ -179,9 +193,12 @@
       },
       "licensee": {
         "name": "Example name",
-        "afslNumber": "569303"
+        "afslNumber": "987560"
       },
-      "qualifications": [],
+      "qualifications": [
+        "Example qualifications",
+        "Example qualifications"
+      ],
       "languages": [
         "English"
       ],
@@ -189,264 +206,110 @@
         "Example expertise",
         "Example expertise"
       ],
-      "offersFreeInitialConsultation": null,
+      "offersFreeInitialConsultation": true,
       "bio": null,
-      "hasReviews": false,
-      "recentReviews": [],
-      "recentReviewsComplete": true,
-      "reviews": [],
-      "reviewsFetched": 0,
-      "reviewListStatedTotal": 0,
+      "hasReviews": true,
+      "recentReviews": [
+        {
+          "rating": 2,
+          "date": "Example date",
+          "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
+        },
+        {
+          "rating": 6,
+          "date": "Example date",
+          "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
+        }
+      ],
+      "recentReviewsComplete": false,
+      "reviews": [
+        {
+          "reviewId": "4593246",
+          "url": "https://www.adviserratings.com.au/example/11399",
+          "datePublished": "2026-01-15",
+          "date": "Example date",
+          "rating": 2,
+          "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+          "expertise": [
+            "Example expertise",
+            "Example expertise"
+          ]
+        },
+        {
+          "reviewId": "6300184",
+          "url": "https://www.adviserratings.com.au/example/13249",
+          "datePublished": "2026-01-15",
+          "date": "Example date",
+          "rating": 6,
+          "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+          "expertise": [
+            "Example expertise",
+            "Example expertise"
+          ]
+        }
+      ],
+      "reviewsFetched": 41,
+      "reviewListStatedTotal": 40,
       "allReviewsComplete": true,
       "reviewsIncompleteReason": null
     },
-    "plannerProfiles": [],
-    "adviserDirectoryProfiles": [],
-    "officeAddresses": [],
-    "phones": [],
-    "emails": [],
-    "websites": [],
-    "phoneDetails": []
-  },
-  {
-    "asicAdviserNumber": "665843",
-    "asicAdviserNumberPadded": "131804850",
-    "name": "Example name",
-    "displayName": "Example display name",
-    "adviserAbn": null,
-    "adviserSubType": "Example adviser sub type",
-    "firstProvidedAdviceYear": 6059,
-    "status": "current",
-    "registrationStatus": "Registered",
-    "locality": {
-      "suburb": "Example suburb",
-      "state": "NSW",
-      "postcode": "5379",
-      "country": "Australia"
-    },
-    "localityBasis": "Example locality basis",
-    "currentLocalities": [
+    "plannerProfiles": [
       {
-        "suburb": "Example suburb",
-        "state": "NSW",
-        "postcode": "5379",
-        "country": "Australia"
-      }
-    ],
-    "currentAuthorisations": [
-      {
-        "status": "current",
-        "licenseeName": "Example licensee name",
-        "afslNumber": "751745",
-        "licenseeAbn": "56654997321",
-        "licenseeControlledBy": null,
-        "authorisedBy": {
-          "name": "Example name",
-          "number": "685580",
-          "abn": "96375776592"
-        },
-        "startDate": "2026-01-15",
-        "registrationStatusUnderAfsl": "Registered",
-        "registrationStartDateUnderAfsl": "2026-01-15",
-        "registrationEndDateUnderAfsl": null,
-        "locality": {
+        "profileUrl": "https://find-a-planner.faaa.au/example/77974",
+        "memberId": "50252",
+        "name": "Example name",
+        "firstName": "Example first name",
+        "lastName": "Example last name",
+        "companyName": "Example company name",
+        "officeAddress": {
+          "street": "Example street",
           "suburb": "Example suburb",
           "state": "NSW",
-          "postcode": "5379",
+          "postcode": "8186",
           "country": "Australia"
         },
-        "authorisedProductCodes": [
-          "Example authorised product codes",
-          "Example authorised product codes"
+        "website": "https://stanfordbrown.com.au/example/94166",
+        "linkedinUrl": "https://www.linkedin.com/example/88442",
+        "adviserRatingsUrl": "https://www.adviserratings.com.au/example/34320",
+        "registerProfileUrl": "https://moneysmart.gov.au/example/47813",
+        "registerNumberShown": "404608",
+        "about": "Example about: mock text standing in for the real value. Same field and type, made-up content.",
+        "areasOfFocus": [
+          "Example areas of focus",
+          "Example areas of focus"
         ],
-        "authorisedProducts": [
-          {
-            "code": "Example code",
-            "label": "Example label",
-            "adviceType": "Example advice type"
-          },
-          {
-            "code": "FIN_DERIV",
-            "label": "Example label",
-            "adviceType": "Example advice type"
-          }
-        ],
-        "ableToProvideTaxAdvice": true
-      }
-    ],
-    "licenceHistory": [
-      {
-        "status": "current",
-        "licenseeName": "Example licensee name",
-        "afslNumber": "751745",
-        "licenseeAbn": "56654997321",
-        "licenseeControlledBy": null,
-        "authorisedBy": {
-          "name": "Example name",
-          "number": "685580",
-          "abn": "96375776592"
-        },
-        "startDate": "2026-01-15",
-        "endDate": null
-      },
-      {
-        "status": "ceased",
-        "licenseeName": "Example licensee name",
-        "afslNumber": "374770",
-        "licenseeAbn": "01617344667",
-        "licenseeControlledBy": "Example licensee controlled by",
-        "authorisedBy": {
-          "name": "Example name",
-          "number": "421754",
-          "abn": "69170532983"
-        },
-        "startDate": "2026-01-15",
-        "endDate": "2026-01-15"
-      }
-    ],
-    "licenseeCount": 5,
-    "earliestAuthorisationDate": "2026-01-15",
-    "qualifications": [
-      "Example qualifications: mock text standing in for the real value. Same field and type, made-up content.",
-      "Example qualifications: mock text standing in for the real value. Same field and type, made-up content."
-    ],
-    "memberships": [],
-    "furtherRestrictions": [],
-    "cpdFailureYears": [],
-    "disciplinaryActions": [],
-    "identityConsistent": true,
-    "foldNotes": [],
-    "registerRowsFolded": 5,
-    "registerDatasetDate": "2026-01-15",
-    "registerDatasetMonth": "4900-74",
-    "registerDatasetAgeDays": 1,
-    "liveRegister": {
-      "outcome": "checked",
-      "checkedAt": "2026-01-15T10:00:00Z",
-      "agreesWithDataset": true,
-      "differences": [],
-      "name": "Example name",
-      "status": "current",
-      "registrationStatus": "Registered",
-      "currentLicensees": [
-        {
-          "licenseeName": "Example licensee name",
-          "afslNumber": "751745",
-          "startDate": "2026-01-15"
-        }
-      ]
-    },
-    "sources": [
-      "far",
-      "adviserratings"
-    ],
-    "sourceStatus": {
-      "far": "matched",
-      "adviserratings": "matched",
-      "farLive": "checked",
-      "faaa": "candidate",
-      "adviserdirectory": "skipped"
-    },
-    "sourcesUnavailable": [],
-    "profileMatches": {
-      "confirmed": [
-        {
-          "source": "adviserratings",
-          "url": "https://www.adviserratings.com.au/example/47663",
+        "highestEducation": "Example highest education",
+        "yearsOfExperience": 40,
+        "directoryUpdatedAt": "2026-01-15T10:00:00Z",
+        "matchEvidence": {
           "joinKey": "Example join key",
-          "evidence": {
-            "joinKey": "Example join key",
-            "licenseeAgrees": true,
-            "postcodeAgrees": false,
-            "nameTokensAgree": true
-          }
+          "nameMatch": "Example name match",
+          "registerNumberShown": "404608",
+          "postcodeAgrees": false,
+          "suburbAgrees": true,
+          "companyAgrees": false,
+          "reason": "Example reason"
         }
-      ],
-      "candidates": [
-        {
-          "source": "faaa",
-          "url": "https://find-a-planner.faaa.au/example/47663",
-          "name": "Example name",
-          "companyName": "Example company name",
-          "suburb": "Example suburb",
-          "state": "QLD",
-          "postcode": "4027",
-          "joinKey": "name",
-          "evidence": {
-            "joinKey": "name",
-            "nameMatch": "Example name match",
-            "registerNumberShown": null,
-            "postcodeAgrees": false,
-            "suburbAgrees": false,
-            "companyAgrees": false,
-            "reason": "Example reason: mock text standing in for the real value. Same field and type, made-up content."
-          }
-        },
-        {
-          "source": "faaa",
-          "url": "https://find-a-planner.faaa.au/example/6785",
-          "name": "Example name",
-          "companyName": "Example company name",
-          "suburb": "Example suburb",
-          "state": "VIC",
-          "postcode": "4775",
-          "joinKey": "name",
-          "evidence": {
-            "joinKey": "name",
-            "nameMatch": "Example name match",
-            "registerNumberShown": null,
-            "postcodeAgrees": false,
-            "suburbAgrees": false,
-            "companyAgrees": false,
-            "reason": "Example reason: mock text standing in for the real value. Same field and type, made-up content."
-          }
-        }
-      ]
-    },
-    "adviserRatings": {
-      "profileUrl": "https://www.adviserratings.com.au/example/25777",
-      "portalAdviserId": "244518",
-      "name": "Example name",
-      "practiceName": "Example practice name",
-      "rating": null,
-      "reviewCount": 0,
-      "tier": "Bronze",
-      "yearsExperience": 92,
-      "firstYearProvidingAdvice": 3546,
-      "locationText": "Example location text",
-      "practice": {
-        "name": "Example name",
-        "addressLines": [
-          "Example address lines",
-          "Example address lines"
-        ]
-      },
-      "licensee": {
-        "name": "Example name",
-        "afslNumber": "751745"
-      },
-      "qualifications": [],
-      "languages": [
-        "English"
-      ],
-      "expertise": [],
-      "offersFreeInitialConsultation": null,
-      "bio": null,
-      "hasReviews": false,
-      "recentReviews": [],
-      "recentReviewsComplete": true,
-      "reviews": [],
-      "reviewsFetched": 0,
-      "reviewListStatedTotal": 0,
-      "allReviewsComplete": true,
-      "reviewsIncompleteReason": null
-    },
-    "plannerProfiles": [],
+      }
+    ],
     "adviserDirectoryProfiles": [],
-    "officeAddresses": [],
+    "officeAddresses": [
+      {
+        "street": "Example street",
+        "suburb": "Example suburb",
+        "state": "NSW",
+        "postcode": "8186",
+        "country": "Australia",
+        "source": "faaa",
+        "profileUrl": "https://find-a-planner.faaa.au/example/77974",
+        "basis": "Example basis: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    ],
     "phones": [],
     "emails": [],
-    "websites": [],
+    "websites": [
+      "https://stanfordbrown.com.au/example/25367"
+    ],
     "phoneDetails": []
   }
 ]

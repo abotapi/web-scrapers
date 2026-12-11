@@ -85,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/shoppersdrugmart-ca
 | `unitOfMeasure` | string |
 | `pricingUnits` | object |
 | `packageSizing` | null |
-| `pcOptimumDeal` | string |
+| `pcOptimumDeal` | null |
 | `averageRating` | float |
 | `reviewCount` | integer |
 | `hasVariants` | boolean |

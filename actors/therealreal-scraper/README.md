@@ -43,6 +43,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~therealreal-scraper/run-s
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max result pages per search |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,19 +76,19 @@ Full details on the [scraper page](https://apify.com/abotapi/therealreal-scraper
 | `gender` | string |
 | `primaryMaterial` | string |
 | `attributes` | object |
-| `retailPrice` | integer |
+| `retailPrice` | null |
 | `listPrice` | integer |
 | `originalPrice` | integer |
 | `currency` | string |
 | `discountPct` | integer |
-| `vsRetailPct` | integer |
+| `vsRetailPct` | null |
 | `isOnSale` | boolean |
 | `availability` | string |
 | `isSold` | boolean |
 | `quantity` | string |
 | `obsessionCount` | integer |
 | `isEditorsPick` | null |
-| `badge` | string |
+| `badge` | null |
 | `images` | list |
 | `imageCount` | integer |
 | `sourceUrl` | string |

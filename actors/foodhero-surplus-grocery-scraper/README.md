@@ -67,10 +67,10 @@ Full details on the [scraper page](https://apify.com/abotapi/foodhero-surplus-gr
 | `latitude` | float |
 | `longitude` | float |
 | `distanceKm` | float |
-| `phone` | string |
+| `phone` | null |
 | `website` | null |
 | `timezone` | string |
-| `openingHours` | list |
+| `openingHours` | null |
 | `pickUpInstructions` | null |
 | `productCount` | integer |
 | `storeOfferCount` | integer |

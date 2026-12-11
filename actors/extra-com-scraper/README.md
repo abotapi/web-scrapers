@@ -87,7 +87,7 @@ Full details on the [scraper page](https://apify.com/abotapi/extra-com-scraper?u
 | `cashbackValue` | null |
 | `availability` | string |
 | `inStockFlag` | boolean |
-| `inStockCities` | null |
+| `inStockCities` | list |
 | `cfsAvailableCities` | null |
 | `comingSoon` | boolean |
 | `preorder` | boolean |

@@ -72,12 +72,12 @@ Full details on the [scraper page](https://apify.com/abotapi/lazada-scraper?utm_
 | `seedValue` | string |
 | `country` | string |
 | `currency` | string |
-| `currentPrice` | integer |
+| `currentPrice` | float |
 | `originalPrice` | integer |
 | `discountText` | string |
 | `discountPct` | integer |
 | `isOnSpecial` | boolean |
-| `discountAmount` | integer |
+| `discountAmount` | float |
 | `promoLabel` | string |
 | `specialsCategory` | string |
 | `ratingScore` | integer |
@@ -97,6 +97,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lazada-scraper?utm_
 | `canonicalUrl` | string |
 | `enrichmentStatus` | string |
 | `stockStatus` | string |
+| `badges` | list |
 | `raw` | object |
 | `fetchedAt` | string |
 

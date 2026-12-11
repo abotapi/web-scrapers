@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/shein-product-scrap
 | `reviewsCountText` | string |
 | `fit` | object |
 | `soldCountText` | string |
-| `rankLabel` | null |
+| `rankLabel` | string |
 | `badges` | list |
 | `dealEndsAt` | null |
 | `promotions` | list |

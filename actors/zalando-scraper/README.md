@@ -78,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/zalando-scraper?utm
 | `images` | list |
 | `rating` | null |
 | `available` | boolean |
-| `variantCount` | null |
+| `variantCount` | integer |
 | `inWishlist` | boolean |
 | `benefits` | list |
 | `priceTrackingKey` | string |

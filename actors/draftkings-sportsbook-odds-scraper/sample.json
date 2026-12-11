@@ -2,7 +2,7 @@
   {
     "kind": "event",
     "recordId": "Example record id",
-    "eventId": "87486091",
+    "eventId": "18374525",
     "name": "Example name",
     "slug": "Example slug",
     "sportId": "9",
@@ -15,11 +15,11 @@
     "status": "NOT_STARTED",
     "isLive": false,
     "homeTeam": "Example home team",
-    "homeTeamId": "39126",
-    "homeTeamAbbr": "DET",
+    "homeTeamId": "92061",
+    "homeTeamAbbr": "CHA",
     "awayTeam": "Example away team",
-    "awayTeamId": "23653",
-    "awayTeamAbbr": "BOS",
+    "awayTeamId": "99693",
+    "awayTeamAbbr": "NY",
     "marketGroup": "game-lines",
     "marketGroupLabel": "Example market group label",
     "subcategoryId": "5044",
@@ -38,17 +38,17 @@
         "isPrimaryMarket": true,
         "selections": [
           {
-            "selectionId": "6ml15632472_4",
+            "selectionId": "9ml36580615_5",
             "label": "Example label",
             "points": null,
             "outcomeType": "Away",
-            "oddsAmerican": "-859",
-            "oddsDecimal": "5.67",
-            "oddsFractional": "85/27",
+            "oddsAmerican": "-218",
+            "oddsDecimal": "2.34",
+            "oddsFractional": "9/7",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 1.62,
+            "trueOdds": 1.63,
             "participantIds": [
-              "18797"
+              "05188"
             ],
             "participantNames": [
               "Example participant names"
@@ -59,17 +59,17 @@
             ]
           },
           {
-            "selectionId": "3ml92695142_2",
+            "selectionId": "8ml66934121_3",
             "label": "Example label",
             "points": null,
             "outcomeType": "Home",
-            "oddsAmerican": "+487",
-            "oddsDecimal": "6.18",
-            "oddsFractional": "19/80",
+            "oddsAmerican": "+738",
+            "oddsDecimal": "7.26",
+            "oddsFractional": "166/191",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 2.24,
+            "trueOdds": 2.21,
             "participantIds": [
-              "58434"
+              "20964"
             ],
             "participantNames": [
               "Example participant names"
@@ -94,17 +94,17 @@
         "isPrimaryMarket": true,
         "selections": [
           {
-            "selectionId": "1hc79188270n903_3",
+            "selectionId": "8hc62475950n363_2",
             "label": "Example label",
             "points": -3.51,
             "outcomeType": "Away",
-            "oddsAmerican": "-026",
-            "oddsDecimal": "3.53",
-            "oddsFractional": "31/72",
+            "oddsAmerican": "-569",
+            "oddsDecimal": "7.89",
+            "oddsFractional": "49/01",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 1.67,
+            "trueOdds": 1.69,
             "participantIds": [
-              "34422"
+              "86919"
             ],
             "participantNames": [
               "Example participant names"
@@ -115,17 +115,17 @@
             ]
           },
           {
-            "selectionId": "6hc26714664p010_8",
+            "selectionId": "0hc75929433p088_7",
             "label": "Example label",
             "points": 5.67,
             "outcomeType": "Home",
-            "oddsAmerican": "-254",
-            "oddsDecimal": "1.52",
-            "oddsFractional": "19/55",
+            "oddsAmerican": "-738",
+            "oddsDecimal": "5.80",
+            "oddsFractional": "90/01",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 1.54,
+            "trueOdds": 1.51,
             "participantIds": [
-              "49589"
+              "66528"
             ],
             "participantNames": [
               "Example participant names"
@@ -139,162 +139,13 @@
       }
     ],
     "capturedAt": "2026-01-15T10:00:00Z",
-    "homeMoneylineAmerican": "+187",
-    "awayMoneylineAmerican": "-930",
+    "homeMoneylineAmerican": "+744",
+    "awayMoneylineAmerican": "-472",
     "spreadLine": -5.22,
-    "spreadHomeAmerican": "-350",
-    "spreadAwayAmerican": "-377",
-    "totalLine": 169.33,
-    "overAmerican": "-201",
-    "underAmerican": "-268"
-  },
-  {
-    "kind": "event",
-    "recordId": "Example record id",
-    "eventId": "31308717",
-    "name": "Example name",
-    "slug": "Example slug",
-    "sportId": "4",
-    "sportName": "Example sport name",
-    "leagueId": "17892",
-    "leagueName": "Example league name",
-    "leagueSlug": "ncaab",
-    "url": "https://sportsbook.draftkings.com/example/15291",
-    "startTime": "2026-01-15T10:00:00Z",
-    "status": "NOT_STARTED",
-    "isLive": false,
-    "homeTeam": "Example home team",
-    "homeTeamId": "10193",
-    "homeTeamAbbr": "MICH",
-    "awayTeam": "Example away team",
-    "awayTeamId": "15981",
-    "awayTeamAbbr": "LOU",
-    "marketGroup": "game-lines",
-    "marketGroupLabel": "Example market group label",
-    "subcategoryId": "8570",
-    "subcategoryLabel": "Example subcategory label",
-    "markets": [
-      {
-        "marketId": "id35243814",
-        "name": "Example name",
-        "marketTypeName": "Example market type name",
-        "subcategoryId": "8570",
-        "subcategoryLabel": "Example subcategory label",
-        "tags": [
-          "SGP",
-          "YourBetEligible"
-        ],
-        "isPrimaryMarket": true,
-        "selections": [
-          {
-            "selectionId": "7ml43733975_3",
-            "label": "Example label",
-            "points": null,
-            "outcomeType": "Away",
-            "oddsAmerican": "-539",
-            "oddsDecimal": "4.92",
-            "oddsFractional": "73/03",
-            "impliedProbability": "Example implied probability",
-            "trueOdds": 1.23,
-            "participantIds": [
-              "67374"
-            ],
-            "participantNames": [
-              "Example participant names"
-            ],
-            "tags": [
-              "SGP",
-              "OSB"
-            ]
-          },
-          {
-            "selectionId": "4ml45868746_5",
-            "label": "Example label",
-            "points": null,
-            "outcomeType": "Home",
-            "oddsAmerican": "+391",
-            "oddsDecimal": "4.70",
-            "oddsFractional": "63/23",
-            "impliedProbability": "Example implied probability",
-            "trueOdds": 2.61,
-            "participantIds": [
-              "05078"
-            ],
-            "participantNames": [
-              "Example participant names"
-            ],
-            "tags": [
-              "SGP",
-              "OSB"
-            ]
-          }
-        ]
-      },
-      {
-        "marketId": "id37900021",
-        "name": "Example name",
-        "marketTypeName": "Example market type name",
-        "subcategoryId": "3377",
-        "subcategoryLabel": "Example subcategory label",
-        "tags": [
-          "SGP",
-          "YourBetEligible"
-        ],
-        "isPrimaryMarket": true,
-        "selections": [
-          {
-            "selectionId": "8hc96565303n971_1",
-            "label": "Example label",
-            "points": -5.22,
-            "outcomeType": "Away",
-            "oddsAmerican": "-637",
-            "oddsDecimal": "2.89",
-            "oddsFractional": "04/57",
-            "impliedProbability": "Example implied probability",
-            "trueOdds": 1.73,
-            "participantIds": [
-              "65315"
-            ],
-            "participantNames": [
-              "Example participant names"
-            ],
-            "tags": [
-              "MainPointLine",
-              "SGP"
-            ]
-          },
-          {
-            "selectionId": "4hc72074235p179_6",
-            "label": "Example label",
-            "points": 5.99,
-            "outcomeType": "Home",
-            "oddsAmerican": "-767",
-            "oddsDecimal": "5.16",
-            "oddsFractional": "58/49",
-            "impliedProbability": "Example implied probability",
-            "trueOdds": 2.12,
-            "participantIds": [
-              "58301"
-            ],
-            "participantNames": [
-              "Example participant names"
-            ],
-            "tags": [
-              "MainPointLine",
-              "SGP"
-            ]
-          }
-        ]
-      }
-    ],
-    "capturedAt": "2026-01-15T10:00:00Z",
-    "homeMoneylineAmerican": "+774",
-    "awayMoneylineAmerican": "-147",
-    "spreadLine": -4.07,
-    "spreadHomeAmerican": "-495",
-    "spreadAwayAmerican": "-736",
-    "totalLine": 151.34,
-    "overAmerican": "-323",
-    "underAmerican": "-155"
+    "spreadHomeAmerican": "-751",
+    "spreadAwayAmerican": "-457",
+    "totalLine": 170.15,
+    "overAmerican": "-602",
+    "underAmerican": "-110"
   }
 ]

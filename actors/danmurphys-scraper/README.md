@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~danmurphys-scraper/run-sy
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after N missed scans (increment |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

@@ -1,0 +1,137 @@
+[
+  {
+    "objectID": "Example object i d",
+    "productKey": "plt61959",
+    "slug": "id5691889",
+    "url": "https://www.prettylittlething.com/example/12325",
+    "name": "Example name",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Example brand",
+    "collection": "Example collection",
+    "department": "Example department",
+    "classification": "Example classification",
+    "categoryTaxonomy": "Dresses",
+    "styleTaxonomy": "Example style taxonomy",
+    "productType": "Example product type",
+    "gender": "Female",
+    "season": "aw71cf",
+    "occasion": [
+      "Example occasion"
+    ],
+    "length": "Example length",
+    "sleeveLength": "long",
+    "fabrication": "synthetic",
+    "design": null,
+    "detail": null,
+    "detailsAndCare": "Example details and care: mock text standing in for the real value. Same field and type, made-up content.",
+    "breadcrumbs": [
+      "Example breadcrumbs",
+      "Example breadcrumbs"
+    ],
+    "categoryNames": [
+      "Example category names",
+      "Example category names"
+    ],
+    "categorySlugs": [
+      "Example category slugs",
+      "Example category slugs"
+    ],
+    "price": 53,
+    "wasPrice": 46,
+    "discountPercentage": 84,
+    "discountBands": [
+      "Example discount bands"
+    ],
+    "priceBands": [
+      "Example price bands"
+    ],
+    "hasTalonDiscount": true,
+    "currency": "GBP",
+    "market": "uk",
+    "priceVariants": [
+      {
+        "colour": "Example colour",
+        "percentageSaved": [
+          "exact",
+          58
+        ],
+        "price": [
+          53
+        ],
+        "wasPrice": 46
+      },
+      {
+        "colour": "default",
+        "percentageSaved": [
+          "exact",
+          97
+        ],
+        "price": [
+          66
+        ],
+        "wasPrice": 53
+      }
+    ],
+    "pricesBySize": [
+      {
+        "colour": "Example colour",
+        "sizePrices": [
+          {
+            "price": {
+              "centamount": 21,
+              "savingPercentage": 70,
+              "wasprice": 63
+            },
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "colour": "black",
+        "sizePrices": [
+          {
+            "price": {
+              "centamount": 24,
+              "savingPercentage": 66,
+              "wasprice": 60
+            },
+            "size": "XS"
+          },
+          {
+            "price": {
+              "centamount": 50,
+              "savingPercentage": 90,
+              "wasprice": 45
+            },
+            "size": "S"
+          }
+        ]
+      }
+    ],
+    "sizeOffers": [
+      {
+        "id": "Example id",
+        "colour": "Example colour",
+        "size": "L",
+        "price": 53,
+        "wasPrice": 46,
+        "isOnStock": true
+      },
+      {
+        "id": "Example id",
+        "colour": "black",
+        "size": "XS",
+        "price": 66,
+        "wasPrice": 53,
+        "isOnStock": true
+      }
+    ],
+    "isOnStock": true,
+    "availableQuantity": 971,
+    "sizes": [
+      "XS",
+      "S"
+    ]
+  }
+]

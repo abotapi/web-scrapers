@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/leclerc-fr-scraper?
 | `unitPrice` | float |
 | `unitPriceUnit` | string |
 | `unitPriceDisplay` | string |
-| `rating` | integer |
+| `rating` | float |
 | `reviewCount` | integer |
 | `canonicalUrl` | string |
 | `source` | string |
@@ -72,12 +72,9 @@ Full details on the [scraper page](https://apify.com/abotapi/leclerc-fr-scraper?
 | `images` | list |
 | `categoryPath` | string |
 | `offersTotal` | integer |
-| `price` | float |
-| `currency` | string |
-| `availabilityStatus` | string |
 | `inStock` | boolean |
-| `stock` | integer |
-| `warehouse` | string |
+| `availabilityStatus` | string |
+| `currency` | string |
 | `onPromotion` | boolean |
 | `reviews` | list |
 | `storeSignCode` | string |

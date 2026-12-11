@@ -100,5 +100,107 @@
     "priceNormal": 22.98,
     "comparePrice": null,
     "compareUnit": null
+  },
+  {
+    "productId": "176182734",
+    "title": "Example title",
+    "brand": "Example brand",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "category": "Example category",
+    "productUrl": "https://www.lidl.es/example/77029",
+    "price": 22.53,
+    "currency": "EUR",
+    "wasPrice": null,
+    "discountAmount": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
+    "promoLabel": null,
+    "packageFormat": null,
+    "hasVat": true,
+    "unitPrice": null,
+    "unitOfMeasure": null,
+    "onlineAvailable": true,
+    "inStoreOnly": false,
+    "stockAvailability": {
+      "availabilityIndicator": 6,
+      "badgeInfo": {
+        "badges": [
+          {
+            "text": "Example text",
+            "type": "Example type"
+          },
+          {
+            "text": "Example text",
+            "type": "AVAILABLE_ONLINE"
+          }
+        ]
+      },
+      "badgeInfoV2": [
+        {
+          "badges": [
+            {
+              "text": "Example text",
+              "type": "Example type"
+            },
+            {
+              "text": "Example text",
+              "type": "AVAILABLE_ONLINE"
+            }
+          ],
+          "validFrom": 8652869496
+        },
+        {
+          "badges": [
+            {
+              "text": "Example text",
+              "type": "AVAILABLE_ONLINE"
+            }
+          ]
+        }
+      ],
+      "onlineAvailable": true,
+      "minOrderableQuantity": 4,
+      "backInStockNotification": true,
+      "backInStockNotificationSoldOut": true
+    },
+    "images": [
+      "https://www.lidl.es/example/67273.jpg",
+      "https://www.lidl.es/example/68220.jpg"
+    ],
+    "internalArticleNumbers": [
+      "177795"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "badges": [
+      "Example badges"
+    ],
+    "averageRating": 4.56,
+    "reviewCount": 2228,
+    "recommendedYes": 1310,
+    "recommendedNo": 468,
+    "reviews": {
+      "averageRating": null,
+      "totalReviewCount": 0,
+      "recommendedYes": null,
+      "recommendedNo": null,
+      "starHistogram": null,
+      "items": []
+    },
+    "name": "Example name",
+    "erpNumber": "632988508",
+    "itemNumber": "162331",
+    "productKey": "Example product key",
+    "country": "ES",
+    "categoryLvl0": "Example category lvl0",
+    "labels": [
+      "Example labels"
+    ],
+    "priceEur": 29.66,
+    "priceNormal": 24.6,
+    "comparePrice": null,
+    "compareUnit": null
   }
 ]

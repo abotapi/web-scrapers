@@ -29,6 +29,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~vinted-marketplace-scrape
 | `queries` | array | Search keywords |
 | `categoryId` | string | Category ID (optional) |
 | `brandId` | string | Brand ID (optional) |
+| `brandIds` | array | Extra brands (optional) |
+| `colorIds` | array | Colour IDs (optional) |
+| `sizeIds` | array | Size IDs (optional) |
 | `conditions` | array | Condition (optional) |
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
@@ -49,6 +52,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~vinted-marketplace-scrape
 | `startUrls` | array | Start URLs (alias) |
 | `includeItemDetails` | boolean | Include item details (alias) |
 | `includeSellerDetails` | boolean | Include seller details (alias) |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

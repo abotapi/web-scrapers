@@ -94,7 +94,7 @@
     ],
     "nearbyMetro": [
       {
-        "id": "stop__new_york-mta-nyc-subway586s",
+        "id": "stop__new_york-mta-nyc-subway413n",
         "name": "Example name",
         "distance": "Example distance",
         "distanceValue": 86.62,
@@ -106,7 +106,7 @@
         "lineColor": "Example line color"
       },
       {
-        "id": "stop__new_york-mta-nyc-subway906n",
+        "id": "stop__new_york-mta-nyc-subway750s",
         "name": "Example name",
         "distance": "Example distance",
         "distanceValue": 70.05,
@@ -145,7 +145,7 @@
   },
   {
     "source": "yandex_maps",
-    "id": "629489052743",
+    "id": "85733729566",
     "title": "Example title",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "searchString": "restaurants",
@@ -154,77 +154,23 @@
     "address": "Example address",
     "addressParts": {
       "country": "Example country",
-      "locality": "Example locality",
-      "street": "Example street",
-      "house": "85"
+      "locality": "Example locality"
     },
     "country": "Example country",
     "categoryName": "Example category name",
     "categories": [
-      "Example categories",
-      "restaurant"
+      "Restaurant"
     ],
     "phone": "+1 555 0100",
     "phones": [
-      "+1 555 0100",
       "+1 555 0100"
     ],
-    "website": "https://www.timeoutmarket.com/example/20085",
-    "totalScore": 4.63,
-    "reviewsCount": 3,
-    "photosCount": 36,
-    "photoUrls": [
-      "https://avatars.mds.yandex.net/example/48163.jpg",
-      "https://avatars.mds.yandex.net/example/9639.jpg"
-    ],
-    "logoUrl": "https://avatars.mds.yandex.net/example/80529.jpg",
+    "website": "http://max-ny.com/example/20085",
     "seoname": "Example seoname",
-    "reviews": [
-      {
-        "authorName": "Example author name",
-        "authorLevel": "Example author level",
-        "rating": 8,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "date": "2026-01-15T10:00:00Z",
-        "reviewId": "5d1n6o4nbhwirb8s10rjcjynzophcb9m",
-        "authorId": "Example author id",
-        "authorAvatarUrl": "https://avatars.mds.yandex.net/example/45632.jpg",
-        "authorProfileUrl": "https://yandex.com/example/3285",
-        "textLanguage": "ru",
-        "likeCount": 0,
-        "dislikeCount": 0,
-        "isPinned": false,
-        "photoUrls": [
-          "https://avatars.mds.yandex.net/example/48163.jpg"
-        ],
-        "textLanguageName": "Example text language name",
-        "textTranslations": [
-          {
-            "language": "en",
-            "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
-          },
-          {
-            "language": "tr",
-            "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
-          }
-        ],
-        "photoDetails": [
-          {
-            "id": "id92724638",
-            "url": "https://avatars.mds.yandex.net/example/68292.jpg",
-            "createdTime": "2026-01-15T10:00:00Z",
-            "moderationStatus": "ACCEPTED",
-            "likeCount": 0,
-            "dislikeCount": 0,
-            "copyright": "Example copyright",
-            "showReactions": true
-          }
-        ]
-      }
-    ],
+    "reviews": [],
     "location": {
-      "lat": 40.7,
-      "lng": -85.83
+      "lat": 40.72,
+      "lng": -85.85
     },
     "description": "Example description",
     "shortTitle": "Example short title",
@@ -233,47 +179,33 @@
     "regionId": 482,
     "region": "new-york",
     "city": "Example city",
-    "street": "Example street",
-    "house": "85",
     "timezoneOffset": -31044,
-    "latitude": 41.92,
-    "longitude": -67.33,
+    "latitude": 41.94,
+    "longitude": -67.35,
     "isOpenNow": true,
     "isVerifiedOwner": false,
-    "socialLinks": [
-      {
-        "type": "instagram",
-        "url": "https://www.instagram.com/example/68292",
-        "readableHref": "Example readable href"
-      },
-      {
-        "type": "twitter",
-        "url": "https://twitter.com/example/45900",
-        "readableHref": "Example readable href"
-      }
-    ],
     "nearbyMetro": [
       {
-        "id": "stop__new_york-mta-nyc-subwaya15n",
+        "id": "stop__new_york-mta-nyc-subway548n",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 785.65,
+        "distanceValue": 257.92,
         "type": "metro",
         "coordinates": [
-          -85.09,
-          38.66
+          -85.11,
+          38.68
         ],
         "lineColor": "Example line color"
       },
       {
-        "id": "stop__new_york-mta-nyc-subwaya18s",
+        "id": "stop__new_york-mta-nyc-subway577s",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 679.65,
+        "distanceValue": 223.12,
         "type": "metro",
         "coordinates": [
-          -70.29,
-          34.19
+          -70.31,
+          34.2
         ],
         "lineColor": "Example line color"
       }
@@ -283,23 +215,62 @@
         "id": "id92724638",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 1466.55,
+        "distanceValue": 136.54,
         "type": "common",
         "coordinates": [
-          -85.1,
-          38.67
+          -85.11,
+          38.68
         ]
       },
       {
         "id": "id74699751",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 1274.9,
+        "distanceValue": 242.11,
         "type": "common",
         "coordinates": [
-          -70.3,
+          -70.31,
           34.2
         ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "yandex",
+        "name": "Example name"
+      }
+    ],
+    "bounds": [
+      [
+        -62.17,
+        50.49
+      ],
+      [
+        -91.76,
+        28.51
+      ]
+    ],
+    "workingHoursText": "Example working hours text: mock text standing in for the real value. Same field and type, made-up content.",
+    "businessId": "57477453633",
+    "searchQuery": "restaurants",
+    "categoryIds": [
+      "233085428"
+    ],
+    "phonesDetailed": [
+      {
+        "number": "+7 884 691 4178",
+        "dialable": "+36884137277",
+        "type": "phone"
+      }
+    ],
+    "schedule": [
+      {
+        "day": "Example day",
+        "hours": "Example hours"
+      },
+      {
+        "day": "Example day",
+        "hours": "Example hours"
       }
     ]
   }

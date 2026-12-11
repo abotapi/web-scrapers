@@ -1,7 +1,7 @@
 [
   {
     "id": "id26753278",
-    "listingKey": "4oipomhrdq-jhunqrsdkha",
+    "listingKey": "-u4he2x7fh5egz_xgzzfea",
     "url": "https://www.ziprecruiter.com/example/88955",
     "title": "Example title",
     "company": "Example company",
@@ -10,8 +10,8 @@
     "companyWebsite": null,
     "companyLogo": "https://www.ziprecruiter.com/example/82651.jpg",
     "location": "Example location",
-    "city": "Palmer",
-    "state": "Alaska",
+    "city": "Springfield",
+    "state": "Massachusetts",
     "county": "Example county",
     "postalCode": null,
     "streetAddress": null,
@@ -20,15 +20,15 @@
     "longitude": null,
     "locationType": "Example location type",
     "remote": false,
-    "salary": "Example salary",
-    "salaryMin": 23,
-    "salaryMax": 668,
-    "salaryCurrency": "USD",
-    "salaryPeriod": "9",
+    "salary": null,
+    "salaryMin": 10733,
+    "salaryMax": 823268,
+    "salaryCurrency": null,
+    "salaryPeriod": "6",
     "employmentTypes": [
-      "6"
+      "2"
     ],
-    "employmentType": "0",
+    "employmentType": "3",
     "industry": null,
     "occupationalCategory": null,
     "benefits": [],

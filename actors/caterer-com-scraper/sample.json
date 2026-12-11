@@ -16,7 +16,7 @@
       "id": 2886482,
       "name": "Example name",
       "url": "https://www.caterer.com/example/61137",
-      "logoUrl": "https://tjgliveassets.s3.eu-west-1.amazonaws.com/example/51084.jpg",
+      "logoUrl": "https://recruit.caterer.com/example/51084.jpg",
       "isAnonymous": false
     },
     "location": {
@@ -30,11 +30,11 @@
       "streetAddress": null
     },
     "salary": {
-      "rawText": "Example raw text",
-      "min": 65,
-      "max": 38,
-      "currency": "GBP",
-      "period": "hour"
+      "rawText": null,
+      "min": null,
+      "max": null,
+      "currency": null,
+      "period": null
     },
     "workFromHome": null,
     "skills": [],
@@ -84,7 +84,7 @@
       "id": 8801963,
       "name": "Example name",
       "url": "https://www.caterer.com/example/56431",
-      "logoUrl": "https://tjgliveassets.s3.eu-west-1.amazonaws.com/example/27213.jpg",
+      "logoUrl": "https://recruit.caterer.com/example/27213.jpg",
       "isAnonymous": false
     },
     "location": {
@@ -98,7 +98,7 @@
       "streetAddress": null
     },
     "salary": {
-      "rawText": "Example raw text",
+      "rawText": null,
       "min": null,
       "max": null,
       "currency": null,

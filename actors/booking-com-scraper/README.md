@@ -55,6 +55,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~booking-com-scraper/run-s
 | `maxPages` | integer | Max pages per destination |
 | `proxy` | object | Connection |
 | `maxNotifyProperties` | integer | Max properties to export |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -86,7 +92,7 @@ Full details on the [scraper page](https://apify.com/abotapi/booking-com-scraper
 | `reviewScore` | float |
 | `reviewScoreLabel` | string |
 | `reviewCount` | integer |
-| `secondaryReviewScore` | float |
+| `secondaryReviewScore` | integer |
 | `externalReviewScore` | null |
 | `externalReviewCount` | null |
 | `address` | string |

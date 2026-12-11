@@ -81,15 +81,20 @@ Full details on the [scraper page](https://apify.com/abotapi/twitch-scraper?utm_
 | `lastBroadcastTitle` | string |
 | `lastBroadcastStartedAt` | string |
 | `lastBroadcastGameName` | string |
-| `socialMedias` | null |
+| `socialMedias` | list |
 | `scrapedAt` | string |
 | `channelId` | string |
 | `profileImageURL` | string |
-| `stream` | null |
+| `stream` | object |
 | `latestVideo` | object |
 | `topClip` | object |
-| `nextSchedule` | object |
+| `nextSchedule` | null |
 | `keyword` | null |
+| `streamId` | string |
+| `title` | string |
+| `viewersCount` | integer |
+| `streamStartedAt` | string |
+| `streamLanguage` | string |
 
 ---
 

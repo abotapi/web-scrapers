@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~officeworks-scraper/run-s
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -79,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `isClearance` | boolean |
 | `isOnSpecial` | boolean |
 | `isNew` | boolean |
-| `promoLabel` | null |
+| `promoLabel` | string |
 | `wasPrice` | null |
 | `savingsAmount` | null |
 | `savingsPercent` | null |

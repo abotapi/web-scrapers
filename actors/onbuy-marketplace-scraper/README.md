@@ -49,10 +49,10 @@ Full details on the [scraper page](https://apify.com/abotapi/onbuy-marketplace-s
 | `product_id` | string |
 | `title` | string |
 | `detail_url` | string |
-| `brand` | string |
-| `brand_name` | string |
-| `brand_slug` | string |
-| `brand_url` | string |
+| `brand` | null |
+| `brand_name` | null |
+| `brand_slug` | null |
+| `brand_url` | null |
 | `category_breadcrumbs` | list |
 | `category_ids` | list |
 | `category_id` | string |
@@ -66,26 +66,26 @@ Full details on the [scraper page](https://apify.com/abotapi/onbuy-marketplace-s
 | `price_current` | float |
 | `price_was` | null |
 | `saving_percent` | null |
-| `cashback_percent` | integer |
+| `cashback_percent` | null |
 | `variation_id` | string |
-| `condition` | string |
-| `listing_condition` | string |
+| `condition` | null |
+| `listing_condition` | null |
 | `description_summary_bullets` | null |
-| `description_long_text` | string |
+| `description_long_text` | null |
 | `features` | null |
 | `tags` | null |
-| `delivery_method` | string |
-| `delivery_cost` | integer |
-| `delivery_estimate_date_range` | string |
-| `free_delivery_flag` | boolean |
-| `returns_days` | integer |
+| `delivery_method` | null |
+| `delivery_cost` | null |
+| `delivery_estimate_date_range` | null |
+| `free_delivery_flag` | null |
+| `returns_days` | null |
 | `free_returns_flag` | null |
-| `payment_protection_days` | integer |
-| `rating_avg` | float |
-| `review_count` | integer |
-| `related_product_ids` | list |
+| `payment_protection_days` | null |
+| `rating_avg` | null |
+| `review_count` | null |
+| `related_product_ids` | null |
 | `stock_quantity` | null |
-| `listing_id` | string |
+| `listing_id` | null |
 
 ---
 

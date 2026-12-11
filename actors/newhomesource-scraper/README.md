@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/newhomesource-scrap
 | --- | --- |
 | `homeId` | integer |
 | `planId` | integer |
-| `specId` | integer |
+| `specId` | null |
 | `listingId` | integer |
 | `listingNumber` | string |
 | `floorPlan` | string |
@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/newhomesource-scrap
 | `zip` | string |
 | `latitude` | string |
 | `longitude` | string |
-| `moveInDate` | string |
+| `moveInDate` | null |
 | `dateFirstPublished` | string |
 | `status` | string |
 | `homeType` | string |

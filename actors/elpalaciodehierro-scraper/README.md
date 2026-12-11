@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/elpalaciodehierro-s
 | `inStock` | boolean |
 | `stockStatus` | string |
 | `stockQuantity` | integer |
-| `gtin` | null |
+| `gtin` | string |
 | `sizes` | list |
 | `colors` | list |
 | `variants` | list |

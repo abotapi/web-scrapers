@@ -12,7 +12,7 @@
     "price": 23,
     "originalPrice": 33.99,
     "promotionalPrice": 73,
-    "discountPercentage": 70,
+    "discountPercentage": 7,
     "currency": "GBP",
     "onSale": true,
     "dealFlag": "Example deal flag",
@@ -43,7 +43,7 @@
     ],
     "rating": null,
     "available": true,
-    "variantCount": null,
+    "variantCount": 0,
     "inWishlist": false,
     "benefits": [],
     "priceTrackingKey": "Example price tracking key: mock text standing in for the real value. Same field and type, made-up content.",
@@ -164,7 +164,7 @@
       },
       "displayPrice": {
         "trackingCurrentAmount": 87,
-        "trackingDiscountAmount": 5.44,
+        "trackingDiscountAmount": 3.26,
         "promotional": {
           "amount": 6414
         },

@@ -19,46 +19,36 @@
       "Operating System": "Example operating  system"
     },
     "promotion": null,
-    "imageUrl": "https://www.pbtech.co.nz/example/71492.jpg",
+    "imageUrl": null,
     "discountPercent": null,
     "searchMode": "search",
     "specialsCategory": null,
-    "source": "pbtech.co.nz",
-    "sku": "nbkacn26412a",
-    "gtin": "1375552155961",
-    "brand": "Acer",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "images": [
-      "https://www.pbtech.co.nz/example/27369.jpg",
-      "https://www.pbtech.co.nz/example/3491.jpg"
-    ],
-    "basePrice": 1811.26,
-    "availability": "Example availability",
-    "condition": "New",
-    "priceValidUntil": "2026-01-15",
-    "seller": "Example seller",
-    "categories": [
-      "Example categories",
-      "Laptops"
-    ],
-    "specificationsText": "Example specifications text: mock text standing in for the real value. Same field and type, made-up content.",
-    "storeStock": [
-      {
-        "branch": "Example branch",
-        "stock": 0
-      },
-      {
-        "branch": "Example branch",
-        "stock": 2
-      }
-    ],
-    "totalStoreStock": 41,
-    "ratingBreakdown": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 4
-    }
+    "source": "pbtech.co.nz"
+  },
+  {
+    "code": "nbkhnb098131ibs",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://www.pbtech.co.nz/example/89518",
+    "price": 4029,
+    "originalPrice": null,
+    "currency": "NZD",
+    "reviewCount": 64,
+    "rating": 8,
+    "specifications": {
+      "CPU Family": "Example c p u  family",
+      "Memory Size": "Example memory  size",
+      "SSD Capacity": "Example s s d  capacity",
+      "Screen Size": "Example screen  size",
+      "Screen Resolution": "Example screen  resolution",
+      "Refresh Rate": "Example refresh  rate",
+      "GPU Model": "Example g p u  model",
+      "Operating System": "Example operating  system"
+    },
+    "promotion": "Example promotion",
+    "imageUrl": null,
+    "discountPercent": null,
+    "searchMode": "search",
+    "specialsCategory": null,
+    "source": "pbtech.co.nz"
   }
 ]

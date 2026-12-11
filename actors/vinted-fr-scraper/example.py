@@ -1,4 +1,4 @@
-"""Vinted France Scraper: minimal example. Docs: https://apify.com/abotapi/vinted-fr-scraper
+"""CellphoneS Scraper: minimal example. Docs: https://apify.com/abotapi/vinted-fr-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -13,11 +13,11 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/vinted-fr-scraper").call(
     run_input={
         "mode": "search",
-        "queries": ["nike"],
+        "queries": ["iphone 16"],
         "sortBy": "relevance",
         "maxPages": 1,
         "maxItems": 10,
-        "proxy": {"useApifyProxy": True},
+        "proxy": {"useApifyProxy": False},
     },
     logger=None,  # don't stream the run log to your console
 )

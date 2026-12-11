@@ -62,7 +62,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cwjobs-scraper?utm_
 | `snippet` | null |
 | `workType` | null |
 | `benefits` | null |
-| `employmentType` | string |
+| `employmentType` | list |
 | `industry` | string |
 | `datePosted` | string |
 | `validThrough` | string |
@@ -90,8 +90,8 @@ Full details on the [scraper page](https://apify.com/abotapi/cwjobs-scraper?utm_
 | `employerId` | integer |
 | `employerLogoUrl` | string |
 | `employerProfileUrl` | string |
-| `companyEmployees` | string |
-| `companyFounded` | integer |
+| `companyEmployees` | null |
+| `companyFounded` | null |
 
 ---
 

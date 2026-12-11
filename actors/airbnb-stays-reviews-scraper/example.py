@@ -17,6 +17,7 @@ run = client.actor("abotapi/airbnb-stays-reviews-scraper").call(
         "currency": "USD",
         "locale": "en",
         "maxItems": 10,
+        "maxResults": 10,
         "maxReviewsPerListing": 10,
         "proxyConfiguration": {"useApifyProxy": True},
     },

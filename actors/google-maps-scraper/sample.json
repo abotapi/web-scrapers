@@ -24,26 +24,22 @@
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "publishedAtDate": "2026-01-15T10:00:00Z",
         "isLocalGuide": false,
-        "reviewId": "ci8dqulrqunvzenodhljrjlvt37zegjgowlymdftu3u8bmqxy2rvblpgvdnob8qxrrab"
+        "reviewId": "ci3dqulrqunvzenodhljrjlvt005wlnvcdvjv0ryvm4kc5furjrkbu7ottfnme5zyxab"
       }
     ]
   },
   {
-    "placeId": "chij_rujvzzzwokrnuev2k0nsik",
+    "placeId": "chijm6zmfptywokr0gjmlk_y5fg",
     "title": "Example title",
     "url": "https://www.google.com/example/14370",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "categoryName": "Example category name",
     "address": "Example address",
     "street": "Example street",
-    "city": "Example city",
-    "state": "NY",
-    "postalCode": "08708",
-    "countryCode": "US",
     "phone": "+1 555 0100",
-    "website": "https://www.olioepiu.com/example/27988",
-    "totalScore": 4.18,
-    "reviewsCount": 63233,
+    "website": "https://nycmonkeybar.com/example/27988",
+    "totalScore": 4.0,
+    "reviewsCount": 9233,
     "plusCode": "Example plus code",
     "imageUrls": [
       "https://lh3.googleusercontent.com/example/88529.jpg",
@@ -69,7 +65,7 @@
         "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "publishedAtDate": "2026-01-15T10:00:00Z",
         "isLocalGuide": false,
-        "reviewId": "ci6dqulrqunvzenodhljrjlvt51wclpqafjrek8tvwpzmu4ynvdorxrwywtfdgjgrrab"
+        "reviewId": "ci4dqulrqunvzenodhljrjlvt36oywnxvk6amtlavkdsq7f4rxdnrzf7tkratlixrrab"
       }
     ]
   }

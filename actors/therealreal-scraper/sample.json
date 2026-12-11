@@ -1,29 +1,29 @@
 [
   {
-    "itemId": "22097547",
-    "sku": "wmham46283",
-    "variantId": "644622035",
+    "itemId": "02128626",
+    "sku": "cha5545896",
+    "variantId": "024464115",
     "name": "Example name",
     "url": "https://www.therealreal.com/example/56356",
     "designer": "Example designer",
-    "designerId": "91472",
+    "designerId": "650",
     "artist": null,
     "itemClass": [
       "Example item class",
       "Example item class"
     ],
     "category": "Example category",
-    "condition": "Example condition",
+    "condition": "Good",
     "conditionNote": null,
-    "color": "Black",
+    "color": "Neutrals",
     "gender": "Women",
     "primaryMaterial": "Example primary material",
     "attributes": {
       "Color": [
-        "Black"
+        "Neutrals"
       ],
       "Condition": [
-        "Example condition"
+        "Good"
       ],
       "Gender": [
         "Women"
@@ -32,26 +32,26 @@
         "Example primary  material"
       ]
     },
-    "retailPrice": 848,
-    "listPrice": 981,
-    "originalPrice": 652,
+    "retailPrice": null,
+    "listPrice": 3681,
+    "originalPrice": 8752,
     "currency": "USD",
     "discountPct": 0,
-    "vsRetailPct": 41,
+    "vsRetailPct": null,
     "isOnSale": false,
     "availability": "AVAILABLE",
     "isSold": false,
     "quantity": "0",
     "obsessionCount": 19,
     "isEditorsPick": null,
-    "badge": "Example badge",
+    "badge": null,
     "images": [
       "https://product-images.therealreal.com/example/6328.jpg",
       "https://product-images.therealreal.com/example/94094.jpg"
     ],
     "imageCount": 7,
     "sourceUrl": "https://www.therealreal.com/example/53544",
-    "slug": "Example slug",
+    "slug": "id84546633",
     "taxons": null,
     "valuationReportUrl": null,
     "measurementGuide": null,

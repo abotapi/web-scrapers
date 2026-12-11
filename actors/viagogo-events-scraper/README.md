@@ -34,6 +34,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~viagogo-events-scraper/ru
 | `endDate` | string | Latest event date |
 | `sortBy` | string | Sort order |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -60,6 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/viagogo-events-scra
 | `isTbd` | boolean |
 | `isMultidayEvent` | boolean |
 | `isParkingEvent` | boolean |
+| `venueTimeZoneOffsetHours` | integer |
 | `eventState` | integer |
 | `hasListings` | boolean |
 | `allowPublicPurchase` | boolean |
@@ -75,7 +82,6 @@ Full details on the [scraper page](https://apify.com/abotapi/viagogo-events-scra
 | `formattedDateWithoutYear` | string |
 | `notificationSignupLinkMessage` | object |
 | `notificationSignupModalMessage` | object |
-| `notificationModalContent` | object |
 | `isFavorite` | boolean |
 | `aggregateFavorites` | integer |
 | `userDistanceFromVenue` | string |

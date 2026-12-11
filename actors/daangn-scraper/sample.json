@@ -1,6 +1,6 @@
 [
   {
-    "id": "8044228134",
+    "id": "2051110607",
     "nodeId": "id63713463",
     "url": "https://www.daangn.com/example/92124",
     "title": "Example title",
@@ -8,7 +8,7 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "status": "Ongoing",
     "listingType": "Example listing type",
-    "price": 5758457,
+    "price": 358457,
     "priceText": "Example price text",
     "isFree": false,
     "currency": "KRW",
@@ -28,7 +28,7 @@
     "regionSlug": null,
     "searchQuery": "Example search query",
     "region": {
-      "id": "821",
+      "id": "116",
       "name": "Example name",
       "countryCode": "KR"
     },

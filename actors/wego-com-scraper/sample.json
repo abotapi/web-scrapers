@@ -1,29 +1,29 @@
 [
   {
-    "recordId": "96051",
+    "recordId": "85183",
     "hotelId": 39440,
     "rowType": "hotel",
     "name": "Example name",
     "url": "https://www.wego.com/example/67559",
     "star": 8,
     "propertyTypeId": 5,
-    "brandId": 39,
-    "chainId": 1959,
+    "brandId": 0,
+    "chainId": 0,
     "cityCode": "DXB",
     "cityName": "Example city name",
     "countryCode": null,
     "districtId": 600,
-    "latitude": 26.39,
-    "longitude": 44.09,
-    "distanceToCityCentreKm": 19.61,
-    "distanceToNearestAirportKm": 21.96,
+    "latitude": 26.52,
+    "longitude": 44.26,
+    "distanceToCityCentreKm": 9.2,
+    "distanceToNearestAirportKm": 33.92,
     "reviewScore": 66,
-    "reviewCount": 29567,
+    "reviewCount": 2567,
     "reviewBreakdown": [
       {
         "group": "ALL",
         "score": 71,
-        "count": 94265,
+        "count": 4265,
         "percentage": 446
       },
       {
@@ -33,7 +33,7 @@
         "percentage": 1
       }
     ],
-    "latestPositiveComment": "",
+    "latestPositiveComment": "Example latest positive comment",
     "aiReviewHighlights": [
       {
         "text": "Example text",
@@ -44,10 +44,7 @@
         "sentiment": "positive"
       }
     ],
-    "badges": [
-      "Example badges",
-      "Example badges"
-    ],
+    "badges": [],
     "imageUrl": "https://zen.wego.com/example/10666.jpg",
     "imageUrls": [
       "https://zen.wego.com/example/13961.jpg",
@@ -68,7 +65,7 @@
     "imagesCount": 37,
     "amenityIds": [
       2,
-      31
+      4
     ],
     "tagIds": [],
     "roomAmenityIds": [],
@@ -78,9 +75,9 @@
     "bedsCount": 0,
     "bathroomsCount": 0,
     "newHotel": false,
-    "newlyRenovated": false,
+    "newlyRenovated": true,
     "priceAmount": 649,
     "priceCurrency": "USD",
-    "priceUsd": 617.71
+    "priceUsd": 110.14
   }
 ]

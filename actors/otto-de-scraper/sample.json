@@ -1,40 +1,24 @@
 [
   {
-    "productId": "s1lb29ap",
-    "variationId": "s3lb96aphw1b",
-    "articleNumber": "s2lb92apbc7",
+    "productId": "383218342",
+    "variationId": "1115212642",
+    "articleNumber": "01455103",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Example brand",
+    "brand": null,
     "url": "https://www.otto.de/example/92532",
-    "image": "https://i.otto.de/example/68309.jpg",
-    "images": [
-      "https://i.otto.de/example/38997.jpg",
-      "https://i.otto.de/example/27128.jpg"
-    ],
-    "price": 2111.99,
+    "image": null,
+    "images": [],
+    "price": null,
     "currency": "EUR",
-    "originalPrice": 1401.39,
-    "discountPercent": 9,
-    "isOnSpecial": true,
-    "promoLabel": "Example promo label",
-    "availability": "AVAILABLE",
-    "availabilityText": "Example availability text",
-    "rating": 4.54,
-    "reviewCount": 409,
-    "variants": [
-      {
-        "variationId": "s7lb58ap5o62",
-        "color": "Example color",
-        "hexCode": "739981",
-        "selected": false
-      },
-      {
-        "variationId": "s1lb70ap3ynd",
-        "color": "Example color: mock text standing in for the real value. Same field and type, made-up content.",
-        "hexCode": "baab9b",
-        "selected": false
-      }
-    ],
+    "originalPrice": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
+    "promoLabel": null,
+    "availability": null,
+    "availabilityText": null,
+    "rating": null,
+    "reviewCount": 0,
+    "variants": [],
     "category": null,
     "seller": null,
     "ean": null,
@@ -45,30 +29,15 @@
     "breadcrumb": null,
     "returnPolicy": null,
     "reviews": {
-      "averageRating": 3.24,
-      "reviewCount": 409,
-      "items": [
-        {
-          "reviewId": "id19181106",
-          "rating": 5,
-          "verifiedPurchase": null,
-          "author": null,
-          "location": null,
-          "date": null,
-          "title": null,
-          "body": null,
-          "helpfulVotes": null,
-          "helpfulVotesTotal": null,
-          "variantPurchased": null,
-          "seller": null
-        }
-      ]
+      "averageRating": null,
+      "reviewCount": 0,
+      "items": []
     },
     "link": "https://www.otto.de/example/1439",
     "priceCurrency": "EUR",
     "aggregateRating": {
-      "ratingValue": 5.67,
-      "reviewCount": 409
+      "ratingValue": null,
+      "reviewCount": 0
     }
   }
 ]

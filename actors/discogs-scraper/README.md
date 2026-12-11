@@ -55,6 +55,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~discogs-scraper/run-sync-
 | `yearMin` | integer | Earliest release year (with yearMax bu |
 | `yearMax` | integer | Latest release year (with yearMin buil |
 | `proxyConfig` | object | Alias of proxyConfiguration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -90,10 +96,10 @@ Full details on the [scraper page](https://apify.com/abotapi/discogs-scraper?utm
 | `masterWantToHaveRatio` | null |
 | `priceSuggestionCurrency` | null |
 | `priceSuggestionsRaw` | null |
-| `primaryGenre` | string |
-| `primaryStyle` | string |
-| `primaryFormat` | string |
-| `primaryLabel` | string |
+| `primaryGenre` | null |
+| `primaryStyle` | null |
+| `primaryFormat` | null |
+| `primaryLabel` | null |
 | `priceSuggestionMint` | null |
 | `priceSuggestionNearMint` | null |
 | `priceSuggestionVeryGoodPlus` | null |

@@ -56,7 +56,7 @@ Full details on the [scraper page](https://apify.com/abotapi/timeleft-schedules-
 | `tags` | string |
 | `status` | string |
 | `zoneId` | string |
-| `dayUsersBooked` | null |
+| `dayUsersBooked` | integer |
 | `groupSize` | integer |
 | `maxParticipants` | null |
 | `genderMix` | string |

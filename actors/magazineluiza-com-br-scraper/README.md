@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/magazineluiza-com-b
 | `image` | string |
 | `price` | integer |
 | `listPrice` | integer |
-| `discountPercent` | float |
+| `discountPercent` | null |
 | `currency` | string |
 | `cashPrice` | float |
 | `cashPaymentMethod` | string |
@@ -80,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/magazineluiza-com-b
 | `sellerName` | string |
 | `soldByMagalu` | boolean |
 | `available` | boolean |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `categoryId` | string |
 | `category` | string |
@@ -92,7 +92,7 @@ Full details on the [scraper page](https://apify.com/abotapi/magazineluiza-com-b
 | `maxCheckoutQuantity` | null |
 | `promoStartDate` | null |
 | `promoEndDate` | null |
-| `coupon` | object |
+| `coupon` | null |
 | `badges` | list |
 | `tags` | list |
 | `magaluRecommends` | boolean |

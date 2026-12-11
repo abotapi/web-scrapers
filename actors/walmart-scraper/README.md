@@ -69,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/walmart-scraper?utm
 | `price` | integer |
 | `wasPrice` | integer |
 | `priceRangeLow` | integer |
-| `priceRangeHigh` | null |
+| `priceRangeHigh` | integer |
 | `currency` | string |
 | `rating` | float |
 | `reviewCount` | integer |

@@ -21,6 +21,7 @@ run = client.actor("abotapi/591-com-tw-scraper").call(
         "maxListings": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True},
+        "dedupeContacts": "off",
     },
     logger=None,  # don't stream the run log to your console
 )

@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/mvideo-scraper?utm_
 | `categoryName` | string |
 | `categoryPath` | list |
 | `categoryPathIds` | list |
-| `description` | string |
+| `description` | null |
 | `specifications` | list |
 | `keySpecs` | list |
 | `image` | string |
@@ -90,8 +90,8 @@ Full details on the [scraper page](https://apify.com/abotapi/mvideo-scraper?utm_
 | `ratingStar` | float |
 | `ratingCount` | integer |
 | `weightKg` | float |
-| `sellerId` | string |
-| `sellerName` | string |
+| `sellerId` | null |
+| `sellerName` | null |
 | `certificates` | list |
 | `instructions` | list |
 | `videos` | list |

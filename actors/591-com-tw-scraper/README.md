@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~591-com-tw-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "section": "rent", "regions": ["taipei-city"], "rentKind": "any", "layout": "any", "sortBy": "default", "maxListings": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "section": "rent", "regions": ["taipei-city"], "rentKind": "any", "layout": "any", "sortBy": "default", "maxListings": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "dedupeContacts": "off"}'
 ```
 
 ## Inputs
@@ -42,6 +42,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~591-com-tw-scraper/run-sy
 | `maxPages` | integer | Max pages per region / URL |
 | `proxy` | object | Proxy configuration |
 | `maxResidentialRequests` | integer | Residential request budget |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered listings |
+| `dedupeContacts` | string | De-duplicate contacts |
 
 `*` required
 

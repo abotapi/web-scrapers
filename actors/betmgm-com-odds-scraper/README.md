@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~betmgm-com-odds-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "sports": ["basketball"], "stage": "all", "state": "NY", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "sports": ["basketball"], "stage": "all", "state": "NY", "market": "all", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -31,6 +31,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~betmgm-com-odds-scraper/r
 | `searchTerm` | string | Text filter |
 | `stage` | string | Event stage |
 | `state` | string | State |
+| `market` | string | Market type |
 | `mainLinesOnly` | boolean | Main lines only |
 | `urls` | array | Event URLs |
 | `fetchDetails` | boolean | Fetch all markets |
@@ -39,6 +40,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~betmgm-com-odds-scraper/r
 | `maxPages` | integer | Max pages |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip rows already delivered by earlier |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -59,15 +67,15 @@ Full details on the [scraper page](https://apify.com/abotapi/betmgm-com-odds-scr
 | `matchId` | string |
 | `game_id` | string |
 | `event` | string |
-| `homeTeam` | string |
-| `awayTeam` | string |
-| `home_team` | string |
-| `away_team` | string |
-| `homeTeamId` | integer |
-| `awayTeamId` | integer |
-| `homeScore` | integer |
-| `awayScore` | integer |
-| `score` | string |
+| `homeTeam` | null |
+| `awayTeam` | null |
+| `home_team` | null |
+| `away_team` | null |
+| `homeTeamId` | null |
+| `awayTeamId` | null |
+| `homeScore` | null |
+| `awayScore` | null |
+| `score` | null |
 | `periods` | list |
 | `overtime` | null |
 | `overtimeScore` | null |

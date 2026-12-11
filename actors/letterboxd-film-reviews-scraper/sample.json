@@ -43,50 +43,5 @@
     "runtime": "Example runtime",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "query": "dune"
-  },
-  {
-    "url": "https://letterboxd.com/example/57102",
-    "slug": "dune",
-    "title": "Example title",
-    "image": "https://a.ltrbxd.com/example/2264.jpg",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "genre": [
-      "Adventure",
-      "Example genre"
-    ],
-    "directors": [
-      "Example directors"
-    ],
-    "averageRating": 2.92,
-    "ratingsCount": 753781,
-    "datePublished": null,
-    "cast": [
-      "Example cast",
-      "Example cast"
-    ],
-    "country": "USA",
-    "releaseYear": 8037,
-    "runtimeMinutes": 874,
-    "tagline": "Example tagline",
-    "language": "English",
-    "studios": [
-      "Example studios"
-    ],
-    "type": "film",
-    "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
-    "posterUrl": "https://a.ltrbxd.com/example/53590",
-    "filmUrl": "https://letterboxd.com/example/63181",
-    "year": 7678,
-    "filmYear": 3256,
-    "director": [
-      "Example director"
-    ],
-    "genres": [
-      "Adventure",
-      "Example genres"
-    ],
-    "runtime": "Example runtime",
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "query": "dune"
   }
 ]

@@ -2,7 +2,7 @@
   {
     "recordId": "Example record id",
     "kind": "salon",
-    "salonId": "id15689512",
+    "salonId": "Example salon id",
     "slug": "id74073026",
     "name": "Example name",
     "url": "https://www.planity.com/example/8905",
@@ -10,139 +10,55 @@
     "country": "France",
     "currency": "EUR",
     "categories": [
-      "Example categories",
       "Example categories"
     ],
     "categoryTags": [
-      "h5x7",
-      "Example category tags"
+      "inclassable",
+      "qp6k"
     ],
     "address": "Example address",
     "city": "Paris",
-    "postalCode": "26242",
-    "latitude": 48.89,
-    "longitude": 2.99,
+    "postalCode": "66131",
+    "latitude": 48.88,
+    "longitude": 2.93,
     "phoneNumber": "+1 555 0100",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "rating": 3.94,
-    "ratingAverage": 3.76,
-    "reviewsCount": 386,
+    "rating": 4.19,
+    "ratingAverage": 3.99,
+    "reviewsCount": 2186,
     "ratingGlobal": 7,
     "openingHoursText": "Example opening hours text: mock text standing in for the real value. Same field and type, made-up content.",
     "hasAvailabilities": true,
     "acceptsGiftVoucher": false,
-    "hasPos": false,
+    "hasPos": true,
     "hasOnlinePurchasableServices": false,
     "hideServicePrices": false,
     "hideServiceDurations": false,
-    "mainType": "barber_shop",
+    "mainType": "hair_care",
     "types": [
-      "barber_shop",
       "hair_care"
     ],
-    "statsAll": 77,
+    "statsAll": 707,
     "statsWeb": 63,
-    "placeId": "kbo",
+    "placeId": "pco",
     "parentPlaceId": "Example parent place id",
     "imageUrl": "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/95856.jpg",
     "imageUrls": [
       "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/44271.jpg",
       "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/10268.jpg"
     ],
-    "photosCount": 5,
+    "photosCount": 68,
     "reviews": [
       {
-        "reviewId": "Example review id",
-        "reviewAuthor": "Example review author",
-        "reviewDate": null,
-        "reviewRating": 3,
-        "reviewServiceName": "Example review service name: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewText": "Example review text: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewSource": "card"
-      },
-      {
-        "reviewId": "Example review id",
-        "reviewAuthor": "Example review author",
-        "reviewDate": null,
-        "reviewRating": 9,
-        "reviewServiceName": "Example review service name",
-        "reviewText": "Example review text: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewSource": "card"
-      }
-    ],
-    "reviewsDelivered": 31
-  },
-  {
-    "recordId": "Example record id",
-    "kind": "salon",
-    "salonId": "rjeewea0nc",
-    "slug": "id61937139",
-    "name": "Example name",
-    "url": "https://www.planity.com/example/3496",
-    "market": "fr",
-    "country": "France",
-    "currency": "EUR",
-    "categories": [
-      "Example categories",
-      "Example categories"
-    ],
-    "categoryTags": [
-      "odkz2",
-      "odkz"
-    ],
-    "address": "Example address",
-    "city": "Paris",
-    "postalCode": "07592",
-    "latitude": 37.11,
-    "longitude": 1.9,
-    "phoneNumber": "+1 555 0100",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "rating": 4.78,
-    "ratingAverage": 4.08,
-    "reviewsCount": 347,
-    "ratingGlobal": 9,
-    "openingHoursText": "Example opening hours text: mock text standing in for the real value. Same field and type, made-up content.",
-    "hasAvailabilities": true,
-    "acceptsGiftVoucher": true,
-    "hasPos": true,
-    "hasOnlinePurchasableServices": true,
-    "hideServicePrices": false,
-    "hideServiceDurations": false,
-    "mainType": "hair_care",
-    "types": [
-      "hair_care",
-      "beauty_salon"
-    ],
-    "statsAll": 620,
-    "statsWeb": 567,
-    "placeId": "qxf",
-    "parentPlaceId": "Example parent place id",
-    "imageUrl": "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/5157.jpg",
-    "imageUrls": [
-      "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/72954.jpg",
-      "https://mms.cdn.global.prodsharedsvc.planityapp.com/example/58586.jpg"
-    ],
-    "photosCount": 6,
-    "reviews": [
-      {
-        "reviewId": "-nwoj1fwq4szwlwvghyg",
+        "reviewId": "-ooju0jkprtc5pvt-7yv",
         "reviewAuthor": null,
         "reviewDate": null,
-        "reviewRating": 2,
+        "reviewRating": 5.84,
         "reviewServiceName": "Example review service name",
         "reviewText": "Example review text",
         "reviewSource": "card"
-      },
-      {
-        "reviewId": "Example review id: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewAuthor": null,
-        "reviewDate": null,
-        "reviewRating": 2,
-        "reviewServiceName": "Example review service name",
-        "reviewText": null,
-        "reviewSource": "card"
       }
     ],
-    "reviewsDelivered": 30
+    "reviewsDelivered": 4
   }
 ]

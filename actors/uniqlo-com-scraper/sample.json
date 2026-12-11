@@ -2,18 +2,18 @@
   {
     "kind": "product",
     "uniqueKey": "Example unique key",
-    "productId": "e651771-652",
-    "styleCode": "784084",
+    "productId": "e109420-127",
+    "styleCode": "969803",
     "name": "Example name",
     "url": "https://www.uniqlo.com/example/25479",
     "country": "us",
     "countryName": "Example country name",
     "language": "en",
-    "department": "UNISEX",
-    "genderCategory": "UNISEX",
+    "department": "MEN",
+    "genderCategory": "MEN",
     "sizeGender": "MEN",
-    "price": 23.92,
-    "basePrice": 32.59,
+    "price": 39.92,
+    "basePrice": 54.39,
     "promoPrice": null,
     "originalPrice": null,
     "discountAmount": null,
@@ -25,28 +25,19 @@
     "isDualPrice": false,
     "priceGroup": "62",
     "promotionText": null,
-    "rating": 7,
-    "reviewCount": 7,
+    "rating": 0,
+    "reviewCount": 0,
     "ratingBreakdown": null,
     "fitRating": null,
     "colors": [
       {
-        "code": "COL14",
-        "displayCode": "97",
+        "code": "COL65",
+        "displayCode": "05",
         "name": "Example name",
-        "group": "RED",
+        "group": "BLUE",
         "hex": null,
         "imageUrl": "https://image.uniqlo.com/example/34597.jpg",
         "chipUrl": "https://image.uniqlo.com/example/91073.jpg"
-      },
-      {
-        "code": "COL50",
-        "displayCode": "56",
-        "name": "Example name",
-        "group": "GREEN",
-        "hex": null,
-        "imageUrl": "https://image.uniqlo.com/example/23395.jpg",
-        "chipUrl": "https://image.uniqlo.com/example/43188.jpg"
       }
     ],
     "colorCount": 1,
@@ -64,28 +55,24 @@
     ],
     "sizeCount": 4,
     "images": [
-      "https://image.uniqlo.com/example/19427.jpg",
-      "https://image.uniqlo.com/example/42279.jpg"
+      "https://image.uniqlo.com/example/19427.jpg"
     ],
     "mainImage": "https://image.uniqlo.com/example/51895.jpg",
-    "subImages": [
-      "https://image.uniqlo.com/example/84785.jpg",
-      "https://image.uniqlo.com/example/90083.jpg"
-    ],
+    "subImages": [],
     "flags": [
       {
-        "code": "unisex",
+        "code": "Example code",
         "name": "Example name",
         "type": "product_flag",
         "detail": null,
-        "startsAt": null,
-        "endsAt": null
+        "startsAt": "2026-01-15T10:00:00Z",
+        "endsAt": "2026-01-15T10:00:00Z"
       }
     ],
     "flagCodes": [
-      "unisex"
+      "Example flag codes"
     ],
-    "isNew": false,
+    "isNew": true,
     "isNewColor": false
   }
 ]

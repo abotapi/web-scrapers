@@ -68,8 +68,8 @@ Full details on the [scraper page](https://apify.com/abotapi/employmenthero-jobs
 | `experienceLevel` | string |
 | `workplaceType` | string |
 | `remote` | boolean |
-| `salaryMin` | null |
-| `salaryMax` | null |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
 | `salaryCurrency` | string |
 | `salaryRate` | string |
 | `payHidden` | boolean |
@@ -90,7 +90,7 @@ Full details on the [scraper page](https://apify.com/abotapi/employmenthero-jobs
 | `locationCity` | string |
 | `locationRegion` | string |
 | `locationPostcode` | string |
-| `salaryDisplay` | null |
+| `salaryDisplay` | string |
 | `scrapedAt` | string |
 
 ---

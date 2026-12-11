@@ -90,12 +90,12 @@ Full details on the [scraper page](https://apify.com/abotapi/immoscout24-scraper
 | `quarter` | null |
 | `latitude` | float |
 | `longitude` | float |
-| `priceValue` | integer |
+| `priceValue` | null |
 | `priceCurrency` | string |
 | `priceDisplay` | string |
 | `marketingType` | null |
-| `rooms` | integer |
-| `livingSpace` | float |
+| `rooms` | null |
+| `livingSpace` | null |
 | `constructionYear` | null |
 | `balcony` | boolean |
 | `builtInKitchen` | boolean |
@@ -109,12 +109,12 @@ Full details on the [scraper page](https://apify.com/abotapi/immoscout24-scraper
 | `hasVideo` | boolean |
 | `imageCount` | integer |
 | `images` | list |
-| `floorplanUrl` | null |
+| `floorplanUrl` | string |
 | `contactName` | null |
 | `contactPhone` | null |
 | `contactCompany` | null |
 | `projectName` | null |
-| `projectUrl` | string |
+| `projectUrl` | null |
 | `tags` | list |
 | `isNew` | boolean |
 

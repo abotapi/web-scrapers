@@ -78,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/douglas-de?utm_sour
 | `unitPrice` | object |
 | `isOnSpecial` | boolean |
 | `wasPrice` | float |
-| `savingsAmount` | integer |
+| `savingsAmount` | float |
 | `savingsPercent` | float |
 | `promoLabel` | string |
 | `availability` | object |

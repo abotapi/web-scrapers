@@ -23,7 +23,9 @@
     "soldByTrustedSeller": false,
     "madeToOrder": false,
     "badge": {
-      "BADGE_VALUE": [],
+      "BADGE_VALUE": [
+        "VALUE_use_xmas"
+      ],
       "BADGE_PRODUCT": [
         "INFO_exclusive"
       ],
@@ -61,6 +63,78 @@
       "ARGOS_UK_CAT"
     ],
     "maximumQuantity": 17,
+    "ageRestrictedFlag": false,
+    "fastTrack": false,
+    "variants": null,
+    "inStock": true,
+    "globallyOutOfStock": false,
+    "endOfLineOutOfStock": false
+  },
+  {
+    "kind": "product",
+    "productId": "8315313",
+    "name": "Example name",
+    "brand": "Cookworks",
+    "price": 76,
+    "wasPrice": null,
+    "currency": "GBP",
+    "discountPercent": null,
+    "specialOfferText": null,
+    "avgRating": 3.53,
+    "reviewsCount": 4620,
+    "deliveryCost": 4.46,
+    "freeDelivery": false,
+    "deliverable": true,
+    "collectable": true,
+    "reservable": true,
+    "fulfilmentAgent": "Example fulfilment agent",
+    "clearance": false,
+    "hasVariations": false,
+    "hasMultiplePrices": false,
+    "soldByTrustedSeller": false,
+    "madeToOrder": false,
+    "badge": {
+      "BADGE_VALUE": [
+        "VALUE_use_xmas",
+        "value_41_pc_cook29"
+      ],
+      "BADGE_PRODUCT": [
+        "p_44_pc_cook79"
+      ],
+      "BADGE_DELIVERY": []
+    },
+    "creditAttributes": {
+      "message": "Example message",
+      "providerName": "Example provider name",
+      "offeringType": "Example offering type"
+    },
+    "relevancyRank": 4,
+    "image": "https://media.4rgos.it/example/13657.jpg",
+    "images": [
+      "https://media.4rgos.it/example/22282.jpg",
+      "https://media.4rgos.it/example/4385.jpg"
+    ],
+    "url": "https://www.argos.co.uk/example/21717",
+    "category": "Kettles",
+    "breadcrumb": [
+      {
+        "id": "605719",
+        "name": "Example name",
+        "url": "https://www.argos.co.uk/example/21717"
+      },
+      {
+        "id": "80703",
+        "name": "Example name",
+        "url": "https://www.argos.co.uk/example/68322"
+      }
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "ean": "4",
+    "channels": [
+      "ARGOS_UK_WEB",
+      "ARGOS_UK_CAT"
+    ],
+    "maximumQuantity": 41,
     "ageRestrictedFlag": false,
     "fastTrack": false,
     "variants": null,

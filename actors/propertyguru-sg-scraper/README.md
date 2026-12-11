@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/propertyguru-sg-scr
 | `price_formatted` | string |
 | `currency` | string |
 | `price_psf` | string |
-| `price_label` | string |
+| `price_label` | null |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
 | `floor_area` | integer |

@@ -1,7 +1,7 @@
 [
   {
     "kind": "event",
-    "eventId": "960333345",
+    "eventId": "485404967",
     "url": "https://www.bandsintown.com/example/84237",
     "title": "Example title",
     "datetime": "2026-01-15T10:00:00Z",
@@ -9,7 +9,7 @@
     "endsAt": null,
     "timezone": null,
     "datetimeDisplayRule": "datetime",
-    "onSaleDatetime": "2026-01-15T10:00:00Z",
+    "onSaleDatetime": null,
     "festivalStartDate": null,
     "festivalEndDate": null,
     "lineup": [
@@ -46,12 +46,12 @@
     "artistLocation": null,
     "artistLinks": [
       {
-        "type": "itunes",
-        "url": "https://music.apple.com/example/84237"
+        "type": "twitter",
+        "url": "https://x.com/example/84237"
       },
       {
-        "type": "twitter",
-        "url": "https://x.com/example/74498"
+        "type": "itunes",
+        "url": "https://music.apple.com/example/74498"
       }
     ],
     "artistUpcomingEvents": null,

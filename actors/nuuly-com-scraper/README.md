@@ -75,23 +75,26 @@ Full details on the [scraper page](https://apify.com/abotapi/nuuly-com-scraper?u
 | `availabilityStatus` | string |
 | `isVintage` | boolean |
 | `previouslyRented` | null |
-| `ratingAverage` | null |
-| `ratingCount` | null |
-| `ratingHistogram` | null |
-| `fitRatingAverage` | null |
+| `ratingAverage` | integer |
+| `ratingCount` | integer |
+| `ratingHistogram` | object |
+| `fitRatingAverage` | integer |
 | `sizeDisplayName` | null |
-| `description` | null |
-| `additionalDescription` | null |
-| `fabricCare` | null |
-| `modelNotes` | null |
+| `description` | string |
+| `additionalDescription` | string |
+| `fabricCare` | string |
+| `modelNotes` | string |
 | `colors` | list |
 | `sizes` | list |
 | `attributes` | list |
 | `imageUrl` | string |
 | `imageUrls` | list |
 | `reviews` | list |
-| `reviewsTotal` | null |
+| `reviewsTotal` | integer |
 | `scrapedAt` | string |
+| `choiceId` | string |
+| `merchandiseClass` | string |
+| `brandSlug` | string |
 
 ---
 

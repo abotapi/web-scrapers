@@ -49,12 +49,12 @@ Full details on the [scraper page](https://apify.com/abotapi/idealo-de-price-com
 | `brand` | string |
 | `category` | string |
 | `gtin` | null |
-| `lowPrice` | integer |
+| `lowPrice` | float |
 | `highPrice` | float |
 | `currency` | string |
 | `priceFormatted` | string |
 | `offerCount` | integer |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `reviewBreakdown` | object |
 | `previewImage` | string |

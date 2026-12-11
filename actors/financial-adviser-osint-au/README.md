@@ -50,7 +50,7 @@ Full details on the [scraper page](https://apify.com/abotapi/financial-adviser-o
 | `asicAdviserNumberPadded` | string |
 | `name` | string |
 | `displayName` | string |
-| `adviserAbn` | string |
+| `adviserAbn` | null |
 | `adviserSubType` | string |
 | `firstProvidedAdviceYear` | integer |
 | `status` | string |

@@ -1,0 +1,76 @@
+[
+  {
+    "productId": "1867352",
+    "productGroupId": "276277",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Electrolux",
+    "brandId": "056",
+    "url": "https://www.casasbahia.com.br/example/22374",
+    "categoryName": "Example category name",
+    "categoryPath": [
+      "Example category path",
+      "Refrigeradores"
+    ],
+    "categoryIds": [
+      "95",
+      "96"
+    ],
+    "price": 3121.67,
+    "originalPrice": 2729.14,
+    "discountPercent": 82,
+    "discountAmount": 1393,
+    "listPrice": 2371.5,
+    "currency": "BRL",
+    "onSale": true,
+    "cashPrice": null,
+    "cashPriceLabel": null,
+    "cashDiscountPercent": null,
+    "hasPixDiscount": false,
+    "hasBoletoDiscount": false,
+    "installmentText": "Example installment text",
+    "installmentCount": 5,
+    "installmentValue": 2540.89,
+    "installmentInterestFree": true,
+    "installmentOptions": [
+      {
+        "type": "Bandeira",
+        "count": 4,
+        "installmentValue": 2540.89,
+        "monthlyInterest": 0,
+        "totalPrice": 1790.73,
+        "interestFree": true,
+        "label": "Example label"
+      },
+      {
+        "type": "Bandeira",
+        "count": 8,
+        "installmentValue": 1270.45,
+        "monthlyInterest": 0,
+        "totalPrice": 1766.53,
+        "interestFree": true,
+        "label": "Example label"
+      }
+    ],
+    "inStock": true,
+    "availability": {
+      "national": true,
+      "regional": false,
+      "commercial": true
+    },
+    "pickupInStore": false,
+    "deliveryEstimate": null,
+    "shippingCost": null,
+    "sellerId": "14123",
+    "sellerName": "Example seller name",
+    "sellerCount": 3,
+    "offerCount": 3,
+    "minOfferPrice": 1814.93,
+    "maxOfferPrice": 2879.68,
+    "image": "https://imgs.casasbahia.com.br/example/2221.jpg",
+    "images": [
+      "https://imgs.casasbahia.com.br/example/71618.jpg",
+      "https://imgs.casasbahia.com.br/example/57288.jpg"
+    ],
+    "videos": []
+  }
+]

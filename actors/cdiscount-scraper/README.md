@@ -35,6 +35,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cdiscount-scraper/run-syn
 | `maxPages` | integer | Max pages |
 | `includeSponsored` | boolean | Include sponsored results |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -57,20 +64,21 @@ Full details on the [scraper page](https://apify.com/abotapi/cdiscount-scraper?u
 | `price` | float |
 | `currency` | string |
 | `priceWithoutVAT` | float |
-| `originalPrice` | float |
-| `discountPercent` | float |
-| `discountAmount` | integer |
+| `originalPrice` | null |
+| `discountPercent` | null |
+| `discountAmount` | null |
 | `promoLabel` | string |
 | `isAvailable` | boolean |
 | `sponsored` | boolean |
-| `freeShipping` | string |
+| `advertiserName` | null |
+| `freeShipping` | null |
 | `isCdav` | boolean |
 | `isFbc` | boolean |
 | `isDownloadable` | boolean |
 | `media` | list |
 | `previewImage` | string |
-| `rating` | null |
-| `reviewCount` | null |
+| `rating` | float |
+| `reviewCount` | integer |
 | `characteristics` | object |
 | `sellerId` | integer |
 | `sellerName` | string |

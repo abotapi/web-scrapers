@@ -75,7 +75,6 @@ Full details on the [scraper page](https://apify.com/abotapi/pointhound-award-fl
 | `pointsPerPerson` | integer |
 | `taxesUsd` | string |
 | `taxesCurrency` | string |
-| `seatsRemaining` | integer |
 | `sourceUpdatedAt` | string |
 | `sourceCreatedAt` | string |
 | `loyaltyProgram` | string |

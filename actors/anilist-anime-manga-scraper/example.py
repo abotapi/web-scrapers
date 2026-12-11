@@ -17,6 +17,7 @@ run = client.actor("abotapi/anilist-anime-manga-scraper").call(
         "searchTerms": ["frieren"],
         "chartKind": "TRENDING",
         "maxPages": 1,
+        "maxReviews": 10,
         "proxyConfiguration": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console

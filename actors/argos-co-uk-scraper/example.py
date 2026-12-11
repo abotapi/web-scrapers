@@ -18,6 +18,7 @@ run = client.actor("abotapi/argos-co-uk-scraper").call(
         "maxPages": 1,
         "maxItems": 10,
         "maxReviews": 10,
+        "maxReviewsPerProduct": 10,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"},
         "changeScope": "all",
     },

@@ -30,7 +30,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~depop-scraper/run-sync-ge
 | `minPrice` | integer | Min Price |
 | `maxPrice` | integer | Max Price |
 | `gender` | string | Gender Department |
-| `brands` | array | Brand IDs |
+| `brands` | array | Brands |
 | `categories` | array | Category IDs |
 | `colours` | array | Colours |
 | `conditions` | array | Conditions |
@@ -44,6 +44,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~depop-scraper/run-sync-ge
 | `maxListings` | integer | Max Items (Total) |
 | `fetchDetails` | boolean | Fetch Item Details |
 | `proxy` | object | Proxy Configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -79,20 +80,20 @@ Full details on the [scraper page](https://apify.com/abotapi/depop-scraper?utm_s
 | `variantSetId` | integer |
 | `variants` | list |
 | `sku` | null |
-| `isBoosted` | boolean |
-| `boostedAt` | string |
+| `isBoosted` | null |
+| `boostedAt` | null |
 | `isSold` | null |
-| `price` | integer |
-| `totalPrice` | integer |
-| `buyerFee` | integer |
+| `price` | float |
+| `totalPrice` | float |
+| `buyerFee` | float |
 | `tax` | integer |
 | `taxType` | string |
-| `shippingCost` | integer |
+| `shippingCost` | float |
 | `shippingBoundary` | string |
 | `shippingId` | string |
-| `nationalShippingCost` | null |
-| `nationalShippingType` | null |
-| `priceType` | null |
+| `nationalShippingCost` | float |
+| `nationalShippingType` | string |
+| `priceType` | string |
 | `currency` | string |
 | `isReduced` | boolean |
 | `discountPercentage` | null |

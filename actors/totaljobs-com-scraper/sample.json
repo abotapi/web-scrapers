@@ -34,11 +34,11 @@
       "streetAddress": null
     },
     "salary": {
-      "rawText": null,
-      "min": null,
-      "max": null,
-      "currency": null,
-      "period": null
+      "rawText": "Example raw text",
+      "min": 13.62,
+      "max": 15.93,
+      "currency": "GBP",
+      "period": "hour"
     },
     "workFromHome": null,
     "skills": [],

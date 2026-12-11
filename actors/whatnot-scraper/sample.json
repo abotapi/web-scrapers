@@ -11,7 +11,7 @@
     "isScheduled": false,
     "startTime": "2026-01-15T10:00:00Z",
     "endTime": null,
-    "activeViewers": 2,
+    "activeViewers": 83,
     "watchlistUsers": 59,
     "isHiddenBySeller": false,
     "categories": [
@@ -22,7 +22,7 @@
     ],
     "tags": [
       "Example tags",
-      "Slabs"
+      "Example tags"
     ],
     "showLabels": [],
     "isFreeShippingEnabled": null,
@@ -33,15 +33,15 @@
     "searchMode": "search",
     "searchQuery": "charizard",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "sellerId": "00334657",
+    "sellerId": "10223077",
     "sellerUsername": "Example seller username",
     "sellerUrl": "https://www.whatnot.com/example/13597",
     "sellerIsLive": true,
     "sellerIsVerified": false,
-    "sellerIsPremierShop": false,
+    "sellerIsPremierShop": null,
     "sellerFollowerCount": 82565,
     "sellerSoldCount": 98050,
-    "sellerRating": 4.75,
+    "sellerRating": 4.66,
     "sellerReviewCount": 5228,
     "sellerProfileImageUrl": "https://images.whatnot.com/example/93692.jpg"
   }

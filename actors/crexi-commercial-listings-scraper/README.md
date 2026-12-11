@@ -96,7 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/crexi-commercial-li
 | `propertyAddress` | string |
 | `address` | string |
 | `city` | string |
-| `county` | string |
+| `county` | null |
 | `state` | string |
 
 ---

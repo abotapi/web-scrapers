@@ -22,9 +22,9 @@
   {
     "recordType": "video",
     "sourceMode": "profile",
-    "id": "0253694797263395552",
+    "id": "1695140820284618229",
     "url": "https://www.tiktok.com/example/69027",
-    "desc": "user88@example.com",
+    "desc": "Example desc: mock text standing in for the real value. Same field and type, made-up content.",
     "createTime": 6584394876,
     "createTimeIso": "2026-01-15T10:00:00Z",
     "authorUsername": "Example author username",
@@ -34,17 +34,17 @@
     "duration": 45,
     "width": 870,
     "height": 3730,
-    "playCount": 272550,
-    "diggCount": 8295,
-    "commentCount": 9193,
-    "shareCount": 975,
-    "collectCount": 334,
-    "musicId": "8988582032210612895",
+    "playCount": 92550,
+    "diggCount": 195,
+    "commentCount": 13,
+    "shareCount": 3,
+    "collectCount": 64,
+    "musicId": "5820937868949197824",
     "musicTitle": "Example music title",
     "musicAuthor": "Example music author",
     "musicUrl": "https://v45.tiktokcdn-eu.com/example/97424",
     "hashtags": [
-      "thevoice"
+      "seenonlive"
     ],
     "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/example/17984.jpg",
     "dynamicCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/example/53413.jpg",
@@ -60,7 +60,7 @@
     "effectStickers": null,
     "slideshowImageLinks": null,
     "musicOriginal": true,
-    "musicCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/example/3123",
+    "musicCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/example/3123",
     "videoDefinition": "Example video definition"
   }
 ]

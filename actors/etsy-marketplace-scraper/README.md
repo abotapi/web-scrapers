@@ -41,6 +41,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~etsy-marketplace-scraper/
 | `maxItems` | integer | Max listings |
 | `maxPages` | integer | Max pages per keyword / link |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -61,13 +67,13 @@ Full details on the [scraper page](https://apify.com/abotapi/etsy-marketplace-sc
 | `categoryPath` | list |
 | `price` | integer |
 | `currency` | string |
-| `originalPrice` | null |
-| `discountPercentage` | null |
+| `originalPrice` | integer |
+| `discountPercentage` | integer |
 | `onSale` | boolean |
 | `availability` | string |
 | `quantityAvailable` | integer |
 | `images` | list |
-| `videoUrl` | string |
+| `videoUrl` | null |
 | `description` | string |
 | `descriptionHTML` | string |
 | `listedOn` | string |
@@ -77,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/etsy-marketplace-sc
 | `shippingOrigin` | object |
 | `rating` | float |
 | `reviewCount` | integer |
-| `ratingBreakdown` | object |
+| `ratingBreakdown` | null |
 | `reviews` | list |
 | `variations` | list |
 | `searchMode` | string |

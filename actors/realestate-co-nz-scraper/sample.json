@@ -1,23 +1,24 @@
 [
   {
-    "id": "14900812",
+    "id": "70162798",
     "listingUrl": "https://www.realestate.co.nz/example/96179",
-    "listingNo": "0190489523",
+    "listingNo": "mtw38811",
     "address": {
       "full": "Example full",
       "displayAddress": "Example display address",
-      "streetNumber": "96",
+      "streetNumber": "80",
       "streetName": "Example street name",
       "suburb": "Example suburb",
       "district": "Example district",
       "region": "Auckland",
+      "postcode": "7662",
       "country": "Example country",
       "countryCode": "NZ"
     },
     "price": {
       "display": "Example display",
       "currency": "NZD",
-      "priceType": "negotiable",
+      "priceType": "deadline_sale",
       "priceCode": 3
     },
     "features": {
@@ -25,16 +26,23 @@
       "bathrooms": 5,
       "totalBathrooms": 5,
       "ensuiteBathrooms": 0,
-      "garages": 0,
+      "garages": 1,
       "carparks": 0,
       "livingAreas": 0,
+      "landSizeInSqm": 887,
+      "landSize": {
+        "value": 820,
+        "unit": "sqm"
+      },
       "floorAreaInSqm": 95,
-      "parking": 0,
+      "landAreaUnit": "SQM",
+      "floorAreaUnit": "sqm",
+      "parking": 3,
       "storeys": 0,
       "hasPool": false
     },
-    "propertyType": "apartment",
-    "sourcePropertyType": "Apartment",
+    "propertyType": "house",
+    "sourcePropertyType": "House",
     "listingType": "buy",
     "listingCategoryCode": "res_sale",
     "status": "active",
@@ -54,46 +62,63 @@
         "order": 6
       }
     ],
+    "floorPlans": [
+      {
+        "url": "https://mediaserver.realestate.co.nz/example/86841",
+        "type": "floorplan"
+      }
+    ],
     "agents": [
       {
-        "id": "3692796",
+        "id": "1388490",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "name": "Example name",
         "phone": "+1 555 0100",
         "email": "user38@example.com",
         "slug": "Example slug",
-        "listingCount": 50,
+        "listingCount": 5,
         "imageUrl": "https://images.realestate.co.nz/example/50872.jpg"
+      },
+      {
+        "id": "8046397",
+        "firstName": "Example first name",
+        "lastName": "Example last name",
+        "name": "Example name",
+        "phone": "+1 555 0100",
+        "email": "user23@example.com",
+        "slug": "Example slug",
+        "listingCount": 4,
+        "imageUrl": "https://images.realestate.co.nz/example/12824.jpg"
       }
     ],
     "office": {
-      "id": "163674",
-      "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+      "id": "185410",
+      "name": "Example name",
       "colloquialName": "Example colloquial name",
       "phone": "+1 555 0100",
       "email": "user38@example.com",
-      "websiteUrl": "https://www.apartmentspecialists.co.nz/example/2816",
+      "websiteUrl": "https://rwellerslie.co.nz/example/2816",
       "slug": "id71773729",
       "brandColour": "Example brand colour",
       "imageUrl": "https://images.realestate.co.nz/example/50872.jpg"
     },
     "offices": [
       {
-        "id": "163674",
-        "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+        "id": "185410",
+        "name": "Example name",
         "colloquialName": "Example colloquial name",
         "phone": "+1 555 0100",
         "email": "user38@example.com",
-        "websiteUrl": "https://www.apartmentspecialists.co.nz/example/2816",
+        "websiteUrl": "https://rwellerslie.co.nz/example/2816",
         "slug": "id71773729",
         "brandColour": "Example brand colour",
         "imageUrl": "https://images.realestate.co.nz/example/50872.jpg"
       }
     ],
     "location": {
-      "lat": -30.95,
-      "lon": 134.58
+      "lat": -31.04,
+      "lon": 134.66
     },
     "schools": [
       {
@@ -113,8 +138,8 @@
     ],
     "publishedDate": "2026-01-15T10:00:00Z",
     "createdDate": "2026-01-15T10:00:00Z",
-    "isFeatured": true,
-    "isShowcased": true,
+    "isFeatured": false,
+    "isShowcased": false,
     "isNewConstruction": false,
     "isMortgageeSale": false,
     "isCoastalWaterfront": false,

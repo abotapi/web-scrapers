@@ -1,16 +1,16 @@
 [
   {
-    "productId": "89832",
-    "sku": "7586258",
+    "productId": "777745",
+    "sku": "3919355",
     "name": "Example name",
-    "brand": "GAL",
+    "brand": "LANCOME",
     "category": "Example category",
     "url": "https://www.druni.es/example/40775",
-    "price": 1.47,
+    "price": 38.6,
     "currency": "EUR",
-    "originalPrice": 3.21,
-    "discountAmount": 0.99,
-    "discountPercent": 46.53,
+    "originalPrice": 52,
+    "discountAmount": 38.76,
+    "discountPercent": 29,
     "isOnSpecial": true,
     "promoLabel": null,
     "packSizes": null,
@@ -18,136 +18,26 @@
     "image": "https://www.druni.es/example/44639.jpg",
     "features": [
       "Example features",
-      "waterproof"
+      "Example features"
     ],
-    "ean": "6087951088404",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "images": [
-      "https://www.druni.es/example/33195.jpg",
-      "https://www.druni.es/example/5153.jpg"
-    ],
-    "categoryPath": [
-      "Druni",
-      "Example category path"
-    ],
-    "variants": [
-      {
-        "sku": "7586258",
-        "name": "Example name",
-        "color": null,
-        "size": null,
-        "image": "https://www.druni.es/example/44639.jpg",
-        "price": 1.47,
-        "currency": "EUR",
-        "onlineAvailable": true,
-        "unitPrice": null,
-        "unitPriceBasis": null
-      }
-    ],
-    "rating": 3.58,
-    "reviewCount": 87,
     "reviews": {
       "averageRating": 6.32,
       "totalReviewCount": 77,
       "items": [
         {
           "rating": 1,
-          "body": "Example body",
-          "author": "Example author",
-          "date": "2026-01-15"
-        },
-        {
-          "rating": 7,
           "body": null,
           "author": "Example author",
           "date": "2026-01-15"
         }
       ]
     },
+    "images": [
+      "https://www.druni.es/example/33195.jpg"
+    ],
     "outOfStock": false,
     "productUrl": "https://www.druni.es/example/89706",
-    "lowestPrice": 1.77,
-    "scrapedAt": "2026-01-15T10:00:00Z"
-  },
-  {
-    "productId": "69736",
-    "sku": "8380845",
-    "name": "Example name",
-    "brand": "Example brand",
-    "category": "Example category",
-    "url": "https://www.druni.es/example/26277",
-    "price": 61.41,
-    "currency": "EUR",
-    "originalPrice": 53,
-    "discountAmount": 23.02,
-    "discountPercent": 29.5,
-    "isOnSpecial": true,
-    "promoLabel": null,
-    "packSizes": null,
-    "onlineAvailable": true,
-    "image": "https://www.druni.es/example/43426.jpg",
-    "features": [
-      "Example features",
-      "Example features"
-    ],
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "images": [
-      "https://www.druni.es/example/1519.jpg",
-      "https://www.druni.es/example/1685.jpg"
-    ],
-    "categoryPath": [
-      "Druni",
-      "Perfumes"
-    ],
-    "variants": [
-      {
-        "sku": "8380845",
-        "name": "Example name",
-        "color": null,
-        "size": "Example size",
-        "image": "https://www.druni.es/example/43426.jpg",
-        "price": 102.34,
-        "currency": "EUR",
-        "onlineAvailable": true,
-        "unitPrice": 201.47,
-        "unitPriceBasis": "Example unit price basis"
-      },
-      {
-        "sku": "3340818",
-        "name": "Example name",
-        "color": null,
-        "size": "Example size",
-        "image": "https://www.druni.es/example/5273.jpg",
-        "price": 102.39,
-        "currency": "EUR",
-        "onlineAvailable": true,
-        "unitPrice": 70.88,
-        "unitPriceBasis": "Example unit price basis"
-      }
-    ],
-    "rating": 7,
-    "reviewCount": 34,
-    "reviews": {
-      "averageRating": 2,
-      "totalReviewCount": 56,
-      "items": [
-        {
-          "rating": 7,
-          "body": null,
-          "author": "Example author",
-          "date": "2026-01-15"
-        },
-        {
-          "rating": 9,
-          "body": "Example body",
-          "author": "Example author",
-          "date": "2026-01-15"
-        }
-      ]
-    },
-    "outOfStock": false,
-    "productUrl": "https://www.druni.es/example/4251",
-    "lowestPrice": 50.38,
+    "lowestPrice": 46.41,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

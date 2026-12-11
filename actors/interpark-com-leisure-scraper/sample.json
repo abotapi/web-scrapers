@@ -1,0 +1,58 @@
+[
+  {
+    "kind": "product",
+    "recordType": "product",
+    "id": "Example id",
+    "productId": "72881750",
+    "title": "Example title",
+    "url": "https://leisure-web.yanolja.com/example/41774",
+    "category": "Example category",
+    "categoryId": 91106971,
+    "region": "Example region",
+    "validityInfo": "Example validity info",
+    "price": 41317,
+    "salePrice": 87146,
+    "originalPrice": 49241,
+    "discountPercent": 49,
+    "currency": "KRW",
+    "rating": null,
+    "reviewCount": 591,
+    "benefitBadges": [
+      "Example benefit badges",
+      "Example benefit badges"
+    ],
+    "thumbnailBadges": [
+      "Example thumbnail badges"
+    ],
+    "thumbnail": "https://image6.yanolja.com/example/22019.jpg",
+    "position": 7,
+    "status": "IN_SALE",
+    "statusLabel": "Example status label",
+    "productType": "LEISURE",
+    "productTypeLabel": "Example product type label",
+    "briefIntroduction": null,
+    "notice": null,
+    "memberOnly": false,
+    "priceVariantName": "Example price variant name",
+    "discountAmount": 66916,
+    "coupon": null,
+    "images": [
+      "https://image6.yanolja.com/example/5341.jpg",
+      "https://image6.yanolja.com/example/39919.jpg"
+    ],
+    "rollingImages": [
+      "https://image6.yanolja.com/example/538.jpg",
+      "https://image6.yanolja.com/example/91660.jpg"
+    ],
+    "detailImages": [
+      "https://image6.yanolja.com/example/73629.jpg",
+      "https://image6.yanolja.com/example/80601.jpg"
+    ],
+    "imageCount": 6,
+    "videoUrl": null,
+    "usageInfo": "Example usage info: mock text standing in for the real value. Same field and type, made-up content.",
+    "refundInfo": "Example refund info: mock text standing in for the real value. Same field and type, made-up content.",
+    "serviceCenterInfo": "Example service center info: mock text standing in for the real value. Same field and type, made-up content.",
+    "summary": "Example summary: mock text standing in for the real value. Same field and type, made-up content."
+  }
+]

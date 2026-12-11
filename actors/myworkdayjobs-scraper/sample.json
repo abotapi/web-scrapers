@@ -9,9 +9,9 @@
       "host": "Example host",
       "lang": "en-US"
     },
-    "jobReqId": "jr8786830",
+    "jobReqId": "jr4883467",
     "postingInternalId": "id79255561",
-    "jobPostingId": "senior-financial-analyst_jr4721231",
+    "jobPostingId": "senior-ci-cd-engineer_jr1532991",
     "jobPostingSiteId": "Example job posting site id",
     "questionnaireId": "id82441695",
     "title": "Example title",
@@ -62,13 +62,13 @@
     },
     "similarJobs": [],
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "id": "jr2619551",
+    "id": "jr7613067",
     "url": "https://nvidia.wd5.myworkdayjobs.com/example/52524",
     "jobDescription": "Example job description: mock text standing in for the real value. Same field and type, made-up content.",
     "originUrl": "https://nvidia.wd5.myworkdayjobs.com/example/54522",
     "metadata": {
       "postingInternalId": "id79255561",
-      "jobPostingId": "senior-financial-analyst_jr4721231",
+      "jobPostingId": "senior-ci-cd-engineer_jr1532991",
       "jobPostingSiteId": "Example job posting site id",
       "questionnaireId": "id82441695",
       "includeResumeParsing": true,
@@ -88,14 +88,14 @@
       "host": "Example host",
       "lang": "en-US"
     },
-    "jobReqId": "jr5723081",
+    "jobReqId": "jr3290663",
     "postingInternalId": "id52674981",
-    "jobPostingId": "hardware-test-engineer_jr5650671",
+    "jobPostingId": "research-scientist--advanced-packaging---phd-new-college-grad-4307_jr7871972",
     "jobPostingSiteId": "Example job posting site id",
     "questionnaireId": "id61301491",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "jobUrl": "https://nvidia.wd5.myworkdayjobs.com/example/80781",
-    "externalPath": "Example external path",
+    "externalPath": "Example external path: mock text standing in for the real value. Same field and type, made-up content.",
     "postedOn": "Example posted on",
     "startDate": "2026-01-15",
     "timeType": "Example time type",
@@ -103,7 +103,7 @@
     "canApply": true,
     "includeResumeParsing": true,
     "locationText": "Example location text",
-    "country": "IN",
+    "country": "US",
     "employerName": "Example employer name",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionText": "Example description text: mock text standing in for the real value. Same field and type, made-up content.",
@@ -125,7 +125,7 @@
         "country": {
           "descriptor": "Example descriptor",
           "id": "id47554360",
-          "alpha2Code": "IN"
+          "alpha2Code": "US"
         }
       }
     },
@@ -139,32 +139,15 @@
       "name": "Example name",
       "url": ""
     },
-    "similarJobs": [
-      {
-        "title": "Example title",
-        "externalPath": "Example external path: mock text standing in for the real value. Same field and type, made-up content.",
-        "timeType": "Example time type",
-        "locationsText": "Example locations text",
-        "postedOn": "Example posted on",
-        "startDate": "2026-01-15"
-      },
-      {
-        "title": "Example title",
-        "externalPath": "Example external path",
-        "timeType": "Example time type",
-        "locationsText": "Example locations text",
-        "postedOn": "Example posted on",
-        "startDate": "2026-01-15"
-      }
-    ],
+    "similarJobs": [],
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "id": "jr2821477",
+    "id": "jr8164370",
     "url": "https://nvidia.wd5.myworkdayjobs.com/example/89476",
     "jobDescription": "Example job description: mock text standing in for the real value. Same field and type, made-up content.",
     "originUrl": "https://nvidia.wd5.myworkdayjobs.com/example/96959",
     "metadata": {
       "postingInternalId": "id52674981",
-      "jobPostingId": "hardware-test-engineer_jr5650671",
+      "jobPostingId": "research-scientist--advanced-packaging---phd-new-college-grad-4307_jr7871972",
       "jobPostingSiteId": "Example job posting site id",
       "questionnaireId": "id61301491",
       "includeResumeParsing": true,

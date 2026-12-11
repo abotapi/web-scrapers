@@ -1,6 +1,6 @@
 [
   {
-    "salonId": "h563622508",
+    "salonId": "h201929704",
     "name": "Example name",
     "displayName": "Example display name",
     "salonName": "Example salon name",
@@ -11,14 +11,14 @@
     "sourceListUrl": "https://beauty.hotpepper.jp/example/50832",
     "source": "Example source",
     "position": 1,
-    "catchphrase": "Example catchphrase: mock text standing in for the real value. Same field and type, made-up content.",
+    "catchphrase": "Example catchphrase",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "image": "https://imgbp.hotp.jp/example/22411.jpg",
     "thumbnails": [
       "https://imgbp.hotp.jp/example/34375.jpg",
       "https://imgbp.hotp.jp/example/22760.jpg"
     ],
     "labels": [
-      "Example labels",
       "Example labels"
     ],
     "genreTags": [
@@ -29,15 +29,15 @@
       "Example features",
       "Example features"
     ],
-    "rating": 3.76,
+    "rating": 3.78,
     "reviewCount": 802,
-    "blogCount": 10937,
+    "blogCount": 137,
     "couponCount": 8,
     "coupons": [
       {
-        "couponId": "cp71271064826286",
+        "couponId": "cp08647784819225",
         "title": "Example title",
-        "price": 72840,
+        "price": 9840,
         "priceText": "Example price text",
         "labels": [
           "Example labels"
@@ -49,7 +49,7 @@
         "url": "https://beauty.hotpepper.jp/example/93245"
       },
       {
-        "couponId": "cp66655455239535",
+        "couponId": "cp79705852329793",
         "title": "Example title",
         "price": 58185,
         "priceText": "Example price text",
@@ -64,7 +64,7 @@
       }
     ],
     "latestReview": {
-      "date": "7080/4/11",
+      "date": "6106/3/9",
       "ratings": {
         "総合": 2,
         "雰囲気": 4,
@@ -108,7 +108,118 @@
     "subAreaCode": null,
     "subAreaName": null,
     "latitude": 43.19,
-    "longitude": 113.16,
-    "access": "Example access"
+    "longitude": 113.16
+  },
+  {
+    "salonId": "h003870126",
+    "name": "Example name",
+    "displayName": "Example display name",
+    "salonName": "Example salon name",
+    "schemaType": "HairSalon",
+    "serviceType": "hair",
+    "url": "https://beauty.hotpepper.jp/example/31204",
+    "sourceUrl": "https://beauty.hotpepper.jp/example/38892",
+    "sourceListUrl": "https://beauty.hotpepper.jp/example/82279",
+    "source": "Example source",
+    "position": 7,
+    "catchphrase": "Example catchphrase: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "image": "https://imgbp.hotp.jp/example/58545.jpg",
+    "thumbnails": [
+      "https://imgbp.hotp.jp/example/51653.jpg",
+      "https://imgbp.hotp.jp/example/32056.jpg"
+    ],
+    "labels": [
+      "Example labels",
+      "Example labels"
+    ],
+    "genreTags": [
+      "Example genre tags",
+      "Example genre tags"
+    ],
+    "features": [
+      "Example features",
+      "Example features"
+    ],
+    "rating": 4.95,
+    "reviewCount": 563,
+    "blogCount": 27189,
+    "couponCount": 5,
+    "coupons": [
+      {
+        "couponId": "cp18746976468885",
+        "title": "Example title",
+        "price": 45726,
+        "priceText": "Example price text",
+        "labels": [
+          "Example labels"
+        ],
+        "menuTypes": [
+          "Example menu types",
+          "Example menu types"
+        ],
+        "url": "https://beauty.hotpepper.jp/example/31204"
+      },
+      {
+        "couponId": "cp45642883219629",
+        "title": "Example title",
+        "price": 58442,
+        "priceText": "Example price text",
+        "labels": [
+          "Example labels"
+        ],
+        "menuTypes": [
+          "Example menu types",
+          "Example menu types"
+        ],
+        "url": "https://beauty.hotpepper.jp/example/47301"
+      }
+    ],
+    "latestReview": {
+      "date": "4922/6/03",
+      "ratings": {
+        "総合": 6,
+        "雰囲気": 9,
+        "接客サービス": 3,
+        "技術・仕上がり": 4,
+        "メニュー・料金": 7
+      },
+      "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+      "menu": "Example menu",
+      "salonReply": "Example salon reply: mock text standing in for the real value. Same field and type, made-up content."
+    },
+    "reviews": null,
+    "reviewsDelivered": null,
+    "genderPercentages": {
+      "ladies": 45,
+      "mens": 83,
+      "others": 8
+    },
+    "agePercentages": {
+      "ladies": [
+        9,
+        55
+      ],
+      "mens": [
+        2,
+        44
+      ],
+      "others": [
+        26,
+        22
+      ]
+    },
+    "phone": "+1 555 0100",
+    "address": "Example address",
+    "prefecture": "Example prefecture",
+    "prefectureCode": "73",
+    "regionCode": "SA",
+    "regionName": "Example region name",
+    "areaCode": "Example area code",
+    "areaName": "Example area name",
+    "subAreaCode": null,
+    "subAreaName": null,
+    "latitude": 37.84,
+    "longitude": 124.33
   }
 ]

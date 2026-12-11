@@ -2,7 +2,7 @@
   {
     "kind": "movie",
     "recordId": "Example record id",
-    "eventCode": "et90889087",
+    "eventCode": "et15497174",
     "title": "Example title",
     "url": "https://in.bookmyshow.com/example/75192",
     "posterUrl": "https://assets-in.bmscdn.com/example/29035.jpg",
@@ -10,8 +10,8 @@
       "hindi"
     ],
     "genres": [
-      "action",
-      "drama"
+      "mystery",
+      "psychological"
     ],
     "category": null,
     "regionCode": "MUMBAI",
@@ -19,11 +19,11 @@
     "venueCode": null,
     "listingSection": null,
     "tags": [
-      "Example tags",
-      "Hindi"
+      "A",
+      "Example tags"
     ],
     "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
-    "duration": "pt6h39m",
+    "duration": "pt6h55m",
     "censor": "Example censor",
     "releaseDate": "2026-01-15",
     "formats": [
@@ -37,8 +37,6 @@
     "priceDisplay": null,
     "availability": null,
     "dateText": null,
-    "timeText": null,
-    "rating": 10.41,
-    "ratingText": "6.4/12"
+    "timeText": null
   }
 ]

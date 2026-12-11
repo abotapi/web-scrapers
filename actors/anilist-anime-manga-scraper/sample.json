@@ -6,6 +6,7 @@
     "titleRomaji": "Example title romaji",
     "titleEnglish": "Example title english",
     "titleNative": "Example title native",
+    "type": "ANIME",
     "format": "TV",
     "status": "FINISHED",
     "episodes": 87,
@@ -74,8 +75,7 @@
         "year": null,
         "context": "Example context"
       }
-    ],
-    "trailerUrl": "https://www.youtube.com/example/80081"
+    ]
   },
   {
     "id": 307754,
@@ -84,6 +84,7 @@
     "titleRomaji": "Example title romaji",
     "titleEnglish": null,
     "titleNative": "Example title native",
+    "type": "ANIME",
     "format": "TV",
     "status": "NOT_YET_RELEASED",
     "episodes": null,
@@ -152,7 +153,6 @@
         "year": 6029,
         "context": "Example context"
       }
-    ],
-    "trailerUrl": null
+    ]
   }
 ]

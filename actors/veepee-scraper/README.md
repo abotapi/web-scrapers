@@ -34,6 +34,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~veepee-scraper/run-sync-g
 | `maxConcurrency` | integer | Max concurrency |
 | `requestDelaySecs` | number | Delay between requests (seconds) |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -63,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/veepee-scraper?utm_
 | `image` | string |
 | `webImage` | string |
 | `mobileImage` | string |
-| `description` | null |
+| `description` | string |
 | `tagline` | string |
 | `categoryId` | integer |
 | `saleBusinessId` | integer |

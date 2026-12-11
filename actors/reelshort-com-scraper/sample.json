@@ -3,17 +3,26 @@
     "recordType": "title",
     "id": "id21445681",
     "bookId": "id32611825",
-    "transportId": "592874610982717380",
+    "transportId": "338381331572290538",
     "chapterId": "id68839423",
     "title": "Example title",
     "url": "https://www.reelshort.com/example/67234",
     "cover": "https://v-img.crazymaplestudios.com/example/7917.jpg",
-    "synopsis": "Example synopsis",
+    "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
     "themes": [
       "Example themes",
       "Example themes: mock text standing in for the real value. Same field and type, made-up content."
     ],
-    "tags": [],
+    "tags": [
+      {
+        "name": "Example name",
+        "category": "316839"
+      },
+      {
+        "name": "Example name",
+        "category": "769267"
+      }
+    ],
     "chapterCount": 82,
     "collectCount": 75830,
     "collectCountDisplay": "Example collect count display",
@@ -23,13 +32,13 @@
     "extractionPath": "Example extraction path",
     "readCount": 3043216,
     "readCountDisplay": "Example read count display",
-    "paidStart": 83,
+    "paidStart": 2,
     "screenMode": 6,
     "hasTrailer": 1,
     "shelf": "Example shelf",
     "shelfRank": null,
     "resultsReturned": 4,
-    "chapterDescription": "Example chapter description",
+    "chapterDescription": "Example chapter description: mock text standing in for the real value. Same field and type, made-up content.",
     "durationSec": 205,
     "hasDub": false,
     "firstChapterId": "id59608003",
@@ -40,8 +49,21 @@
     "onlineAtDate": "2026-01-15T10:00:00Z",
     "updateStatus": 4,
     "bookSource": 1,
-    "cast": [],
-    "hasCast": false,
+    "cast": [
+      {
+        "name": "Example name",
+        "photo": "https://v-mps.crazymaplestudios.com/example/78263.jpg",
+        "imdbUrl": "https://www.imdb.com/example/26055",
+        "profileUrl": "https://www.reelshort.com/example/15562"
+      },
+      {
+        "name": "Example name",
+        "photo": "https://v-mps.crazymaplestudios.com/example/38353.jpg",
+        "imdbUrl": "https://www.imdb.com/example/2185",
+        "profileUrl": "https://www.reelshort.com/example/1422"
+      }
+    ],
+    "hasCast": true,
     "imdbId": null
   }
 ]

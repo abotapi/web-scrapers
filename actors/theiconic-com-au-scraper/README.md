@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/theiconic-com-au-sc
 | `color_hex` | string |
 | `variants_count` | integer |
 | `variants_details` | list |
-| `variants_message` | string |
+| `variants_message` | null |
 | `sizes` | list |
 | `size_universal` | list |
 | `size_code` | list |
@@ -99,8 +99,8 @@ Full details on the [scraper page](https://apify.com/abotapi/theiconic-com-au-sc
 | `category_path` | string |
 | `breadcrumbs` | list |
 | `description` | string |
-| `composition_material` | string |
-| `fabric_material` | string |
+| `composition_material` | null |
+| `fabric_material` | null |
 | `measurements` | string |
 | `care_label` | string |
 

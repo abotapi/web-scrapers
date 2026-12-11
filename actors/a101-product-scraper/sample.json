@@ -1,31 +1,86 @@
 [
   {
-    "product_id": "27618991",
-    "base_id": "91953367",
-    "barcode": "7312286362805",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "seo_name": "Example seo_name: mock text standing in for the real value. Same field and type, made-up content.",
+    "product_id": "98892382",
+    "base_id": "02463344",
+    "barcode": "8352097154402",
+    "title": "Example title",
+    "seo_name": "Example seo_name",
     "url": "https://www.a101.com.tr/example/92960",
     "country": "TR",
-    "brand": "Philips",
-    "brand_id": "markalar57",
+    "brand": "Bialetti",
+    "brand_id": "b141870",
     "brand_url": "https://www.a101.com.tr/example/88012",
-    "category": "Example category",
-    "category_path": "Example category_path: mock text standing in for the real value. Same field and type, made-up content.",
+    "category": "Kahve",
+    "category_path": "Example category_path",
     "categories": [
       {
-        "id": "C02",
+        "id": "C07",
         "name": "Example name"
       },
       {
-        "id": "C0203",
+        "id": "C0704",
         "name": "Example name"
       }
     ],
     "currency": "TRY",
-    "current_price": 34628,
-    "original_price": 53452,
-    "discounted_price": 44110,
+    "current_price": 428,
+    "original_price": 352,
+    "discounted_price": 910,
+    "current_price_text": "Example current_price_text",
+    "original_price_text": "Example original_price_text",
+    "discount_rate": 82,
+    "discount_rate_text": "Example discount_rate_text",
+    "is_on_special": true,
+    "savings_amount": 490,
+    "savings_percent": 63,
+    "promo_label": "Example promo_label",
+    "specials_category": null,
+    "price_range": "Example price_range",
+    "in_stock": true,
+    "is_enabled": true,
+    "min_quantity": 7,
+    "max_quantity": 5,
+    "daily_max_quantity": 3950,
+    "base_unit": "ADT",
+    "vat_rate": 7,
+    "return_days": 15,
+    "channels": [
+      "416783"
+    ],
+    "channel_names": [
+      "Example channel_names"
+    ],
+    "channel_scope": "ekstra",
+    "origin_country_id": "IT",
+    "origin_country": "Italya"
+  },
+  {
+    "product_id": "67251128",
+    "base_id": "45061362",
+    "barcode": "9228585931770",
+    "title": "Example title",
+    "seo_name": "Example seo_name",
+    "url": "https://www.a101.com.tr/example/61470",
+    "country": "TR",
+    "brand": "Bialetti",
+    "brand_id": "b627571",
+    "brand_url": "https://www.a101.com.tr/example/60552",
+    "category": "Kahve",
+    "category_path": "Example category_path",
+    "categories": [
+      {
+        "id": "C07",
+        "name": "Example name"
+      },
+      {
+        "id": "C0704",
+        "name": "Example name"
+      }
+    ],
+    "currency": "TRY",
+    "current_price": 137,
+    "original_price": 452,
+    "discounted_price": 862,
     "current_price_text": "Example current_price_text",
     "original_price_text": "Example original_price_text",
     "discount_rate": null,
@@ -38,20 +93,20 @@
     "price_range": "Example price_range",
     "in_stock": true,
     "is_enabled": true,
-    "min_quantity": 7,
-    "max_quantity": 5,
-    "daily_max_quantity": 3950,
+    "min_quantity": 2,
+    "max_quantity": 57,
+    "daily_max_quantity": 9069,
     "base_unit": "ADT",
-    "vat_rate": 97,
-    "return_days": 15,
+    "vat_rate": 8,
+    "return_days": 69,
     "channels": [
-      "416783"
+      "108008"
     ],
     "channel_names": [
       "Example channel_names"
     ],
     "channel_scope": "ekstra",
-    "origin_country_id": "CN",
-    "origin_country": "Example origin_country"
+    "origin_country_id": "IT",
+    "origin_country": "Italya"
   }
 ]

@@ -40,12 +40,12 @@
     ],
     "photos": [
       "https://img1.591.com.tw/example/56048.jpg",
-      "https://img1.591.com.tw/example/16881.jpg"
+      "https://img2.591.com.tw/example/16881.jpg"
     ],
     "coverPhoto": "https://img1.591.com.tw/example/64981.jpg",
     "photoCount": 15,
     "isVideo": false,
-    "browseCount": 281,
+    "browseCount": 2,
     "contactRole": "Example contact role",
     "refreshedAt": "Example refreshed at",
     "descriptionHtml": "user53@example.com",
@@ -55,7 +55,7 @@
     "sectionId": 3,
     "sectionName": "Example section name",
     "latitude": 26.08,
-    "longitude": 130.07,
+    "longitude": 130.08,
     "leaseMinTerm": "Example lease min term"
   }
 ]

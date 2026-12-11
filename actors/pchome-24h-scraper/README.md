@@ -39,6 +39,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pchome-24h-scraper/run-sy
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -66,7 +72,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pchome-24h-scraper?
 | `lowest_price` | integer |
 | `regular_price` | integer |
 | `prime_price` | null |
-| `discount_pct` | float |
+| `discount_pct` | integer |
 | `discount_text` | null |
 | `currency` | string |
 | `rating` | null |

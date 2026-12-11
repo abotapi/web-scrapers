@@ -2,11 +2,11 @@
   {
     "id": 983384098,
     "title": "Example title",
-    "address": "Example address",
+    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
     "listing_type": "sale",
     "property_type": "Condo",
     "property_type_group": "N",
-    "price": 2387374,
+    "price": 587374,
     "price_formatted": "Example price_formatted",
     "currency": "MYR",
     "price_psf": "Example price_psf",
@@ -17,14 +17,14 @@
     "developer": "Example developer",
     "is_developer_listing": false,
     "agent_name": "Example agent_name",
-    "agent_id": 641737528,
-    "state": "Example state",
-    "region": "Example region",
+    "agent_id": 11737528,
+    "agent_license": "ren66733",
+    "state": "Johor",
+    "region": "Johor",
     "city": "Example city",
-    "nearby_mrt": "Example nearby_mrt",
     "badges": [
       "Example badges",
-      "Example badges"
+      "Condominium"
     ],
     "posted_date": "Example posted_date",
     "posted_unix": 2767167919,
@@ -38,44 +38,24 @@
     "status": "ACT",
     "agency_name": "Example agency_name",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "headline": "Example headline",
-    "latitude": 2.51,
-    "longitude": 106.8,
-    "nearby_mrts": [
-      {
-        "id": "Example id",
-        "name": "Example name",
-        "latitude": 2.51,
-        "longitude": 106.81,
-        "distance_m": 594,
-        "distance_text": "Example distance_text",
-        "duration_text": "Example duration_text"
-      },
-      {
-        "id": "Example id",
-        "name": "Example name",
-        "latitude": 3.62,
-        "longitude": 88.49,
-        "distance_m": 584,
-        "distance_text": "Example distance_text",
-        "duration_text": "Example duration_text"
-      }
-    ],
+    "headline": "Example headline: mock text standing in for the real value. Same field and type, made-up content.",
+    "latitude": 1.18,
+    "longitude": 108.95,
     "nearby_schools": [
       {
-        "id": "58970",
+        "id": "6602",
         "name": "Example name",
-        "latitude": 2.52,
-        "longitude": 106.8,
+        "latitude": 1.17,
+        "longitude": 108.95,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
       },
       {
-        "id": "66438",
+        "id": "74167",
         "name": "Example name",
-        "latitude": 3.61,
-        "longitude": 88.49,
+        "latitude": 1.68,
+        "longitude": 90.27,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
@@ -85,34 +65,38 @@
       "Example facilities",
       "BBQ"
     ],
+    "amenities": [
+      "Example amenities",
+      "Example amenities"
+    ],
     "images_full": [
       "https://my1-cdn.pgimgs.com/example/66676.jpg",
       "https://my1-cdn.pgimgs.com/example/26210.jpg"
     ],
-    "property_type_text": "Example property_type_text"
+    "property_type_text": "Condominium"
   },
   {
     "id": 293896177,
     "title": "Example title",
-    "address": "Example address",
+    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
     "listing_type": "sale",
-    "property_type": "Condo",
-    "property_type_group": "N",
+    "property_type_group": "L",
     "price": 0,
     "price_formatted": "Example price_formatted",
     "currency": "MYR",
-    "bedrooms": 3,
-    "bathrooms": 8,
+    "price_psf": "Example price_psf",
+    "bedrooms": 0,
+    "bathrooms": 0,
     "tenure": "Example tenure",
     "developer": "Example developer",
     "is_developer_listing": true,
     "agent_name": "Example agent_name",
     "agent_id": 86877222,
-    "state": "Example state",
-    "region": "Example region",
-    "city": "Setapak",
+    "state": "Johor",
+    "region": "Johor",
+    "city": "Kulai",
     "badges": [
-      "Leasehold",
+      "Freehold",
       "Example badges"
     ],
     "posted_date": "2026-01-15T10:00:00Z",
@@ -122,7 +106,7 @@
       "https://my1-cdn.pgimgs.com/example/32853.jpg",
       "https://my1-cdn.pgimgs.com/example/54812.jpg"
     ],
-    "image_count": 39,
+    "image_count": 3,
     "url": "https://www.propertyguru.com.my/example/89596",
     "status": "ACT",
     "highlights": [
@@ -134,15 +118,15 @@
       "https://my1-cdn.pgimgs.com/example/54977.jpg"
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "headline": "Example headline: mock text standing in for the real value. Same field and type, made-up content.",
-    "latitude": 3.57,
-    "longitude": 98.68,
-    "postal_code": "30798",
+    "headline": "Example headline",
+    "latitude": 1.86,
+    "longitude": 100.53,
+    "postal_code": "65172",
     "project_name": "Example project_name",
-    "project_id": "id94270990",
+    "project_id": "scxeqm",
     "project_legacy_id": 27425,
     "project_status_code": "Example project_status_code",
-    "total_units": 5950,
+    "total_units": 10,
     "tenure_detail": "Example tenure_detail"
   }
 ]

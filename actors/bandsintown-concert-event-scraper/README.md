@@ -33,6 +33,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bandsintown-concert-event
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per scope |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -53,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bandsintown-concert
 | `endsAt` | null |
 | `timezone` | null |
 | `datetimeDisplayRule` | string |
-| `onSaleDatetime` | string |
+| `onSaleDatetime` | null |
 | `festivalStartDate` | null |
 | `festivalEndDate` | null |
 | `lineup` | list |

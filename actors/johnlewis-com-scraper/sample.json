@@ -1,65 +1,48 @@
 [
   {
     "kind": "product",
-    "productId": "895957556",
+    "productId": "943897154",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "HP",
+    "brand": "ASUS",
     "url": "https://www.johnlewis.com/example/31720",
     "canonicalURL": "https://www.johnlewis.com/example/81923",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "productTypeHierarchy": "Example product type hierarchy",
     "sellingProductType": "Laptops",
-    "averageRating": null,
-    "reviewCount": 0,
-    "ratingPercentage": null,
+    "averageRating": 5.4,
+    "reviewCount": 6,
+    "ratingPercentage": 98,
     "mainImageUrl": "https://media.johnlewiscontent.com/example/47834.jpg",
     "imageUrls": [
       "https://media.johnlewiscontent.com/example/10870.jpg",
       "https://media.johnlewiscontent.com/example/9542.jpg"
     ],
-    "defaultSkuId": "063341373",
+    "defaultSkuId": "593129168",
     "defaultVariantId": "id17981116",
     "currency": "GBP",
-    "priceMin": 431.99,
-    "priceMax": 461.99,
+    "priceMin": 165.59,
+    "priceMax": 177.09,
     "priceDisplay": "Example price display",
     "previousPrice": null,
     "discountPercent": null,
     "reductionHistory": [],
-    "promotions": [
-      {
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "type": "promotional",
-        "description": null,
-        "group": "Example group",
-        "category": null,
-        "promotionType": "Example promotion type"
-      },
-      {
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "type": "promotional",
-        "description": null,
-        "group": "Example group",
-        "category": null,
-        "promotionType": "Example promotion type"
-      }
-    ],
+    "promotions": [],
     "messaging": [
       {
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "type": "promotional",
+        "title": "Example title",
+        "type": "additional",
         "description": null,
-        "group": "Example group",
+        "group": null,
         "category": null,
-        "promotionType": "Example promotion type"
+        "promotionType": null
       },
       {
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "type": "promotional",
+        "title": "Example title",
+        "type": "feature",
         "description": null,
-        "group": "Example group",
+        "group": null,
         "category": null,
-        "promotionType": "Example promotion type"
+        "promotionType": null
       }
     ],
     "outOfStock": false,
@@ -142,170 +125,6 @@
         "earliestFulfilment": {
           "orderByLocalTimeToday": "63:72",
           "collectFromLocalTimeTomorrow": "15:16"
-        }
-      }
-    ],
-    "deliveryInfo": {
-      "standardDeliveryPrice": 0,
-      "standardDelivery": "Example standard delivery",
-      "cheapestOptionPrice": 0,
-      "clickAndCollect": true,
-      "options": [
-        "Example options",
-        "Example options"
-      ]
-    }
-  },
-  {
-    "kind": "product",
-    "productId": "479843403",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "ASUS",
-    "url": "https://www.johnlewis.com/example/77229",
-    "canonicalURL": "https://www.johnlewis.com/example/53376",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "productTypeHierarchy": "Example product type hierarchy",
-    "sellingProductType": "Laptops",
-    "averageRating": null,
-    "reviewCount": 0,
-    "ratingPercentage": null,
-    "mainImageUrl": "https://media.johnlewiscontent.com/example/67560.jpg",
-    "imageUrls": [
-      "https://media.johnlewiscontent.com/example/13210.jpg",
-      "https://media.johnlewiscontent.com/example/64115.jpg"
-    ],
-    "defaultSkuId": "146466678",
-    "defaultVariantId": "id87450823",
-    "currency": "GBP",
-    "priceMin": 269.49,
-    "priceMax": 272.99,
-    "priceDisplay": "Example price display",
-    "previousPrice": 846.99,
-    "discountPercent": 40,
-    "reductionHistory": [
-      {
-        "chronology": 0,
-        "min": 559.99,
-        "max": 720.99,
-        "display": "Example display"
-      }
-    ],
-    "promotions": [
-      {
-        "title": "Example title",
-        "type": "promotional",
-        "description": null,
-        "group": "Example group",
-        "category": null,
-        "promotionType": "Example promotion type"
-      },
-      {
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "type": "promotional",
-        "description": null,
-        "group": "Example group",
-        "category": null,
-        "promotionType": "Example promotion type"
-      }
-    ],
-    "messaging": [
-      {
-        "title": "Example title",
-        "type": "promotional",
-        "description": null,
-        "group": "Example group",
-        "category": null,
-        "promotionType": "Example promotion type"
-      },
-      {
-        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-        "type": "promotional",
-        "description": null,
-        "group": "Example group",
-        "category": null,
-        "promotionType": "Example promotion type"
-      }
-    ],
-    "outOfStock": false,
-    "availableToOrder": true,
-    "unavailableReason": null,
-    "preOrder": null,
-    "futureAvailability": null,
-    "isInStoreOnly": false,
-    "isOutlet": false,
-    "isProductSet": false,
-    "ageRestriction": 0,
-    "attributes": [
-      {
-        "key": "memoryram",
-        "name": "Example name",
-        "values": [
-          "Example values"
-        ],
-        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content.",
-        "heroRanking": null
-      },
-      {
-        "key": "Example key",
-        "name": "Example name",
-        "values": [
-          "WUXGA"
-        ],
-        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content.",
-        "heroRanking": null
-      }
-    ],
-    "specifications": [
-      {
-        "name": "Example name",
-        "values": [
-          "Example values"
-        ],
-        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content."
-      },
-      {
-        "name": "Example name",
-        "values": [
-          "WUXGA"
-        ],
-        "helpText": "Example help text: mock text standing in for the real value. Same field and type, made-up content."
-      }
-    ],
-    "breadcrumbs": [
-      {
-        "id": "045253",
-        "name": "Example name",
-        "url": "https://www.johnlewis.com/example/77229"
-      },
-      {
-        "id": "33344235",
-        "name": "Example name",
-        "url": "https://www.johnlewis.com/example/8100"
-      }
-    ],
-    "categoryPath": "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
-    "fulfilmentOptions": [
-      {
-        "id": "4",
-        "group": "UK",
-        "headline": "Example headline",
-        "shortDescription": "Example short description",
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-        "price": 0,
-        "priceDisplay": "Example price display",
-        "earliestFulfilment": null
-      },
-      {
-        "id": "252",
-        "group": "CC",
-        "headline": "Example headline",
-        "shortDescription": "Example short description",
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-        "price": 0,
-        "priceDisplay": "Example price display",
-        "earliestFulfilment": {
-          "orderByLocalTimeToday": "02:93",
-          "collectFromLocalTimeTomorrow": "31:30"
         }
       }
     ],

@@ -36,10 +36,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~seloger-france-scraper/ru
 | `spaceMin` | integer | Min Area (m2) |
 | `sortBy` | string | Sort By |
 | `urls` | array | Search URLs |
+| `startUrl` | string | Start URL (single search URL) |
 | `maxItems` | integer | Max Items (total) |
 | `maxPages` | integer | Max Pages (per location) |
 | `getDetails` | boolean | Get Full Details |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -71,13 +73,12 @@ Full details on the [scraper page](https://apify.com/abotapi/seloger-france-scra
 | `property_type_label` | string |
 | `rooms` | integer |
 | `bedrooms` | integer |
-| `area_m2` | float |
+| `area_m2` | integer |
 | `floor` | string |
 | `city` | string |
 | `zipcode` | string |
 | `district` | string |
 | `region` | string |
-| `building_state` | string |
 | `key_facts` | list |
 | `agency_legal_info` | list |
 | `agency_website` | string |
@@ -90,13 +91,14 @@ Full details on the [scraper page](https://apify.com/abotapi/seloger-france-scra
 | `agent_address` | string |
 | `is_exclusive` | boolean |
 | `has_3d_visit` | boolean |
-| `is_new` | boolean |
 | `publisher_type` | string |
 | `images` | list |
-| `floorplans` | list |
 | `image_count` | integer |
 | `url` | string |
 | `portal` | string |
+| `created_at` | string |
+| `updated_at` | string |
+| `source` | string |
 
 ---
 

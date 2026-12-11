@@ -46,56 +46,5 @@
     "landmark": "Example landmark",
     "homepage": null,
     "conveniences": []
-  },
-  {
-    "recordType": "place",
-    "id": "1089431018",
-    "placeId": "0735670030",
-    "name": "Example name",
-    "category": "Example category",
-    "businessCategory": "restaurant",
-    "categoryCodeList": [
-      "486717",
-      "380066"
-    ],
-    "searchKeyword": "Example search keyword",
-    "placeUrl": "https://map.naver.com/example/97661",
-    "latitude": 47.25,
-    "longitude": 151.71,
-    "distance": "Example distance",
-    "phone": null,
-    "virtualPhone": "+1 555 0100",
-    "address": "Example address",
-    "roadAddress": "Example road address",
-    "commonAddress": "Example common address",
-    "fullAddress": "Example full address",
-    "visitorReviewScore": 4.78,
-    "visitorReviewCount": 2149,
-    "totalReviewCount": null,
-    "blogCafeReviewCount": 6777,
-    "bookingReviewCount": 0,
-    "imageUrl": "https://ldb-phinf.pstatic.net/example/76821.jpg",
-    "imageCount": 10,
-    "imageUrls": [
-      "https://ldb-phinf.pstatic.net/example/78491.jpg",
-      "https://ldb-phinf.pstatic.net/example/17189.jpg"
-    ],
-    "options": "Example options: mock text standing in for the real value. Same field and type, made-up content.",
-    "businessHours": null,
-    "hasBooking": false,
-    "hasNaverPay": true,
-    "bookingUrl": null,
-    "talktalkUrl": "http://talk.naver.com/example/38097",
-    "routeUrl": null,
-    "markerId": "422595",
-    "newOpening": null,
-    "hasWheelchairEntrance": null,
-    "description": null,
-    "landmark": "Example landmark: mock text standing in for the real value. Same field and type, made-up content.",
-    "homepage": null,
-    "conveniences": [
-      "Example conveniences",
-      "Example conveniences"
-    ]
   }
 ]

@@ -2,27 +2,27 @@
   {
     "kind": "product",
     "recordId": "Example record id",
-    "nmId": 779235494,
-    "rootId": 844618469,
+    "nmId": 7079235494,
+    "rootId": 4444618469,
     "url": "https://www.wildberries.ru/example/98869",
     "name": "Example name",
     "brand": "Apple",
     "brandId": 1416,
     "subjectId": 120,
-    "price": 188944,
+    "price": 98944,
     "priceRetail": 109611,
     "priceLogistics": 0,
     "discountPercent": 61,
     "hasDiscount": true,
     "currency": "RUB",
     "rating": 8,
-    "reviewRating": 6,
-    "feedbacksCount": 3,
-    "stock": 9,
+    "reviewRating": 5.88,
+    "feedbacksCount": 66,
+    "stock": 18,
     "volume": 84,
-    "weight": 0.34,
+    "weight": 0.42,
     "warehouseIds": [
-      76114705
+      514705
     ],
     "deliveryDaysMin": 28,
     "deliveryDaysMax": 982,
@@ -31,61 +31,30 @@
     ],
     "imageUrl": "https://basket-10.wbbasket.ru/example/73729.jpg",
     "imageUrlsCount": 50,
-    "supplierId": 9786921,
+    "supplierId": 441786921,
     "supplierName": "Example supplier name",
     "supplierRating": 3.97,
     "description": null,
     "characteristics": null,
-    "feedbacks": [
-      {
-        "id": "3budwjjkafh1uwvhkaoo",
-        "createdDate": "2026-01-15T10:00:00Z",
-        "updatedDate": "2026-01-15T10:00:00Z",
-        "rating": 8,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "pros": "",
-        "cons": "",
-        "size": "",
-        "userName": "Example user name",
-        "answerText": null,
-        "helpfulVotes": 0,
-        "unhelpfulVotes": 0,
-        "photosCount": 3
-      },
-      {
-        "id": "tqeal2qtcepghpixnkbg",
-        "createdDate": "2026-01-15T10:00:00Z",
-        "updatedDate": "2026-01-15T10:00:00Z",
-        "rating": 3,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "pros": "",
-        "cons": "",
-        "size": "",
-        "userName": "Example user name",
-        "answerText": null,
-        "helpfulVotes": 0,
-        "unhelpfulVotes": 0,
-        "photosCount": 0
-      }
-    ],
+    "feedbacks": [],
     "feedbackSummary": {
-      "valuation": "2.1",
-      "valuationSum": 49,
+      "valuation": null,
+      "valuationSum": 0,
       "distribution": {
         "1": 0,
         "2": 0,
         "3": 0,
         "4": 0,
-        "5": 6
+        "5": 0
       },
-      "withText": 2,
-      "withPhoto": 8
+      "withText": 0,
+      "withPhoto": 0
     },
     "siteBrandId": 0,
     "subjectParentId": 8919,
     "kindId": 0,
     "entity": "",
-    "matchId": 872046698,
-    "supplierFlags": 534
+    "matchId": 0,
+    "supplierFlags": 9534
   }
 ]

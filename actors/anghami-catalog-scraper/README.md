@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~anghami-catalog-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["Sherine"], "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "searchTerms": ["Sherine"], "sortOrder": "desc", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -34,11 +34,19 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~anghami-catalog-scraper/r
 | `yearFrom` | integer | Year from |
 | `yearTo` | integer | Year to |
 | `genre` | string | Genre contains |
+| `sortBy` | string | Sort by |
+| `sortOrder` | string | Sort order |
 | `fetchDetails` | boolean | Fetch record details |
 | `includeArtistProfiles` | boolean | Artist profile rows |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

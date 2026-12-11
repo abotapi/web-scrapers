@@ -75,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pisos-com-scraper?u
 | `isNew` | boolean |
 | `operationType` | string |
 | `price` | integer |
-| `previousPrice` | null |
+| `previousPrice` | integer |
 | `currency` | string |
 | `temporaryRental` | boolean |
 | `vacationRental` | boolean |
@@ -95,8 +95,8 @@ Full details on the [scraper page](https://apify.com/abotapi/pisos-com-scraper?u
 | `conservationState` | string |
 | `exterior` | boolean |
 | `orientation` | string |
-| `terrace` | boolean |
-| `sunny` | boolean |
+| `terrace` | null |
+| `sunny` | null |
 | `energyCertificateState` | string |
 
 ---

@@ -42,6 +42,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~redfin-scraper/run-sync-g
 | `maxPages` | integer | Max pages per search |
 | `proxy` | object | Proxy |
 | `maxResidentialMB` | integer | Residential traffic budget (MB) |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,17 +76,17 @@ Full details on the [scraper page](https://apify.com/abotapi/redfin-scraper?utm_
 | `priceType` | string |
 | `hideSalePrice` | boolean |
 | `pricePerSqFt` | integer |
-| `hoa` | null |
-| `hoaDues` | null |
+| `hoa` | integer |
+| `hoaDues` | integer |
 | `isHoaFrequencyKnown` | boolean |
 | `beds` | integer |
-| `baths` | integer |
+| `baths` | float |
 | `bathFull` | integer |
-| `bathPartial` | null |
+| `bathPartial` | integer |
 | `sqFt` | integer |
 | `sqft` | integer |
 | `lotSize` | integer |
-| `stories` | float |
+| `stories` | integer |
 | `yearBuilt` | integer |
 | `streetLine` | string |
 | `address` | string |

@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~argos-co-uk-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["kettle"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxReviews": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["kettle"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxReviews": 10, "maxReviewsPerProduct": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -32,12 +32,20 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~argos-co-uk-scraper/run-s
 | `maxPrice` | integer | Maximum price |
 | `minRating` | number | Minimum rating |
 | `onlyOffers` | boolean | Offers only |
+| `onlyOnSale` | boolean | Only on sale |
 | `urls` | array | Links to read |
+| `categoryUrls` | array | Category links |
+| `productUrls` | array | Product links |
+| `includeSubcategories` | boolean | Include subcategories |
 | `fetchDetails` | boolean | Fetch product details |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `maxReviews` | integer | Max reviews per product |
+| `maxProductsPerSource` | integer | Max products per source |
+| `includeDetails` | boolean | Include product details |
+| `includeReviews` | boolean | Include reviews |
+| `maxReviewsPerProduct` | integer | Max reviews per product (alias) |
 | `proxy` | object | Proxy configuration |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |

@@ -1,37 +1,38 @@
 [
   {
-    "productId": "9859202",
-    "sku": "2582782",
+    "productId": "6911557942208",
+    "sku": "9160278089491",
     "name": "Example name",
-    "brand": "Metabo",
-    "category": "Ventilatoren",
+    "brand": "Einhell",
+    "category": "Example category",
     "url": "https://www.obi.de/example/12202",
-    "price": 114.86,
+    "price": 107.06,
     "currency": "EUR",
-    "originalPrice": 115.61,
-    "originalPriceType": "STRIKE_PRICE",
-    "discountAmount": 3.61,
-    "discountPercent": 9,
-    "isOnSpecial": true,
+    "originalPrice": null,
+    "originalPriceType": null,
+    "discountAmount": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
     "unitPrice": null,
     "unitPriceUnit": null,
-    "rating": 2.79,
-    "reviewCount": 5,
+    "rating": 4.13,
+    "reviewCount": 14,
     "onlineAvailable": true,
     "inStock": true,
     "onlineAvailabilityStatus": "BESTELLBAR",
     "storeAvailabilityStatus": "Example store availability status",
     "image": "https://bilder.obi.de/example/3770.jpg",
     "images": [
-      "https://bilder.obi.de/example/31679.jpg"
+      "https://bilder.obi.de/example/31679.jpg",
+      "https://bilder.obi.de/example/82418.jpg"
     ],
     "reviews": {
-      "averageRating": 3.12,
-      "totalReviewCount": 6,
+      "averageRating": 4.61,
+      "totalReviewCount": 42,
       "ratingDistribution": [
         {
           "rating": 8,
-          "count": 4
+          "count": 58
         },
         {
           "rating": 2,
@@ -42,10 +43,10 @@
         {
           "rating": 8,
           "title": "Example title",
-          "body": "Example body",
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
           "author": "Example author",
           "date": "2026-01-15T10:00:00Z",
-          "isRecommended": true,
+          "isRecommended": null,
           "verifiedPurchaser": true,
           "helpfulVotes": 0,
           "unhelpfulVotes": 0,

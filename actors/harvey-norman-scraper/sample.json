@@ -1,22 +1,22 @@
 [
   {
     "productId": 282909,
-    "sku": "c92dvpa",
+    "sku": "qa33s68hawxxy",
     "uid": null,
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "HP",
+    "name": "Example name",
+    "brand": null,
     "url": "https://www.harveynorman.com.au/example/35470",
     "imageUrl": "https://hnau.imgix.net/example/76512.jpg",
-    "rating": 3.78,
+    "rating": 4.18,
     "reviewCount": 375,
-    "promotion": "Example promotion",
+    "promotion": null,
     "searchMode": "search",
     "source": "Example source",
     "price": 1102,
     "currency": "AUD",
-    "wasPrice": 5099,
-    "discountAmount": 422,
-    "discountPercent": 39.33,
+    "wasPrice": null,
+    "discountAmount": 0,
+    "discountPercent": 0,
     "urlKey": "id23195250",
     "urlSuffix": "Example url suffix",
     "hidePrice": 0,
@@ -28,7 +28,10 @@
       "__typename": "Example __typename"
     },
     "offers": {
-      "bonus": null,
+      "bonus": {
+        "type": "Bonus",
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content."
+      },
       "cashback": null,
       "standout": null
     },
@@ -40,190 +43,15 @@
           "__typename": "Example __typename"
         },
         "discount": {
-          "amount_off": 658,
-          "percent_off": 23.78,
+          "amount_off": 0,
+          "percent_off": 0,
           "__typename": "Example __typename"
         },
         "__typename": "Example __typename"
       },
       "__typename": "Example __typename"
     },
-    "promotionData": {
-      "name": "Example name"
-    },
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "isOnSpecial": true,
-    "brandUrl": "https://www.harveynorman.com.au/example/33288",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "shortDescription": "Example short description: mock text standing in for the real value. Same field and type, made-up content.",
-    "specifications": {
-      "Barcode (GTIN)": "619396314987",
-      "Product Type": "Laptops",
-      "Brand": "HP",
-      "Model": "57-fb0812qu",
-      "Series": "Example series",
-      "Colour": "Example colour",
-      "Processor Brand": "Qualcomm",
-      "Processor Type": "Example processor  type",
-      "Processor Model": "x9p-30-219",
-      "Processor Speed (GHz)": "9.15",
-      "Processor Max Speed (GHz)": "2.45",
-      "Installed RAM": "Example installed  r a m",
-      "RAM Type": "lpddr3x",
-      "Primary Storage Capacity": "Example primary  storage  capacity",
-      "Storage Type": "SSD",
-      "Screen Size (inches)": "id69452754",
-      "Screen Type": "OLED",
-      "Screen Resolution": "Example screen  resolution",
-      "GPU Chipset Manufacturer": "Example g p u  chipset  manufacturer",
-      "GPU Chipset": "Example g p u  chipset",
-      "Microphone": "+1 555 0100",
-      "Wireless Networking": "Example wireless  networking",
-      "Connectivity": "Example connectivity",
-      "Audio Ports": "Example audio  ports",
-      "Operating System": "Example operating  system",
-      "Product Width (cm)": "59.4",
-      "Product Depth (cm)": "92.1",
-      "Product Height (cm)": "9.79",
-      "Weight (kg)": "4.96",
-      "Manufacturers Express Warranty (months)": "71"
-    },
-    "images": [
-      "https://hnau.imgix.net/example/28544.jpg",
-      "https://hnau.imgix.net/example/77182.jpg"
-    ],
-    "stockStatus": "IN_STOCK",
-    "gtin": "180646041186",
-    "department": "Example department",
-    "category": "Laptops",
-    "categoryPath": "Example category path",
-    "categories": [
-      "Example categories",
-      "Computers"
-    ],
-    "dimensions": {
-      "height": 0.95,
-      "depth": 22.2,
-      "width": 32.66,
-      "weight": 1.94,
-      "colour": "Example colour"
-    },
-    "specialToDate": "2026-01-15T10:00:00Z",
-    "ratingDistribution": {
-      "1": 6,
-      "2": 5,
-      "3": 37,
-      "4": 19,
-      "5": 40
-    }
-  },
-  {
-    "productId": 526388,
-    "sku": "52rq419sau",
-    "uid": null,
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": null,
-    "url": "https://www.harveynorman.com.au/example/3080",
-    "imageUrl": "https://hnau.imgix.net/example/27845.jpg",
-    "rating": 7,
-    "reviewCount": 6,
-    "promotion": "",
-    "searchMode": "search",
-    "source": "Example source",
-    "price": 672,
-    "currency": "AUD",
-    "wasPrice": 499,
-    "discountAmount": 677,
-    "discountPercent": 10.62,
-    "urlKey": "id10993800",
-    "urlSuffix": "Example url suffix",
-    "hidePrice": 0,
-    "smallImage": {
-      "disabled": null,
-      "label": null,
-      "position": null,
-      "url": "https://hnau.imgix.net/example/3080.jpg",
-      "__typename": "Example __typename"
-    },
-    "offers": {
-      "bonus": null,
-      "cashback": null,
-      "standout": null
-    },
-    "priceRange": {
-      "minimum_price": {
-        "final_price": {
-          "currency": "AUD",
-          "value": 294,
-          "__typename": "Example __typename"
-        },
-        "discount": {
-          "amount_off": 829,
-          "percent_off": 10.11,
-          "__typename": "Example __typename"
-        },
-        "__typename": "Example __typename"
-      },
-      "__typename": "Example __typename"
-    },
-    "promotionData": {
-      "name": ""
-    },
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "isOnSpecial": true,
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "shortDescription": "Example short description: mock text standing in for the real value. Same field and type, made-up content.",
-    "specifications": {
-      "Barcode (GTIN)": "187010128449",
-      "Product Type": "Laptops",
-      "Series": "Example series",
-      "Perfect For": "Example perfect  for",
-      "Colour": "Example colour",
-      "Processor Brand": "Intel",
-      "Processor Type": "Example processor  type",
-      "Processor Model": "653",
-      "Processor Max Speed (GHz)": "0.33",
-      "Installed RAM": "Example installed  r a m",
-      "RAM Configuration": "Example r a m  configuration",
-      "RAM Type": "DDR5",
-      "Primary Storage Capacity": "Example primary  storage  capacity",
-      "Storage Type": "SSD",
-      "Screen Size (inches)": "id49400619",
-      "Screen Type": "IPS",
-      "Screen Definition": "WUXGA",
-      "Screen Resolution": "Example screen  resolution",
-      "GPU Chipset Manufacturer": "Example g p u  chipset  manufacturer",
-      "GPU Chipset": "Example g p u  chipset",
-      "Wireless Networking": "Example wireless  networking",
-      "Connectivity": "Example connectivity: mock text standing in for the real value. Same field and type, made-up content.",
-      "Audio Ports": "Example audio  ports",
-      "Operating System": "Example operating  system",
-      "Product Width (cm)": "28.78",
-      "Product Depth (cm)": "01.17",
-      "Product Height (cm)": "7.57",
-      "Weight (kg)": "0.8",
-      "Manufacturers Express Warranty (months)": "42"
-    },
-    "images": [
-      "https://hnau.imgix.net/example/54666.jpg",
-      "https://hnau.imgix.net/example/75237.jpg"
-    ],
-    "stockStatus": "IN_STOCK",
-    "gtin": "240894396987",
-    "department": "Example department",
-    "category": "Laptops",
-    "categoryPath": "Example category path",
-    "categories": [
-      "Example categories",
-      "Computers"
-    ],
-    "dimensions": {
-      "height": 1.32,
-      "depth": 21.77,
-      "width": 32.38,
-      "weight": 2.74,
-      "colour": "Example colour"
-    },
-    "specialToDate": "2026-01-15T10:00:00Z"
+    "title": "Example title",
+    "isOnSpecial": false
   }
 ]

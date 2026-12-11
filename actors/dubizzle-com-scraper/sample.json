@@ -1,24 +1,23 @@
 [
   {
-    "id": "68821248",
+    "id": "70462414",
     "url": "https://dubai.dubizzle.com/example/618",
     "title": "Example title",
-    "price": 292374,
+    "price": 5692374,
     "currency": "AED",
     "section": "Example section",
     "categorySlug": "apartment",
     "bedrooms": 9,
     "bathrooms": 6,
-    "area": 604,
+    "area": 4204,
     "areaUnit": "sqft",
     "city": "Dubai",
     "neighborhood": [
-      "Example neighborhood",
       "Example neighborhood"
     ],
-    "latitude": 30.79,
-    "longitude": 57.93,
-    "isVerified": false,
+    "latitude": 30.78,
+    "longitude": 58.01,
+    "isVerified": true,
     "agentName": "Example agent name",
     "agencyName": null,
     "phoneNumber": null,
@@ -32,8 +31,8 @@
     "photosCount": 68,
     "isPremium": true,
     "coordinates": {
-      "lat": 30.79,
-      "lng": 41.38
+      "lat": 30.78,
+      "lng": 41.43
     },
     "tourUrl": null,
     "videoUrl": null,
@@ -50,16 +49,13 @@
     },
     "neighborhoods": {
       "ids": [
-        88226,
-        51045
+        88226
       ],
       "name": {
         "en": [
-          "Example en",
           "Example en"
         ],
         "ar": [
-          "Example ar",
           "Example ar"
         ]
       }
@@ -67,70 +63,5 @@
     "hasWhatsappNumber": true,
     "agencySlug": "id38670665",
     "agencyLogo": "https://dbz-images.dubizzle.com/example/41018.jpg"
-  },
-  {
-    "id": "81717346",
-    "url": "https://dubai.dubizzle.com/example/13109",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 436579,
-    "currency": "AED",
-    "section": "Example section",
-    "categorySlug": "apartment",
-    "bedrooms": 4,
-    "bathrooms": 1,
-    "area": 193,
-    "areaUnit": "sqft",
-    "city": "Dubai",
-    "neighborhood": [
-      "Example neighborhood"
-    ],
-    "latitude": 27.72,
-    "longitude": 50.68,
-    "isVerified": true,
-    "agentName": "Example agent name",
-    "agencyName": null,
-    "phoneNumber": null,
-    "whatsapp": null,
-    "addedOn": 3508299699,
-    "furnished": false,
-    "completionStatus": "off_plan",
-    "hasDldHistory": false,
-    "propertyReference": "Example property reference",
-    "shortUrl": "https://dubizzle.com/example/6355",
-    "photosCount": 63,
-    "isPremium": true,
-    "coordinates": {
-      "lat": 30.21,
-      "lng": 51.78
-    },
-    "tourUrl": null,
-    "videoUrl": null,
-    "tour360": null,
-    "featuredListing": false,
-    "promoted": false,
-    "highlightedAd": false,
-    "building": {
-      "id": 84424,
-      "name": {
-        "en": "Example en",
-        "ar": "Example ar"
-      }
-    },
-    "neighborhoods": {
-      "ids": [
-        63
-      ],
-      "name": {
-        "en": [
-          "Example en"
-        ],
-        "ar": [
-          "Example ar"
-        ]
-      }
-    },
-    "hasWhatsappNumber": true,
-    "agencySlug": "id19779015",
-    "agencyLogo": "https://dbz-images.dubizzle.com/example/16362.jpg"
   }
 ]

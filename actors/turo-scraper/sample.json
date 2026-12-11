@@ -1,20 +1,20 @@
 [
   {
-    "id": "9343168",
+    "id": "5286063",
     "url": "https://turo.com/example/21710",
     "title": "Example title",
     "make": "BMW",
-    "model": "X1",
+    "model": "X5",
     "year": 6998,
     "vehicleType": "SUV",
     "rating": 3,
     "completedTrips": 61,
-    "hostId": 28554431,
+    "hostId": 654431,
     "city": "Example city",
     "state": "CA",
     "country": "US",
-    "latitude": 32.11,
-    "longitude": -95.89,
+    "latitude": 32.09,
+    "longitude": -95.88,
     "location": {
       "address": "Example address",
       "addressLines": [
@@ -22,15 +22,15 @@
       ],
       "city": "Example city",
       "country": "US",
-      "id": 502630,
-      "latitude": 32.11,
+      "id": 77002630,
+      "latitude": 32.09,
       "locationSource": "GOOGLE",
-      "longitude": -95.89,
+      "longitude": -95.88,
       "precision": {
         "accuracy": 0.08,
         "level": "APPROXIMATE"
       },
-      "reservationDeliveryType": null,
+      "reservationDeliveryType": "HOME",
       "state": "CA",
       "timeZone": "Example time zone"
     },
@@ -41,12 +41,12 @@
       }
     ],
     "averageDailyPrice": {
-      "amount": 42.2,
+      "amount": 49.16,
       "currency": "USD"
     },
-    "tripTotal": 291.86,
+    "tripTotal": 332.27,
     "currency": "USD",
-    "quotedDailyPrice": 74.67,
+    "quotedDailyPrice": 85.0,
     "quote": {
       "discountSavingsText": null,
       "includedLineItems": [
@@ -58,7 +58,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": 287.16,
+            "amount": 330.59,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -73,7 +73,7 @@
             "value": "Example value"
           },
           "price": {
-            "amount": -3.27,
+            "amount": -6.49,
             "currencyCode": "USD"
           },
           "title": "Example title",
@@ -93,19 +93,19 @@
       ],
       "priceDisplayType": "TOTAL",
       "totalTripPrice": {
-        "amount": 282.81,
+        "amount": 321.96,
         "currencyCode": "USD"
       },
       "totalTripPriceBeforeDiscount": {
-        "amount": 287.16,
+        "amount": 330.59,
         "currencyCode": "USD"
       },
       "vehicleDailyPrice": {
-        "amount": 95.72,
+        "amount": 110.2,
         "currencyCode": "USD"
       },
       "vehicleDailyPriceAfterDiscount": {
-        "amount": 94.28,
+        "amount": 107.33,
         "currencyCode": "USD"
       },
       "pricingDisplay": {
@@ -160,7 +160,7 @@
     "searchVehicle": {
       "availability": null,
       "avgDailyPrice": {
-        "amount": 42.2,
+        "amount": 49.16,
         "currency": "USD"
       },
       "badges": [
@@ -173,7 +173,7 @@
       ],
       "completedTrips": 61,
       "estimatedQuote": null,
-      "hostId": 28554431,
+      "hostId": 654431,
       "id": 5002630,
       "images": [
         {
@@ -181,7 +181,7 @@
           "resizeableUrlTemplate": "https://images.turo.com/example/61553.jpg"
         }
       ],
-      "isAllStarHost": true,
+      "isAllStarHost": false,
       "isFavoritedBySearcher": false,
       "isNewListing": false,
       "largeLuggageCapacity": 1,
@@ -190,11 +190,11 @@
         "country": "US",
         "distance": {
           "unit": "MILES",
-          "value": 12.15
+          "value": 10.48
         },
         "homeLocation": {
-          "lat": 35.19,
-          "lng": -129.03
+          "lat": 35.16,
+          "lng": -129.02
         },
         "isDelivery": false,
         "locationId": null,
@@ -212,16 +212,11 @@
         "state": "CA"
       },
       "make": "BMW",
-      "model": "X1",
+      "model": "X5",
       "numberOfSeats": 3,
       "rating": 3,
       "seoCategory": "SUV",
-      "tags": [
-        {
-          "label": "Example label",
-          "type": "Example type"
-        }
-      ],
+      "tags": [],
       "type": "SUV",
       "year": 6998
     },
@@ -234,28 +229,25 @@
           "value": "all_wheel_drive"
         },
         {
-          "id": 61,
+          "id": 7,
           "label": "Example label",
-          "value": "apple_carplay"
+          "value": "aux_input"
         }
       ],
       "basicCarDetails": {
         "automaticTransmission": true,
         "avActiveLabel": null,
-        "averageFuelEconomy": 30.97,
+        "averageFuelEconomy": 75,
         "averageFuelEconomyWithLabel": "Example average fuel economy with label",
         "batteryRange": null,
         "batteryRangeLabel": null,
         "cityFuelEconomy": 89,
-        "fuelGrade": {
-          "label": "Example label",
-          "value": "PREMIUM"
-        },
+        "fuelGrade": null,
         "fuelType": {
           "label": "Example label",
           "value": "GASOLINE"
         },
-        "fuelTypeAndGradeLabel": "Example fuel type and grade label",
+        "fuelTypeAndGradeLabel": "Gas",
         "fuelUnit": "MILES_PER_GALLON",
         "fuelUnitLabel": "MPG",
         "highwayFuelEconomy": 44,
@@ -273,10 +265,10 @@
       "color": null,
       "currentVehicleProtection": {
         "companyInfo": null,
-        "deliveryOwnerFraction": 0.58,
+        "deliveryOwnerFraction": 0.65,
         "displayName": "Example display name",
-        "hostDeliveryTakeRate": 0.97,
-        "hostTakeRate": 0.99,
+        "hostDeliveryTakeRate": 1.09,
+        "hostTakeRate": 1.12,
         "insurance": null,
         "insuranceLicenseNumber": null,
         "insuranceProviderCaption": null,
@@ -285,15 +277,15 @@
         "insuranceProviderTitle": "Example insurance provider title",
         "label": "Example label",
         "location": null,
-        "vehicleProtectionLevel": "eightyplan_us_4200",
+        "vehicleProtectionLevel": "ninetyplan_us_5939",
         "website": null
       },
       "dateRangeRate": {
         "appliedDiscountUnit": "DAILY",
         "days": 8,
-        "defaultAverageDailyPrice": 42.54,
+        "defaultAverageDailyPrice": 50,
         "defaultAverageDailyPriceWithCurrency": {
-          "amount": 48.34,
+          "amount": 95,
           "currencyCode": "USD"
         },
         "interval": {
@@ -308,7 +300,7 @@
             "localTime": "15:10"
           }
         },
-        "rentalPrice": 109.14,
+        "rentalPrice": 127.17,
         "rentalPriceBeforeDiscount": 171,
         "rentalPriceBeforeDiscountWithCurrency": {
           "amount": 275,
@@ -316,13 +308,60 @@
         },
         "rentalPriceDiscountPercentage": 3,
         "rentalPriceWithCurrency": {
-          "amount": 140.65,
+          "amount": 163.88,
           "currencyCode": "USD"
         }
       },
       "description": null,
       "extras": {
-        "extras": [],
+        "extras": [
+          {
+            "description": "Example description",
+            "enabled": true,
+            "extraId": 3457144,
+            "extraPricingType": "PER_DAY",
+            "extraType": {
+              "category": {
+                "label": "Example label",
+                "value": "ADVENTURE"
+              },
+              "label": "Example label",
+              "maxQuantity": 59,
+              "priceRecommendationSummary": null,
+              "suggestedDescription": null,
+              "value": "COOLER"
+            },
+            "priceWithCurrency": {
+              "amount": 5,
+              "currencyCode": "USD"
+            },
+            "quantity": 5,
+            "vehicleId": 5113764
+          },
+          {
+            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+            "enabled": true,
+            "extraId": 4843725,
+            "extraPricingType": "PER_DAY",
+            "extraType": {
+              "category": {
+                "label": "Example label",
+                "value": "ADVENTURE"
+              },
+              "label": "Example label",
+              "maxQuantity": 55,
+              "priceRecommendationSummary": null,
+              "suggestedDescription": null,
+              "value": "COOLER"
+            },
+            "priceWithCurrency": {
+              "amount": 7,
+              "currencyCode": "USD"
+            },
+            "quantity": 1,
+            "vehicleId": 8865923
+          }
+        ],
         "hostShareDescription": "Example host share description: mock text standing in for the real value. Same field and type, made-up content.",
         "hostTakeRateDisplay": "Example host take rate display"
       },
@@ -420,15 +459,15 @@
         ],
         "city": "Example city",
         "country": "US",
-        "id": 502630,
-        "latitude": 32.11,
+        "id": 77002630,
+        "latitude": 32.09,
         "locationSource": "GOOGLE",
-        "longitude": -95.89,
+        "longitude": -95.88,
         "precision": {
           "accuracy": 0.08,
           "level": "APPROXIMATE"
         },
-        "reservationDeliveryType": null,
+        "reservationDeliveryType": "HOME",
         "state": "CA",
         "timeZone": "Example time zone"
       },
@@ -438,9 +477,9 @@
       "numberOfRentals": 97,
       "numberOfReviews": 94,
       "owner": {
-        "allStarHost": true,
+        "allStarHost": false,
         "firstName": "Example first name",
-        "id": 77002630,
+        "id": 502630,
         "image": {
           "darkModeImageUrl": null,
           "id": null,
@@ -464,23 +503,23 @@
       "rate": {
         "airportDeliveryFee": null,
         "airportDeliveryLocationsAndFees": [],
-        "averageDailyPrice": 30.01,
+        "averageDailyPrice": 34.96,
         "averageDailyPriceWithCurrency": {
-          "amount": 46.89,
+          "amount": 54.62,
           "currencyCode": "USD"
         },
         "customDeliveryDistance": null,
         "customDeliveryDistanceWithUnit": null,
         "customDeliveryFee": null,
-        "daily": 29.63,
+        "daily": 34.52,
         "dailyDistance": {
-          "scalar": null,
+          "scalar": 279,
           "unit": "MI",
-          "unlimited": true
+          "unlimited": false
         },
-        "dailyMileage": null,
+        "dailyMileage": 996,
         "excessFeePerDistance": {
-          "amount": 0,
+          "amount": 0.28,
           "currencyCode": "USD"
         },
         "homeLocationFee": "Example home location fee",
@@ -506,7 +545,7 @@
         "histogram": {
           "buckets": [
             {
-              "averageRating": 7,
+              "averageRating": 4.02,
               "category": "CLEANLINESS",
               "label": "Example label"
             },
@@ -550,7 +589,7 @@
         "make": "BMW",
         "marketAreaId": null,
         "marketCountry": "US",
-        "model": "X1",
+        "model": "X5",
         "name": "Example name",
         "registration": {
           "insuranceCardUrl": "https://help.turo.com/example/75232",
@@ -558,7 +597,7 @@
           "regionRequired": true,
           "state": "CA"
         },
-        "trim": "xdrive18i",
+        "trim": "xdrive38i",
         "type": "SUV",
         "url": "https://turo.com/example/21710",
         "vin": null,
@@ -584,18 +623,18 @@
       }
     },
     "host": {
-      "approvedToDrive": false,
+      "approvedToDrive": true,
       "bio": {
-        "employment": "",
-        "home": "",
-        "languages": "",
+        "employment": "Example employment",
+        "home": "Example home",
+        "languages": "English",
         "openEndedText": "",
         "school": ""
       },
       "driver": {
-        "allStarHost": true,
+        "allStarHost": false,
         "firstName": "Example first name",
-        "id": 77002630,
+        "id": 502630,
         "image": {
           "darkModeImageUrl": null,
           "id": null,
@@ -615,7 +654,7 @@
         "proHost": false,
         "url": "https://turo.com/example/21710"
       },
-      "hasCompletedHostCleaningCourse": false,
+      "hasCompletedHostCleaningCourse": true,
       "locations": [
         {
           "address": "Example address",
@@ -624,10 +663,29 @@
           ],
           "city": "Example city",
           "country": "US",
-          "id": 502630,
-          "latitude": 32.11,
+          "id": 77002630,
+          "latitude": 32.09,
           "locationSource": "GOOGLE",
-          "longitude": -95.89,
+          "longitude": -95.88,
+          "precision": {
+            "accuracy": 0.08,
+            "level": "APPROXIMATE"
+          },
+          "reservationDeliveryType": null,
+          "state": "CA",
+          "timeZone": "Example time zone"
+        },
+        {
+          "address": "Example address",
+          "addressLines": [
+            "Example address lines"
+          ],
+          "city": "Example city",
+          "country": "US",
+          "id": 25945531,
+          "latitude": 42.77,
+          "locationSource": "GOOGLE",
+          "longitude": -99.05,
           "precision": {
             "accuracy": 0.08,
             "level": "APPROXIMATE"
@@ -641,22 +699,22 @@
         "month": 2,
         "year": 6998
       },
-      "numberOfRatingsFromCarOwners": 0,
+      "numberOfRatingsFromCarOwners": 6,
       "numberOfRatingsFromRenters": 457,
-      "numberOfRentalsFromCarOwners": 0,
+      "numberOfRentalsFromCarOwners": 3,
       "numberOfRentalsFromRenters": 537,
       "ratingsFromCarOwners": {
-        "overall": null,
-        "overallRatingToHundredth": null
+        "overall": 7,
+        "overallRatingToHundredth": 2
       },
       "ratingsFromRenters": {
         "overall": 7,
-        "overallRatingToHundredth": 6.06
+        "overallRatingToHundredth": 6.08
       },
       "responseRate": 191,
       "responseTime": {
         "unit": "MINUTE",
-        "value": 0
+        "value": 53
       },
       "verifications": [
         {
@@ -676,9 +734,9 @@
     "reviews": [
       {
         "rating": 3,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "text": "Example text",
         "date": "2026-01-15",
-        "time": "39:70",
+        "time": "99:51",
         "dateEpochMillis": 1082320090509,
         "autoPosted": false,
         "reviewer": {
@@ -693,11 +751,11 @@
     "reviewsStatus": "complete",
     "availability": null,
     "avgDailyPrice": {
-      "amount": 42.2,
+      "amount": 49.16,
       "currency": "USD"
     },
     "imageUrl": "https://images.turo.com/example/26496.jpg",
-    "isAllStarHost": true,
+    "isAllStarHost": false,
     "isFavoritedBySearcher": false,
     "isNewListing": false,
     "seoCategory": "SUV"

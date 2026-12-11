@@ -1,180 +1,90 @@
 [
   {
-    "source": "gowork_detail",
+    "source": "gowork_serp",
     "listingId": "Example listing id",
     "slug": "Example slug",
     "url": "https://gowork.fr/example/50677",
-    "statusCode": 481,
     "siteLocale": "+1 555 0100",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "pageTitle": "Example page title: mock text standing in for the real value. Same field and type, made-up content.",
-    "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
-    "ogTitle": "Example og title: mock text standing in for the real value. Same field and type, made-up content.",
-    "ogDescription": "Example og description: mock text standing in for the real value. Same field and type, made-up content.",
-    "ogImage": "https://gowork.fr/example/31174.jpg",
-    "ogUrl": "https://gowork.fr/example/88186",
-    "canonicalUrl": "https://gowork.fr/example/26765",
-    "h1": "Example h1",
-    "htmlLang": "fr-FR",
-    "reviewCountFromTitle": 20,
-    "jsonLd": [
-      {
-        "@context": "https://schema.org/example/91051",
-        "@graph": [
-          {
-            "@type": "Organization",
-            "@id": "https://gowork.fr/example/7996",
-            "name": "Example name",
-            "url": "https://gowork.fr/example/50677",
-            "logo": {
-              "@type": "ImageObject",
-              "@id": "https://gowork.fr/example/7996.jpg",
-              "url": "https://gowork.fr/example/50677.jpg"
-            },
-            "sameAs": [
-              "https://www.facebook.com/example/89758",
-              "https://www.linkedin.com/example/85028"
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://gowork.fr/example/50521",
-            "url": "https://gowork.fr/example/22643",
-            "name": "Example name",
-            "description": "Example description",
-            "publisher": {
-              "@id": "https://gowork.fr/example/50521"
-            },
-            "inLanguage": "fr-FR",
-            "potentialAction": [
-              {
-                "@type": "SearchAction",
-                "target": {
-                  "@type": "EntryPoint",
-                  "urlTemplate": "https://gowork.fr/example/54770"
-                },
-                "query-input": "Example query-input"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "isUpstreamChallenge": false,
-    "parseMeta": {
-      "mode": "detail",
-      "detailPageUrl": "https://gowork.fr/example/74449",
-      "hasNuxtPayload": true,
-      "hasJsonLd": true
-    },
     "org_name": "Example org_name",
+    "longName": "Example long name",
     "org_telephone": "+1 555 0100",
-    "org_tax_id": "803844591",
-    "org_description": null,
-    "org_founding_date": "53293472",
+    "companyEmail": null,
+    "companyWebsite": "https://www.carrefour.fr/example/90797",
+    "companyLinkedInUrl": null,
+    "companyInstagramUrl": null,
+    "companyFacebookUrl": "https://www.facebook.com/example/67373",
+    "companyTwitterUrl": null,
     "org_street_address": "Example org_street_address",
     "org_address_locality": "Example org_address_locality",
-    "org_address_region": "Example org_address_region",
+    "org_address_region": null,
     "org_address_country": "Example org_address_country",
-    "postalCode": "95676",
-    "org_rating_value": 1.18,
-    "org_rating_count": 38,
+    "latitude": 62.81,
+    "longitude": 7.86,
+    "org_rating_value": 3.11,
+    "pageGlobalRating": 4.54,
     "org_review_count": 50,
-    "org_review_blocks": 7,
-    "companyLogoUrl": "https://gowork.fr/example/70943.jpg",
-    "companyId": "id6392555",
-    "longName": "Example long name",
-    "altName": "Example alt name",
-    "status": 6,
-    "dataStatus": 0
+    "pageGlobalReviewCount": 94,
+    "siren": "876039819",
+    "nafCode": "Example naf code",
+    "companyBusinessArea": "Example company business area",
+    "companyActivityDescription": "Example company activity description",
+    "businessTradeName": "Example business trade name",
+    "companyTags": [
+      "Example company tags",
+      "promotions"
+    ],
+    "companyCapital": "Example company capital",
+    "companyFoundedDate": "2026-01-15",
+    "org_founding_date": "51608933",
+    "sidebarDescription": "Example sidebar description: mock text standing in for the real value. Same field and type, made-up content.",
+    "lastReviewContent": "Example last review content: mock text standing in for the real value. Same field and type, made-up content.",
+    "isUpstreamChallenge": false,
+    "originalSearchUrl": "https://gowork.fr/example/67002",
+    "searchIndex": 0
   },
   {
-    "source": "gowork_detail",
+    "source": "gowork_serp",
     "listingId": "Example listing id",
     "slug": "Example slug",
     "url": "https://gowork.fr/example/68207",
-    "statusCode": 617,
     "siteLocale": "+1 555 0100",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "pageTitle": "Example page title: mock text standing in for the real value. Same field and type, made-up content.",
-    "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
-    "ogTitle": "Example og title: mock text standing in for the real value. Same field and type, made-up content.",
-    "ogDescription": "Example og description: mock text standing in for the real value. Same field and type, made-up content.",
-    "ogImage": "https://gowork.fr/example/9046.jpg",
-    "ogUrl": "https://gowork.fr/example/11922",
-    "canonicalUrl": "https://gowork.fr/example/3666",
-    "h1": "Example h1",
-    "htmlLang": "fr-FR",
-    "reviewCountFromTitle": 43,
-    "jsonLd": [
-      {
-        "@context": "https://schema.org/example/76599",
-        "@graph": [
-          {
-            "@type": "Organization",
-            "@id": "https://gowork.fr/example/92513",
-            "name": "Example name",
-            "url": "https://gowork.fr/example/68207",
-            "logo": {
-              "@type": "ImageObject",
-              "@id": "https://gowork.fr/example/92513.jpg",
-              "url": "https://gowork.fr/example/68207.jpg"
-            },
-            "sameAs": [
-              "https://www.facebook.com/example/61760",
-              "https://www.linkedin.com/example/86123"
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://gowork.fr/example/23270",
-            "url": "https://gowork.fr/example/18889",
-            "name": "Example name",
-            "description": "Example description",
-            "publisher": {
-              "@id": "https://gowork.fr/example/23270"
-            },
-            "inLanguage": "fr-FR",
-            "potentialAction": [
-              {
-                "@type": "SearchAction",
-                "target": {
-                  "@type": "EntryPoint",
-                  "urlTemplate": "https://gowork.fr/example/31166"
-                },
-                "query-input": "Example query-input"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "isUpstreamChallenge": false,
-    "parseMeta": {
-      "mode": "detail",
-      "detailPageUrl": "https://gowork.fr/example/33362",
-      "hasNuxtPayload": true,
-      "hasJsonLd": true
-    },
     "org_name": "Example org_name",
-    "org_telephone": null,
-    "org_tax_id": null,
-    "org_description": null,
-    "org_founding_date": null,
+    "longName": "Example long name",
+    "org_telephone": "+1 555 0100",
+    "companyEmail": "user81@example.com",
+    "companyWebsite": "http://www.carrefourmarket.fr/example/80241",
+    "companyLinkedInUrl": null,
+    "companyInstagramUrl": null,
+    "companyFacebookUrl": null,
+    "companyTwitterUrl": null,
     "org_street_address": "Example org_street_address",
     "org_address_locality": "Example org_address_locality",
-    "org_address_region": "Example org_address_region",
+    "org_address_region": null,
     "org_address_country": "Example org_address_country",
-    "postalCode": "02245",
-    "org_rating_value": 2.38,
-    "org_rating_count": 20,
+    "latitude": 41.69,
+    "longitude": 3.47,
+    "org_rating_value": 2.0,
+    "pageGlobalRating": 1.39,
     "org_review_count": 20,
-    "org_review_blocks": 2,
-    "companyLogoUrl": "https://gowork.fr/example/6028.jpg",
-    "companyId": "id99877158",
-    "longName": null,
-    "altName": null,
-    "status": 7,
-    "dataStatus": 0
+    "pageGlobalReviewCount": 45,
+    "siren": "899729256",
+    "nafCode": "Example naf code",
+    "companyBusinessArea": null,
+    "companyActivityDescription": "Example company activity description: mock text standing in for the real value. Same field and type, made-up content.",
+    "businessTradeName": "Example business trade name",
+    "companyTags": [
+      "Service",
+      "conseil"
+    ],
+    "companyCapital": "Example company capital",
+    "companyFoundedDate": "2026-01-15",
+    "org_founding_date": "45109480",
+    "sidebarDescription": null,
+    "lastReviewContent": "Example last review content: mock text standing in for the real value. Same field and type, made-up content.",
+    "isUpstreamChallenge": false,
+    "originalSearchUrl": "https://gowork.fr/example/93455",
+    "searchIndex": 0
   }
 ]

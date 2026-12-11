@@ -2,18 +2,18 @@
   {
     "recordId": "Example record id",
     "url": "https://www.vivrelle.com/example/77724",
-    "slug": "Example slug",
-    "sku": "phcc35432",
+    "slug": "id7993618",
+    "sku": "phcc904672",
     "itemId": "id76380158",
-    "productId": "phcc47068",
+    "productId": "phcc047788",
     "title": "Example title",
     "brand": "Chanel",
     "category": "handbag",
     "collectionType": "Handbags",
-    "itemType": "Crossbody",
+    "itemType": "Shoulder",
     "categoryTrail": [
       "Handbags",
-      "Crossbody"
+      "Shoulder"
     ],
     "tier": "Couture",
     "retailValue": 1759,
@@ -30,8 +30,8 @@
     "borrowed": false,
     "availability": "available",
     "colors": [
-      "Silver",
-      "Metallic"
+      "Black",
+      "White"
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "sizeAndMeasurements": "Example size and measurements",
@@ -50,10 +50,10 @@
       "tier": "Couture",
       "category": "handbag",
       "collectionType": "Handbags",
-      "itemType": "Crossbody",
+      "itemType": "Shoulder",
       "categoryTrail": [
         "Handbags",
-        "Crossbody"
+        "Shoulder"
       ],
       "retailValue": 1759,
       "retailValueText": "Example retail value text",
@@ -68,8 +68,8 @@
       "borrowed": false,
       "availability": "available",
       "colors": [
-        "Silver",
-        "Metallic"
+        "Black",
+        "White"
       ],
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "sizeAndMeasurements": "Example size and measurements",

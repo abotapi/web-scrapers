@@ -1,7 +1,7 @@
 [
   {
     "recordType": "agent",
-    "agentId": "45651",
+    "agentId": "062943",
     "name": "Example name",
     "firstName": "Example first name",
     "jobTitle": "Example job title",
@@ -11,21 +11,21 @@
     "source": "Example source",
     "rating": {
       "average": 5,
-      "totalReviews": 527
+      "totalReviews": 77
     },
     "reviewSummary": "Example review summary: mock text standing in for the real value. Same field and type, made-up content.",
     "salesSummary": {
       "medianLeasedPrice": null,
       "medianSoldDaysOnSite": 30,
-      "medianSoldPrice": 9582403,
+      "medianSoldPrice": 582403,
       "sumLeasedProperties": 0,
       "sumSoldProperties": 13,
       "sumSoldPropertiesPrimaryLister": 30,
-      "sumSoldPropertiesSecondaryLister": 0
+      "sumSoldPropertiesSecondaryLister": 14
     },
     "recentListings": [
       {
-        "id": "714254139",
+        "id": "106109276",
         "url": "https://www.realestate.com.au/example/68184",
         "status": "Sold",
         "address": {
@@ -37,12 +37,12 @@
         "propertyType": "Apartment",
         "bedrooms": 4,
         "bathrooms": 3,
-        "parkingSpaces": 1,
+        "parkingSpaces": 0,
         "price": "Example price",
         "dateSold": "2026-01-15"
       },
       {
-        "id": "065724456",
+        "id": "810305454",
         "url": "https://www.realestate.com.au/example/83466",
         "status": "Sold",
         "address": {
@@ -51,19 +51,18 @@
           "state": "NSW",
           "postcode": "6038"
         },
-        "propertyType": "Apartment",
-        "bedrooms": 7,
+        "propertyType": "Studio",
+        "bedrooms": 0,
         "bathrooms": 8,
-        "parkingSpaces": 8,
+        "parkingSpaces": 0,
         "price": "Example price",
         "dateSold": "2026-01-15"
       }
     ],
     "lastSoldDate": "2026-01-15",
-    "specialitiesText": "Example specialities text: mock text standing in for the real value. Same field and type, made-up content.",
-    "agencyId": "MZLZZU",
+    "agencyId": "PUHSYD",
     "agency": {
-      "id": "MZLZZU",
+      "id": "PUHSYD",
       "name": "Example name",
       "profileUrl": "https://www.realestate.com.au/example/37914",
       "logoUrl": "https://i1.au.reastatic.net/example/11179.jpg",
@@ -71,7 +70,7 @@
     },
     "social": {
       "facebook": "https://www.facebook.com/example/49638",
-      "linkedin": "https://www.linkedin.com/example/55804"
+      "twitter": "https://twitter.com/example/82085"
     },
     "profileImageUrl": "https://i1.au.reastatic.net/example/13207.jpg",
     "coverPhotoUrl": "https://i1.au.reastatic.net/example/14579.jpg",
@@ -83,60 +82,58 @@
       "postcode": "8059"
     },
     "phone": {
-      "mobile": "+1 555 0100"
+      "mobile": "+1 555 0100",
+      "office": "4941306707"
     },
     "stats": {
       "medianSoldPrice": {
-        "townhouse": 2120659,
+        "townhouse": null,
         "apartment": 8132463,
-        "house": 8453674,
-        "overall": 5247405
+        "house": null,
+        "overall": 747405
       },
       "medianDaysAdvertised": {
-        "townhouse": 79,
+        "townhouse": null,
         "apartment": 63,
-        "house": 64,
+        "house": null,
         "overall": 45
       },
       "propertiesSold": {
         "apartment": 63,
-        "townhouse": 7,
+        "townhouse": 0,
         "asLeadAgent": 33,
-        "asSecondaryAgent": 0,
-        "house": 1,
+        "asSecondaryAgent": 38,
+        "house": 0,
         "overall": 45
       }
     },
-    "awardsText": "Example awards text: mock text standing in for the real value. Same field and type, made-up content.",
     "linkedAgentIds": [
-      "557965",
-      "24615"
+      "638025"
     ],
-    "communityInvolvement": "Example community involvement: mock text standing in for the real value. Same field and type, made-up content.",
     "compliments": [
       {
-        "count": 125,
+        "count": 35,
         "tag": "Professional"
       },
       {
-        "count": 141,
-        "tag": "Example tag"
+        "count": 51,
+        "tag": "Reliable"
       }
     ],
     "video": {
-      "id": "2_vpb7wtdps",
+      "id": "mvkdn2b15ii",
       "provider": "youtube",
       "title": "Example title"
     },
     "currentListings": {
-      "forSale": 5,
+      "forSale": 32,
       "forRent": 0,
       "sold": 11,
-      "total": 4
+      "total": 49
     },
     "currentForSaleListings": [
       {
-        "id": "583265788",
+        "id": "822454533",
         "url": "https://www.realestate.com.au/example/68184",
         "status": "Example status",
         "address": {
@@ -153,7 +150,7 @@
         "listedDate": "2026-01-15"
       },
       {
-        "id": "464193179",
+        "id": "339187773",
         "url": "https://www.realestate.com.au/example/83466",
         "status": "Example status",
         "address": {
@@ -165,7 +162,7 @@
         "propertyType": "Apartment",
         "bedrooms": 7,
         "bathrooms": 8,
-        "parkingSpaces": 8,
+        "parkingSpaces": 0,
         "price": "Example price",
         "listedDate": "2026-01-15"
       }
@@ -173,7 +170,7 @@
     "reviews": [
       {
         "rating": 2,
-        "text": "Example text",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "reply": null,
         "reviewerRole": "Example reviewer role",
         "publishDate": "2026-01-15",

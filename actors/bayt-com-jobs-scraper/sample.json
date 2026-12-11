@@ -1,11 +1,11 @@
 [
   {
-    "jobId": "1826753",
+    "jobId": "9098287",
     "url": "https://www.bayt.com/example/85502",
     "title": "Example title",
     "company": "Example company",
-    "companyUrl": null,
-    "city": "Dubai",
+    "companyUrl": "https://www.bayt.com/example/174",
+    "city": "Sharjah",
     "country": "UAE",
     "location": "Example location",
     "countrySlug": "uae",
@@ -29,7 +29,7 @@
     "validThrough": "2026-01-15T10:00:00Z",
     "vacancies": 7,
     "companySize": "Example company size",
-    "companyIndustry": "Example company industry",
+    "companyIndustry": null,
     "jobCountryCode": "AE",
     "directApply": true,
     "residenceLocation": null,

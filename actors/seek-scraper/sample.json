@@ -1,6 +1,6 @@
 [
   {
-    "id": "54178957",
+    "id": "94842440",
     "url": "https://www.seek.com.au/example/2155",
     "jobLink": "https://www.seek.com.au/example/10066",
     "applyLink": "https://www.seek.com.au/example/90096",
@@ -15,28 +15,28 @@
       "Example content sections: mock text standing in for the real value. Same field and type, made-up content."
     ],
     "bulletPoints": [
-      "Example bullet points: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example bullet points",
       "Example bullet points"
     ],
     "companyName": "Example company name",
-    "companyId": null,
-    "companyUrl": null,
-    "companyNameSlug": null,
-    "companyProfileId": null,
-    "companyOverview": null,
-    "companyIndustry": null,
+    "companyId": "236414",
+    "companyUrl": "https://au.seek.com/example/89226",
+    "companyNameSlug": "id2464305",
+    "companyProfileId": 5384,
+    "companyOverview": "Example company overview: mock text standing in for the real value. Same field and type, made-up content.",
+    "companyIndustry": "Example company industry",
     "companySize": null,
-    "companyWebsite": null,
+    "companyWebsite": "https://www.qthotelsandresorts.com/example/29772",
     "companySpecialities": [],
     "companyPrimaryLocation": null,
-    "companyLogo": null,
-    "companyCoverImage": null,
-    "companyRating": null,
-    "companyReviewCount": null,
-    "companySalaryRating": null,
+    "companyLogo": "https://image-service-cdn.seek.com.au/example/68877.jpg",
+    "companyCoverImage": "https://image-service-cdn.seek.com.au/example/34700.jpg",
+    "companyRating": 4,
+    "companyReviewCount": 94,
+    "companySalaryRating": 85,
     "companyPerks": [],
     "companyAwards": [],
-    "advertiserId": "Example advertiser id",
+    "advertiserId": "45097696",
     "advertiserName": "Example advertiser name",
     "locationLabel": "Example location label",
     "locationSeoHierarchy": [
@@ -46,17 +46,17 @@
     "countryCode": "AU",
     "classifications": [
       {
-        "id": "4723",
+        "id": "6512",
         "label": "Example label",
-        "subId": "8638",
+        "subId": "6478",
         "subLabel": "Example sub label"
       }
     ],
     "classificationInfo": {
       "classification": "Example classification",
       "subClassification": "Example sub classification",
-      "classificationId": "3787",
-      "subClassificationId": "5335"
+      "classificationId": "1287",
+      "subClassificationId": "8579"
     },
     "workTypes": [
       "Example work types"

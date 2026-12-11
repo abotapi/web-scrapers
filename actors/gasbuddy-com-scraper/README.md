@@ -52,6 +52,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~gasbuddy-com-scraper/run-
 | `changeScope` | string | What counts as a change |
 | `compactUpdates` | boolean | Compact updated rows |
 | `expireAfterMissedScans` | integer | Expire after missed scans |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -82,7 +88,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gasbuddy-com-scrape
 | `distance` | null |
 | `distanceMiles` | null |
 | `openStatus` | string |
-| `openingHours` | string |
+| `openingHours` | null |
 | `nextOpenAt` | null |
 | `nextCloseAt` | null |
 | `amenities` | list |
@@ -102,7 +108,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gasbuddy-com-scrape
 | `topSpotters` | list |
 | `priceTrend` | list |
 | `offers` | list |
-| `cardPaymentAvailable` | boolean |
+| `cardPaymentAvailable` | null |
 
 ---
 

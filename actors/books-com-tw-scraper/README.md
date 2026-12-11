@@ -54,6 +54,52 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi-labs~books-com-tw-scraper
 
 Full details on the [scraper page](https://apify.com/abotapi-labs/books-com-tw-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo).
 
+## Sample output
+
+[`sample.json`](sample.json) is **mock data**: the same fields and types as real output, with made-up values.
+
+| Field | Type |
+| --- | --- |
+| `productId` | string |
+| `url` | string |
+| `title` | string |
+| `originalTitle` | null |
+| `itemType` | string |
+| `itemTypeLabel` | string |
+| `authors` | list |
+| `authorSearchUrls` | list |
+| `translators` | null |
+| `illustratorsEditors` | null |
+| `publisher` | string |
+| `publisherId` | string |
+| `publisherUrl` | string |
+| `series` | null |
+| `publishDate` | string |
+| `language` | string |
+| `isbn` | string |
+| `binding` | string |
+| `pages` | integer |
+| `bookSize` | null |
+| `dimensions` | string |
+| `contentRating` | string |
+| `printing` | string |
+| `edition` | string |
+| `publicationPlace` | string |
+| `categoryPath` | list |
+| `listPrice` | integer |
+| `salePrice` | integer |
+| `discountPercent` | integer |
+| `currency` | string |
+| `promoEndDate` | null |
+| `availability` | string |
+| `rating` | integer |
+| `reviewCount` | integer |
+| `reviews` | list |
+| `reviewsDelivered` | integer |
+| `imageUrl` | string |
+| `images` | list |
+| `description` | string |
+| `authorBio` | null |
 
 ---
 

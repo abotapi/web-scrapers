@@ -98,7 +98,7 @@ Full details on the [scraper page](https://apify.com/abotapi/dunelm-scraper?utm_
 | `consciousChoice` | list |
 | `supplierID` | string |
 | `isBundle` | boolean |
-| `sticker` | object |
+| `sticker` | null |
 | `clickAndCollect` | boolean |
 
 ---

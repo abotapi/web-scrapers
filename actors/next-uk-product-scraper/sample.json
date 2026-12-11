@@ -1,8 +1,8 @@
 [
   {
     "kind": "product",
-    "id": "952291",
-    "title": "Example title",
+    "id": "795323",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.next.co.uk/example/88942",
     "price": 44,
     "currency": "GBP",
@@ -24,29 +24,15 @@
     "availableFits": [
       "Example available fits"
     ],
-    "brand": "Sosandar",
-    "colour": "Blue",
+    "brand": "Lipsy",
+    "colour": "Example colour",
     "department": "Example department",
     "productCategory": "Dresses",
     "detailFetched": true,
     "image": "https://xcdn.next.co.uk/example/26450.jpg",
-    "rating": 9,
-    "reviewCount": 5,
-    "reviews": [
-      {
-        "id": "2717529625",
-        "reviewer": "Example reviewer",
-        "rating": 9,
-        "date": "2026-01-15T10:00:00Z",
-        "title": "Example title",
-        "text": "Example text",
-        "helpfulVotes": 0,
-        "unhelpfulVotes": 0,
-        "recommended": null,
-        "verifiedPurchase": true,
-        "replies": []
-      }
-    ],
+    "rating": null,
+    "reviewCount": 0,
+    "reviews": [],
     "rank": 1,
     "searchTerm": "dresses",
     "territory": "GB",
@@ -55,7 +41,7 @@
     "colourwaysCount": 8,
     "language": "en",
     "realm": "next",
-    "itemNumber": "631303",
+    "itemNumber": "349720",
     "minPrice": 30,
     "maxPrice": 58
   }

@@ -67,9 +67,9 @@ Full details on the [scraper page](https://apify.com/abotapi/getyourguide-scrape
 | `url` | string |
 | `description` | string |
 | `priceFrom` | float |
-| `originalPrice` | float |
+| `originalPrice` | null |
 | `priceFromFormatted` | string |
-| `discountPercent` | float |
+| `discountPercent` | integer |
 | `priceCurrency` | string |
 | `priceUnit` | string |
 | `rating` | float |
@@ -96,7 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/getyourguide-scrape
 | `bookedYesterdayText` | string |
 | `audioGuide` | null |
 | `pickupAvailable` | boolean |
-| `wheelchairAccessible` | null |
+| `wheelchairAccessible` | boolean |
 | `privateGroup` | boolean |
 | `searchQuery` | string |
 | `scrapedAt` | string |

@@ -42,6 +42,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~f6s-directory-scraper/run
 | `maxPages` | integer | Max pages per list |
 | `maxListings` | integer | Max records |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -62,12 +68,12 @@ Full details on the [scraper page](https://apify.com/abotapi/f6s-directory-scrap
 | `applyUrl` | null |
 | `image` | string |
 | `location` | string |
-| `tags` | string |
+| `tags` | null |
 | `verified` | boolean |
 | `deadline` | string |
-| `investmentRaw` | string |
-| `investmentAmount` | integer |
-| `investmentCurrency` | string |
+| `investmentRaw` | null |
+| `investmentAmount` | null |
+| `investmentCurrency` | null |
 | `equityRaw` | null |
 | `equityPercent` | null |
 | `entity_type` | string |
@@ -77,11 +83,11 @@ Full details on the [scraper page](https://apify.com/abotapi/f6s-directory-scrap
 | `program_type` | null |
 | `program_classification` | string |
 | `program_description` | null |
-| `program_country` | string |
-| `program_city` | string |
+| `program_country` | null |
+| `program_city` | null |
 | `program_sector` | list |
 | `program_benefits` | list |
-| `program_investment_amount` | integer |
+| `program_investment_amount` | null |
 | `program_equity_taken` | null |
 | `program_duration` | string |
 | `program_application_deadline` | string |

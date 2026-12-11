@@ -39,6 +39,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pbtech-co-nz-scraper/run-
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max result pages per product |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -60,26 +66,11 @@ Full details on the [scraper page](https://apify.com/abotapi/pbtech-co-nz-scrape
 | `rating` | integer |
 | `specifications` | object |
 | `promotion` | null |
-| `imageUrl` | string |
+| `imageUrl` | null |
 | `discountPercent` | null |
 | `searchMode` | string |
 | `specialsCategory` | null |
 | `source` | string |
-| `sku` | string |
-| `gtin` | string |
-| `brand` | string |
-| `description` | string |
-| `images` | list |
-| `basePrice` | float |
-| `availability` | string |
-| `condition` | string |
-| `priceValidUntil` | string |
-| `seller` | string |
-| `categories` | list |
-| `specificationsText` | string |
-| `storeStock` | list |
-| `totalStoreStock` | integer |
-| `ratingBreakdown` | object |
 
 ---
 

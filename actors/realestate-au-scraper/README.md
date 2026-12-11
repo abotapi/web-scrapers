@@ -60,12 +60,11 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-au-scrap
 | `url` | string |
 | `listingType` | string |
 | `propertyType` | string |
+| `status` | object |
 | `address` | object |
 | `coordinates` | object |
 | `price` | object |
 | `features` | object |
-| `landSize` | integer |
-| `landSizeUnit` | string |
 | `description` | string |
 | `headline` | string |
 | `propertyFeatures` | list |
@@ -86,8 +85,9 @@ Full details on the [scraper page](https://apify.com/abotapi/realestate-au-scrap
 | `isProject` | boolean |
 | `tier` | object |
 | `scrapedAt` | string |
-| `auctionDate` | string |
-| `auctionDateDisplay` | string |
+| `badge` | string |
+| `dateListed` | string |
+| `dateListedPrecision` | string |
 
 ---
 

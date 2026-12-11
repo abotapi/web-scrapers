@@ -1,7 +1,7 @@
 [
   {
     "auctionId": "id37290049",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "url": "https://auctions.yahoo.co.jp/example/8306",
     "imageUrl": "https://auctions.c.yimg.jp/example/708.jpg",
     "images": [
@@ -9,15 +9,15 @@
       "https://auctions.c.yimg.jp/example/86830.jpg"
     ],
     "currency": "JPY",
-    "price": 547,
-    "startPrice": 839,
-    "initPriceNoTax": 272,
-    "taxinPrice": 816,
-    "taxinStartPrice": 594,
-    "taxRate": 8,
+    "price": 6847,
+    "startPrice": 4439,
+    "initPriceNoTax": 7472,
+    "taxinPrice": 1716,
+    "taxinStartPrice": 8694,
+    "taxRate": 80,
     "finalPrice": null,
-    "buyNowPrice": 527,
-    "buyNowPriceNoTax": 321,
+    "buyNowPrice": 5027,
+    "buyNowPriceNoTax": 3021,
     "bidCount": 0,
     "bidderCount": 0,
     "watchCount": 0,
@@ -25,25 +25,25 @@
     "startTime": "2026-01-15T10:00:00Z",
     "endTime": "2026-01-15T10:00:00Z",
     "endTimeStatus": "SOON",
-    "leftTime": 157.42,
+    "leftTime": 116.28,
     "status": "open",
-    "itemCondition": "NEW",
+    "itemCondition": "used19",
     "conditionName": "Example condition name",
     "isFixedPrice": true,
     "isFleamarketItem": false,
     "isShoppingItem": true,
-    "isFreeShipping": false,
+    "isFreeShipping": true,
     "hasShippingFee": false,
     "currentPriceShippingFee": null,
     "buyNowPriceShippingFee": null,
-    "chargeForShipping": "winner",
+    "chargeForShipping": "seller",
     "shipping": {
       "methods": [],
       "size": null,
       "weight": null
     },
     "isWorldwideDelivery": false,
-    "prefectureCode": "36",
+    "prefectureCode": "20",
     "categoryId": 5916221691,
     "categoryName": "Example category name",
     "categoryPath": [
@@ -53,63 +53,6 @@
       },
       {
         "id": 76685,
-        "name": "Example name"
-      }
-    ]
-  },
-  {
-    "auctionId": "id27158474",
-    "title": "Example title",
-    "url": "https://auctions.yahoo.co.jp/example/43093",
-    "imageUrl": "https://auctions.c.yimg.jp/example/62641.jpg",
-    "images": [
-      "https://auctions.c.yimg.jp/example/72998.jpg"
-    ],
-    "currency": "JPY",
-    "price": 793,
-    "startPrice": 270,
-    "initPriceNoTax": 685,
-    "taxinPrice": 922,
-    "taxinStartPrice": 467,
-    "taxRate": 9,
-    "finalPrice": null,
-    "buyNowPrice": 413,
-    "buyNowPriceNoTax": 792,
-    "bidCount": 0,
-    "bidderCount": 0,
-    "watchCount": 0,
-    "quantity": 5,
-    "startTime": "2026-01-15T10:00:00Z",
-    "endTime": "2026-01-15T10:00:00Z",
-    "endTimeStatus": "SOON",
-    "leftTime": 69.04,
-    "status": "open",
-    "itemCondition": "NEW",
-    "conditionName": "Example condition name",
-    "isFixedPrice": true,
-    "isFleamarketItem": false,
-    "isShoppingItem": true,
-    "isFreeShipping": false,
-    "hasShippingFee": false,
-    "currentPriceShippingFee": null,
-    "buyNowPriceShippingFee": null,
-    "chargeForShipping": "winner",
-    "shipping": {
-      "methods": [],
-      "size": null,
-      "weight": null
-    },
-    "isWorldwideDelivery": false,
-    "prefectureCode": "19",
-    "categoryId": 6328759391,
-    "categoryName": "Example category name",
-    "categoryPath": [
-      {
-        "id": 0,
-        "name": "Example name"
-      },
-      {
-        "id": 83070,
         "name": "Example name"
       }
     ]

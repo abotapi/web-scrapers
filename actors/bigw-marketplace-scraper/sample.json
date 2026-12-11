@@ -1,13 +1,19 @@
 [
   {
-    "articleId": "1910686804",
-    "gtin": "",
-    "ean": "",
-    "mpn": "82525838",
-    "barcodes": null,
+    "articleId": "2174329345",
+    "gtin": "1158485355564",
+    "ean": "2894022513648",
+    "mpn": "5218221",
+    "barcodes": [
+      {
+        "barcode": "9644915352667",
+        "isPrimary": false,
+        "type": "EAN"
+      }
+    ],
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Alpha",
+    "brand": "Example brand",
     "sellerType": "Example seller type",
     "sellerName": "Example seller name",
     "productChannel": "IMP",
@@ -15,19 +21,19 @@
     "condition": "New",
     "listingStatus": "LISTEDONLINEONLY",
     "url": "https://www.bigw.com.au/example/88077",
-    "price": 61.56,
-    "wasPrice": null,
+    "price": 2147,
+    "wasPrice": 7802,
     "rrp": null,
-    "saving": null,
-    "savingsPercent": null,
-    "isOnSpecial": false,
+    "saving": 375,
+    "savingsPercent": 96,
+    "isOnSpecial": true,
     "unitPrice": null,
     "pricePerUnitPrice": null,
     "pricePerUnitQuantity": null,
     "pricePerUnitUnit": null,
     "currency": "AUD",
-    "priceLabel": null,
-    "priceLabelType": null,
+    "priceLabel": "Example price label",
+    "priceLabelType": "Example price label type",
     "clearance": false,
     "onlineOnlyPromotion": false,
     "promotions": [],
@@ -43,12 +49,12 @@
       "https://www.bigw.com.au/example/6053.jpg",
       "https://www.bigw.com.au/example/36342.jpg"
     ],
-    "category": "Example category",
+    "category": "Toys",
     "categories": [
-      "Example categories",
+      "Toys",
       "Example categories"
     ],
-    "categoryPath": "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
+    "categoryPath": "Example category path",
     "variants": null
   }
 ]

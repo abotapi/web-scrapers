@@ -64,9 +64,9 @@ Full details on the [scraper page](https://apify.com/abotapi/pepper-deals-scrape
 | `status` | string |
 | `price` | float |
 | `currency` | string |
-| `originalPrice` | float |
-| `nextBestPrice` | float |
-| `discountPercent` | integer |
+| `originalPrice` | null |
+| `nextBestPrice` | null |
+| `discountPercent` | null |
 | `discountType` | null |
 | `temperature` | float |
 | `temperatureLevel` | string |
@@ -84,7 +84,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pepper-deals-scrape
 | `category` | string |
 | `categorySlug` | string |
 | `shippingFree` | boolean |
-| `shippingPrice` | integer |
+| `shippingPrice` | null |
 | `voucherCode` | null |
 | `posterUsername` | string |
 | `posterUserId` | string |

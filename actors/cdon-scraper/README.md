@@ -89,7 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cdon-scraper?utm_so
 | `description` | string |
 | `properties` | list |
 | `specifications` | object |
-| `rating` | float |
+| `rating` | integer |
 | `reviewsCount` | integer |
 | `reviews` | list |
 | `ratingDistribution` | object |

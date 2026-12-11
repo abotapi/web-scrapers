@@ -1,12 +1,12 @@
 [
   {
-    "id": "ima7q02ubck",
-    "shortSku": "ima3q09ubck",
-    "model": "ima6q19u",
+    "id": "gogdqx98bei",
+    "shortSku": "gogdqx90bei",
+    "model": "gogdqx05",
     "name": "Example name",
     "title": "Example title",
     "brand": "Example brand",
-    "color": "Black",
+    "color": "Beige",
     "price": 448,
     "discountPrice": null,
     "currentPrice": 885,
@@ -21,32 +21,26 @@
     "discountStartDate": null,
     "discountEndDate": null,
     "inStock": true,
-    "stockLevel": 4,
+    "stockLevel": 76,
     "replenishment": false,
     "exclusive": false,
     "sizes": [
       {
         "label": "Example label",
-        "sku": "ima1q60ubck5466978",
+        "sku": "gogdqx23beii14a397",
         "inStock": true
       },
       {
         "label": "Example label",
-        "sku": "ima3q50ubckna1aa39",
+        "sku": "gogdqx37beiuza1a83",
         "inStock": true
       }
     ],
     "skus": [
-      "ima1q94ubcku4a9a99",
-      "ima1q80ubck2934317"
+      "gogdqx63beija75a57",
+      "gogdqx81beie4a9a54"
     ],
-    "otherColors": [
-      {
-        "label": "Example label",
-        "shortSku": "ima2q39ubei",
-        "image": "https://www.24s.com/example/66538.jpg"
-      }
-    ],
+    "otherColors": [],
     "images": [
       "https://www.24s.com/example/26363.jpg",
       "https://www.24s.com/example/15741.jpg"

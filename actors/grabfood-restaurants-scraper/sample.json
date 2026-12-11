@@ -9,7 +9,7 @@
       "Example cuisine"
     ],
     "address": "Example address",
-    "rating": 5.46,
+    "rating": 5.59,
     "voteCount": 9328,
     "priceTag": 4,
     "isOpen": true,
@@ -17,7 +17,7 @@
     "businessType": "FOOD",
     "estimatedDeliveryTime": 71,
     "estimatedDeliveryTimeRange": "Example estimated delivery time range",
-    "distanceInKm": 4.85,
+    "distanceInKm": 4.86,
     "hasPromo": true,
     "promoLabels": [
       "Example promo labels",

@@ -80,14 +80,18 @@ Full details on the [scraper page](https://apify.com/abotapi/housing-com-scraper
 | `isMostContacted` | boolean |
 | `projectName` | string |
 | `projectId` | string |
+| `builderName` | string |
+| `launchDate` | string |
+| `totalImages` | integer |
+| `saleTag` | string |
+| `isUnderConstruction` | boolean |
+| `isMyGateCertified` | boolean |
+| `primarySellerName` | string |
+| `primarySellerType` | string |
+| `primarySellerDesignation` | string |
+| `sellerPhone` | string |
+| `nearbyPlaces` | list |
 | `city` | string |
-| `cityId` | string |
-| `locality` | string |
-| `transactionType` | string |
-| `isReraVerified` | boolean |
-| `coverImageUrl` | string |
-| `pricePerArea` | string |
-| `configurations` | string |
 
 ---
 

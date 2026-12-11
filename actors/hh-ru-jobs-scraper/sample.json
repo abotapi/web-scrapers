@@ -1,6 +1,6 @@
 [
   {
-    "vacancyId": "008398508",
+    "vacancyId": "658073010",
     "url": "https://hh.ru/example/94842",
     "name": "Example name",
     "publicationDate": "2026-01-15T10:00:00Z",
@@ -10,14 +10,14 @@
     "searchUrl": "https://hh.ru/example/24790",
     "searchSessionId": "id10441228",
     "company": {
-      "id": 55201970,
+      "id": 1201970,
       "name": "Example name",
       "visibleName": "Example visible name",
       "isAccreditedIT": false,
       "isTrusted": true,
       "category": "COMPANY",
       "state": "APPROVED",
-      "siteUrl": "https://futurione.ru/example/71246",
+      "siteUrl": "https://sbermobile.ru/example/71246",
       "logoUrl": "https://hh.ru/example/69494.jpg",
       "logos": [
         {
@@ -31,30 +31,50 @@
       ],
       "badges": []
     },
-    "salaryFrom": 569126,
+    "salaryFrom": null,
     "salaryTo": null,
-    "salaryCurrency": "RUR",
-    "salaryGross": false,
-    "salaryMode": "MONTH",
-    "salaryFrequency": "TWICE_PER_MONTH",
+    "salaryCurrency": null,
+    "salaryGross": null,
+    "salaryMode": null,
+    "salaryFrequency": null,
     "compensation": {
-      "from": 339225,
+      "from": null,
       "to": null,
-      "currencyCode": "RUR",
-      "gross": false,
-      "mode": "MONTH",
-      "frequency": "TWICE_PER_MONTH"
+      "currencyCode": null,
+      "gross": null,
+      "mode": null,
+      "frequency": null
     },
     "area": {
       "id": 2,
       "name": "Example name",
       "path": ".599.302.6."
     },
-    "address": null,
-    "workExperience": "between0and9",
+    "address": {
+      "city": "Example city",
+      "street": "Example street",
+      "building": "3",
+      "displayName": "Example display name",
+      "lat": 57.45,
+      "lng": 43.98,
+      "metroStations": [
+        {
+          "id": 20,
+          "name": "Example name",
+          "lineColor": "Example line color"
+        },
+        {
+          "id": 41,
+          "name": "Example name",
+          "lineColor": "Example line color"
+        }
+      ],
+      "district": "Example district"
+    },
+    "workExperience": "between6and6",
     "employment": "FULL",
     "employmentForm": "FULL",
-    "workSchedule": "remote",
+    "workSchedule": "Example work schedule",
     "workScheduleByDays": [
       "FIVE_ON_TWO_OFF"
     ],
@@ -62,7 +82,7 @@
       "hours_0"
     ],
     "workFormats": [
-      "REMOTE"
+      "HYBRID"
     ],
     "workingDays": [],
     "workingTimeIntervals": [],
@@ -71,12 +91,12 @@
     "nightShifts": false,
     "internship": false,
     "acceptHandicapped": null,
-    "acceptTemporary": true,
+    "acceptTemporary": false,
     "acceptIncompleteResumes": false,
-    "acceptLaborContract": false,
+    "acceptLaborContract": true,
     "ageRestriction": null,
     "responseLetterRequired": false,
-    "showContact": true,
-    "inboxPossibility": true
+    "showContact": false,
+    "inboxPossibility": false
   }
 ]

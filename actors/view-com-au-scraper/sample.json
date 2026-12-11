@@ -4,9 +4,9 @@
     "listingUrl": "https://www.view.com.au/example/23088",
     "address": {
       "full": "Example full",
-      "streetNumber": "137",
+      "streetNumber": "285",
       "streetName": "Example street name",
-      "unitNumber": "1512",
+      "unitNumber": "8399",
       "suburb": "MELBOURNE",
       "state": "VIC",
       "postcode": "0759",
@@ -43,47 +43,33 @@
     ],
     "agents": [
       {
-        "id": 92427,
+        "id": 182427,
         "firstName": "Example first name",
         "lastName": "Example last name",
         "phone": "+1 555 0100",
         "mobile": "+1 555 0100",
         "profileLink": "https://www.view.com.au/example/23218",
-        "numberOfSoldListings": 92,
-        "averageSoldPrice": 529265.53
-      },
-      {
-        "id": 328444,
-        "firstName": "Example first name",
-        "lastName": "Example last name",
-        "phone": "+1 555 0100",
-        "mobile": "+1 555 0100",
-        "profileLink": "https://www.view.com.au/example/70645",
-        "numberOfSoldListings": 67,
-        "averageSoldPrice": 450212
+        "photoUrl": "https://www.view.com.au/example/49630.jpg",
+        "numberOfSoldListings": 2,
+        "averageSoldPrice": 611732.22
       }
     ],
     "agency": {
-      "id": 92427,
+      "id": 2427,
       "name": "Example name",
       "slug": "Example slug",
       "address": "Example address",
       "profileLink": "https://www.view.com.au/example/23218",
       "logoUrl": "https://www.view.com.au/example/46321.jpg",
-      "brandColour": "ffffff"
+      "brandColour": "Example brand colour"
     },
     "location": {
       "lat": -27.98,
-      "lon": 184.09
+      "lon": 184.1
     },
     "inspections": [
       {
         "id": 50582427,
-        "startAt": "2026-01-15T10:00:00Z",
-        "endAt": "2026-01-15T10:00:00Z"
-      },
-      {
-        "id": 37228444,
         "startAt": "2026-01-15T10:00:00Z",
         "endAt": "2026-01-15T10:00:00Z"
       }
@@ -93,7 +79,7 @@
     "onMarketAt": "2026-01-15T10:00:00Z",
     "lgaName": "Example lga name",
     "region": "Melbourne",
-    "gnafId": "gavic784873315",
+    "gnafId": "gavic198886785",
     "listingSource": "VIEW",
     "isNewConstruction": false,
     "isHomeAndLand": false,

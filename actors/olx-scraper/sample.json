@@ -1,6 +1,6 @@
 [
   {
-    "listingId": "1483092429",
+    "listingId": "002618657",
     "country": "pl",
     "url": "https://www.olx.pl/example/39880",
     "title": "Example title",
@@ -13,20 +13,20 @@
     "price": 715,
     "priceCurrency": "PLN",
     "priceDisplay": "Example price display",
-    "priceNegotiable": true,
+    "priceNegotiable": false,
     "offerType": "offer",
-    "categoryId": "8828",
+    "categoryId": "6884",
     "categoryName": "Example category name",
     "categoryPath": null,
-    "city": "Example city",
+    "city": "Kobylnica",
     "region": "Example region",
     "district": null,
     "fullLocation": "Example full location",
-    "latitude": 48.24,
-    "longitude": 14.7,
+    "latitude": 47.86,
+    "longitude": 14.58,
     "mapZoom": 47,
     "mapShowDetailed": false,
-    "sellerId": "9146189761",
+    "sellerId": "47581026",
     "sellerUuid": "id64075437",
     "sellerName": "Example seller name",
     "sellerType": "Example seller type",
@@ -36,9 +36,9 @@
     "sellerLastLogin": "2026-01-15T10:00:00Z",
     "sellerOtherAdsEnabled": true,
     "kycVerified": null,
-    "businessFlag": false,
-    "partnerCode": null,
+    "businessFlag": true,
+    "partnerCode": "otomoto_pl_form",
     "shopId": null,
-    "hasPhone": false
+    "hasPhone": true
   }
 ]

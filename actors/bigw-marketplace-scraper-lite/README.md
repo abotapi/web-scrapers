@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bigw-marketplace-scraper-
 | `includeOutOfStock` | boolean | Include out-of-stock products |
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
+| `fetchVariantBarcodes` | boolean | Fetch variant barcodes |
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per search |
 | `deliveryPostcode` | string | Delivery postcode |
@@ -52,6 +53,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bigw-marketplace-scraper-
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
 | `baselineDatasetId` | string | Start from an existing dataset (option |
 | `earlierHistoryStoreId` | string | Continue from the BIG W Marketplace Sc |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

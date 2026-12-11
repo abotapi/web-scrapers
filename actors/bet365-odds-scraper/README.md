@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bet365-odds-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "live", "sport": "soccer", "region": "GB", "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"}}'
+  -d '{"mode": "live", "sport": "soccer", "region": "GB", "oddsFormat": "decimal", "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"}}'
 ```
 
 ## Inputs
@@ -28,9 +28,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bet365-odds-scraper/run-s
 | `sport` | string | Sport (sport mode) |
 | `urls` | array | Event links (urls mode) |
 | `region` | string | Site region |
+| `oddsFormat` | string | Odds format |
 | `fetchDetails` | boolean | Read full market boards (urls mode) |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip fixtures delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -56,6 +64,8 @@ Full details on the [scraper page](https://apify.com/abotapi/bet365-odds-scraper
 | `inPlay` | boolean |
 | `resultOdds` | object |
 | `score` | string |
+| `sport_name` | null |
+| `oddsFormat` | string |
 
 ---
 

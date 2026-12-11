@@ -1,65 +1,226 @@
 [
   {
-    "itemId": "02715938597",
-    "title": "Example title",
-    "url": "https://www.vinted.fr/example/91081",
-    "path": "Example path",
-    "brandTitle": "Nike",
-    "priceAmount": 3,
-    "currency": "EUR",
-    "isVisible": null,
-    "promoted": false,
-    "photos": [
+    "kind": "product",
+    "recordType": "product",
+    "productId": 782882,
+    "sku": "id40511331",
+    "name": "Example name",
+    "productCondition": "Example product condition",
+    "url": "https://cellphones.com.vn/example/91081",
+    "urlPath": "Example url path",
+    "price": 8524720,
+    "originalPrice": null,
+    "currency": "VND",
+    "stockAvailable": 48,
+    "thumbnail": "https://cellphones.com.vn/example/50733.jpg",
+    "viewCount": 32674,
+    "promotionInformation": "Example promotion information: mock text standing in for the real value. Same field and type, made-up content.",
+    "deliveryBadge": {
+      "label": "Example label",
+      "type": "express"
+    },
+    "sticker": {
+      "black_friday": false,
+      "show_flashsale": false,
+      "show_uu_dai_tet": false,
+      "uu_dai_tet": false
+    },
+    "defaultBundleDiscount": null,
+    "provinceId": 46,
+    "searchKeyword": "samsung",
+    "position": 5,
+    "flashSaleTypes": [],
+    "isParent": null,
+    "rootPrice": 7647384,
+    "smemPrice": 6891626,
+    "snewPrice": 6085788,
+    "specialPrice": 2787555,
+    "svipPrice": 5474694,
+    "categoryBreadcrumbs": [
       {
-        "id": null,
-        "url": "https://images1.vinted.net/example/91081.jpg",
-        "width": 103,
-        "height": 464,
-        "isMain": true
+        "id": 1,
+        "name": "Example name",
+        "uri": "Example uri"
+      },
+      {
+        "id": 5,
+        "name": "Example name",
+        "uri": "mobile"
       }
     ],
-    "photoCount": 3,
-    "image": "https://images1.vinted.net/example/84131.jpg",
-    "favouriteCount": 56,
-    "viewCount": null,
-    "isClosed": null,
-    "isHeavyBulky": null,
-    "itemClosingAction": null,
-    "serviceFee": 0.77,
-    "totalPrice": 7.01,
-    "sellerId": "812659712",
-    "sellerPhoto": null,
-    "isBusinessSeller": false,
-    "sellerUrl": "https://www.vinted.fr/example/62483",
-    "seller": {
-      "id": 195218119,
-      "username": "Example username",
-      "photo": null,
-      "business": false,
-      "feedbackCount": 0,
-      "feedbackRating": 0
-    },
+    "categoryName": "Example category name",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "description": "Example description",
-    "mainImage": "https://images1.vinted.net/example/75047.jpg",
-    "conditionSchema": "UsedCondition",
-    "categoryPath": "Example category path",
-    "category": "Example category",
-    "colors": [
-      "Kaki"
+    "manufacturer": "Example manufacturer",
+    "urlKey": "id50698023",
+    "attributes": {
+      "ads_base_image": "Example ads_base_image",
+      "bao_hanh_1_doi_1": true,
+      "battery": "Example battery",
+      "bluetooth": "Example bluetooth",
+      "camera_primary": "Example camera_primary",
+      "camera_secondary": "Example camera_secondary",
+      "camera_video": "Example camera_video: mock text standing in for the real value. Same field and type, made-up content.",
+      "change_layout_preorder": "Example change_layout_preorder",
+      "chipset": "Example chipset",
+      "cpu": "Example cpu",
+      "dimensions": "Example dimensions",
+      "display_resolution": "Example display_resolution",
+      "display_size": "Example display_size",
+      "flash_sale_from": "2026-01-15T10:00:00Z",
+      "flash_sale_price": "1578.7285",
+      "gia_vo_doi": "9510.5791",
+      "gps": "Example gps",
+      "id": 818119,
+      "image": "Example image",
+      "image_label": "Example image_label",
+      "included_accessories": "Example included_accessories",
+      "is_imported": true,
+      "key_selling_points": "Example key_selling_points: mock text standing in for the real value. Same field and type, made-up content.",
+      "loai_mang": "Example loai_mang",
+      "loaisp": "Example loaisp",
+      "manufacturer": "Example manufacturer",
+      "memory_card_slot": "Example memory_card_slot",
+      "memory_internal": "Example memory_internal",
+      "meta_image": "Example meta_image",
+      "meta_title": "Example meta_title",
+      "mobile_accessory_type": "+1 555 0100",
+      "mobile_cam_bien_van_tay": "+1 555 0100",
+      "mobile_camera_feature": "+1 555 0100",
+      "mobile_chat_lieu_khung_vien": "+1 555 0100",
+      "mobile_chat_lieu_mat_lung": "+1 555 0100",
+      "mobile_chip_filter": "+1 555 0100",
+      "mobile_cong_nghe_sac": "+1 555 0100",
+      "mobile_cong_sac": "+1 555 0100",
+      "mobile_display_features": "+1 555 0100",
+      "mobile_khang_nuoc_bui": "+1 555 0100"
+    },
+    "stock": 13,
+    "variants": [
+      {
+        "productId": 782882
+      },
+      {
+        "productId": 904558
+      }
     ],
-    "color": "Kaki",
-    "condition": "Example condition",
-    "catalogId": "337",
-    "categoryId": "634",
-    "isReserved": false,
-    "isHidden": false,
-    "instantBuy": true,
-    "canBuy": true,
-    "brand": {
-      "id": "64",
-      "title": "Example title",
-      "slug": "nike"
-    }
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Samsung",
+    "mpn": "id89304464",
+    "imageUrls": [
+      "https://cellphones.com.vn/example/28393.jpg",
+      "https://cellphones.com.vn/example/11735.jpg"
+    ]
+  },
+  {
+    "kind": "product",
+    "recordType": "product",
+    "productId": 162072,
+    "sku": "id44343818",
+    "name": "Example name",
+    "productCondition": "Example product condition",
+    "url": "https://cellphones.com.vn/example/45058",
+    "urlPath": "Example url path",
+    "price": 1173008,
+    "originalPrice": null,
+    "currency": "VND",
+    "stockAvailable": 33,
+    "thumbnail": "https://cellphones.com.vn/example/99117.jpg",
+    "viewCount": 6630,
+    "promotionInformation": "Example promotion information: mock text standing in for the real value. Same field and type, made-up content.",
+    "deliveryBadge": {
+      "label": "Example label",
+      "type": "express"
+    },
+    "sticker": {
+      "black_friday": false,
+      "show_flashsale": false,
+      "show_uu_dai_tet": false,
+      "uu_dai_tet": false
+    },
+    "defaultBundleDiscount": null,
+    "provinceId": 47,
+    "searchKeyword": "samsung",
+    "position": 9,
+    "flashSaleTypes": [],
+    "isParent": null,
+    "rootPrice": 7343864,
+    "smemPrice": 8058826,
+    "snewPrice": 8938045,
+    "specialPrice": 6562389,
+    "svipPrice": 6931632,
+    "categoryBreadcrumbs": [
+      {
+        "id": 1,
+        "name": "Example name",
+        "uri": "Example uri"
+      },
+      {
+        "id": 5,
+        "name": "Example name",
+        "uri": "mobile"
+      }
+    ],
+    "categoryName": "Example category name",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "manufacturer": "Example manufacturer",
+    "urlKey": "id4383900",
+    "attributes": {
+      "ads_base_image": "Example ads_base_image",
+      "bao_hanh_1_doi_1": true,
+      "battery": "Example battery",
+      "bluetooth": "Example bluetooth",
+      "camera_primary": "Example camera_primary",
+      "camera_secondary": "Example camera_secondary",
+      "camera_video": "Example camera_video",
+      "change_layout_preorder": "Example change_layout_preorder",
+      "chipset": "Example chipset",
+      "cpu": "mali-g65",
+      "dimensions": "Example dimensions",
+      "display_resolution": "Example display_resolution",
+      "display_size": "Example display_size",
+      "flash_sale_from": "2026-01-15T10:00:00Z",
+      "flash_sale_price": "4083.1648",
+      "gia_vo_doi": "9605.2855",
+      "gps": "Example gps",
+      "hub_cong_nghe": "Example hub_cong_nghe: mock text standing in for the real value. Same field and type, made-up content.",
+      "id": 940780,
+      "image": "Example image",
+      "image_label": "Example image_label",
+      "included_accessories": "Example included_accessories",
+      "is_imported": true,
+      "key_selling_points": "Example key_selling_points: mock text standing in for the real value. Same field and type, made-up content.",
+      "loai_mang": "Example loai_mang",
+      "loaisp": "Example loaisp",
+      "manufacturer": "Example manufacturer",
+      "memory_card_slot": "Example memory_card_slot",
+      "memory_internal": "Example memory_internal",
+      "meta_image": "Example meta_image",
+      "meta_title": "Example meta_title",
+      "mobile_accessory_type": "+1 555 0100",
+      "mobile_cam_bien_van_tay": "+1 555 0100",
+      "mobile_camera_feature": "+1 555 0100",
+      "mobile_chat_lieu_khung_vien": "+1 555 0100",
+      "mobile_chat_lieu_mat_lung": "+1 555 0100",
+      "mobile_chip_filter": "+1 555 0100",
+      "mobile_cong_nghe_sac": "+1 555 0100",
+      "mobile_cong_sac": "+1 555 0100",
+      "mobile_display_features": "+1 555 0100"
+    },
+    "stock": 976,
+    "variants": [
+      {
+        "productId": 162072
+      },
+      {
+        "productId": 881456
+      }
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Samsung",
+    "mpn": "id83354885",
+    "imageUrls": [
+      "https://cellphones.com.vn/example/5101.jpg",
+      "https://cellphones.com.vn/example/72372.jpg"
+    ]
   }
 ]

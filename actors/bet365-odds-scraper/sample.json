@@ -4,19 +4,21 @@
     "home": "Example home",
     "away": "Example away",
     "matchup": "Example matchup",
-    "status": "67:56",
+    "status": "93:92",
     "prices": [
       {
         "handicap": null,
-        "displayPrice": "9/6",
-        "decimalPrice": 1.17,
-        "label": "9"
+        "displayPrice": "7/14",
+        "decimalPrice": 0.77,
+        "label": "9",
+        "price": "1.8"
       },
       {
         "handicap": null,
-        "displayPrice": "3/1",
-        "decimalPrice": 3.74,
-        "label": "Example label"
+        "displayPrice": "5/8",
+        "decimalPrice": 2,
+        "label": "Example label",
+        "price": "3"
       }
     ],
     "hasLiveMedia": true,
@@ -26,10 +28,43 @@
     "competition": "Example competition",
     "inPlay": true,
     "resultOdds": {
-      "home": 1.32,
-      "draw": 4.34,
-      "away": 5.45
+      "home": 0.87,
+      "draw": 1,
+      "away": 99
     },
-    "score": "4-6"
+    "score": "5-0",
+    "sport_name": null,
+    "oddsFormat": "decimal"
+  },
+  {
+    "id": "Example id",
+    "home": "Example home",
+    "away": "Example away",
+    "matchup": "Example matchup",
+    "status": "40:03",
+    "prices": [
+      {
+        "handicap": "-7.7",
+        "displayPrice": "82/31",
+        "decimalPrice": 3.28,
+        "price": "9.23"
+      },
+      {
+        "handicap": "+7.8",
+        "displayPrice": "8/53",
+        "decimalPrice": 1.68,
+        "price": "3.419"
+      }
+    ],
+    "hasLiveMedia": true,
+    "sport": "popular",
+    "url": "https://www.bet365.com/example/38137",
+    "oddsTimestamp": "2026-01-15T10:00:00Z",
+    "competition": "NFL",
+    "inPlay": true,
+    "resultOdds": null,
+    "score": "36-1",
+    "sport_name": null,
+    "oddsFormat": "decimal"
   }
 ]

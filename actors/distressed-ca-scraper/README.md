@@ -58,10 +58,10 @@ Full details on the [scraper page](https://apify.com/abotapi/distressed-ca-scrap
 | `distressType` | string |
 | `url` | string |
 | `caseNumber` | string |
-| `auctionDate` | string |
+| `deadlineAt` | string |
 | `location` | object |
 | `valueText` | string |
-| `valueAmount` | integer |
+| `valueAmount` | float |
 | `valueCurrency` | string |
 | `attachments` | list |
 | `details` | object |

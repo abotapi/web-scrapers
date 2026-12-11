@@ -1,7 +1,7 @@
 [
   {
     "record_type": "property_listing",
-    "record_id": "89261310",
+    "record_id": "78602854",
     "source_context": {
       "source_domain": "Example source_domain",
       "source_url": "https://www.fundainbusiness.nl/example/96186",
@@ -14,8 +14,8 @@
       "language": "nl",
       "country": "NL",
       "external_ids": {
-        "listing_id": "14021646",
-        "global_id": "4493848"
+        "listing_id": "10906434",
+        "global_id": "7154568"
       },
       "search": {
         "property_type": "all",
@@ -27,15 +27,15 @@
       "title": "Example title",
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "url": "https://www.fundainbusiness.nl/example/73857",
-      "category": "Bedrijfshal",
+      "category": "Kantoor",
       "status": "Beschikbaar"
     },
     "listing": {
-      "listing_id": "14021646",
+      "listing_id": "10906434",
       "listing_type": "Example listing_type",
       "deal_type": "both",
       "offer_type": "rent",
-      "source_category": "Bedrijfshal",
+      "source_category": "Kantoor",
       "source_listing_type": "regular",
       "is_featured": false,
       "labels": [
@@ -47,7 +47,7 @@
       "price": 654,
       "currency": "EUR",
       "price_text": "Example price_text",
-      "service_costs": null
+      "service_costs": "Example service_costs"
     },
     "location": {
       "address": "Example address",
@@ -56,22 +56,23 @@
       "region": "Noord-Holland",
       "country": "Netherlands",
       "latitude": 46.63,
-      "longitude": 4.73,
+      "longitude": 4.86,
       "map_marker_title": "Example map_marker_title"
     },
     "property": {
-      "property_id": "9399299",
+      "property_id": "1903060",
       "property_type": "all",
       "usage_types": [
-        "Bedrijfshal"
+        "Kantoor"
       ],
       "floor_area": 575,
       "energy_label": "Example energy_label",
-      "construction_year": "2727",
+      "construction_year": "3443",
       "construction_type": "Example construction_type",
       "features": {
         "Overdracht": {
           "Huurprijs": "Example huurprijs",
+          "Servicekosten": "Example servicekosten",
           "Aangeboden sinds": "",
           "Status": "Beschikbaar",
           "Aanvaarding": "Example aanvaarding"
@@ -79,26 +80,21 @@
         "Bouw": {
           "Hoofdfunctie": "Example hoofdfunctie",
           "Soort bouw": "Example soort bouw",
-          "Bouwjaar": "5474"
+          "Bouwjaar": "5435"
         },
         "Oppervlakten": {
-          "Oppervlakte": "Example oppervlakte",
-          "Bedrijfshal oppervlak": "Example bedrijfshal oppervlak",
-          "Kantoor oppervlak": "Example kantoor oppervlak"
+          "Oppervlakte": "Example oppervlakte"
         },
         "Indeling": {
-          "Aantal bouwlagen": "Example aantal bouwlagen",
-          "Voorzieningen": "Example voorzieningen: mock text standing in for the real value. Same field and type, made-up content."
+          "Aantal bouwlagen": "Example aantal bouwlagen"
         },
         "Energie": {
           "Energielabel": "Example energielabel"
         },
         "Omgeving": {
           "Ligging": "Example ligging",
-          "Bereikbaarheid": "Example bereikbaarheid"
-        },
-        "Parkeergelegenheid": {
-          "Parkeerplaatsen": "Example parkeerplaatsen"
+          "Bereikbaarheid": "Example bereikbaarheid: mock text standing in for the real value. Same field and type, made-up content.",
+          "Lokale voorzieningen": "Example lokale voorzieningen: mock text standing in for the real value. Same field and type, made-up content."
         }
       }
     },
@@ -115,7 +111,7 @@
         "name": "Example name",
         "url": "https://www.fundainbusiness.nl/example/73857",
         "phone": "+1 555 0100",
-        "broker_id": "94307"
+        "broker_id": "08520"
       }
     },
     "availability": {

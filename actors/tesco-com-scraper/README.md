@@ -79,8 +79,8 @@ Full details on the [scraper page](https://apify.com/abotapi/tesco-com-scraper?u
 | `unitOfMeasure` | string |
 | `currency` | string |
 | `promotions` | list |
-| `promotionText` | null |
-| `clubcardPrice` | null |
+| `promotionText` | string |
+| `clubcardPrice` | float |
 | `isClubcardPrice` | boolean |
 | `bulkBuyLimit` | integer |
 | `bulkBuyLimitMessage` | string |

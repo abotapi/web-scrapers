@@ -43,6 +43,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~flashfood-grocery-deals-s
 | `includeStores` | boolean | Also return store records |
 | `countryHint` | string | Currency hint (optional) |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -64,8 +70,8 @@ Full details on the [scraper page](https://apify.com/abotapi/flashfood-grocery-d
 | `gtin` | string |
 | `price` | float |
 | `originalPrice` | float |
-| `discountPercent` | float |
-| `savings` | integer |
+| `discountPercent` | integer |
+| `savings` | float |
 | `daysToExpiry` | integer |
 | `currency` | string |
 | `quantityAvailable` | integer |

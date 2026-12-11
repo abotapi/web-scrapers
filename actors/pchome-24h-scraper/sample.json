@@ -1,7 +1,7 @@
 [
   {
     "recordType": "product",
-    "product_id": "dyajnr-6685kmxlb",
+    "product_id": "dyajnq-a647kpz5r",
     "product_url": "https://24h.pchome.com.tw/example/70752",
     "title": "Example title",
     "nick": "Example nick",
@@ -19,7 +19,7 @@
     "lowest_price": 19141,
     "regular_price": 42994,
     "prime_price": null,
-    "discount_pct": 0.73,
+    "discount_pct": 0,
     "discount_text": null,
     "currency": "TWD",
     "rating": null,
@@ -45,7 +45,7 @@
       "Example category_path",
       "APPLE"
     ],
-    "store_id": "DYAJNR",
+    "store_id": "DYAJNQ",
     "seller": "Example seller",
     "author": null,
     "publish_date": null

@@ -1,40 +1,52 @@
 [
   {
-    "id": "628504603",
+    "id": "8771769018",
     "uuid": "id59802884",
     "url": "https://www.willhaben.at/example/99260",
-    "seoUrl": "Example seo url: mock text standing in for the real value. Same field and type, made-up content.",
+    "seoUrl": "Example seo url",
     "verticalId": 6,
     "adTypeId": 60,
-    "productId": 52,
+    "productId": 64762,
     "advertStatus": "active",
     "category": "Example category",
     "title": "Example title",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 67,
+    "description": null,
+    "price": 8617,
     "priceDisplay": "Example price display",
     "country": "Example country",
-    "state": "Wien",
+    "state": "Example state",
     "district": null,
-    "postcode": "4232",
+    "postcode": "6623",
     "locationName": "Example location name",
     "address": null,
-    "latitude": 37.57,
-    "longitude": 20.3,
+    "latitude": null,
+    "longitude": null,
     "publishedDate": "2026-01-15T10:00:00Z",
-    "changedDate": "2026-01-15T10:00:00Z",
-    "endDate": "2026-01-15T10:00:00Z",
-    "isPrivate": false,
-    "orgId": "5419353",
-    "advertiserLabel": null,
+    "changedDate": null,
+    "endDate": null,
+    "isPrivate": true,
+    "orgId": "70065360",
+    "advertiserLabel": "Example advertiser label",
     "images": [
       "https://cache.willhaben.at/example/64095.jpg",
       "https://cache.willhaben.at/example/4438.jpg"
     ],
-    "imageCount": 74,
+    "imageCount": 2,
     "mainImage": "https://cache.willhaben.at/example/77325.jpg",
+    "teaserAttributes": [
+      {
+        "prefix": null,
+        "value": "5394",
+        "postfix": "EZ"
+      },
+      {
+        "prefix": null,
+        "value": "368.621",
+        "postfix": "km"
+      }
+    ],
     "advertiserInfo": {
-      "label": null,
+      "label": "Example label",
       "iconSVG": null,
       "iconPNG": null,
       "iconType": "NONE"
@@ -53,51 +65,62 @@
         ]
       }
     ],
-    "attr_LOCATION": "Example attr_ l o c a t i o n",
-    "attr_DISPOSED": "2",
-    "attr_p2penabled": "false",
-    "attr_CHANGED": "7662858491469",
-    "attr_CHANGED_String": "2026-01-15T10:00:00Z",
-    "attr_POSTCODE": "3631",
-    "attr_STATE": "Wien",
-    "attr_ORGNAME": "Example attr_ o r g n a m e"
+    "make": "2707",
+    "model": "8941",
+    "mileage": 442016,
+    "year": 6464,
+    "fuel": "Benzin",
+    "transmission": "Automatik",
+    "enginePower": 70
   },
   {
-    "id": "0195667193",
+    "id": "0956348640",
     "uuid": "id48517847",
     "url": "https://www.willhaben.at/example/40979",
-    "seoUrl": "Example seo url: mock text standing in for the real value. Same field and type, made-up content.",
+    "seoUrl": "Example seo url",
     "verticalId": 3,
     "adTypeId": 10,
-    "productId": 93,
+    "productId": 66423,
     "advertStatus": "active",
     "category": "Example category",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 99,
+    "title": "Example title",
+    "description": null,
+    "price": 64719,
     "priceDisplay": "Example price display",
     "country": "Example country",
-    "state": "Wien",
+    "state": "Example state",
     "district": null,
-    "postcode": "7409",
+    "postcode": "4449",
     "locationName": "Example location name",
     "address": null,
-    "latitude": 48.14,
-    "longitude": 17.76,
+    "latitude": null,
+    "longitude": null,
     "publishedDate": "2026-01-15T10:00:00Z",
-    "changedDate": "2026-01-15T10:00:00Z",
-    "endDate": "2026-01-15T10:00:00Z",
-    "isPrivate": false,
-    "orgId": "40244016",
-    "advertiserLabel": null,
+    "changedDate": null,
+    "endDate": null,
+    "isPrivate": true,
+    "orgId": "54731156",
+    "advertiserLabel": "Example advertiser label",
     "images": [
       "https://cache.willhaben.at/example/79499.jpg",
       "https://cache.willhaben.at/example/22450.jpg"
     ],
-    "imageCount": 27,
+    "imageCount": 9,
     "mainImage": "https://cache.willhaben.at/example/18036.jpg",
+    "teaserAttributes": [
+      {
+        "prefix": null,
+        "value": "5814",
+        "postfix": "EZ"
+      },
+      {
+        "prefix": null,
+        "value": "56.645",
+        "postfix": "km"
+      }
+    ],
     "advertiserInfo": {
-      "label": null,
+      "label": "Example label",
       "iconSVG": null,
       "iconPNG": null,
       "iconType": "NONE"
@@ -116,13 +139,12 @@
         ]
       }
     ],
-    "attr_LOCATION": "Example attr_ l o c a t i o n",
-    "attr_DISPOSED": "2",
-    "attr_p2penabled": "false",
-    "attr_CHANGED": "3338425023590",
-    "attr_CHANGED_String": "2026-01-15T10:00:00Z",
-    "attr_POSTCODE": "4119",
-    "attr_STATE": "Wien",
-    "attr_ORGNAME": "Example attr_ o r g n a m e"
+    "make": "2745",
+    "model": "4106",
+    "mileage": 62296,
+    "year": 8083,
+    "fuel": "Benzin",
+    "transmission": "Schaltgetriebe",
+    "enginePower": 83
   }
 ]

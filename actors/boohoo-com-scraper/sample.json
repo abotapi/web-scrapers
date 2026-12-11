@@ -1,0 +1,81 @@
+[
+  {
+    "id": "gzz03844",
+    "productKey": "gzz86715",
+    "sku": "gzz07429-566-75",
+    "name": "Example name",
+    "slug": "id40495491",
+    "url": "https://www.boohoo.com/example/61548",
+    "brand": "boohoo",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "productType": "Example product type",
+    "collection": "boohoo",
+    "classification": "Example classification",
+    "department": "Example department",
+    "gender": "Female",
+    "categoryTaxonomy": "Dresses",
+    "styleTaxonomy": "Example style taxonomy",
+    "categorySlugs": [
+      "Example category slugs",
+      "Example category slugs"
+    ],
+    "categoryNames": [
+      "Example category names",
+      "Example category names"
+    ],
+    "breadcrumbs": [
+      "Example breadcrumbs",
+      "Example breadcrumbs"
+    ],
+    "occasion": [
+      "Example occasion"
+    ],
+    "neckLine": "Example neck line",
+    "sleeveLength": "Example sleeve length",
+    "length": "Example length",
+    "design": [
+      "Example design"
+    ],
+    "detail": [
+      "Example detail"
+    ],
+    "detailsAndCare": "Example details and care",
+    "fabrication": "polyester",
+    "season": "SS24",
+    "publicationDate": "2026-01-15T10:00:00Z",
+    "isNew": false,
+    "isNextDay": true,
+    "isMarkdown": false,
+    "isGift": false,
+    "giftWithPurchase": false,
+    "badges": [
+      "Example badges"
+    ],
+    "derivedFeatures": [
+      "Example derived features",
+      "Example derived features"
+    ],
+    "colour": "chocolate",
+    "colourFacet": "Brown",
+    "colourVariants": [
+      {
+        "colour": "chocolate",
+        "colourFacet": "Brown",
+        "sku": "gzz07429-566-75",
+        "image": "https://mediahub.boohoo.com/example/32723.jpg",
+        "swatchImage": "https://mediahub.boohoo.com/example/61764.jpg",
+        "video": null,
+        "isOnStock": true,
+        "sizesInStock": [
+          "2",
+          "77"
+        ]
+      }
+    ],
+    "size": "7",
+    "sizes": [
+      "96",
+      "95"
+    ]
+  }
+]

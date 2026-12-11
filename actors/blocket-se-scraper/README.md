@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~blocket-se-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "segment": "car", "fuel": "any", "bodyType": "any", "transmission": "any", "sellerType": "any", "condition": "any", "tradeType": "any", "sortBy": "default", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "segment": "car", "fuel": "any", "bodyType": "any", "transmission": "any", "sellerType": "any", "condition": "any", "tradeType": "any", "sortBy": "default", "maxPages": 1, "maxItems": 10, "maxResults": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -27,10 +27,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~blocket-se-scraper/run-sy
 | `mode` * | string | Mode |
 | `segment` | string | What to search |
 | `keywords` | string | Keywords |
+| `searchQuery` | string | Search query |
 | `make` | string | Make |
 | `model` | string | Model (cars) |
 | `category` | string | Category (goods) |
 | `region` | string | Region or town |
+| `location` | string | Region (pick from the list) |
 | `minPrice` | integer | Minimum price (SEK) |
 | `maxPrice` | integer | Maximum price (SEK) |
 | `minYear` | integer | Earliest model year |
@@ -48,7 +50,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~blocket-se-scraper/run-sy
 | `fetchDetails` | boolean | Read each ad's own page |
 | `maxPages` | integer | Max pages per source |
 | `maxItems` | integer | Max items |
+| `maxResults` | integer | Max results |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip ads delivered by earlier runs |
 | `changeScope` | string | What counts as a change (recurring upd |
 | `compactUpdates` | boolean | Short rows for updated ads (recurring  |
 | `expireAfterMissedScans` | integer | Missed scans before an ad is marked go |
@@ -100,7 +105,7 @@ Full details on the [scraper page](https://apify.com/abotapi/blocket-se-scraper?
 | `maxTrailerWeight` | integer |
 | `bootLitres` | integer |
 | `co2` | integer |
-| `fuelConsumption` | integer |
+| `fuelConsumption` | float |
 | `regno` | string |
 | `chassisNumber` | string |
 | `registrationClass` | string |

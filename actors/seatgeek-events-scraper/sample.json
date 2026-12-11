@@ -19,11 +19,11 @@
     "venueState": "CA",
     "venueCountry": "US",
     "venueAddress": "Example venue address",
-    "venuePostalCode": "13217",
+    "venuePostalCode": "22104",
     "venueTimezone": "Example venue timezone",
     "venueCapacity": 0,
-    "venueLatitude": 38.08,
-    "venueLongitude": -88.97,
+    "venueLatitude": 34.74,
+    "venueLongitude": -86.36,
     "venueUrl": "https://seatgeek.com/example/66067",
     "headliner": "Example headliner",
     "performers": [
@@ -47,8 +47,8 @@
     "goodDealLowestPrice": null,
     "listingCount": 0,
     "ticketCount": 0,
-    "popularity": 0.53,
-    "score": 0.42,
+    "popularity": 0.51,
+    "score": 0.49,
     "isOpen": false,
     "visibleListingCount": null
   }

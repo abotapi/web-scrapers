@@ -46,6 +46,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~itch-io-scraper/run-sync-
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max result pages per scope |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,33 +76,15 @@ Full details on the [scraper page](https://apify.com/abotapi/itch-io-scraper?utm
 | `coverImageUrl` | string |
 | `genre` | string |
 | `platforms` | list |
-| `rating` | float |
-| `ratingCount` | integer |
+| `rating` | null |
+| `ratingCount` | null |
 | `scrapedAt` | string |
 | `sourceUrl` | string |
-| `priceUsd` | float |
-| `priceLabel` | string |
+| `priceUsd` | null |
+| `priceLabel` | null |
 | `isOnSale` | boolean |
 | `salePercent` | null |
-| `description` | string |
-| `status` | string |
-| `publishedAt` | null |
-| `updatedAt` | null |
-| `tags` | list |
-| `madeWith` | list |
-| `languages` | list |
-| `inputs` | list |
-| `accessibility` | list |
-| `averageSession` | string |
-| `files` | list |
-| `isBrowserPlayable` | boolean |
-| `hasDevlog` | boolean |
-| `hasDemo` | boolean |
-| `updateTitle` | string |
-| `updatePublishedAt` | string |
-| `updateUrl` | string |
-| `reviews` | list |
-| `reviewsReturned` | integer |
+| `recordId` | string |
 
 ---
 

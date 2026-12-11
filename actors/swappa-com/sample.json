@@ -17,17 +17,17 @@
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 722,
-        "listingId": "lzev04440",
+        "listingId": "lykb92020",
         "listingUrl": "https://swappa.com/example/75805"
       },
       {
         "soldDateLabel": "+1 555 0100",
         "soldDate": "2026-01-15",
-        "condition": "Mint",
+        "condition": "Fair",
         "carrier": "Example carrier",
         "storage": "Example storage",
         "soldPrice": 400,
-        "listingId": "lyfa72377",
+        "listingId": "lyaw01616",
         "listingUrl": "https://swappa.com/example/79425"
       }
     ],
@@ -36,7 +36,7 @@
     "salesHistoryTo": "2026-01-15",
     "soldPriceMin": 984,
     "soldPriceMax": 188,
-    "soldPriceAvg": 399.19,
+    "soldPriceAvg": 408.86,
     "priceTrend": [
       {
         "storage": "Example storage",
@@ -106,7 +106,7 @@
         "reviewer": "Example reviewer",
         "rating": 9,
         "date": "2026-01-15",
-        "text": "Example text"
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
       }
     ]
   }

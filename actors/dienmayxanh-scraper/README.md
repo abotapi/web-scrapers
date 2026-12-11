@@ -64,10 +64,10 @@ Full details on the [scraper page](https://apify.com/abotapi/dienmayxanh-scraper
 | `savings` | integer |
 | `isOnSpecial` | boolean |
 | `promoGift` | string |
-| `installmentOffer` | null |
+| `installmentOffer` | string |
 | `currency` | string |
 | `imageUrl` | string |
-| `label` | null |
+| `label` | string |
 | `searchMode` | string |
 | `source` | string |
 

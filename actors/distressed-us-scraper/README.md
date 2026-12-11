@@ -29,15 +29,19 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~distressed-us-scraper/run
 | `datasetId` | string | Dataset override (optional) |
 | `datasetDomain` | string | Dataset domain (optional) |
 | `sinceDays` | integer | Only rows newer than N days |
-| `soqlWhere` | string | Raw SoQL filter (where) |
 | `dateFrom` | string | Date from (YYYY-MM-DD) |
 | `dateTo` | string | Date to (YYYY-MM-DD) |
 | `sortOrder` | string | Sort order |
-| `maxItemsPerDataset` | integer | Max items per dataset (0  no cap) |
+| `soqlWhere` | string | Raw SoQL filter (where) |
+| `signalTypes` | array | Signal types |
+| `addressFilter` | string | Address contains |
+| `minSignals` | integer | Min signals per parcel |
 | `urls` | array | URLs |
 | `maxItems` | integer | Max items |
+| `maxItemsPerDataset` | integer | Max items per dataset (0  no cap) |
 | `maxPages` | integer | Max pages per dataset (0  unlimited) |
 | `proxy` | object | Proxy configuration |
+| `socrata_app_token` | string | Socrata app token (optional) |
 
 `*` required
 
@@ -69,6 +73,11 @@ Full details on the [scraper page](https://apify.com/abotapi/distressed-us-scrap
 | `state` | string |
 | `details` | object |
 | `raw` | object |
+| `sha256` | string |
+| `mode` | string |
+| `payload` | object |
+| `address` | string |
+| `signal_date` | string |
 
 ---
 

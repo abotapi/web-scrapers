@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~anilist-anime-manga-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "mediaType": "ANIME", "searchTerms": ["frieren"], "chartKind": "TRENDING", "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "mediaType": "ANIME", "searchTerms": ["frieren"], "chartKind": "TRENDING", "maxPages": 1, "maxReviews": 10, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -39,6 +39,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~anilist-anime-manga-scrap
 | `maxMedia` | integer | Max records |
 | `maxPages` | integer | Max pages per search or chart |
 | `includeAdult` | boolean | Include adult media |
+| `includeReviews` | boolean | Include user reviews |
+| `maxReviews` | integer | Max reviews per record |
+| `includeEnrichment` | boolean | Include relations, characters, staff a |
 | `proxyConfiguration` | object | Proxy configuration |
 
 `*` required
@@ -57,6 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/anilist-anime-manga
 | `titleRomaji` | string |
 | `titleEnglish` | string |
 | `titleNative` | string |
+| `type` | string |
 | `format` | string |
 | `status` | string |
 | `episodes` | integer |
@@ -90,7 +94,6 @@ Full details on the [scraper page](https://apify.com/abotapi/anilist-anime-manga
 | `trending` | integer |
 | `tags` | list |
 | `rankings` | list |
-| `trailerUrl` | string |
 
 ---
 

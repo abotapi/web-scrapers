@@ -87,7 +87,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hotpepper-jp-scrape
 | `rating` | float |
 | `reviewCount` | integer |
 | `reviews` | list |
-| `reviewsDelivered` | integer |
+| `reviewsDelivered` | null |
 | `address` | string |
 | `phone` | string |
 | `hours` | string |

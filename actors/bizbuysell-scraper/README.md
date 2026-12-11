@@ -90,7 +90,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bizbuysell-scraper?
 | `images` | list |
 | `brokerName` | string |
 | `brokerPhone` | string |
-| `brokerageName` | null |
+| `brokerageName` | string |
 | `brokerProfileUrl` | null |
 | `brokerLicense` | null |
 | `datePosted` | null |

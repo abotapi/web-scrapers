@@ -1,34 +1,15 @@
 [
   {
-    "recordType": "article",
-    "id": "id79624568",
-    "url": "https://ge.globo.com/example/11801",
+    "id": "88088547",
+    "url": "https://globoplay.globo.com/example/11801",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "author": "Example author",
-    "fullText": "Example full text: mock text standing in for the real value. Same field and type, made-up content.",
-    "textLength": 7984,
+    "summary": "Example summary: mock text standing in for the real value. Same field and type, made-up content.",
     "publishedAt": "2026-01-15T10:00:00Z",
     "modifiedAt": "2026-01-15T10:00:00Z",
-    "imageUrl": "https://s2-ge.glbimg.com/example/46802.jpg",
-    "sections": [
-      "globoesporte",
-      "basquete"
-    ]
-  },
-  {
-    "recordType": "article",
-    "id": "id80039658",
-    "url": "https://ge.globo.com/example/67312",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "author": "Example author",
-    "fullText": "Example full text: mock text standing in for the real value. Same field and type, made-up content.",
-    "textLength": 5118,
-    "publishedAt": "2026-01-15T10:00:00Z",
-    "modifiedAt": "2026-01-15T10:00:00Z",
-    "imageUrl": "https://s2-ge.glbimg.com/example/17463.jpg",
-    "sections": [
-      "globoesporte",
-      "Example sections"
-    ]
+    "species": "Example species",
+    "source": "Example source",
+    "recordType": "video",
+    "thumbnailUrl": "http://s02.video.glbimg.com/example/72762.jpg",
+    "durationSeconds": 523
   }
 ]

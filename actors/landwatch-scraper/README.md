@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~landwatch-scraper/run-syn
 | `maxPages` | integer | Max pages per search |
 | `proxy` | object | Proxy |
 | `maxResidentialMB` | integer | Residential traffic budget (MB) |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -65,10 +71,10 @@ Full details on the [scraper page](https://apify.com/abotapi/landwatch-scraper?u
 | `pricePerAcre` | float |
 | `priceChangeAmount` | integer |
 | `priceChangeDate` | null |
-| `priceChangePercentage` | integer |
+| `priceChangePercentage` | float |
 | `shortPriceChangeAmount` | string |
-| `acres` | integer |
-| `acreage` | integer |
+| `acres` | float |
+| `acreage` | float |
 | `acresDisplay` | string |
 | `beds` | integer |
 | `bedsDisplay` | string |

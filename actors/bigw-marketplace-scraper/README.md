@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bigw-marketplace-scraper/
 | `includeOutOfStock` | boolean | Include out-of-stock products |
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
+| `fetchVariantBarcodes` | boolean | Fetch variant barcodes |
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per search |
 | `deliveryPostcode` | string | Delivery postcode |
@@ -51,6 +52,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bigw-marketplace-scraper/
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
 | `baselineDatasetId` | string | Start from an existing dataset (option |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -66,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bigw-marketplace-sc
 | `gtin` | string |
 | `ean` | string |
 | `mpn` | string |
-| `barcodes` | null |
+| `barcodes` | list |
 | `name` | string |
 | `title` | string |
 | `brand` | string |
@@ -77,19 +84,19 @@ Full details on the [scraper page](https://apify.com/abotapi/bigw-marketplace-sc
 | `condition` | string |
 | `listingStatus` | string |
 | `url` | string |
-| `price` | float |
-| `wasPrice` | null |
+| `price` | integer |
+| `wasPrice` | integer |
 | `rrp` | null |
-| `saving` | null |
-| `savingsPercent` | null |
+| `saving` | integer |
+| `savingsPercent` | integer |
 | `isOnSpecial` | boolean |
 | `unitPrice` | null |
 | `pricePerUnitPrice` | null |
 | `pricePerUnitQuantity` | null |
 | `pricePerUnitUnit` | null |
 | `currency` | string |
-| `priceLabel` | null |
-| `priceLabelType` | null |
+| `priceLabel` | string |
+| `priceLabelType` | string |
 | `clearance` | boolean |
 | `onlineOnlyPromotion` | boolean |
 | `promotions` | list |

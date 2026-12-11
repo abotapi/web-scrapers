@@ -96,5 +96,84 @@
       "https://m.media-amazon.com/example/86735.jpg",
       "https://m.media-amazon.com/example/25207.jpg"
     ]
+  },
+  {
+    "asin": "b3dklqd60r",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://www.amazon.com.au/example/17204",
+    "brand": "Amazon",
+    "price": 713,
+    "listPrice": 167,
+    "currency": "AUD",
+    "rating": 3.04,
+    "reviewsCount": 67,
+    "ratingDistribution": {
+      "1": 94,
+      "2": 5,
+      "3": 3,
+      "4": 15,
+      "5": 15
+    },
+    "availability": "Example availability",
+    "inStock": true,
+    "features": [
+      "Example features: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example features: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "description": null,
+    "categories": null,
+    "specs": null,
+    "bestSellersRank": null,
+    "answeredQuestions": null,
+    "deliveryDate": "Example delivery date",
+    "variants": [
+      {
+        "asin": "b3dklqd60r",
+        "attributes": [
+          "Example attributes"
+        ],
+        "url": "https://www.amazon.com.au/example/17204"
+      },
+      {
+        "asin": "b2hkntsdys",
+        "attributes": [
+          "Example attributes"
+        ],
+        "url": "https://www.amazon.com.au/example/44467"
+      }
+    ],
+    "variantDimensions": [
+      "size_name"
+    ],
+    "seller": "Example seller",
+    "shipsFrom": null,
+    "images": [
+      "https://m.media-amazon.com/example/39559.jpg",
+      "https://m.media-amazon.com/example/83182.jpg"
+    ],
+    "thumbnailImage": "https://m.media-amazon.com/example/68811.jpg",
+    "sponsored": false,
+    "promoLabel": null,
+    "searchMode": "search",
+    "originalAsin": "b4dklqd10r",
+    "loadedCountryCode": "AU",
+    "locationText": "Example location text",
+    "visitStoreLink": "https://www.amazon.com.au/example/31660",
+    "delivery": "Example delivery",
+    "shippingPrice": "FREE",
+    "fastestDelivery": "Example fastest delivery",
+    "returnPolicy": "Example return policy: mock text standing in for the real value. Same field and type, made-up content.",
+    "variantAttributes": {
+      "size_name": [
+        "Example size_name",
+        "Example size_name"
+      ]
+    },
+    "galleryThumbnails": [
+      "https://m.media-amazon.com/example/79844.jpg",
+      "https://m.media-amazon.com/example/60005.jpg"
+    ],
+    "stars": 4.64,
+    "inStockText": "Example in stock text"
   }
 ]

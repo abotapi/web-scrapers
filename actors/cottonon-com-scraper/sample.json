@@ -50,13 +50,13 @@
     ],
     "sizes": [
       "Example sizes",
-      "XS"
+      "Example sizes"
     ],
     "sizesUnavailable": [],
     "fitFeedback": "Example fit feedback",
     "sizeNote": "Example size note",
     "availability": "Example availability",
-    "reviewsAverage": 3.24,
+    "reviewsAverage": 3.22,
     "reviewsCount": 855,
     "reviewsRecommended": null,
     "ratingDistribution": [
@@ -71,10 +71,10 @@
     ],
     "reviews": [
       {
-        "reviewId": "9964767857",
+        "reviewId": "1589922793",
         "reviewRating": 3,
         "reviewTitle": "Example review title",
-        "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewBody": "Example review body",
         "reviewAuthor": "Example review author",
         "reviewDate": "2026-01-15T10:00:00Z",
         "verifiedBuyer": true,

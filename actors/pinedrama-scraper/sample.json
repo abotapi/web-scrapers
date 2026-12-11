@@ -1,49 +1,49 @@
 [
   {
     "recordType": "series",
-    "collection_id": "3978333127134994670",
+    "collection_id": "8600170018405514588",
     "title": "Example title",
     "cover_url": "https://p16-common-sign.tiktokcdn.com/example/98614",
     "cover_uri": "Example cover_uri",
     "cover_width": 235,
     "cover_height": 658,
     "episode_count": 52,
-    "watched_count": 53446281,
+    "watched_count": 8446281,
     "categories": [
       "CEO",
-      "Example categories"
+      "Revenge"
     ],
     "theme_tags": [
       "CEO",
-      "Example theme_tags"
+      "Revenge"
     ],
     "theme_tag_ids": [
       "6525033796346331821",
-      "2064048492203836072"
+      "6530252546269863879"
     ],
     "category": 6,
     "is_limited_free": true,
     "is_safety_selected": false,
-    "label_hot": true,
+    "label_hot": false,
     "label_new": false,
     "language_code": "en",
     "scene": 4,
     "category_filters": [
       {
-        "category_id": "7878300609627835757",
+        "category_id": "4295844701922863351",
         "name": "Example name",
         "name_en": "Example name_en"
       }
     ],
     "keyword": "CEO",
-    "video_id": "2272953495891304596",
-    "creator_id": "6314635677463882030",
+    "video_id": "2100416889232115618",
+    "creator_id": "2638876706560139600",
     "short_cut_num": 52,
     "episodes": [
       {
         "episode_number": 5,
         "sequence_id": 4,
-        "video_id": "2272953495891304596",
+        "video_id": "2100416889232115618",
         "is_intro": false,
         "is_paid": false,
         "is_limited_free": true,
@@ -52,7 +52,7 @@
       {
         "episode_number": 7,
         "sequence_id": 9,
-        "video_id": "4263550500643957633",
+        "video_id": "3355969202637687915",
         "is_intro": false,
         "is_paid": false,
         "is_limited_free": true,

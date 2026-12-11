@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~airbnb-stays-reviews-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchQueries": ["Paris, France"], "currency": "USD", "locale": "en", "maxItems": 10, "maxReviewsPerListing": 10, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "searchQueries": ["Paris, France"], "currency": "USD", "locale": "en", "maxItems": 10, "maxResults": 10, "maxReviewsPerListing": 10, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -26,8 +26,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~airbnb-stays-reviews-scra
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `searchQueries` | array | Destinations |
+| `locationQueries` | array | Location queries (alias) |
 | `listingUrls` | array | Listing and search links |
 | `urls` | array | Listing and search links (alias) |
+| `startUrls` | array | Start URLs (alias) |
 | `checkIn` | string | Check-in |
 | `checkOut` | string | Check-out |
 | `adults` | integer | Adults |
@@ -46,7 +48,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~airbnb-stays-reviews-scra
 | `instantBookOnly` | boolean | Instant Book stays only |
 | `guestFavoriteOnly` | boolean | Guest favourites only |
 | `maxItems` | integer | Max items |
+| `maxResults` | integer | Max results (alias) |
 | `fetchDetails` | boolean | Read full detail for every listing |
+| `enrichUserProfiles` | boolean | Enrich host profiles (alias) |
 | `includeReviews` | boolean | Read the review history |
 | `maxReviewsPerListing` | integer | Max reviews per listing |
 | `proxyConfiguration` | object | Proxy configuration |
@@ -76,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/airbnb-stays-review
 | `locationLabel` | string |
 | `subtitle` | string |
 | `badges` | list |
-| `isGuestFavorite` | null |
+| `isGuestFavorite` | boolean |
 | `latitude` | float |
 | `longitude` | float |
 | `checkIn` | string |
@@ -88,22 +92,25 @@ Full details on the [scraper page](https://apify.com/abotapi/airbnb-stays-review
 | `coordinates` | object |
 | `detailLoaded` | boolean |
 | `reviewsFetched` | integer |
-| `rating` | null |
-| `reviewsCount` | null |
+| `rating` | float |
+| `reviewsCount` | integer |
 | `priceLabel` | string |
 | `priceTotal` | integer |
-| `priceOriginalTotal` | null |
-| `pricePerNight` | integer |
+| `priceOriginalTotal` | integer |
+| `pricePerNight` | float |
 | `pricePerNightListed` | float |
 | `priceCurrency` | string |
 | `priceCurrencyRequested` | string |
 | `priceQualifier` | string |
 | `nights` | integer |
 | `bedrooms` | null |
-| `beds` | null |
-| `bathrooms` | null |
+| `beds` | integer |
+| `bathrooms` | integer |
 | `cardHighlights` | list |
-| `locale` | string |
+| `id` | string |
+| `price` | object |
+| `host` | null |
+| `descriptionOriginalLanguage` | null |
 
 ---
 

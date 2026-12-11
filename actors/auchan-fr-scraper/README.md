@@ -62,7 +62,7 @@ Full details on the [scraper page](https://apify.com/abotapi/auchan-fr-scraper?u
 | `productUrl` | string |
 | `price` | float |
 | `currency` | string |
-| `unitPrice` | integer |
+| `unitPrice` | float |
 | `unitOfMeasure` | string |
 | `wasPrice` | null |
 | `discountAmount` | null |

@@ -1,10 +1,10 @@
 [
   {
-    "propertyId": "698688072",
+    "propertyId": "140120195",
     "url": "https://www.realcommercial.com.au/example/13642",
     "listingType": "for-sale",
     "propertyTypes": [
-      "Example property types"
+      "Retail"
     ],
     "tenureType": "vacant",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -16,21 +16,20 @@
       "street": "Example street",
       "suburb": "Example suburb",
       "state": "VIC",
-      "postcode": "8928",
-      "full": "Example full: mock text standing in for the real value. Same field and type, made-up content."
+      "postcode": "2207",
+      "full": "Example full"
     },
     "price": {
       "display": "Example display",
-      "min": 1368125,
-      "max": 9096756,
-      "value": 7553329,
-      "isRange": true
+      "value": 353329,
+      "min": 468125,
+      "max": 996756,
+      "isRange": false
     },
     "attributes": {
       "area": "Example area",
       "areaValue": 704,
       "areaUnit": "Example area unit",
-      "carSpaces": 6,
       "listingAttributes": [
         {
           "id": "Example id",
@@ -44,44 +43,44 @@
       "images": [
         {
           "url": "https://i1.au.reastatic.net/example/13642.jpg",
-          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+          "alt": "Example alt"
         },
         {
           "url": "https://i1.au.reastatic.net/example/35715.jpg",
-          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+          "alt": "Example alt"
         }
       ]
     },
     "agents": [
       {
-        "id": "4858148",
+        "id": "899095",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/25208.jpg",
         "phone": {
-          "display": "3624530854",
-          "dial": "+29391290769"
+          "display": "7873258123",
+          "dial": "+22095795036"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/32363"
       },
       {
-        "id": "9060457",
+        "id": "9973939",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/2060.jpg",
         "phone": {
-          "display": "4768883547",
-          "dial": "+82246900936"
+          "display": "1079415281",
+          "dial": "+57003156587"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/55741"
       }
     ],
     "agency": {
-      "id": "JZENQN",
+      "id": "FILHFX",
       "name": "Example name",
       "logoUrl": "https://i1.au.reastatic.net/example/36817.jpg",
       "brandingColor": "Example branding color",
       "phone": {
-        "display": "99 1018 7110",
-        "dial": "+17001918783"
+        "display": "34 3968 3282",
+        "dial": "+25500536954"
       },
       "address": "Example address"
     },
@@ -89,14 +88,31 @@
       {
         "type": "MediaFloorPlan",
         "id": "id67444577",
-        "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content.",
+        "alt": "Example alt",
         "url": "https://i1.au.reastatic.net/example/13642"
       },
       {
         "type": "MediaFloorPlan",
         "id": "id9137176",
-        "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content.",
+        "alt": "Example alt",
         "url": "https://i1.au.reastatic.net/example/35715"
+      }
+    ],
+    "nearbyPlaces": [
+      {
+        "name": "Example name",
+        "items": [
+          {
+            "id": "Example id",
+            "title": "Example title",
+            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+            "icon": {
+              "name": "Example name",
+              "backgroundColourToken": "backgroundPink",
+              "fillColourToken": "textPink"
+            }
+          }
+        ]
       }
     ],
     "lastUpdatedAt": "Example last updated at",
@@ -106,8 +122,8 @@
       "precision": "STREET",
       "zoomLevel": 73
     },
-    "latitude": -46.94,
-    "longitude": 158.29,
+    "latitude": -47.92,
+    "longitude": 155.7,
     "detailFetched": true,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

@@ -45,6 +45,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bizquest-scraper/run-sync
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
 | `sessionJarSeed` | string | Broker session jar seed (operators) |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -64,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bizquest-scraper?ut
 | `image` | string |
 | `images` | list |
 | `askingPrice` | integer |
-| `cashFlow` | integer |
+| `cashFlow` | null |
 | `ebitda` | null |
 | `leaseRateDuration` | integer |
 | `leaseRatePerSquareFoot` | null |

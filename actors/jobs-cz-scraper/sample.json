@@ -2,14 +2,15 @@
   {
     "type": "job",
     "source": "jobs.cz",
-    "jobId": "6488181164",
+    "jobId": "8061240874",
     "jobUrl": "https://www.jobs.cz/example/13407",
     "title": "Example title",
     "companyName": "Example company name",
-    "companyLogo": null,
+    "companyLogo": "https://my.teamio.com/example/16230.jpg",
     "location": "Example location",
     "country": "Example country",
     "arrangementTags": [
+      "Example arrangement tags",
       "Example arrangement tags"
     ],
     "arrangement": "remote",
@@ -17,32 +18,6 @@
     "status": "Example status",
     "teaser": null,
     "detailSource": null,
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "coordinates": {
-      "latitude": 46.35,
-      "longitude": 14.08
-    }
-  },
-  {
-    "type": "job",
-    "source": "jobs.cz",
-    "jobId": "9407740002",
-    "jobUrl": "https://www.jobs.cz/example/2781",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "companyName": "Example company name",
-    "companyLogo": "https://my.teamio.com/example/75462.jpg",
-    "location": "Example location",
-    "country": "Example country",
-    "arrangementTags": [],
-    "arrangement": null,
-    "remote": false,
-    "status": "Example status",
-    "teaser": null,
-    "detailSource": null,
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "coordinates": {
-      "latitude": 36.4,
-      "longitude": 12.79
-    }
+    "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

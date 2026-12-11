@@ -47,6 +47,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~gap-us-shopping-scraper/r
 | `watchStock` | boolean | Count stock changes (incremental mode  |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -68,9 +74,9 @@ Full details on the [scraper page](https://apify.com/abotapi/gap-us-shopping-scr
 | `currency` | string |
 | `price` | integer |
 | `priceMax` | float |
-| `regularPrice` | float |
+| `regularPrice` | integer |
 | `discountPercent` | integer |
-| `discountAmount` | float |
+| `discountAmount` | integer |
 | `onSale` | boolean |
 | `priceType` | string |
 | `rating` | float |
@@ -83,7 +89,6 @@ Full details on the [scraper page](https://apify.com/abotapi/gap-us-shopping-scr
 | `excludedFromPromotion` | boolean |
 | `productType` | string |
 | `promoFlags` | list |
-| `badges` | list |
 | `imageUrl` | string |
 | `sourceLabel` | string |
 | `position` | integer |

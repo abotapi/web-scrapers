@@ -45,52 +45,5 @@
     "orientation": "Example orientation",
     "constructionYear": 6292,
     "heating": "Example heating"
-  },
-  {
-    "id": "998220224",
-    "url": "https://www.idealista.com/example/52043",
-    "market": "ES",
-    "operation": "sale",
-    "title": "Example title",
-    "propertyType": "house",
-    "price": 3819704,
-    "priceText": "Example price text",
-    "previousPrice": 7213512,
-    "priceDropped": true,
-    "currency": "EUR",
-    "size": 654,
-    "rooms": 3,
-    "bathrooms": 4,
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "thumbnail": "https://img4.idealista.com/example/2958.jpg",
-    "photoCount": 61,
-    "isBranded": true,
-    "isProfessionalAd": true,
-    "hasVideo": true,
-    "has3DTour": true,
-    "hasFloorPlan": true,
-    "hasHomeStaging": true,
-    "tags": [
-      "Lujo"
-    ],
-    "source": "Example source",
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "address": "Example address",
-    "neighborhood": "Example neighborhood",
-    "city": "Madrid",
-    "pricePerM2": 9712,
-    "energyConsumptionRating": "Example energy consumption rating",
-    "reference": "pv6308",
-    "features": [
-      "Example features",
-      "Example features"
-    ],
-    "hasTerrace": true,
-    "hasGarage": true,
-    "hasStorage": true,
-    "hasGarden": true,
-    "hasPool": true,
-    "hasAC": true,
-    "condition": "Example condition"
   }
 ]

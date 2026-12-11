@@ -2,7 +2,7 @@
   {
     "kind": "event",
     "recordId": "id18077924",
-    "eventId": "526467067",
+    "eventId": "427223099",
     "url": "https://www.viagogo.com/example/42331",
     "title": "Example title",
     "dayOfWeek": "Example day of week",
@@ -15,15 +15,16 @@
     "isTbd": false,
     "isMultidayEvent": false,
     "isParkingEvent": false,
+    "venueTimeZoneOffsetHours": -5,
     "eventState": 2,
-    "hasListings": false,
+    "hasListings": true,
     "allowPublicPurchase": true,
     "isUnderHundred": false,
     "venueId": 48944,
     "venueName": "Example venue name",
-    "venueCity": "Birmingham",
+    "venueCity": "Dallas",
     "venueLocation": "Example venue location",
-    "countryCode": "GB",
+    "countryCode": "US",
     "countryName": "Example country name",
     "searchKeyword": "Example search keyword",
     "raw": {
@@ -44,13 +45,15 @@
       "venueName": "Example venue name",
       "allowPublicPurchase": true,
       "formattedVenueLocation": "Example formatted venue location",
-      "countryCode": "GB",
-      "hasActiveListings": false,
-      "venueCity": "Birmingham",
+      "countryCode": "US",
+      "hasActiveListings": true,
+      "venueCity": "Dallas",
+      "venueStateProvince": "TX",
       "isParkingEvent": false,
       "countryName": "Example country name",
       "eventMetadata": {
         "common": {
+          "venueTimeZoneOffset": "-24336525",
           "eventStartDateTime": 8839682435643
         }
       },
@@ -60,7 +63,6 @@
     "formattedDateWithoutYear": "Example formatted date without year",
     "notificationSignupLinkMessage": {
       "message": "Example message",
-      "disclaimer": "Example disclaimer: mock text standing in for the real value. Same field and type, made-up content.",
       "hasValue": true,
       "featureTrackingKey": ""
     },
@@ -69,19 +71,13 @@
       "hasValue": true,
       "featureTrackingKey": "id91884695"
     },
-    "notificationModalContent": {
-      "hasValue": true,
-      "eventGridItemMessage": "Example event grid item message",
-      "notificationModalFormContent": "Example notification modal form content",
-      "notificationModalConfirmationContent": "Example notification modal confirmation content",
-      "featureTrackingKey": "id91884695"
-    },
     "isFavorite": false,
     "aggregateFavorites": 0,
-    "userDistanceFromVenue": "3135827.4857",
+    "userDistanceFromVenue": "6721679.5642",
     "isRefetchedGlobalEvent": false,
     "eventMetadata": {
       "common": {
+        "venueTimeZoneOffset": "-24336525",
         "eventStartDateTime": 8839682435643
       }
     }

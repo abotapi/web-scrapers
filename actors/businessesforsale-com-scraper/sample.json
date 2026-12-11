@@ -20,14 +20,14 @@
     "priceCurrency": "AUD",
     "businessFunction": null,
     "revenueDisplay": "Example revenue display",
-    "revenueValue": 8604531,
+    "revenueValue": null,
     "cashFlowDisplay": "Example cash flow display",
-    "cashFlowValue": 953320,
+    "cashFlowValue": null,
     "tenure": null,
     "sizeSqFt": null,
-    "tradingHours": "Example trading hours: mock text standing in for the real value. Same field and type, made-up content.",
-    "employees": "Example employees",
-    "yearsEstablished": "8684",
+    "tradingHours": "Example trading hours",
+    "employees": null,
+    "yearsEstablished": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "categories": [
       {
@@ -50,9 +50,7 @@
       "Net Profit": "Example net  profit",
       "Location": "Example location: mock text standing in for the real value. Same field and type, made-up content.",
       "Expansion Potential": "Example expansion  potential: mock text standing in for the real value. Same field and type, made-up content.",
-      "Trading hours": "Example trading hours: mock text standing in for the real value. Same field and type, made-up content.",
-      "Employees": "Example employees",
-      "Years established": "4422"
+      "Trading hours": "Example trading hours"
     },
     "seller": null,
     "thumbnail": "https://www.businessesforsale.com/example/58278.jpg",

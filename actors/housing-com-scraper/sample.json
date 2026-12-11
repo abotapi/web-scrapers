@@ -1,6 +1,6 @@
 [
   {
-    "listingId": "404692",
+    "listingId": "058836",
     "title": "Example title",
     "subtitle": "Example subtitle",
     "address": "Example address",
@@ -8,12 +8,12 @@
     "price_display": "Example price_display",
     "price_values": [
       45752214,
-      895167512
+      85167512
     ],
     "currency": "INR",
-    "area_value": 2946,
+    "area_value": 246,
     "area_unit": "sq.ft",
-    "latitude": 18.95,
+    "latitude": 18.94,
     "longitude": 76.46,
     "features": [
       "Example features",
@@ -21,12 +21,12 @@
     ],
     "bhk_configs": [
       {
-        "id": "2462211",
+        "id": "7760014",
         "price_display": "Example price_display",
         "label": "Example label"
       },
       {
-        "id": "9417622",
+        "id": "5665800",
         "price_display": "Example price_display",
         "label": "Example label"
       }
@@ -44,7 +44,7 @@
     ],
     "images": [
       "https://is1-2.housingcdn.com/example/41460.jpg",
-      "https://is1-2.housingcdn.com/example/39750.jpg"
+      "https://is1-3.housingcdn.com/example/39750.jpg"
     ],
     "image_count": 23,
     "url": "https://housing.com/example/95874",
@@ -54,14 +54,33 @@
     "updatedAt": "2026-01-15T10:00:00Z",
     "isMostContacted": true,
     "projectName": "Example project name",
-    "projectId": "138162",
-    "city": "Mumbai",
-    "cityId": "id60910169",
-    "locality": "andheri_west",
-    "transactionType": "buy",
-    "isReraVerified": true,
-    "coverImageUrl": "https://is1-2.housingcdn.com/example/62495.jpg",
-    "pricePerArea": "Example price per area",
-    "configurations": "Example configurations"
+    "projectId": "150564",
+    "builderName": "Example builder name",
+    "launchDate": "Example launch date",
+    "totalImages": 99,
+    "saleTag": "Example sale tag",
+    "isUnderConstruction": true,
+    "isMyGateCertified": false,
+    "primarySellerName": "Example primary seller name",
+    "primarySellerType": "Example primary seller type",
+    "primarySellerDesignation": "Example primary seller designation",
+    "sellerPhone": "+1 555 0100",
+    "nearbyPlaces": [
+      {
+        "type": "school",
+        "name": "Example name",
+        "distanceKm": 1.29,
+        "travelDistanceKm": null,
+        "durationMin": null
+      },
+      {
+        "type": "bus_station",
+        "name": "Example name",
+        "distanceKm": 0.37,
+        "travelDistanceKm": 0.98,
+        "durationMin": 7
+      }
+    ],
+    "city": "Mumbai"
   }
 ]

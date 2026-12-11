@@ -15,6 +15,7 @@ run = client.actor("abotapi/bet365-odds-scraper").call(
         "mode": "live",
         "sport": "soccer",
         "region": "GB",
+        "oddsFormat": "decimal",
         "maxItems": 10,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"},
     },

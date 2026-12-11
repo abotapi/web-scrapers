@@ -55,12 +55,12 @@ Full details on the [scraper page](https://apify.com/abotapi/kohls-com-scraper?u
 | `priceLabel` | null |
 | `price` | float |
 | `priceMax` | float |
-| `wasPrice` | integer |
+| `wasPrice` | float |
 | `wasPriceMax` | null |
 | `discountPercent` | integer |
 | `currency` | string |
 | `imageUrl` | string |
-| `rating` | float |
+| `rating` | integer |
 | `reviewsCount` | integer |
 | `badges` | list |
 | `colors` | list |

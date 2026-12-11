@@ -69,8 +69,8 @@ Full details on the [scraper page](https://apify.com/abotapi/askul-scraper?utm_s
 | `images` | list |
 | `priceTaxIncl` | integer |
 | `priceTaxExcl` | integer |
-| `unitPrice` | null |
-| `unitPriceLabel` | null |
+| `unitPrice` | float |
+| `unitPriceLabel` | string |
 | `currency` | string |
 | `salesUnit` | string |
 | `ratingValue` | float |

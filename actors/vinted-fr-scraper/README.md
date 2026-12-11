@@ -1,8 +1,8 @@
-# Vinted France Scraper
+# CellphoneS Scraper
 
-Scrape Vinted.fr second-hand fashion listings by keyword, brand, price, condition, sort filters or URL. Extract titles, brands, prices, sizes, conditions, photos and seller ratings. Supports item and seller URLs, plus full seller feedback and review history.
+Scrape CellphoneS (cellphones.com.vn) electronics by keyword or URL. Filter by province, category, brand and price. Extract product names, tiered prices, stock, promotions, ratings, descriptions, image galleries and full specifications.
 
-**[Open Vinted France Scraper on Apify](https://apify.com/abotapi/vinted-fr-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open CellphoneS Scraper on Apify](https://apify.com/abotapi/vinted-fr-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~vinted-fr-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["nike"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "queries": ["iphone 16"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": false}}'
 ```
 
 ## Inputs
@@ -26,20 +26,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~vinted-fr-scraper/run-syn
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `queries` | array | Search keywords |
-| `categoryId` | string | Category (optional) |
-| `brandId` | string | Brand (optional) |
-| `conditions` | array | Condition (optional) |
-| `brandIds` | array | Brands, several (optional) |
-| `colorIds` | array | Colour ids (optional) |
-| `sizeIds` | array | Size ids (optional) |
-| `minPrice` | integer | Minimum price (EUR) |
-| `maxPrice` | integer | Maximum price (EUR) |
-| `sortBy` | string | Sort order |
-| `urls` | array | URLs to scrape |
-| `sellers` | array | Sellers |
-| `fetchDetails` | boolean | Fetch item detail |
+| `province` | integer | Province ID (optional) |
+| `categoryIds` | array | Category IDs (optional) |
+| `manufacturerIds` | array | Manufacturer IDs (optional) |
+| `minPrice` | integer | Minimum price (VND) |
+| `maxPrice` | integer | Maximum price (VND) |
+| `sortBy` | string | Sort |
+| `inStockOnly` | boolean | In-stock items only |
+| `urls` | array | Product links |
+| `fetchDetails` | boolean | Fetch item detail (description, specs, |
 | `maxPages` | integer | Max pages per search |
-| `maxItems` | integer | Max items total |
+| `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
 
 `*` required
@@ -52,46 +49,46 @@ Full details on the [scraper page](https://apify.com/abotapi/vinted-fr-scraper?u
 
 | Field | Type |
 | --- | --- |
-| `itemId` | string |
-| `title` | string |
+| `kind` | string |
+| `recordType` | string |
+| `productId` | integer |
+| `sku` | string |
+| `name` | string |
+| `productCondition` | string |
 | `url` | string |
-| `path` | string |
-| `brandTitle` | string |
-| `priceAmount` | integer |
+| `urlPath` | string |
+| `price` | integer |
+| `originalPrice` | null |
 | `currency` | string |
-| `isVisible` | null |
-| `promoted` | boolean |
-| `photos` | list |
-| `photoCount` | integer |
-| `image` | string |
-| `favouriteCount` | integer |
-| `viewCount` | null |
-| `isClosed` | null |
-| `isHeavyBulky` | null |
-| `itemClosingAction` | null |
-| `serviceFee` | float |
-| `totalPrice` | float |
-| `sellerId` | string |
-| `sellerPhoto` | null |
-| `isBusinessSeller` | boolean |
-| `sellerUrl` | string |
-| `seller` | object |
+| `stockAvailable` | integer |
+| `thumbnail` | string |
+| `viewCount` | integer |
+| `promotionInformation` | string |
+| `deliveryBadge` | object |
+| `sticker` | object |
+| `defaultBundleDiscount` | null |
+| `provinceId` | integer |
+| `searchKeyword` | string |
+| `position` | integer |
+| `flashSaleTypes` | list |
+| `isParent` | null |
+| `rootPrice` | integer |
+| `smemPrice` | integer |
+| `snewPrice` | integer |
+| `specialPrice` | integer |
+| `svipPrice` | integer |
+| `categoryBreadcrumbs` | list |
+| `categoryName` | string |
 | `scrapedAt` | string |
+| `manufacturer` | string |
+| `urlKey` | string |
+| `attributes` | object |
+| `stock` | integer |
+| `variants` | list |
 | `description` | string |
-| `mainImage` | string |
-| `conditionSchema` | string |
-| `categoryPath` | string |
-| `category` | string |
-| `colors` | list |
-| `color` | string |
-| `condition` | string |
-| `catalogId` | string |
-| `categoryId` | string |
-| `isReserved` | boolean |
-| `isHidden` | boolean |
-| `instantBuy` | boolean |
-| `canBuy` | boolean |
-| `brand` | object |
+| `brand` | string |
+| `mpn` | string |
+| `imageUrls` | list |
 
 ---
 

@@ -1,12 +1,12 @@
 [
   {
-    "id": "u0q79b9rqodtbcgotlvc",
+    "id": "lgat8b6rbhtgf0u0pgl8",
     "title": "Example title",
     "price": "Example price",
     "price_numeric": 2372083,
     "currency": "GBP",
     "bedrooms": 2,
-    "property_type": "Flat",
+    "bathrooms": 5,
     "price_per_sqft": "Example price_per_sqft",
     "tags": [
       "Undo"
@@ -18,26 +18,23 @@
     "image_count": 89,
     "url": "https://jitty.com/example/66643",
     "address": "Example address",
-    "latitude": 45.31,
-    "longitude": -0.19,
+    "latitude": 45.37,
+    "longitude": -0.2,
     "location_source": "detail_page",
     "area_sqft": 6828,
-    "ownership": "Example ownership",
-    "property_type_detail": "Flat",
-    "council_tax_band": "Example council_tax_band",
-    "lease_years_remaining": 44,
     "features": [
       "Example features",
       "Example features"
     ]
   },
   {
-    "id": "z4cigxlu2eay69afwihs",
+    "id": "4ftxavlslrbumjtwqdlc",
     "title": "Example title",
     "price": "Example price",
-    "price_numeric": 584164,
+    "price_numeric": 9584164,
     "currency": "GBP",
     "bedrooms": 6,
+    "bathrooms": 8,
     "property_type": "Flat",
     "price_per_sqft": "Example price_per_sqft",
     "tags": [
@@ -47,20 +44,13 @@
       "https://jitty-cdn.com/example/19213.jpg",
       "https://jitty-cdn.com/example/29077.jpg"
     ],
-    "image_count": 4,
+    "image_count": 22,
     "url": "https://jitty.com/example/61158",
     "address": "Example address",
-    "latitude": 53.65,
+    "latitude": 53.59,
     "longitude": -0.19,
     "location_source": "detail_page",
-    "area_sqft": 883,
-    "ownership": "Example ownership",
-    "property_type_detail": "Flat",
-    "council_tax_band": "Example council_tax_band",
-    "epc_current_score": 36,
-    "epc_current_rating": "Example epc_current_rating",
-    "epc_potential_score": 95,
-    "epc_potential_rating": "Example epc_potential_rating",
+    "area_sqft": 2683,
     "features": [
       "Example features",
       "Example features"

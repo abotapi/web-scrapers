@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hijobs-net-jobs-scraper/r
 | `maxItems` | integer | Max jobs (total, default 20, 0  hard c |
 | `maxPages` | integer | Max result pages per search (0  hard c |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -59,8 +65,8 @@ Full details on the [scraper page](https://apify.com/abotapi/hijobs-net-jobs-scr
 | `jobUrl` | string |
 | `scrapedAt` | string |
 | `title` | string |
-| `description` | string |
-| `descriptionText` | string |
+| `description` | null |
+| `descriptionText` | null |
 | `descriptionTeaser` | string |
 | `postedDate` | string |
 | `postedFriendly` | string |
@@ -70,23 +76,23 @@ Full details on the [scraper page](https://apify.com/abotapi/hijobs-net-jobs-scr
 | `recruiterType` | string |
 | `recruiterSlug` | string |
 | `companyLogo` | string |
-| `companyWebsite` | string |
-| `companyDomain` | string |
-| `contactName` | string |
-| `employer` | object |
+| `companyWebsite` | null |
+| `companyDomain` | null |
+| `contactName` | null |
+| `employer` | null |
 | `location` | string |
 | `city` | null |
 | `country` | null |
 | `remote` | boolean |
-| `latitude` | float |
-| `longitude` | float |
+| `latitude` | null |
+| `longitude` | null |
 | `salary` | object |
-| `salaryRaw` | string |
-| `salaryMin` | float |
-| `salaryMax` | float |
+| `salaryRaw` | null |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
 | `categories` | list |
-| `sector` | null |
-| `specialism` | null |
+| `sector` | string |
+| `specialism` | string |
 | `employmentTypes` | list |
 | `contractType` | string |
 | `hours` | string |

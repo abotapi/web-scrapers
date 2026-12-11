@@ -43,17 +43,17 @@ Full details on the [scraper page](https://apify.com/abotapi/globo-ge?utm_source
 
 | Field | Type |
 | --- | --- |
-| `recordType` | string |
 | `id` | string |
 | `url` | string |
 | `title` | string |
-| `author` | string |
-| `fullText` | string |
-| `textLength` | integer |
+| `summary` | string |
 | `publishedAt` | string |
 | `modifiedAt` | string |
-| `imageUrl` | string |
-| `sections` | list |
+| `species` | string |
+| `source` | string |
+| `recordType` | string |
+| `thumbnailUrl` | string |
+| `durationSeconds` | integer |
 
 ---
 

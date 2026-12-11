@@ -1,7 +1,7 @@
 [
   {
     "recordType": "title",
-    "id": "9371679023952232710",
+    "id": "8098154449128560757",
     "slug": "Example slug",
     "title": "Example title",
     "titleRaw": "Example title raw",
@@ -13,20 +13,20 @@
     "genres": [
       {
         "name": "Example name",
-        "id": "5795943987793041460"
+        "id": "9029722267078580977"
       },
       {
         "name": "Example name",
-        "id": "7852172476695175879"
+        "id": "5624787670151631147"
       }
     ],
     "genreIds": [
-      "5572515206263740609",
-      "1620909720249970957"
+      "7178199823192194384",
+      "3736279790221171488"
     ],
     "episodes": 46,
     "language": "en",
-    "libraryId": "7647278547798899719",
+    "libraryId": "5416940920939984642",
     "isDelisted": false,
     "releaseDate": null,
     "mode": "CATALOG",
@@ -36,14 +36,49 @@
     "likes": 2001,
     "follows": 3994,
     "detailFetched": true,
-    "reviews": [
+    "resultsReturned": 1,
+    "platform": "NetShort",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "changeType": "NEW"
+  },
+  {
+    "recordType": "title",
+    "id": "7854570681243428579",
+    "slug": "Example slug",
+    "title": "Example title",
+    "titleRaw": "Example title raw",
+    "isDubbed": false,
+    "url": "https://netshort.com/example/66558",
+    "fullEpisodesUrl": "https://netshort.com/example/20520",
+    "cover": "https://awscover.netshort.com/example/32042.jpg",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "genres": [
       {
-        "reviewTitle": "Example review title",
-        "reviewContent": "Example review content: mock text standing in for the real value. Same field and type, made-up content."
+        "name": "Example name",
+        "id": "8139829948906150782"
+      },
+      {
+        "name": "Example name",
+        "id": "3807372029745186432"
       }
     ],
-    "reviewsFetched": true,
-    "resultsReturned": 1,
+    "genreIds": [
+      "0883722449920370287",
+      "2495553566041523823"
+    ],
+    "episodes": 28,
+    "language": "en",
+    "libraryId": "0093245124689891909",
+    "isDelisted": false,
+    "releaseDate": null,
+    "mode": "CATALOG",
+    "extractionPath": "Example extraction path",
+    "likesDisplay": "Example likes display",
+    "followsDisplay": "Example follows display",
+    "likes": 8049,
+    "follows": 2085,
+    "detailFetched": true,
+    "resultsReturned": 7,
     "platform": "NetShort",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "changeType": "NEW"

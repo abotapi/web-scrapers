@@ -37,6 +37,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~justia-lawyer-scraper/run
 | `maxPages` | integer | Max pages per list |
 | `maxItems` | integer | Max results |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -62,32 +68,8 @@ Full details on the [scraper page](https://apify.com/abotapi/justia-lawyer-scrap
 | `profileImage` | string |
 | `servingLocationText` | null |
 | `scrapedAt` | string |
-| `jobTitle` | string |
-| `jobTitles` | list |
-| `yearsOfExperience` | integer |
-| `headerFacts` | list |
-| `primaryPhone` | string |
-| `emailContactUrl` | string |
-| `vcardUrl` | string |
-| `badges` | list |
-| `claimedProfile` | boolean |
-| `offersVideoConferencing` | boolean |
-| `connectPro` | boolean |
-| `liiPlatinum` | boolean |
-| `hasSocialMedia` | boolean |
-| `biography` | string |
-| `practiceAreas` | null |
-| `additionalPracticeAreas` | null |
-| `videoConferencing` | null |
-| `fees` | list |
-| `contingentFees` | boolean |
-| `jurisdictions` | list |
-| `languages` | list |
-| `experience` | list |
-| `education` | list |
-| `awards` | list |
-| `associations` | list |
-| `speakingEngagements` | list |
+| `metadata` | object |
+| `sourceUrl` | string |
 
 ---
 

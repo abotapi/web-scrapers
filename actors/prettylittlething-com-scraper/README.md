@@ -53,6 +53,52 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi-labs~prettylittlething-co
 
 Full details on the [scraper page](https://apify.com/abotapi-labs/prettylittlething-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo).
 
+## Sample output
+
+[`sample.json`](sample.json) is **mock data**: the same fields and types as real output, with made-up values.
+
+| Field | Type |
+| --- | --- |
+| `objectID` | string |
+| `productKey` | string |
+| `slug` | string |
+| `url` | string |
+| `name` | string |
+| `description` | string |
+| `descriptionText` | string |
+| `brand` | string |
+| `collection` | string |
+| `department` | string |
+| `classification` | string |
+| `categoryTaxonomy` | string |
+| `styleTaxonomy` | string |
+| `productType` | string |
+| `gender` | string |
+| `season` | string |
+| `occasion` | list |
+| `length` | string |
+| `sleeveLength` | string |
+| `fabrication` | string |
+| `design` | null |
+| `detail` | null |
+| `detailsAndCare` | string |
+| `breadcrumbs` | list |
+| `categoryNames` | list |
+| `categorySlugs` | list |
+| `price` | integer |
+| `wasPrice` | integer |
+| `discountPercentage` | integer |
+| `discountBands` | list |
+| `priceBands` | list |
+| `hasTalonDiscount` | boolean |
+| `currency` | string |
+| `market` | string |
+| `priceVariants` | list |
+| `pricesBySize` | list |
+| `sizeOffers` | list |
+| `isOnStock` | boolean |
+| `availableQuantity` | integer |
+| `sizes` | list |
 
 ---
 

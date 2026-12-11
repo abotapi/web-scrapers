@@ -34,6 +34,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~netshort-scraper/run-sync
 | `fetchReviews` | boolean | Fetch reviews |
 | `maxReviews` | integer | Max reviews per series |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -69,8 +75,6 @@ Full details on the [scraper page](https://apify.com/abotapi/netshort-scraper?ut
 | `likes` | integer |
 | `follows` | integer |
 | `detailFetched` | boolean |
-| `reviews` | list |
-| `reviewsFetched` | boolean |
 | `resultsReturned` | integer |
 | `platform` | string |
 | `scrapedAt` | string |

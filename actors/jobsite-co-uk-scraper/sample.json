@@ -32,21 +32,21 @@
     "jobId": 553203426,
     "harmonisedId": "id21427487",
     "jobUrl": "https://www.jobsite.co.uk/example/69394",
-    "sourceSite": "Totaljobs.com",
+    "sourceSite": "Caterer.com",
     "title": "Example title",
     "datePosted": "2026-01-15T10:00:00Z",
     "publishFromDate": "2026-01-15T10:00:00Z",
     "publishToDate": "2026-01-15T10:00:00Z",
     "employer": {
-      "id": 7864956,
+      "id": 664956,
       "name": "Example name",
       "url": "https://www.jobsite.co.uk/example/67856",
-      "logoUrl": "https://www.totaljobs.com/example/48977.jpg",
+      "logoUrl": "https://www.caterer.com/example/48977.jpg",
       "isAnonymous": false
     },
     "location": {
       "text": "Example text",
-      "postalCode": "",
+      "postalCode": "Example postal code",
       "locality": null,
       "region": null,
       "country": null,
@@ -56,9 +56,9 @@
     },
     "salary": {
       "rawText": "Example raw text",
-      "min": null,
-      "max": null,
-      "currency": null,
+      "min": 13.7,
+      "max": 10.11,
+      "currency": "GBP",
       "period": null
     },
     "workFromHome": null,
@@ -86,6 +86,96 @@
     "jobLocationType": null,
     "applicantLocationRequirements": null,
     "externalId": "id12493660",
+    "contractType": null,
+    "workType": null
+  },
+  {
+    "rowType": "job",
+    "sourceSearchUrl": "https://www.jobsite.co.uk/example/56246",
+    "detailStatus": "listingOnly",
+    "apply": {
+      "url": null,
+      "type": null,
+      "isDirect": null
+    },
+    "details": {
+      "descriptionHtml": null,
+      "descriptionText": null,
+      "employmentType": null,
+      "industry": null,
+      "jobLocationType": null,
+      "applicantLocationRequirements": null,
+      "companyProfile": null
+    },
+    "contacts": {
+      "emails": [],
+      "phones": [],
+      "evidence": []
+    },
+    "source": {
+      "searchUrl": "https://www.jobsite.co.uk/example/35428",
+      "keyword": null,
+      "location": "london",
+      "page": 3,
+      "rank": 9
+    },
+    "jobId": 629395544,
+    "harmonisedId": "id23052967",
+    "jobUrl": "https://www.jobsite.co.uk/example/28233",
+    "sourceSite": "Totaljobs.com",
+    "title": "Example title",
+    "datePosted": "2026-01-15T10:00:00Z",
+    "publishFromDate": "2026-01-15T10:00:00Z",
+    "publishToDate": "2026-01-15T10:00:00Z",
+    "employer": {
+      "id": 7309871,
+      "name": "Example name",
+      "url": "https://www.jobsite.co.uk/example/55978",
+      "logoUrl": "https://www.totaljobs.com/example/86062.jpg",
+      "isAnonymous": false
+    },
+    "location": {
+      "text": "Example text",
+      "postalCode": "Example postal code",
+      "locality": null,
+      "region": null,
+      "country": null,
+      "latitude": null,
+      "longitude": null,
+      "streetAddress": null
+    },
+    "salary": {
+      "rawText": "Example raw text",
+      "min": null,
+      "max": null,
+      "currency": null,
+      "period": null
+    },
+    "workFromHome": null,
+    "skills": [],
+    "textSnippet": "Example text snippet: mock text standing in for the real value. Same field and type, made-up content.",
+    "crossPostedCount": 9,
+    "isSponsored": false,
+    "isHighlighted": false,
+    "isTopJob": false,
+    "isTrafficFromPartner": false,
+    "partnership": {
+      "isBackfilled": true,
+      "isCrossPosted": false,
+      "isPartnershipJob": false,
+      "sourceSiteFriendlyName": "Example source site friendly name"
+    },
+    "travelTime": null,
+    "description": null,
+    "descriptionText": null,
+    "validThrough": null,
+    "employmentType": null,
+    "industry": null,
+    "directApply": null,
+    "applyType": null,
+    "jobLocationType": null,
+    "applicantLocationRequirements": null,
+    "externalId": "id89912790",
     "contractType": null,
     "workType": null
   }

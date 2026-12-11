@@ -1,32 +1,33 @@
 [
   {
-    "productCode": "091348703",
-    "sku": "519035867",
-    "mpn": "ep2-26246",
-    "modelNumber": "ep7-52353",
+    "productCode": "490658031",
+    "sku": "524690930",
+    "mpn": "oled93c81la",
+    "modelNumber": "oled79c44la",
     "barCode": [
-      "787535582995"
+      "3066213566699",
+      "0073317499667"
     ],
-    "gtin": "275341119497",
+    "gtin": "8246811249127",
     "url": "https://www.extra.com/example/52497",
     "urlEn": "https://www.extra.com/example/10165",
     "urlAr": "https://www.extra.com/example/92499",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "nameEn": "Example name en: mock text standing in for the real value. Same field and type, made-up content.",
-    "nameAr": "Example name ar: mock text standing in for the real value. Same field and type, made-up content.",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "summaryEn": "Example summary en: mock text standing in for the real value. Same field and type, made-up content.",
-    "summaryAr": "Example summary ar: mock text standing in for the real value. Same field and type, made-up content.",
+    "name": "Example name",
+    "nameEn": "Example name en",
+    "nameAr": "Example name ar",
+    "title": "Example title",
+    "summaryEn": "Example summary en",
+    "summaryAr": "Example summary ar",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "MICROSOFT",
-    "brandEn": "MICROSOFT",
+    "brand": "LG",
+    "brandEn": "LG",
     "brandAr": "Example brand ar",
     "categoryPath": [
       "Example category path",
       "Example category path"
     ],
     "categoryEn": [
-      "Computer"
+      "Electronics"
     ],
     "categoryAr": [
       "Example category ar"
@@ -52,75 +53,10 @@
       "https://media.extra.com/example/63399.jpg"
     ],
     "price": 2244,
-    "wasPrice": 5969,
+    "wasPrice": 14969,
     "currency": "SAR",
-    "discountPercentage": 13.74,
-    "installmentAmount": 725.47,
-    "cashbackValue": null,
-    "availability": "Example availability",
-    "inStockFlag": true,
-    "inStockCities": null,
-    "cfsAvailableCities": null,
-    "comingSoon": false,
-    "preorder": false
-  },
-  {
-    "productCode": "714869983",
-    "sku": "438314330",
-    "mpn": "dt8b9ea",
-    "modelNumber": "dt0b3ea",
-    "barCode": [
-      "370171374030"
-    ],
-    "gtin": "660928713835",
-    "url": "https://www.extra.com/example/59153",
-    "urlEn": "https://www.extra.com/example/53515",
-    "urlAr": "https://www.extra.com/example/5828",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "nameEn": "Example name en: mock text standing in for the real value. Same field and type, made-up content.",
-    "nameAr": "Example name ar: mock text standing in for the real value. Same field and type, made-up content.",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "summaryEn": "Example summary en: mock text standing in for the real value. Same field and type, made-up content.",
-    "summaryAr": "Example summary ar: mock text standing in for the real value. Same field and type, made-up content.",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "HP",
-    "brandEn": "HP",
-    "brandAr": "Example brand ar",
-    "categoryPath": [
-      "Example category path",
-      "Example category path"
-    ],
-    "categoryEn": [
-      "Computer"
-    ],
-    "categoryAr": [
-      "Example category ar"
-    ],
-    "familyEn": "Example family en",
-    "subFamilyEn": "Example sub family en",
-    "breadcrumb": [
-      {
-        "name": "Example name",
-        "url": "https://www.extra.com/example/59153"
-      },
-      {
-        "name": "Example name",
-        "url": "https://www.extra.com/example/97305"
-      }
-    ],
-    "image": "https://media.extra.com/example/35960.jpg",
-    "imageUrl": [
-      "https://media.extra.com/example/77687.jpg"
-    ],
-    "imageGallery": [
-      "https://media.extra.com/example/28995.jpg",
-      "https://media.extra.com/example/23333.jpg"
-    ],
-    "price": 5403,
-    "wasPrice": 6585,
-    "currency": "SAR",
-    "discountPercentage": 25.12,
-    "installmentAmount": 257.32,
+    "discountPercentage": 42.5,
+    "installmentAmount": 564.95,
     "cashbackValue": null,
     "availability": "Example availability",
     "inStockFlag": true,
@@ -128,10 +64,7 @@
       "Example in stock cities",
       "Example in stock cities"
     ],
-    "cfsAvailableCities": [
-      "Example cfs available cities",
-      "Example cfs available cities"
-    ],
+    "cfsAvailableCities": null,
     "comingSoon": false,
     "preorder": false
   }

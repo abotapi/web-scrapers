@@ -1,9 +1,9 @@
 [
   {
     "id": 18030952,
-    "code": "31138-29472189",
+    "code": "79134-19717931",
     "name": "Example name",
-    "jobUrl": "https://saudeamericascorp.gupy.io/example/54458",
+    "jobUrl": "https://pwscloud.gupy.io/example/54458",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionPlainText": "Example description plain text: mock text standing in for the real value. Same field and type, made-up content.",
     "prerequisites": null,
@@ -32,7 +32,7 @@
     "publishedAt": "2026-01-15T10:00:00Z",
     "publishedDate": "2026-01-15T10:00:00Z",
     "expiresAt": "2026-01-15T10:00:00Z",
-    "expireDays": 103,
+    "expireDays": 13,
     "registerEndDate": "2026-01-15T10:00:00Z",
     "applicationDeadline": "2026-01-15T10:00:00Z",
     "quickApply": null,

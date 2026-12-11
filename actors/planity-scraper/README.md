@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/planity-scraper?utm
 | `parent_place_id` | string |
 | `pl_status` | integer |
 | `_pl_status` | integer |
-| `campaign_sms_sender` | null |
+| `campaign_sms_sender` | string |
 | `has_availabilities` | integer |
 | `has_cm` | boolean |
 | `has_pos` | integer |

@@ -1,17 +1,17 @@
 [
   {
-    "productId": "8432961283606947388",
-    "title": "Example title",
+    "productId": "4640521387586306408",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://shop.tiktok.com/example/88621",
     "categoryPath": [
       "Example category path",
       "Example category path"
     ],
-    "price": 56,
+    "price": 15.22,
     "currency": "USD",
     "originalPrice": null,
     "discountPercent": null,
-    "soldCount": 0,
+    "soldCount": 2,
     "rating": null,
     "reviewCount": 0,
     "ratingHistogram": null,
@@ -20,39 +20,43 @@
       "https://p16-oec-general-useast5.ttcdn-us.com/example/91982.jpg"
     ],
     "shopName": "Example shop name",
-    "description": "Example description",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "variations": [
       {
         "name": "Example name",
         "options": [
+          "Example options",
           "Example options"
         ]
       },
       {
         "name": "Example name",
         "options": [
+          "Example options",
           "Example options"
         ]
       }
     ],
     "reviews": [],
     "searchMode": "search",
-    "shopId": "3572716331784241810",
+    "shopId": "3069588187174102860",
     "resultSource": "search",
-    "sellerProductCount": 6,
-    "id": "6890829221717380582",
-    "sold": 0,
+    "sellerRating": 8,
+    "sellerProductCount": 87,
+    "sellerFollowers": 18,
+    "id": "0592384231896279337",
+    "sold": 7,
     "available": true,
-    "final_price": 48,
-    "final_price_low": 68,
-    "final_price_high": 25,
+    "final_price": 13.81,
+    "initial_price_low": 38,
+    "initial_price_high": 89,
+    "final_price_low": 22.66,
+    "final_price_high": 20.35,
     "colors": [
-      "Example colors"
+      "Silver",
+      "Pink"
     ],
-    "sizes": [
-      "Example sizes"
-    ],
-    "shipping_fee": 5.25,
+    "shipping_fee": 0,
     "specifications": [
       {
         "name": "Example name",
@@ -68,11 +72,13 @@
     "domain": "shop.tiktok.com",
     "store_details": {
       "name": "Example name",
-      "id": "9077118552123904540",
+      "id": "2793246658734441069",
       "url": "https://shop.tiktok.com/example/88621",
-      "soldCount": 2,
-      "productCount": 2,
-      "reviewCount": 0,
+      "rating": 3,
+      "soldCount": 38,
+      "followers": 36,
+      "productCount": 38,
+      "reviewCount": 1,
       "region": "US"
     },
     "scrapedAt": "2026-01-15T10:00:00Z"

@@ -68,8 +68,8 @@ Full details on the [scraper page](https://apify.com/abotapi/nitori-net-jp-scrap
 | `price` | integer |
 | `priceFormatted` | string |
 | `currency` | string |
-| `priceMin` | integer |
-| `priceMax` | integer |
+| `priceMin` | null |
+| `priceMax` | null |
 | `onSale` | boolean |
 | `isOutlet` | boolean |
 | `taxExempt` | boolean |
@@ -92,8 +92,8 @@ Full details on the [scraper page](https://apify.com/abotapi/nitori-net-jp-scrap
 | `categoryName` | string |
 | `categoryUrl` | string |
 | `description` | string |
-| `shortDescription` | string |
-| `catchCopy` | string |
+| `shortDescription` | null |
+| `catchCopy` | null |
 | `specifications` | object |
 | `dimensions` | string |
 | `packingSize` | string |

@@ -1,16 +1,16 @@
 [
   {
-    "product_id": "8293823",
-    "sku": "ae342aa51ti",
+    "product_id": "4347138",
+    "sku": "pi305sa06typ",
     "name": "Example name",
-    "brand": "AERE",
-    "url": "https://www.theiconic.com.au/example/76350",
+    "brand": "Example brand",
+    "url": "https://www.theiconic.com.au/example/76350.jpg",
     "price": 92,
     "special_price": 67,
     "final_price": 37,
     "markdown_price": 52,
     "currency": "AUD",
-    "is_on_sale": false,
+    "is_on_sale": true,
     "price_range": {
       "min_price": 36,
       "max_price": 86,
@@ -28,13 +28,13 @@
     ],
     "color_name": "Example color_name",
     "color_hex": "Example color_hex",
-    "variants_count": 4,
+    "variants_count": 0,
     "variants_details": [
       {
-        "product_id": "0896740",
-        "sku": "ae448aa07qe",
+        "product_id": "4347138",
+        "sku": "pi305sa06typ",
         "name": "Example name",
-        "url": "https://www.theiconic.com.au/example/76350",
+        "url": "https://www.theiconic.com.au/example/76350.jpg",
         "image": "https://img1.theiconic.com.au/example/68151.jpg",
         "color_name": "Example color_name",
         "color_hex": "Example color_hex",
@@ -42,24 +42,10 @@
         "special_price": 67,
         "final_price": 37,
         "markdown_price": 52,
-        "is_on_sale": false
-      },
-      {
-        "product_id": "6187756",
-        "sku": "ae294aa90ti",
-        "name": "Example name",
-        "url": "https://www.theiconic.com.au/example/45366",
-        "image": "https://img1.theiconic.com.au/example/88823.jpg",
-        "color_name": "Example color_name",
-        "color_hex": "Example color_hex",
-        "price": 65,
-        "special_price": 65,
-        "final_price": 93,
-        "markdown_price": 37,
-        "is_on_sale": false
+        "is_on_sale": true
       }
     ],
-    "variants_message": "Example variants_message",
+    "variants_message": null,
     "sizes": [
       "Example sizes",
       "Example sizes"
@@ -69,8 +55,8 @@
       "Example size_universal"
     ],
     "size_code": [
-      "3",
-      "9"
+      "XS",
+      "S"
     ],
     "size_stock_status": [
       "in-stock",
@@ -81,15 +67,15 @@
       54
     ],
     "size_sku": [
-      "ae886aa63ti-86753704",
-      "ae127aa05ti-68036074"
+      "pi867sa94typ-7018156",
+      "pi046sa74typ-3719349"
     ],
     "size_details": [
       {
-        "sku": "ae997aa44ti-00435254",
+        "sku": "pi596sa68typ-8612524",
         "size": "Example size",
         "universal_size": "Example universal_size",
-        "size_code": "3",
+        "size_code": "XS",
         "price": 92,
         "list_price": 12,
         "special_price": 67,
@@ -100,10 +86,10 @@
         "is_sold_by_partner": false
       },
       {
-        "sku": "ae606aa54ti-34984227",
+        "sku": "pi879sa34typ-4580387",
         "size": "Example size",
         "universal_size": "Example universal_size",
-        "size_code": "9",
+        "size_code": "S",
         "price": 65,
         "list_price": 46,
         "special_price": 65,
@@ -132,8 +118,8 @@
       }
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "composition_material": "Example composition_material",
-    "fabric_material": "Example fabric_material",
+    "composition_material": null,
+    "fabric_material": null,
     "measurements": "Example measurements",
     "care_label": "Example care_label"
   }

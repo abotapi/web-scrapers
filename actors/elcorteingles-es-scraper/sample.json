@@ -96,12 +96,12 @@
     ],
     "promotional_actions": [
       {
-        "id": "575814165951",
+        "id": "655017109107",
         "start": "2026-01-15T10:00:00Z",
         "end": "2026-01-15T10:00:00Z",
         "texts": [
-          "https://www.elcorteingles.es/example/30202",
-          "Example texts: mock text standing in for the real value. Same field and type, made-up content."
+          "Example texts",
+          "Example texts"
         ]
       },
       {

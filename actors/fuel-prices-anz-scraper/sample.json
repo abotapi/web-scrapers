@@ -26,7 +26,7 @@
         "relevant": true
       },
       "U91": {
-        "price": 201.59,
+        "price": 207.24,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
@@ -69,7 +69,7 @@
     "postalCode": "1332",
     "latitude": -37.98,
     "longitude": 184.43,
-    "u91Price": 173.05,
+    "u91Price": 177.9,
     "e10Price": null,
     "u95Price": 167.91,
     "u98Price": null,

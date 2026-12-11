@@ -2,12 +2,12 @@
   {
     "productId": "id39596080",
     "title": "Example title",
-    "brand": "LACTEL",
+    "brand": "POUCE",
     "packSize": "Example pack size",
     "productUrl": "https://www.auchan.fr/example/35231",
-    "price": 13.17,
+    "price": 6.38,
     "currency": "EUR",
-    "unitPrice": 8,
+    "unitPrice": 1.1,
     "unitOfMeasure": "Example unit of measure",
     "wasPrice": null,
     "discountAmount": null,
@@ -19,7 +19,7 @@
     "deliveryChannel": "PICK_UP",
     "stock": 91,
     "priceValidUntil": "2026-01-15",
-    "averageRating": 4.55,
+    "averageRating": 4.46,
     "reviewCount": 142,
     "images": [
       "https://cdn.auchan.fr/example/3568.jpg"
@@ -37,7 +37,7 @@
     "url": "https://www.auchan.fr/example/58914",
     "imageUrl": "https://cdn.auchan.fr/example/10101.jpg",
     "inStock": true,
-    "rating": 3.63,
+    "rating": 3.55,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "reviewItems": []
   }

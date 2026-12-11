@@ -76,6 +76,10 @@ Full details on the [scraper page](https://apify.com/abotapi/castorama-fr-scrape
 | `images` | list |
 | `url` | string |
 | `image` | string |
+| `specifications` | list |
+| `description` | string |
+| `manuals` | list |
+| `manufacturerRaw` | object |
 | `searchMode` | string |
 | `name` | string |
 | `scrapedAt` | string |

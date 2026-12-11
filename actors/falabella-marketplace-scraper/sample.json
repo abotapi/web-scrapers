@@ -1,18 +1,18 @@
 [
   {
     "recordType": "product",
-    "id": "42376256",
-    "skuId": "76742645",
+    "id": "68116917",
+    "skuId": "09157843",
     "name": "Example name",
     "brand": "APPLE",
     "url": "https://www.falabella.com/example/13428",
     "imageUrl": "https://media.falabella.com/example/39470.jpg",
     "currency": "CLP",
-    "price": 793333,
+    "price": 6193333,
     "priceDisplay": "Example price display",
     "oldPrice": 4076961,
     "discountPercent": null,
-    "ratingAverage": 4.97,
+    "ratingAverage": 5.06,
     "ratingCount": 272,
     "sellerId": "Example seller id",
     "sellerName": "Example seller name",
@@ -40,7 +40,7 @@
     "shippingOptions": [],
     "market": "CL",
     "marketHost": "Example market host",
-    "offering_id": "83214815",
+    "offering_id": "74018011",
     "discount_label": null,
     "badges": [],
     "promotions": [],
@@ -58,7 +58,7 @@
     "sourceUrl": null,
     "position": 4,
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "product_id": "80062083",
-    "sku_id": "74082935"
+    "product_id": "33760329",
+    "sku_id": "04161320"
   }
 ]

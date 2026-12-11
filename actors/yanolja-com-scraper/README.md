@@ -40,6 +40,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~yanolja-com-scraper/run-s
 | `changeScope` | string | What counts as a change (incremental m |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

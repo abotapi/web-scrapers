@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jbhifi-com-au-produ
 | `title` | string |
 | `secondaryTitle` | null |
 | `brand` | string |
-| `brandLogoUrl` | string |
+| `brandLogoUrl` | null |
 | `category` | string |
 | `categoryHierarchy` | list |
 | `department` | string |
@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jbhifi-com-au-produ
 | `price` | integer |
 | `priceExGst` | float |
 | `taxGst` | float |
-| `wasPrice` | integer |
+| `wasPrice` | null |
 | `saveAmount` | integer |
 | `cashbackAmount` | integer |
 | `coreTicketPrice` | integer |
@@ -89,7 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jbhifi-com-au-produ
 | `imageUrl` | string |
 | `imageUrls` | list |
 | `onPromotion` | boolean |
-| `promoTags` | null |
+| `promoTags` | list |
 
 ---
 

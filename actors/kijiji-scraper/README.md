@@ -86,12 +86,12 @@ Full details on the [scraper page](https://apify.com/abotapi/kijiji-scraper?utm_
 | `attr_phonecarrier` | string |
 | `attr_payment` | string |
 | `attr_phonebrand` | string |
+| `attr_fulfillment` | list |
 | `attr_forsaleby` | string |
+| `attr_srpLogoUrl` | string |
 | `attributesRaw` | list |
 | `street_address` | string |
 | `locality` | string |
-| `region` | null |
-| `country` | string |
 
 ---
 

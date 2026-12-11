@@ -42,7 +42,7 @@
     },
     "companyRating": {
       "aggregateRating": "6.3",
-      "reviewsCount": "62754",
+      "reviewsCount": "81464",
       "reviewsUrl": "https://www.ambitionbox.com/example/12199"
     },
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
@@ -88,80 +88,5 @@
         "Example ug"
       ]
     }
-  },
-  {
-    "recordId": "484998290322",
-    "jobId": "911746213252",
-    "kind": "job",
-    "title": "Example title",
-    "url": "https://www.naukri.com/example/61734",
-    "companyName": "Example company name",
-    "companyId": 977842793,
-    "companyLogo": "https://img.naukimg.com/example/75759.jpg",
-    "skills": [
-      "Example skills",
-      "Example skills"
-    ],
-    "experience": "Example experience",
-    "minimumExperience": 0,
-    "maximumExperience": 4,
-    "salary": "Example salary",
-    "location": "Example location",
-    "descriptionSnippet": "Example description snippet: mock text standing in for the real value. Same field and type, made-up content.",
-    "vacancy": 8,
-    "postedDaysAgoLabel": "Example posted days ago label",
-    "postedAt": "2026-01-15T10:00:00Z",
-    "currency": "INR",
-    "walkinJob": false,
-    "searchScope": "Example search scope",
-    "groupId": 670668,
-    "isTopGroup": false,
-    "listingSource": "crawled",
-    "externalApply": true,
-    "applyUrl": "https://careers.conneqtcorp.com/example/32206",
-    "companyJobsUrl": "https://www.naukri.com/example/59402",
-    "roleCategoryId": "2620",
-    "hasApplyQuestionnaire": false,
-    "salaryDetail": {
-      "minimumSalary": 0,
-      "maximumSalary": 0,
-      "currency": "INR",
-      "hideSalary": true,
-      "minSalaryPerMonth": 0,
-      "maxSalaryPerMonth": 0,
-      "variablePercentage": 0
-    },
-    "companyRating": {
-      "aggregateRating": "9.4",
-      "reviewsCount": "98602",
-      "reviewsUrl": "https://www.ambitionbox.com/example/56300"
-    },
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
-    "descriptionMarkdown": "Example description markdown: mock text standing in for the real value. Same field and type, made-up content.",
-    "keySkills": {
-      "other": [
-        "Example other",
-        "Example other"
-      ]
-    },
-    "locations": [
-      "Example locations"
-    ],
-    "locationDetails": [
-      {
-        "label": "Example label",
-        "url": "https://www.naukri.com/example/61734"
-      }
-    ],
-    "locationIds": [
-      "33"
-    ],
-    "companyDetails": {
-      "name": "Example name",
-      "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-      "overviewUrl": "https://www.naukri.com/example/42208"
-    },
-    "education": "Example education"
   }
 ]

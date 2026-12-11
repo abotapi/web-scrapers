@@ -38,6 +38,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobs-cz-scraper/run-sync-
 | `maxPages` | integer | Max pages per search |
 | `fetchDetails` | boolean | Fetch full job details |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -55,7 +61,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jobs-cz-scraper?utm
 | `jobUrl` | string |
 | `title` | string |
 | `companyName` | string |
-| `companyLogo` | null |
+| `companyLogo` | string |
 | `location` | string |
 | `country` | string |
 | `arrangementTags` | list |
@@ -65,7 +71,6 @@ Full details on the [scraper page](https://apify.com/abotapi/jobs-cz-scraper?utm
 | `teaser` | null |
 | `detailSource` | null |
 | `scrapedAt` | string |
-| `coordinates` | object |
 
 ---
 

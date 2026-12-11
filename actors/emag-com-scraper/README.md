@@ -37,6 +37,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~emag-com-scraper/run-sync
 | `maxPages` | integer | Max pages per source |
 | `maxReviews` | integer | Max reviews per product |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -64,30 +70,30 @@ Full details on the [scraper page](https://apify.com/abotapi/emag-com-scraper?ut
 | `price` | integer |
 | `priceText` | string |
 | `currency` | string |
-| `originalPrice` | integer |
+| `originalPrice` | null |
 | `onSale` | boolean |
-| `discountPercent` | float |
-| `brand` | string |
+| `discountPercent` | null |
+| `brand` | null |
 | `imageUrl` | string |
 | `hasGenius` | boolean |
 | `isMarketplace` | boolean |
-| `description` | string |
-| `manufacturer` | string |
-| `sku` | string |
-| `mpn` | string |
+| `description` | null |
+| `manufacturer` | null |
+| `sku` | null |
+| `mpn` | null |
 | `ean` | null |
-| `itemCondition` | string |
+| `itemCondition` | null |
 | `keywords` | list |
 | `badges` | list |
 | `breadcrumbUrls` | list |
 | `imageUrls` | list |
-| `inStock` | boolean |
-| `sellerName` | string |
-| `sellerId` | integer |
-| `sellerSef` | string |
-| `sellerRating` | float |
-| `sellerPositiveShare` | integer |
-| `vendorType` | integer |
+| `inStock` | null |
+| `sellerName` | null |
+| `sellerId` | null |
+| `sellerSef` | null |
+| `sellerRating` | null |
+| `sellerPositiveShare` | null |
+| `vendorType` | null |
 
 ---
 

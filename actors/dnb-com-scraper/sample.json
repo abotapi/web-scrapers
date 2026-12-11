@@ -7,25 +7,51 @@
     "url": "https://www.dnb.com/example/49502",
     "companyRole": "Example company role",
     "industryName": "Example industry name",
+    "country": "Example country",
+    "addressCity": "Example address city",
+    "addressRegion": "Example address region",
     "scopeKind": "search",
     "scope": "software",
     "searchQuery": "software",
     "position": 4,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "addressStreet": "Example address street",
-    "addressPostalCode": "Example address postal code",
+    "addressPostalCode": "23834-7841",
     "addressCountry": "Example address country",
-    "employeesConsolidatedValue": 9348,
+    "employeesConsolidatedValue": 45348,
     "employeesConsolidatedScope": "Example employees consolidated scope",
     "employeesConsolidatedReliability": "Example employees consolidated reliability",
     "employeesThisSiteValue": 4833,
     "employeesThisSiteScope": "Example employees this site scope",
     "employeesThisSiteReliability": "Example employees this site reliability",
+    "revenueFormatted": "Example revenue formatted",
     "sales": 3390575397,
     "revenueReliability": "Example revenue reliability",
-    "revenueYear": "9223",
+    "revenueYear": "1101",
     "salesCurrency": "USD",
     "fiscalPeriodEnd": "Example fiscal period end",
+    "annualRevenues": [
+      {
+        "year": "3282",
+        "revenue": 6523.27,
+        "accuracy": "Example accuracy"
+      },
+      {
+        "year": "4818",
+        "revenue": 7098.34,
+        "accuracy": "Example accuracy"
+      }
+    ],
+    "financialHistory": [
+      {
+        "year": "3282",
+        "revenue": 6523.27
+      },
+      {
+        "year": "4818",
+        "revenue": 7098.34
+      }
+    ],
     "keyPrincipal": "Example key principal",
     "principals": [
       {
@@ -39,72 +65,9 @@
     ],
     "keyPrincipalPosition": "Example key principal position",
     "totalPrincipals": 65,
-    "totalContactsOnFile": "5",
+    "totalContactsOnFile": "858",
     "phone": "+1 555 0100",
     "website": "Example website",
-    "tradeStyleName": "Example trade style name",
-    "industries": [
-      "Example industries",
-      "Example industries"
-    ],
-    "parentIndustry": "Example parent industry",
-    "secondaryIndustry": "Example secondary industry",
-    "ownershipType": "Example ownership type",
-    "entityType": "Subsidiary",
-    "isPrivate": true
-  },
-  {
-    "recordId": "Example record id",
-    "companyName": "Example company name",
-    "encryptedDuns": "id15307096",
-    "profileUrl": "Example profile url: mock text standing in for the real value. Same field and type, made-up content.",
-    "url": "https://www.dnb.com/example/19287",
-    "companyRole": "Example company role",
-    "industryName": "Example industry name",
-    "scopeKind": "search",
-    "scope": "software",
-    "searchQuery": "software",
-    "position": 9,
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "addressStreet": "Example address street",
-    "addressPostalCode": "Example address postal code",
-    "addressCountry": "Example address country",
-    "employeesConsolidatedValue": 955,
-    "employeesConsolidatedScope": "Example employees consolidated scope",
-    "employeesConsolidatedReliability": "Example employees consolidated reliability",
-    "employeesThisSiteValue": 873,
-    "employeesThisSiteScope": "Example employees this site scope",
-    "employeesThisSiteReliability": "Example employees this site reliability",
-    "sales": 6194476762,
-    "revenueReliability": "Example revenue reliability",
-    "revenueYear": "6509",
-    "salesCurrency": "USD",
-    "fiscalPeriodEnd": "Example fiscal period end",
-    "keyPrincipal": "Example key principal",
-    "principals": [
-      {
-        "name": "Example name",
-        "position": "Example position"
-      },
-      {
-        "name": "Example name",
-        "position": "Example position"
-      }
-    ],
-    "keyPrincipalPosition": "Example key principal position",
-    "totalPrincipals": 4,
-    "totalContactsOnFile": "79",
-    "phone": "+1 555 0100",
-    "website": "Example website",
-    "tradeStyleName": "Example trade style name",
-    "industries": [
-      "Example industries",
-      "Example industries"
-    ],
-    "parentIndustry": "Example parent industry",
-    "secondaryIndustry": "Example secondary industry: mock text standing in for the real value. Same field and type, made-up content.",
-    "ownershipType": "Example ownership type",
-    "entityType": "Subsidiary",
-    "isPrivate": true
+    "stockExchange": "Example stock exchange"
   }
 ]

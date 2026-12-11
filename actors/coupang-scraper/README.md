@@ -84,7 +84,7 @@ Full details on the [scraper page](https://apify.com/abotapi/coupang-scraper?utm
 | `isOverseas` | boolean |
 | `isRocketMerchant` | boolean |
 | `usedMinPrice` | null |
-| `usedListingCount` | integer |
+| `usedListingCount` | null |
 | `categoryId` | null |
 | `categoryPath` | null |
 | `description` | null |

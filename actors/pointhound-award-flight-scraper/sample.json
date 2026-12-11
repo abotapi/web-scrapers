@@ -2,8 +2,8 @@
   {
     "recordId": "Example record id",
     "kind": "offer",
-    "offerId": "off_cb2ddxqfly",
-    "searchId": "avl_bai4cgxglr",
+    "offerId": "Example offer id",
+    "searchId": "avl_sbssh5vqqr",
     "originCode": "JFK",
     "originName": "Example origin name",
     "destinationCode": "LHR",
@@ -14,20 +14,19 @@
     "departsAt": "2026-01-15T10:00:00Z",
     "arrivesAt": "2026-01-15T10:00:00Z",
     "totalDurationMin": 234,
-    "totalStops": 0,
-    "flightNumbers": "VS26",
-    "airlines": "VS",
-    "points": 188649,
-    "bestPricePoints": 415037,
-    "pointsPerPerson": 937982,
-    "taxesUsd": "039.04",
+    "totalStops": 8,
+    "flightNumbers": "Example flight numbers",
+    "airlines": "Example airlines",
+    "points": 98649,
+    "bestPricePoints": 55037,
+    "pointsPerPerson": 37982,
+    "taxesUsd": "0.3",
     "taxesCurrency": "USD",
-    "seatsRemaining": 8,
     "sourceUpdatedAt": "2026-01-15T10:00:00Z",
     "sourceCreatedAt": "2026-01-15T10:00:00Z",
     "loyaltyProgram": "Example loyalty program",
-    "programIdentifier": "Example program identifier",
-    "bookUrl": "https://www.virginatlantic.com/example/63411",
+    "programIdentifier": "american",
+    "bookUrl": "https://www.aa.com/example/63411",
     "transferInstructions": [
       {
         "earnProgramId": "pep_okaeoffkq8",
@@ -39,20 +38,20 @@
         "transferTime": "id58197222"
       },
       {
-        "earnProgramId": "pep_lj7oxvytyb",
+        "earnProgramId": "Example earn program id",
         "earnProgramName": "Example earn program name",
         "transferRatio": "8",
-        "totalTransferRatio": "1.0",
-        "bonusTransferRatio": "0.5",
-        "bonusDateEnd": "2026-01-15T10:00:00Z",
+        "totalTransferRatio": "2",
+        "bonusTransferRatio": null,
+        "bonusDateEnd": null,
         "transferTime": "instant"
       }
     ],
     "segments": [
       {
         "order": 0,
-        "flightNumber": "VS26",
-        "airlineCode": "VS",
+        "flightNumber": "aa4689",
+        "airlineCode": "AA",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",
         "cabin": "economy",
@@ -68,6 +67,35 @@
           "availabilityName": "Example availability name"
         },
         "originCode": "JFK",
+        "destination": {
+          "iataCode": "CLT",
+          "name": "Example name",
+          "city": "Charlotte",
+          "timezone": "Example timezone",
+          "regionName": null,
+          "availabilityName": "Example availability name"
+        },
+        "destinationCode": "CLT"
+      },
+      {
+        "order": 8,
+        "flightNumber": "AA730",
+        "airlineCode": "AA",
+        "airlineName": "Example airline name",
+        "aircraftName": "Example aircraft name",
+        "cabin": "economy",
+        "departsAt": "2026-01-15T10:00:00Z",
+        "arrivesAt": "2026-01-15T10:00:00Z",
+        "durationMin": null,
+        "origin": {
+          "iataCode": "CLT",
+          "name": "Example name",
+          "city": "Charlotte",
+          "timezone": "Example timezone",
+          "regionName": null,
+          "availabilityName": "Example availability name"
+        },
+        "originCode": "CLT",
         "destination": {
           "iataCode": "LHR",
           "name": "Example name",

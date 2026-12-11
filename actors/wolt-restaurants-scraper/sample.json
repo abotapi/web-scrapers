@@ -5,30 +5,30 @@
     "name": "Example name",
     "description": "Example description",
     "shortDescription": "Example short description",
-    "brandSlug": "kfc",
+    "brandSlug": "dust-fry",
     "brandName": "Example brand name",
     "brandLogoImage": "https://imageproxy.wolt.com/example/27619.jpg",
-    "brandLogoBlurhash": "Example brand logo blurhash",
+    "brandLogoBlurhash": "",
     "coverImage": "https://imageproxy.wolt.com/example/78833.jpg",
-    "coverBlurhash": "Example cover blurhash",
+    "coverBlurhash": "",
     "address": "Example address",
     "city": "Helsinki",
     "cityId": "id27731367",
     "citySlug": "helsinki",
     "countryCode": "FIN",
     "postCode": "55043",
-    "latitude": 44.53,
-    "longitude": 24.18,
+    "latitude": 44.52,
+    "longitude": 24.19,
     "timezone": "Example timezone",
     "currency": "EUR",
     "phone": "+1 555 0100",
-    "website": "https://kfc.fi/example/35823",
+    "website": "https://dustfry.fi/example/35823",
     "woltUrl": "https://wolt.com/example/20923",
     "productLine": "restaurant",
     "secondaryProductLine": null,
     "deliveryMethods": [
-      "takeaway",
-      "homedelivery"
+      "homedelivery",
+      "takeaway"
     ],
     "deliveryBasePrice": null,
     "deliveryBasePriceFormatted": "Example delivery base price formatted",
@@ -43,11 +43,11 @@
       "coordinates": [
         [
           [
-            28.26,
+            28.27,
             77.08
           ],
           [
-            31.76,
+            31.77,
             46.38
           ]
         ]
@@ -65,7 +65,7 @@
     "name": "Example name",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "shortDescription": "Example short description",
-    "brandSlug": "taco-bell",
+    "brandSlug": "elias-dner",
     "brandName": "Example brand name",
     "brandLogoImage": "https://imageproxy.wolt.com/example/63920.jpg",
     "brandLogoBlurhash": "Example brand logo blurhash",
@@ -82,11 +82,12 @@
     "timezone": "Example timezone",
     "currency": "EUR",
     "phone": "+1 555 0100",
-    "website": "https://www.tacobell.fi/example/34929",
+    "website": "https://eliasdonerkebab.fi/example/34929",
     "woltUrl": "https://wolt.com/example/85361",
     "productLine": "restaurant",
     "secondaryProductLine": null,
     "deliveryMethods": [
+      "takeaway",
       "homedelivery"
     ],
     "deliveryBasePrice": null,
@@ -103,7 +104,7 @@
         [
           [
             19.09,
-            48.77
+            48.78
           ],
           [
             20.1,

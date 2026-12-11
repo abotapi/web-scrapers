@@ -75,10 +75,10 @@ Full details on the [scraper page](https://apify.com/abotapi/ziprecruiter-com-sc
 | `longitude` | null |
 | `locationType` | string |
 | `remote` | boolean |
-| `salary` | string |
+| `salary` | null |
 | `salaryMin` | integer |
 | `salaryMax` | integer |
-| `salaryCurrency` | string |
+| `salaryCurrency` | null |
 | `salaryPeriod` | string |
 | `employmentTypes` | list |
 | `employmentType` | string |

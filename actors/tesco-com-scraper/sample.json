@@ -16,10 +16,24 @@
     "unitPrice": 1.44,
     "unitOfMeasure": "litre",
     "currency": "GBP",
-    "promotions": [],
-    "promotionText": null,
-    "clubcardPrice": null,
-    "isClubcardPrice": false,
+    "promotions": [
+      {
+        "id": "382039678",
+        "promotionType": null,
+        "description": "Example description",
+        "startDate": "2026-01-15T10:00:00Z",
+        "endDate": "2026-01-15T10:00:00Z",
+        "unitSellingInfo": "Example unit selling info",
+        "attributes": [
+          "CLUBCARD_PRICING"
+        ],
+        "priceBeforeDiscount": null,
+        "priceAfterDiscount": 1.91
+      }
+    ],
+    "promotionText": "Example promotion text",
+    "clubcardPrice": 1.6,
+    "isClubcardPrice": true,
     "bulkBuyLimit": 22,
     "bulkBuyLimitMessage": "Example bulk buy limit message",
     "averageWeight": 0,

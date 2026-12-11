@@ -18,7 +18,7 @@
     "ratings_count": 7402,
     "wine_average_rating": 3.48,
     "wine_ratings_count": 6220,
-    "price": 1706.13,
+    "price": 1722.84,
     "currency": "EUR",
     "merchant_url": "https://www.drinkdivino.com/example/61353",
     "discounted_from": 0,
@@ -80,6 +80,92 @@
             {
               "name": "Example name",
               "count": 60
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "wineId": 4498502,
+    "vintageId": 831320142,
+    "vivino_url": "https://www.vivino.com/example/17485",
+    "name": "Example name",
+    "winery": "Example winery",
+    "vintage": 2107,
+    "wine_type": "Red",
+    "region": "Example region",
+    "country": "Example country",
+    "appellation": "Example appellation",
+    "grape_varieties": [
+      "Example grape_varieties"
+    ],
+    "average_rating": 5.76,
+    "ratings_count": 3696,
+    "wine_average_rating": 5.43,
+    "wine_ratings_count": 23212,
+    "price": 489,
+    "currency": "EUR",
+    "merchant_url": "https://vinotheque-bordeaux.com/example/43088",
+    "discounted_from": null,
+    "discount_percent": null,
+    "is_on_sale": false,
+    "discount_amount": null,
+    "bottle_volume_ml": 850,
+    "vfm_score": 0,
+    "vfm_category": 0,
+    "is_natural": false,
+    "image_url": "https://images.vivino.com/example/22388.jpg",
+    "label_image_url": "https://images.vivino.com/example/33188.jpg",
+    "food_pairings": [
+      "Example food_pairings",
+      "Example food_pairings"
+    ],
+    "description": null,
+    "alcohol": 60,
+    "winery_id": 2205,
+    "winery_seo_name": "Example winery_seo_name",
+    "region_id": 28,
+    "country_code": "us",
+    "requested_vintage": null,
+    "matchScore": 7,
+    "lwin": null,
+    "lwin_canonical": null,
+    "taste_profile": {
+      "body": null,
+      "acidity": 4.58,
+      "tannins": 2.77,
+      "sweetness": 2.16,
+      "fizziness": null,
+      "intensity": 4.05,
+      "flavor_notes": [
+        "oak",
+        "chocolate"
+      ],
+      "flavor_groups": [
+        {
+          "group": "oak",
+          "keywords": [
+            {
+              "name": "Example name",
+              "count": 7684
+            },
+            {
+              "name": "Example name",
+              "count": 102
+            }
+          ]
+        },
+        {
+          "group": "black_fruit",
+          "keywords": [
+            {
+              "name": "Example name",
+              "count": 1902
+            },
+            {
+              "name": "Example name",
+              "count": 462
             }
           ]
         }

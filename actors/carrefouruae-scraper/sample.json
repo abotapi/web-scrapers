@@ -1,12 +1,12 @@
 [
   {
     "kind": "product",
-    "id": "22948",
-    "productId": "07970",
-    "title": "Example title",
-    "brand": "Example brand",
-    "sellingPrice": 15.59,
-    "markedPrice": 10.78,
+    "id": "6937539",
+    "productId": "9039552",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Hayatna",
+    "sellingPrice": 16.19,
+    "markedPrice": 11.2,
     "currency": "AED",
     "discountPercentage": null,
     "discountValue": null,
@@ -15,7 +15,7 @@
     "badges": [
       "Ad"
     ],
-    "unitPrice": 5.2,
+    "unitPrice": 5.4,
     "unitPriceMeasureText": "Example unit price measure text",
     "packSize": "Example pack size",
     "stockLevelStatus": "inStock",
@@ -42,10 +42,10 @@
     "isExpress": false,
     "isSponsored": true,
     "deliverySlotText": "Example delivery slot text",
-    "sku": "43002",
-    "barcode": "8130853593545",
-    "brandCode": "18641",
-    "effectiveUnitPrice": 10.78,
+    "sku": "5564682",
+    "barcode": "4791975844471",
+    "brandCode": "96077",
+    "effectiveUnitPrice": 11.2,
     "availableQuantity": 26033,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
   }

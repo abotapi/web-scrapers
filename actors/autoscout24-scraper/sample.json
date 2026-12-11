@@ -3,18 +3,18 @@
     "listingId": "id72988782",
     "url": "https://www.autoscout24.com/example/51185",
     "title": "Example title",
-    "make": "Peugeot",
-    "model": "004",
-    "modelGroup": "782",
-    "variant": "051",
+    "make": "BMW",
+    "model": "068",
+    "modelGroup": "Example model group",
+    "variant": "Example variant",
     "modelVersion": "Example model version",
     "year": 9581,
-    "firstRegistration": "13/8711",
+    "firstRegistration": "25/2456",
     "bodyType": "",
     "transmission": "Manual",
     "fuel": "Gasoline",
     "engineDisplacement": "Example engine displacement",
-    "powerKw": 54,
+    "powerKw": 234,
     "powerHp": 160,
     "mileageKm": 350846,
     "mileageDisplay": "Example mileage display",
@@ -27,24 +27,29 @@
     "vehicleType": "Car",
     "isDeliverable": null,
     "country": "NL",
-    "city": "LEEUWARDEN",
+    "city": "OOSTERHOUT",
     "zip": "Example zip",
     "street": "Example street",
     "sellerType": "Example seller type",
-    "sellerId": "99174807",
+    "sellerId": "01214447",
     "companyName": "Example company name",
     "contactName": "Example contact name",
     "phones": [
       {
         "phoneType": "+1 555 0100",
-        "formattedNumber": "+19 (0)851 - 338588",
-        "callTo": "+55910013652"
+        "formattedNumber": "+70 (4)649 - 187631",
+        "callTo": "+96888734022"
+      },
+      {
+        "phoneType": "+1 555 0100",
+        "formattedNumber": "+06 (1)3 - 24850733",
+        "callTo": "+83031428178"
       }
     ],
     "ratingsCount": null,
     "ratingsStars": null,
     "whatsappNumber": "",
-    "dealerLogoUrl": "",
+    "dealerLogoUrl": "https://prod.pictures.autoscout24.net/example/92938.jpg",
     "dealerInfoPageUrl": "https://www.autoscout24.com/example/90138"
   }
 ]

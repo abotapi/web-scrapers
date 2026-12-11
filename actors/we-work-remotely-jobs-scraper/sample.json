@@ -2,7 +2,7 @@
   {
     "rowType": "job",
     "jobId": "id1652941",
-    "jobSlug": "id56128707",
+    "jobSlug": "Example job slug",
     "guid": "https://weworkremotely.com/example/17682",
     "source": "Example source",
     "rawTitle": "Example raw title",
@@ -16,17 +16,17 @@
     "externalApplyUrl": null,
     "applyUrlIsExternal": false,
     "applyUrlDomain": "Example apply url domain",
-    "companyWebsiteUrl": "https://jobs.workable.com/example/21375",
-    "companyWebsiteDomain": "Example company website domain",
-    "companyLogoUrl": null,
+    "companyWebsiteUrl": "https://elvoro.com/example/21375",
+    "companyWebsiteDomain": "elvoro.com",
+    "companyLogoUrl": "https://wwr-pro.s3.amazonaws.com/example/69572.jpg",
     "headquarters": "Example headquarters",
     "locationText": "Example location text",
     "region": "Example region",
-    "regionSlug": "usa-only",
+    "regionSlug": "Example region slug",
     "country": null,
     "state": null,
     "isRemote": true,
-    "isWorldwide": false,
+    "isWorldwide": true,
     "jobType": null,
     "employmentType": null,
     "category": "Example category",
@@ -46,7 +46,7 @@
       "Example tags",
       "python"
     ],
-    "seniorityLevel": null,
+    "seniorityLevel": "Lead",
     "postedAt": "2026-01-15T10:00:00Z"
   }
 ]

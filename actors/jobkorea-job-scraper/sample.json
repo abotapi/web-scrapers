@@ -1,8 +1,8 @@
 [
   {
-    "id": "90689061",
-    "legacyJobNo": "52670236",
-    "jobHubId": "9s9j2ccc4sp2p",
+    "id": "18509531",
+    "legacyJobNo": "14907047",
+    "jobHubId": "8sddsba0rft2r",
     "url": "https://www.jobkorea.co.kr/example/74138",
     "title": "Example title",
     "statusType": "POSTING",
@@ -19,8 +19,7 @@
       "Example work fields"
     ],
     "jobClassificationCodes": [
-      "9622127053",
-      "2903893013"
+      "0951949653"
     ],
     "industryCodes": [
       "7569078919"
@@ -73,108 +72,6 @@
       }
     ],
     "hrContactName": null,
-    "hrContactDepartment": null
-  },
-  {
-    "id": "23840880",
-    "legacyJobNo": "15458717",
-    "jobHubId": "3sdc17c3zpy5h",
-    "url": "https://www.jobkorea.co.kr/example/86705",
-    "title": "Example title",
-    "statusType": "POSTING",
-    "postingType": "GENERAL",
-    "createdAt": "2026-01-15T10:00:00Z",
-    "firstPostedAt": "2026-01-15T10:00:00Z",
-    "updatedAt": "2026-01-15T10:00:00Z",
-    "applicationStartAt": "2026-01-15T10:00:00Z",
-    "applicationEndAt": "2026-01-15T10:00:00Z",
-    "alwaysHire": false,
-    "closeOnHire": false,
-    "vacancy": "Example vacancy",
-    "workFields": [
-      "Example work fields"
-    ],
-    "jobClassificationCodes": [
-      "6472360876",
-      "8836863268"
-    ],
-    "industryCodes": [
-      "3206765234"
-    ],
-    "keywords": [
-      "Example keywords",
-      "Example keywords"
-    ],
-    "employmentType": "PERMANENT",
-    "careers": [
-      {
-        "type": "NEWBIE",
-        "range": null
-      },
-      {
-        "type": "EXPERIENCED",
-        "range": null
-      }
-    ],
-    "careerType": "Example career type",
-    "educationCode": "5346999349",
-    "graduationType": "Example graduation type",
-    "gender": "ANY",
-    "ageRange": null,
-    "languages": null,
-    "preferences": [
-      {
-        "code": "8",
-        "name": "Example name",
-        "relevantExperienceYears": 0
-      },
-      {
-        "code": "17",
-        "name": "Example name",
-        "relevantExperienceYears": 0
-      }
-    ],
-    "payType": "COMPANY_POLICY",
-    "payRange": null,
-    "payOptionTypes": null,
-    "benefits": null,
-    "workplaceAddress": "Example workplace address",
-    "latitude": 44.86,
-    "longitude": 115.24,
-    "nearbySubway": [
-      {
-        "stationCode": "1550458648",
-        "lineCode": "9167580060",
-        "exitNumber": "",
-        "distance": 5
-      },
-      {
-        "stationCode": "1031593887",
-        "lineCode": "6045674690",
-        "exitNumber": "",
-        "distance": 7
-      }
-    ],
-    "workSchedule": {
-      "workWeekType": "NONE",
-      "selectedDayOfWeeks": [],
-      "workWeekDescription": "",
-      "workHoursDescription": null,
-      "workHoursRanges": [],
-      "breakTime": null,
-      "workTermType": "NONE",
-      "shortTermRange": null,
-      "workScheduleOptionTypes": []
-    },
-    "applyChannels": [
-      {
-        "type": "HOMEPAGE",
-        "contents": [
-          "https://hlcompany.recruiter.co.kr/example/72364"
-        ]
-      }
-    ],
-    "hrContactName": "Example hr contact name",
     "hrContactDepartment": null
   }
 ]

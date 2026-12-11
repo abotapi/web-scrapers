@@ -1,10 +1,10 @@
 [
   {
     "type": "product",
-    "id": "4709148898180642",
+    "id": "8899484180688060",
     "url": "https://www.aliexpress.com/example/85372",
     "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
-    "productId": "8454643329712469",
+    "productId": "7575086405488115",
     "productUrl": "https://www.aliexpress.com/example/19356",
     "sourceUrl": "https://www.aliexpress.com/example/51203",
     "seedType": "query",
@@ -12,8 +12,8 @@
     "shippingCountry": "US",
     "currency": "USD",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 42.59,
-    "rating": 3,
+    "price": 2.77,
+    "discountPercentage": 70,
     "totalSold": "Example total sold",
     "totalSoldCount": 1,
     "imageUrl": "https://ae-pic-a1.aliexpress-media.com/example/19631.jpg",
@@ -23,8 +23,8 @@
     ],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "productType": "natural",
-    "currentPrice": 49.53,
-    "ratingScore": 6,
+    "currentPrice": 3.22,
+    "discountPct": 15,
     "itemSold": "Example item sold",
     "itemSoldCount": 8,
     "isSponsored": false,
@@ -38,9 +38,6 @@
       "https://ae-pic-a1.aliexpress-media.com/example/81531.jpg"
     ],
     "categoryId": "76",
-    "reviewsSummary": {
-      "averageRating": 1
-    },
     "legacy": {
       "image": {
         "imgUrl": "https://ae-pic-a1.aliexpress-media.com/example/52662.jpg",
@@ -48,15 +45,13 @@
         "imgHeight": 914
       },
       "itemType": "productv5",
-      "productId": "8454643329712469",
+      "productId": "7575086405488115",
       "title": {
-        "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content."
-      },
-      "evaluation": {
-        "starRating": 6
+        "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content.",
+        "seoTitle": "Example seo title: mock text standing in for the real value. Same field and type, made-up content."
       },
       "prices": {
-        "salePrice": 49.99,
+        "salePrice": 3.25,
         "currencyCode": "USD"
       },
       "trade": {
@@ -65,12 +60,12 @@
     },
     "raw": {
       "serp": {
-        "itemId": "3651151687674451",
+        "itemId": "5438362470677774",
         "productUrl": "https://www.aliexpress.com/example/19356",
         "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
-        "currentPrice": 49.53,
+        "currentPrice": 3.22,
+        "discountPct": 15,
         "currency": "USD",
-        "ratingScore": 6,
         "itemSold": "Example item sold",
         "itemSoldCount": 8,
         "primaryImage": "https://ae-pic-a1.aliexpress-media.com/example/36153.jpg",
@@ -82,13 +77,13 @@
         "productType": "natural",
         "categoryId": "76",
         "raw": {
-          "redirectedId": "3464767792261421",
+          "redirectedId": "2838126265162151",
           "itemType": "productv5",
           "productType": "natural",
           "nativeCardType": "nt_srp_cell_g",
           "itemCardType": "itemcard_new",
           "transitionaryExpFrame": false,
-          "productId": "8454643329712469",
+          "productId": "7575086405488115",
           "lunchTime": "2026-01-15T10:00:00Z",
           "image": {
             "imgUrl": "Example img url: mock text standing in for the real value. Same field and type, made-up content.",
@@ -97,27 +92,49 @@
             "imgType": "1"
           },
           "title": {
-            "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content."
+            "seoTitle": "Example seo title: mock text standing in for the real value. Same field and type, made-up content.",
+            "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content.",
+            "shortTitle": false
           },
           "prices": {
-            "skuId": "79712363676115375",
+            "skuId": "92104210469059729",
             "pricesStyle": "default",
             "builderType": "skuCoupon",
             "currencySymbol": "Example currency symbol",
             "prefix": "Example prefix",
             "salePrice": {
+              "discount": 70,
               "priceType": "sale_price",
               "currencyCode": "USD",
-              "minPrice": 37.49,
+              "minPrice": 2.44,
               "formattedPrice": "Example formatted price",
-              "cent": 1408
+              "cent": 508,
+              "priceFormatMap": {
+                "priceLocalFormat": "Example price local format",
+                "priceLocalFormatStructure": "Example price local format structure"
+              }
             },
             "taxRate": "8"
           },
           "sellingPoints": [
             {
-              "sellingPointTagId": "Example selling point tag id",
+              "sellingPointTagId": "id8333498",
               "position": 7,
+              "tagStyleType": "default",
+              "source": "ETA_atm",
+              "resourceCode": "Example resource code",
+              "materials": [
+                {
+                  "materialCode": "atm_text",
+                  "type": "TEXT",
+                  "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
+                  "features": {}
+                }
+              ]
+            },
+            {
+              "sellingPointTagId": "id84051256",
+              "position": 6,
               "tagStyleType": "default",
               "source": "Example source",
               "resourceCode": "Example resource code",
@@ -127,42 +144,16 @@
                   "type": "TEXT",
                   "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
                   "features": {}
-                },
-                {
-                  "materialCode": "border_color",
-                  "type": "TEXT",
-                  "value": "Example value",
-                  "features": {}
-                }
-              ]
-            },
-            {
-              "sellingPointTagId": "Example selling point tag id",
-              "position": 6,
-              "tagStyleType": "default",
-              "source": "Example source",
-              "resourceCode": "Example resource code",
-              "materials": [
-                {
-                  "materialCode": "atm_text",
-                  "type": "TEXT",
-                  "value": "Example value",
-                  "features": {}
-                },
-                {
-                  "materialCode": "border_color",
-                  "type": "TEXT",
-                  "value": "Example value",
-                  "features": {}
                 }
               ]
             }
           ],
-          "evaluation": {
-            "starRating": 6
-          },
           "trade": {
-            "tradeDesc": "Example trade desc"
+            "tradeDesc": "Example trade desc",
+            "dressType": [],
+            "tradeFuzzy": [],
+            "realTradeCount": "7",
+            "hotSales": false
           },
           "images": [
             {
@@ -179,7 +170,7 @@
             }
           ],
           "allPlatformInfo": {},
-          "seoWhite": "false"
+          "seoWhite": "true"
         },
         "legacy": {
           "image": {
@@ -188,15 +179,13 @@
             "imgHeight": 914
           },
           "itemType": "productv5",
-          "productId": "8454643329712469",
+          "productId": "7575086405488115",
           "title": {
-            "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content."
-          },
-          "evaluation": {
-            "starRating": 6
+            "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content.",
+            "seoTitle": "Example seo title: mock text standing in for the real value. Same field and type, made-up content."
           },
           "prices": {
-            "salePrice": 49.99,
+            "salePrice": 3.25,
             "currencyCode": "USD"
           },
           "trade": {

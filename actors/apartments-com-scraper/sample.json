@@ -18,9 +18,9 @@
     "latitude": 26.54,
     "longitude": -85.02,
     "currency": "USD",
-    "bedsRange": "Example beds range",
-    "bathsRange": "Example baths range",
-    "sqftRange": "856 - 3,292",
+    "bedsRange": null,
+    "bathsRange": null,
+    "sqftRange": null,
     "yearBuilt": 3476,
     "unitsInBuilding": 443,
     "stories": 3,
@@ -36,64 +36,11 @@
       "Example amenities",
       "Example amenities"
     ],
-    "floorplans": [
-      {
-        "name": "Example name",
-        "rent": "Example rent",
-        "beds": 0,
-        "baths": 9,
-        "sqft": 612
-      },
-      {
-        "name": "Example name",
-        "rent": "Example rent",
-        "beds": 0,
-        "baths": 3,
-        "sqft": 238
-      }
-    ],
-    "units": [
-      {
-        "model": "Charm",
-        "unit": "4505",
-        "beds": 0,
-        "baths": 9,
-        "rent": 3347,
-        "sqft": 612,
-        "availability": null,
-        "key": "id59831815"
-      },
-      {
-        "model": "Charm",
-        "unit": "3208",
-        "beds": 0,
-        "baths": 3,
-        "rent": 4815,
-        "sqft": 238,
-        "availability": null,
-        "key": "id34359612"
-      }
-    ],
-    "fees": [
-      "Example fees: mock text standing in for the real value. Same field and type, made-up content.",
-      "Example fees"
-    ],
-    "parking": [
-      "Example parking",
-      "Example parking"
-    ],
-    "transit": [
-      {
-        "name": "Example name",
-        "distanceMiles": 11.63,
-        "driveTimeMin": 57
-      },
-      {
-        "name": "Example name",
-        "distanceMiles": 7.55,
-        "driveTimeMin": 60
-      }
-    ],
+    "floorplans": [],
+    "units": [],
+    "fees": [],
+    "parking": [],
+    "transit": [],
     "schools": [
       {
         "name": "Example name",

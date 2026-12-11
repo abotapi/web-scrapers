@@ -1,6 +1,6 @@
 [
   {
-    "id": "83804688",
+    "id": "48331901",
     "url": "https://www.zumper.com/example/1675",
     "padmapperUrl": "https://www.zumper.com/example/85680",
     "title": "Example title",
@@ -35,7 +35,7 @@
     "yearRemodeled": null,
     "floors": null,
     "unitAmenities": [
-      "Example unit amenities",
+      "Lounge",
       "Example unit amenities"
     ],
     "buildingAmenities": [
@@ -45,6 +45,57 @@
     "amenityGroups": null,
     "petPolicy": [
       6,
+      9
+    ],
+    "parking": null,
+    "deposits": null
+  },
+  {
+    "id": "81150463",
+    "url": "https://www.zumper.com/example/73539",
+    "padmapperUrl": "https://www.zumper.com/example/62239",
+    "title": "Example title",
+    "buildingName": "Example building name",
+    "propertyCategory": "apartments",
+    "isBuilding": true,
+    "address": "Example address",
+    "formattedAddress": null,
+    "city": "Example city",
+    "state": "CA",
+    "zipcode": "39258",
+    "neighborhood": "Example neighborhood",
+    "latitude": 41.19,
+    "longitude": -112.6,
+    "minPrice": 4106,
+    "maxPrice": 3371,
+    "previousPrice": null,
+    "currency": "USD",
+    "minBedrooms": 0,
+    "maxBedrooms": 8,
+    "minBathrooms": 3,
+    "maxBathrooms": 5,
+    "minSquareFeet": 959,
+    "maxSquareFeet": 2280,
+    "floorplanCount": 6,
+    "dateAvailable": "2026-01-15",
+    "minLeaseDays": null,
+    "maxLeaseDays": null,
+    "listedOn": "2026-01-15T10:00:00Z",
+    "modifiedOn": "2026-01-15T10:00:00Z",
+    "yearBuilt": null,
+    "yearRemodeled": null,
+    "floors": null,
+    "unitAmenities": [
+      "Example unit amenities",
+      "Example unit amenities"
+    ],
+    "buildingAmenities": [
+      "Example building amenities",
+      "Example building amenities"
+    ],
+    "amenityGroups": null,
+    "petPolicy": [
+      7,
       9
     ],
     "parking": null,

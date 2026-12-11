@@ -16,7 +16,7 @@
     "sellerName": "Example seller name",
     "sellerType": "Example seller type",
     "offerType": "NEW",
-    "rating": 5.18,
+    "rating": 5.17,
     "totalOfferCount": 6,
     "sellersComposition": "6p_only",
     "sponsored": false,
@@ -31,7 +31,7 @@
     ],
     "category": "Example category",
     "stock": 58,
-    "stockStatus": "ONSITE",
+    "stockStatus": "ONORDER",
     "deliveryTime": "Example delivery time",
     "specs": {
       "Tipo de producto": "Example tipo de producto",

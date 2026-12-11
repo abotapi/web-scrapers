@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "product",
+    "id": "6880513",
+    "productId": "0761635",
+    "title": "Example title",
+    "name": "Example name",
+    "brand": null,
+    "brandCode": null,
+    "price": 5967,
+    "currency": "KRW",
+    "inStock": true,
+    "stockOnline": 8715,
+    "soldOut": false,
+    "isNew": false,
+    "onlineOnly": false,
+    "isOptionProduct": false,
+    "rating": 5.42,
+    "reviewsCount": 33886,
+    "totalOrders": 861051,
+    "interest": 571773,
+    "imageUrl": "https://cdn.daisomall.co.kr/example/50051.jpg",
+    "images": [
+      "https://cdn.daisomall.co.kr/example/17464.jpg",
+      "https://cdn.daisomall.co.kr/example/97562.jpg"
+    ],
+    "imageCount": 3,
+    "categoryLarge": "Example category large",
+    "categoryMiddle": "Example category middle",
+    "categorySmall": "Example category small",
+    "categoryLargeCode": "ctgr_55908",
+    "categoryMiddleCode": "ctgr_87393",
+    "categorySmallCode": "ctgr_73302",
+    "category": "Example category",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "categoryCodes": [
+      "ctgr_63946",
+      "ctgr_03496"
+    ],
+    "saleStatus": "99",
+    "buyAgeLimit": "27",
+    "watchingText": "Example watching text",
+    "saleStartAt": null,
+    "boxProductNo": "b054541623571",
+    "courierDelivery": true,
+    "storePickup": false,
+    "sameDayDelivery": null,
+    "bulkOrder": true
+  }
+]

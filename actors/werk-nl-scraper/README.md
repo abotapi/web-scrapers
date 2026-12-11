@@ -93,8 +93,8 @@ Full details on the [scraper page](https://apify.com/abotapi/werk-nl-scraper?utm
 | `workingHoursCode` | integer |
 | `studyLevel` | string |
 | `salaryTypeCode` | integer |
-| `salaryIndication` | string |
-| `termsOfEmployment` | string |
+| `salaryIndication` | null |
+| `termsOfEmployment` | null |
 | `functionName` | string |
 | `functionCode` | string |
 | `customDescription` | string |

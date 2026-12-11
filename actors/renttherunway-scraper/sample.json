@@ -1,7 +1,7 @@
 [
   {
     "recordId": "Example record id",
-    "styleId": "BUP78",
+    "styleId": "REI44",
     "url": "https://www.renttherunway.com/example/83365",
     "designer": "Example designer",
     "title": "Example title",
@@ -17,9 +17,12 @@
     "availability": "Example availability",
     "inStock": true,
     "shortDescription": "Example short description: mock text standing in for the real value. Same field and type, made-up content.",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "sizesAvailable": [],
-    "sizeRange": "Example size range",
+    "description": "Example description",
+    "sizesAvailable": [
+      "6",
+      "8"
+    ],
+    "sizeRange": "6-33",
     "modelInfo": [
       "Example model info"
     ],
@@ -29,8 +32,8 @@
       "https://pc-ap.rtrcdn.com/example/26367.jpg",
       "https://pc-ap.rtrcdn.com/example/49629.jpg"
     ],
-    "ratingValue": 4.43,
-    "reviewCount": 9,
+    "ratingValue": 4.3,
+    "reviewCount": 99,
     "reviewAverageRating": null,
     "reviewFitCounts": null,
     "reviewPhotoCount": null,

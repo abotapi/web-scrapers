@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/onthemarket-scraper
 | `displayPrice` | string |
 | `shortPrice` | string |
 | `price` | integer |
-| `priceQualifier` | string |
+| `priceQualifier` | null |
 | `latitude` | float |
 | `longitude` | float |
 | `mainLabel` | string |

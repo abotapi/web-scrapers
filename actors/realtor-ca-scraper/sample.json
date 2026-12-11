@@ -1,8 +1,8 @@
 [
   {
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "propertyId": "87527066",
-    "mlsNumber": "w19349781",
+    "propertyId": "20654505",
+    "mlsNumber": "c50168210",
     "url": "https://www.realtor.ca/example/2424",
     "listingType": "buy",
     "propertyType": "condo",
@@ -15,16 +15,20 @@
     "uploadedBy": "12",
     "urlFr": "https://www.realtor.ca/example/11269",
     "photosUpdatedAt": "Example photos updated at",
+    "amenitiesNearby": [
+      "Example amenities nearby",
+      "Example amenities nearby"
+    ],
     "address": {
       "full": "Example full: mock text standing in for the real value. Same field and type, made-up content.",
       "street": "Example street",
       "city": "Toronto",
       "province": "Example province",
-      "postalCode": "m3s7z7"
+      "postalCode": "m6c6c0"
     },
     "coordinates": {
-      "latitude": 54.55,
-      "longitude": -61.99
+      "latitude": 54.66,
+      "longitude": -61.88
     },
     "price": {
       "display": "Example display",
@@ -54,7 +58,7 @@
     "agents": [
       {
         "name": "Example name",
-        "id": "7372838",
+        "id": "5401870",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "organizationType": "Firm",
@@ -64,7 +68,7 @@
         "profileUrl": "https://www.realtor.ca/example/94295",
         "organization": "Example organization",
         "organizationLogo": "https://cdn.realtor.ca/example/63960.jpg",
-        "organizationId": "30604",
+        "organizationId": "815207",
         "organizationDesignation": "Example organization designation",
         "organizationPhone": "+1 555 0100"
       }

@@ -1,0 +1,49 @@
+[
+  {
+    "recordType": "product",
+    "market": "ph",
+    "marketLabel": "Philippines",
+    "currency": "PHP",
+    "productId": "bp_16137577",
+    "title": "Example title",
+    "url": "https://www.watsons.com.ph/example/54133",
+    "price": 968,
+    "priceFormatted": "Example price formatted",
+    "onSale": false,
+    "inStock": true,
+    "stockStatus": "inStock",
+    "brand": "Example brand",
+    "brandCode": "894851",
+    "categories": [
+      "Example categories",
+      "Bath"
+    ],
+    "categoryPath": "Example category path",
+    "imageUrl": "https://medias.watsons.com.ph/example/14880.jpg",
+    "imageUrls": [
+      "https://medias.watsons.com.ph/example/11003.jpg"
+    ],
+    "ean": "9689747804973",
+    "rating": 3.87,
+    "reviewCount": 50,
+    "maxOrderQuantity": 427,
+    "purchasable": false,
+    "preOrder": false,
+    "isHalal": false,
+    "isOrganic": false,
+    "isCleanBeauty": true,
+    "isOutlet": false,
+    "isPrescription": false,
+    "isAdultOnly": false,
+    "isVirtualProduct": false,
+    "isPackItem": false,
+    "isRefillPack": false,
+    "isSubscribable": false,
+    "isPointRedemption": false,
+    "isStoreOnly": false,
+    "isSameDayDelivery": false,
+    "isStorePickupAllowed": true,
+    "isVirtualBundle": false,
+    "homeDeliveryOnly": false
+  }
+]

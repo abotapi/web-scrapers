@@ -68,9 +68,9 @@ Full details on the [scraper page](https://apify.com/abotapi/apartments-com-scra
 | `latitude` | float |
 | `longitude` | float |
 | `currency` | string |
-| `bedsRange` | string |
-| `bathsRange` | string |
-| `sqftRange` | string |
+| `bedsRange` | null |
+| `bathsRange` | null |
+| `sqftRange` | null |
 | `yearBuilt` | integer |
 | `unitsInBuilding` | integer |
 | `stories` | integer |

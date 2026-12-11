@@ -25,49 +25,49 @@
     "country": "Example country",
     "countryCode": "GB",
     "postalCode": "Example postal code",
-    "latitude": 42.2,
-    "longitude": -0.12,
+    "latitude": 42.27,
+    "longitude": -0.18,
     "coordinates": {
-      "lat": 57.13,
-      "lon": -0.15
+      "lat": 57.23,
+      "lon": -0.22
     },
     "location": {
       "address": "Example address",
       "coordinates": {
-        "lat": 57.13,
-        "lon": -0.15
+        "lat": 57.23,
+        "lon": -0.22
       },
       "postalCode": "Example postal code",
       "area": "Example area"
     },
     "rating": {
-      "average": 3.33,
+      "average": 3.58,
       "count": 8861,
       "dimensions": [
         {
           "name": "Example name",
-          "average": 3.27,
-          "count": 8861
+          "average": 3.57,
+          "count": 761
         },
         {
           "name": "Example name",
-          "average": 5.08,
-          "count": 3762
+          "average": 5.51,
+          "count": 162
         }
       ]
     },
-    "ratingValue": 3.47,
+    "ratingValue": 3.72,
     "reviewCount": 4825,
     "ratingDimensions": [
       {
         "name": "Example name",
-        "average": 3.27,
-        "count": 8861
+        "average": 3.57,
+        "count": 761
       },
       {
         "name": "Example name",
-        "average": 5.08,
-        "count": 3762
+        "average": 5.51,
+        "count": 162
       }
     ],
     "imageUrl": "https://cdn1.treatwell.net/example/37298.jpg",
@@ -79,14 +79,14 @@
       {
         "day": "monday",
         "open": true,
-        "from": "03:45",
-        "to": "60:92"
+        "from": "63:39",
+        "to": "20:42"
       },
       {
         "day": "tuesday",
         "open": true,
-        "from": "95:93",
-        "to": "83:43"
+        "from": "06:27",
+        "to": "09:98"
       }
     ],
     "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
@@ -99,21 +99,18 @@
         "id": 1670555,
         "type": "treatment",
         "name": "Example name",
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "description": null,
         "priceFrom": 24,
-        "priceTo": 340,
+        "priceTo": 70,
         "fullPriceFrom": 56,
-        "fullPriceTo": 802,
-        "maxDiscountPercentage": 91,
-        "discountTypes": [
-          "jit",
-          "offpeak"
-        ],
+        "fullPriceTo": 82,
+        "maxDiscountPercentage": 0,
+        "discountTypes": [],
         "durationMinutesFrom": 57,
         "durationMinutesTo": 84,
         "durationText": "Example duration text",
         "displayPrice": "Example display price",
-        "discountText": "Example discount text",
+        "discountText": null,
         "categoryIds": [
           363,
           375
@@ -123,21 +120,18 @@
         "id": 2772926,
         "type": "treatment",
         "name": "Example name",
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "description": null,
         "priceFrom": 94,
         "priceTo": 87,
         "fullPriceFrom": 17,
         "fullPriceTo": 70,
-        "maxDiscountPercentage": 15,
-        "discountTypes": [
-          "jit",
-          "offpeak"
-        ],
+        "maxDiscountPercentage": 0,
+        "discountTypes": [],
         "durationMinutesFrom": 64,
         "durationMinutesTo": 87,
         "durationText": "Example duration text",
         "displayPrice": "Example display price",
-        "discountText": "Example discount text",
+        "discountText": null,
         "categoryIds": [
           375,
           367
@@ -149,21 +143,18 @@
         "id": 1670555,
         "type": "treatment",
         "name": "Example name",
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "description": null,
         "priceFrom": 24,
-        "priceTo": 340,
+        "priceTo": 70,
         "fullPriceFrom": 56,
-        "fullPriceTo": 802,
-        "maxDiscountPercentage": 91,
-        "discountTypes": [
-          "jit",
-          "offpeak"
-        ],
+        "fullPriceTo": 82,
+        "maxDiscountPercentage": 0,
+        "discountTypes": [],
         "durationMinutesFrom": 57,
         "durationMinutesTo": 84,
         "durationText": "Example duration text",
         "displayPrice": "Example display price",
-        "discountText": "Example discount text",
+        "discountText": null,
         "categoryIds": [
           363,
           375
@@ -173,21 +164,18 @@
         "id": 2772926,
         "type": "treatment",
         "name": "Example name",
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+        "description": null,
         "priceFrom": 94,
         "priceTo": 87,
         "fullPriceFrom": 17,
         "fullPriceTo": 70,
-        "maxDiscountPercentage": 15,
-        "discountTypes": [
-          "jit",
-          "offpeak"
-        ],
+        "maxDiscountPercentage": 0,
+        "discountTypes": [],
         "durationMinutesFrom": 64,
         "durationMinutesTo": 87,
         "durationText": "Example duration text",
         "displayPrice": "Example display price",
-        "discountText": "Example discount text",
+        "discountText": null,
         "categoryIds": [
           375,
           367
@@ -203,7 +191,7 @@
       "Example top treatments"
     ],
     "priceFrom": 24,
-    "priceTo": 340,
+    "priceTo": 70,
     "priceRange": "Example price range"
   }
 ]

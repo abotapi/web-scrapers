@@ -78,10 +78,10 @@ Full details on the [scraper page](https://apify.com/abotapi/jobstreet-scraper?u
 | `contentSections` | list |
 | `bulletPoints` | list |
 | `companyName` | string |
-| `companyId` | string |
-| `companyUrl` | string |
-| `companyNameSlug` | string |
-| `companyOverview` | string |
+| `companyId` | null |
+| `companyUrl` | null |
+| `companyNameSlug` | null |
+| `companyOverview` | null |
 | `advertiserId` | string |
 | `advertiserName` | string |
 | `locationLabel` | string |

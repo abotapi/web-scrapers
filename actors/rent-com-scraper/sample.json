@@ -4,7 +4,7 @@
     "url": "https://www.rent.com/example/16594",
     "name": "Example name",
     "propertyType": "APARTMENTS",
-    "listingTier": "tier3",
+    "listingTier": "tier2",
     "isLuxury": null,
     "verified": true,
     "fullAddress": "Example full address",
@@ -12,17 +12,17 @@
     "city": "Example city",
     "state": "CA",
     "stateName": "Example state name",
-    "zip": "21846",
+    "zip": "57491",
     "latitude": 37.81,
-    "longitude": -149.05,
+    "longitude": -149.03,
     "bedsMin": 0,
-    "bedsMax": 0,
+    "bedsMax": 8,
     "bedsLabel": "Example beds label",
     "bathsMin": 3,
     "bathsMax": 4,
     "bathsLabel": "Example baths label",
-    "sqftMin": 765,
-    "sqftMax": 267,
+    "sqftMin": null,
+    "sqftMax": null,
     "priceMin": 4699,
     "priceMax": 6483,
     "priceLabel": "Example price label",
@@ -39,8 +39,6 @@
     "dealTypes": [],
     "tourUrls": [],
     "videoUrls": [],
-    "priceDropAmounts": [
-      172
-    ]
+    "priceDropAmounts": []
   }
 ]

@@ -83,6 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/commercialguru-sg-s
 | `district` | string |
 | `district_code` | string |
 | `region` | string |
+| `nearby_mrt` | string |
 | `badges` | list |
 | `posted_date` | string |
 | `posted_unix` | integer |
@@ -101,7 +102,6 @@ Full details on the [scraper page](https://apify.com/abotapi/commercialguru-sg-s
 | `floor_area_sqft` | integer |
 | `listed_at` | string |
 | `availability` | string |
-| `platform` | string |
 
 ---
 

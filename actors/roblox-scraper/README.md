@@ -94,13 +94,13 @@ Full details on the [scraper page](https://apify.com/abotapi/roblox-scraper?utm_
 | `universeAvatarType` | string |
 | `isContentRestricted` | boolean |
 | `iconUrl` | string |
-| `sampledServerCount` | null |
-| `sampledServerPlayers` | null |
-| `avgServerFps` | null |
-| `avgServerPing` | null |
-| `mediaImageCount` | null |
-| `mediaVideoCount` | null |
-| `badges` | null |
+| `sampledServerCount` | integer |
+| `sampledServerPlayers` | integer |
+| `avgServerFps` | float |
+| `avgServerPing` | float |
+| `mediaImageCount` | integer |
+| `mediaVideoCount` | integer |
+| `badges` | list |
 | `scrapedAt` | string |
 
 ---

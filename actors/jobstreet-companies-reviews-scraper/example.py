@@ -13,6 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/jobstreet-companies-reviews-scraper").call(
     run_input={
         "mode": "companies",
+        "keywords": "maybank",
         "industry": "Information & Communication Technology",
         "country": "MY",
         "maxReviewsPerCompany": 10,

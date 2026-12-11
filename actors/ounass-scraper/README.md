@@ -89,7 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ounass-scraper?utm_
 | `season` | string |
 | `badges` | list |
 | `twoHourDelivery` | boolean |
-| `isExclusive` | boolean |
+| `isExclusive` | null |
 | `isClearance` | boolean |
 | `isPromotion` | boolean |
 | `wishlistCount` | integer |

@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/batdongsan-com-vn-s
 | `area` | integer |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `direction` | null |
+| `direction` | string |
 | `balconyDirection` | string |
 | `furniture` | string |
 | `locationText` | string |

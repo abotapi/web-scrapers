@@ -14,23 +14,23 @@
     "discountPercent": null,
     "isOnSpecial": false,
     "promoLabel": null,
-    "rating": 4.07,
+    "rating": 4.27,
     "reviewCount": 9,
     "inStock": true,
     "condition": "new",
     "seller": "Example seller",
     "reviews": {
-      "averageRating": 2.98,
+      "averageRating": 3.12,
       "totalReviewCount": 8,
       "recommendPercent": 82,
       "criteria": [
         {
           "name": "Example name",
-          "score": 3.79
+          "score": 3.87
         },
         {
           "name": "Example name",
-          "score": 3.59
+          "score": 3.67
         }
       ],
       "items": [
@@ -40,8 +40,8 @@
           "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
           "author": "Example author",
           "level": "Example level",
-          "postedDate": "92/79/3956",
-          "purchaseDate": "56/27/6032",
+          "postedDate": "44/69/9966",
+          "purchaseDate": "79/50/9164",
           "purchaseStore": "Example purchase store"
         }
       ]

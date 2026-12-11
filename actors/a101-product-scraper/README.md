@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~a101-product-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["kahve"], "channel": "ekstra", "sortBy": "relevance", "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true}, "limit": 10}'
+  -d '{"mode": "search", "queries": ["kahve"], "channel": "ekstra", "sortBy": "relevance", "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all", "limit": 10}'
 ```
 
 ## Inputs
@@ -38,10 +38,20 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~a101-product-scraper/run-
 | `maxListings` | integer | Max products |
 | `fetchDetails` | boolean | Fetch details |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip already delivered products |
+| `changeScope` | string | Change scope (incremental mode only) |
+| `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
+| `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
 | `min_price` | number | Min price alias |
 | `max_price` | number | Max price alias |
 | `limit` | integer | Max products alias |
 | `startUrls` | array | Start URLs alias |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -72,12 +82,12 @@ Full details on the [scraper page](https://apify.com/abotapi/a101-product-scrape
 | `discounted_price` | integer |
 | `current_price_text` | string |
 | `original_price_text` | string |
-| `discount_rate` | null |
-| `discount_rate_text` | null |
+| `discount_rate` | integer |
+| `discount_rate_text` | string |
 | `is_on_special` | boolean |
-| `savings_amount` | null |
-| `savings_percent` | null |
-| `promo_label` | null |
+| `savings_amount` | integer |
+| `savings_percent` | integer |
+| `promo_label` | string |
 | `specials_category` | null |
 | `price_range` | string |
 | `in_stock` | boolean |

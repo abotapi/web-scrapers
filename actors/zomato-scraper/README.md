@@ -76,6 +76,24 @@ Full details on the [scraper page](https://apify.com/abotapi/zomato-scraper?utm_
 | `hasPromo` | boolean |
 | `source` | string |
 | `detailScraped` | boolean |
+| `statusText` | string |
+| `isDeliveryOnly` | boolean |
+| `isPermanentlyClosed` | boolean |
+| `isTemporarilyClosed` | boolean |
+| `isOpeningSoon` | integer |
+| `address` | string |
+| `city` | string |
+| `cityId` | integer |
+| `country` | string |
+| `zipcode` | string |
+| `latitude` | float |
+| `longitude` | float |
+| `mapImageUrl` | string |
+| `isDarkKitchen` | boolean |
+| `phones` | list |
+| `chainName` | string |
+| `chainUrl` | string |
+| `establishments` | null |
 
 ---
 

@@ -1,9 +1,84 @@
 [
   {
     "kind": "product",
-    "objectID": "65543710",
-    "colourCode": "46226370",
-    "styleCode": "893468",
+    "objectID": "00655570",
+    "colourCode": "52329095",
+    "styleCode": "767000",
+    "name": "Example name",
+    "cleanproductname": "Example cleanproductname",
+    "brand": "Nike",
+    "webbrand": "Nike",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "features": [
+      "Example features",
+      "Example features"
+    ],
+    "colourName": "Example colour name",
+    "cleancolour": "Grey",
+    "genderage": "Mens",
+    "webgender": "Mens",
+    "category": "Footwear",
+    "webcategory": "Footwear",
+    "webcat": "Example webcat",
+    "subcategory": "Runners",
+    "subcategorygroup": "Trainers",
+    "activity": "Example activity",
+    "activitygroup": "Example activitygroup",
+    "webstyle": "Example webstyle",
+    "sellingPrice": 80.74,
+    "ticketPrice": 110.39,
+    "discountValue": 94,
+    "discountPercentage": 19.38,
+    "frasersPlusPrice": 91,
+    "currency": "GBP",
+    "imageSash": null,
+    "discountsash": null,
+    "textSashes": [
+      "PERSONALISE",
+      "Example text sashes"
+    ],
+    "productLink": "Example product link",
+    "url": "https://www.sportsdirect.com/example/84358",
+    "imageUrl": "https://cdn.media.amplience.net/example/61433.jpg",
+    "alternativeImages": [
+      "https://cdn.media.amplience.net/example/63639.jpg",
+      "https://cdn.media.amplience.net/example/27501.jpg"
+    ],
+    "cleansize": [
+      "87",
+      "21.3"
+    ],
+    "sizeVariants": [
+      {
+        "variantId": "88458938454",
+        "size": "9 (13)",
+        "sellingPrice": 80.74,
+        "ticketPrice": 110.39,
+        "inStock": false,
+        "availableQuantity": 0,
+        "stockLevel": null,
+        "isPreorderable": false
+      },
+      {
+        "variantId": "71320311686",
+        "size": "3 (09)",
+        "sellingPrice": 85.49,
+        "ticketPrice": 86.39,
+        "inStock": true,
+        "availableQuantity": 770,
+        "stockLevel": null,
+        "isPreorderable": false
+      }
+    ],
+    "hasInventory": true,
+    "inStock": true,
+    "availableQuantity": 8257
+  },
+  {
+    "kind": "product",
+    "objectID": "96700793",
+    "colourCode": "12790801",
+    "styleCode": "261367",
     "name": "Example name",
     "cleanproductname": "Example cleanproductname",
     "brand": "Nike",
@@ -25,11 +100,11 @@
     "activity": "Example activity",
     "activitygroup": "Example activitygroup",
     "webstyle": "Example webstyle",
-    "sellingPrice": 55,
-    "ticketPrice": 110.39,
-    "discountValue": 55.79,
-    "discountPercentage": 34.87,
-    "frasersPlusPrice": 91,
+    "sellingPrice": 96,
+    "ticketPrice": 93.59,
+    "discountValue": 45.44,
+    "discountPercentage": 45.74,
+    "frasersPlusPrice": 81,
     "currency": "GBP",
     "imageSash": "Example image sash",
     "discountsash": "Example discountsash",
@@ -38,40 +113,40 @@
       "TRENDING"
     ],
     "productLink": "Example product link",
-    "url": "https://www.sportsdirect.com/example/84358",
-    "imageUrl": "https://cdn.media.amplience.net/example/61433.jpg",
+    "url": "https://www.sportsdirect.com/example/21353",
+    "imageUrl": "https://cdn.media.amplience.net/example/81289.jpg",
     "alternativeImages": [
-      "https://cdn.media.amplience.net/example/63639.jpg",
-      "https://cdn.media.amplience.net/example/27501.jpg"
+      "https://cdn.media.amplience.net/example/2856.jpg",
+      "https://cdn.media.amplience.net/example/79703.jpg"
     ],
     "cleansize": [
-      "87",
-      "21.3"
+      "77",
+      "02.4"
     ],
     "sizeVariants": [
       {
-        "variantId": "93757594906",
-        "size": "9 (13)",
-        "sellingPrice": 55,
-        "ticketPrice": 110.39,
+        "variantId": "76351909324",
+        "size": "3 (07)",
+        "sellingPrice": 96,
+        "ticketPrice": 93.59,
         "inStock": true,
-        "availableQuantity": 8257,
+        "availableQuantity": 2592,
         "stockLevel": null,
         "isPreorderable": false
       },
       {
-        "variantId": "82315044341",
-        "size": "2.8 (81.7)",
-        "sellingPrice": 60,
-        "ticketPrice": 86.39,
+        "variantId": "56834622455",
+        "size": "4.0 (04.4)",
+        "sellingPrice": 70,
+        "ticketPrice": 131.99,
         "inStock": true,
-        "availableQuantity": 770,
+        "availableQuantity": 434,
         "stockLevel": null,
         "isPreorderable": false
       }
     ],
     "hasInventory": true,
     "inStock": true,
-    "availableQuantity": 71257
+    "availableQuantity": 47592
   }
 ]

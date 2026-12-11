@@ -1,9 +1,9 @@
 [
   {
-    "productId": "7387088",
+    "productId": "5229874",
     "sku": null,
     "ean": null,
-    "name": "Example name",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": "ECOVACS",
     "category": "aspirateur_robot",
     "breadcrumbPath": [
@@ -13,16 +13,16 @@
     "url": "https://www.boulanger.com/example/13968",
     "price": 216,
     "currency": "EUR",
-    "priceExclTax": 399.2,
-    "originalPrice": null,
-    "discountAmount": null,
-    "discountPercent": null,
-    "isOnSpecial": false,
+    "priceExclTax": 319.2,
+    "originalPrice": 696.76,
+    "discountAmount": 172.94,
+    "discountPercent": 63,
+    "isOnSpecial": true,
     "promoLabel": null,
     "unitPrice": null,
     "image": "https://boulanger.scene7.com/example/98343.jpg",
     "rating": 4.48,
-    "reviewCount": 69,
+    "reviewCount": 6,
     "onlineAvailable": true,
     "storePickupAvailable": null,
     "condition": "neuf",
@@ -30,18 +30,90 @@
     "isBundle": false,
     "reviews": {
       "averageRating": 5.12,
-      "ratingCount": 91,
-      "totalReviewCount": 43,
+      "ratingCount": 1,
+      "totalReviewCount": 7,
       "ratingBreakdown": {
         "1": 0,
         "2": 0,
         "3": 0,
-        "4": 0,
+        "4": 4,
         "5": 8
       },
       "items": [
         {
           "rating": 3,
+          "title": "Example title",
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "author": "Example author",
+          "date": "2026-01-15",
+          "verifiedPurchase": null
+        },
+        {
+          "rating": 7,
+          "title": "Example title",
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "author": "Example author",
+          "date": "2026-01-15",
+          "verifiedPurchase": null
+        }
+      ]
+    },
+    "availability": "Example availability",
+    "source": "boulanger.com",
+    "searchQuery": "Example search query",
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "productId": "0320628",
+    "sku": null,
+    "ean": null,
+    "name": "Example name",
+    "brand": "DREAME",
+    "category": "aspirateur_robot",
+    "breadcrumbPath": [
+      "Example breadcrumb path",
+      "aspirateur"
+    ],
+    "url": "https://www.boulanger.com/example/92144",
+    "price": 148,
+    "currency": "EUR",
+    "priceExclTax": 386.72,
+    "originalPrice": 796.91,
+    "discountAmount": 235.95,
+    "discountPercent": 33,
+    "isOnSpecial": true,
+    "promoLabel": null,
+    "unitPrice": null,
+    "image": "https://boulanger.scene7.com/example/19011.jpg",
+    "rating": 5.25,
+    "reviewCount": 508,
+    "onlineAvailable": true,
+    "storePickupAvailable": null,
+    "condition": "neuf",
+    "sellerName": "Example seller name",
+    "isBundle": false,
+    "reviews": {
+      "averageRating": 4.85,
+      "ratingCount": 619,
+      "totalReviewCount": 589,
+      "ratingBreakdown": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 7,
+        "5": 2
+      },
+      "items": [
+        {
+          "rating": 3,
+          "title": "Example title",
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "author": "Example author",
+          "date": "2026-01-15",
+          "verifiedPurchase": null
+        },
+        {
+          "rating": 8,
           "title": "Example title",
           "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
           "author": "Example author",

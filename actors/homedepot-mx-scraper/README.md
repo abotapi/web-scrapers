@@ -97,7 +97,7 @@ Full details on the [scraper page](https://apify.com/abotapi/homedepot-mx-scrape
 | `query` | string |
 | `sourceUrl` | string |
 | `scrapedAt` | string |
-| `detail` | object |
+| `detail` | null |
 
 ---
 

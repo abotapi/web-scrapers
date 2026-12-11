@@ -1,24 +1,24 @@
 [
   {
-    "productId": "2641044",
-    "sku": "3897698",
-    "ean": "7165883298879",
+    "productId": "6414541",
+    "sku": "1358411",
+    "ean": "4767257751689",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "SAMSUNG",
+    "brand": "ASUS",
     "categoryPath": [
       "Example category path",
       "Example category path"
     ],
     "category": "Example category",
     "url": "https://www.mediamarkt.de/example/33732",
-    "rating": 4.98,
+    "rating": 4.0,
     "reviewCount": 38,
     "isMarketplace": false,
     "price": 637,
     "currency": "EUR",
     "discountAmount": 325,
     "discountPercent": 72,
-    "originalPrice": 6865,
+    "originalPrice": 565,
     "isOnSpecial": true,
     "strikePriceType": "RRP",
     "shippingCost": 0,
@@ -26,11 +26,11 @@
       "__typename": "Example __typename",
       "duration": 62,
       "finalRate": null,
-      "interestEffective": 9.27,
-      "interestNominal": 13.2,
-      "interestTotal": 64.56,
-      "monthlyRate": 31.75,
-      "totalAmount": 720.88
+      "interestEffective": 0,
+      "interestNominal": 0,
+      "interestTotal": 0,
+      "monthlyRate": 15.87,
+      "totalAmount": 861
     },
     "image": "https://assets.mmsrg.com/example/96984.jpg",
     "images": [
@@ -45,16 +45,16 @@
     "imageUrl": "https://assets.mmsrg.com/example/98166.jpg",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "reviews": {
-      "averageRating": 3.79,
+      "averageRating": 3.05,
       "totalReviewCount": 63,
       "items": [
         {
-          "id": "3275579040",
+          "id": "9646884357",
           "rating": 3,
-          "title": "",
-          "text": "",
+          "title": "Example title",
+          "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
           "date": "2026-01-15T10:00:00Z",
-          "isVerifiedPurchaser": false,
+          "isVerifiedPurchaser": true,
           "reviewerName": "Example reviewer name",
           "syndicationSource": null
         }

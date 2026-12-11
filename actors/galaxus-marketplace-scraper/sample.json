@@ -1,10 +1,10 @@
 [
   {
     "recordType": "product",
-    "id": "04886669",
+    "id": "16767457",
     "productId": 85203680,
     "name": "Example name",
-    "brand": "Lenovo",
+    "brand": "HP",
     "productTypeName": "Example product type name",
     "productTypeId": 9,
     "url": "https://www.galaxus.ch/example/47442",
@@ -13,13 +13,59 @@
       "https://www.galaxus.ch/example/8178.jpg",
       "https://www.galaxus.ch/example/24796.jpg"
     ],
-    "price": 4979,
-    "priceExclVat": 1225.7,
+    "price": 479,
+    "priceExclVat": 423.67,
+    "currency": "CHF",
+    "oldPrice": 807,
+    "discountPercent": 71,
+    "ratingAverage": 4.55,
+    "ratingCount": 72,
+    "availability": "FULL",
+    "stock": {
+      "stockCount": null,
+      "stockStatus": null,
+      "expectedDelivery": null
+    },
+    "soldCount": 98,
+    "promotionType": "PROMOTION",
+    "promotionRemainingDays": 85,
+    "labels": [
+      "DISCOUNT"
+    ],
+    "nameFull": "Example name full",
+    "inStock": true,
+    "category": "Notebooks",
+    "energyRating": null,
+    "canAddToCart": true,
+    "market": "CH",
+    "marketHost": "www.galaxus.ch",
+    "sourceType": "search",
+    "sourceId": "laptop",
+    "sourceUrl": "https://www.galaxus.ch/example/82217",
+    "position": 2,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "recordType": "product",
+    "id": "63093668",
+    "productId": 82361189,
+    "name": "Example name",
+    "brand": "Lenovo",
+    "productTypeName": "Example product type name",
+    "productTypeId": 3,
+    "url": "https://www.galaxus.ch/example/91510",
+    "imageUrl": "https://www.galaxus.ch/example/96987.jpg",
+    "imageUrls": [
+      "https://www.galaxus.ch/example/31794.jpg",
+      "https://www.galaxus.ch/example/79664.jpg"
+    ],
+    "price": 892,
+    "priceExclVat": 407.05,
     "currency": "CHF",
     "oldPrice": null,
     "discountPercent": null,
-    "ratingAverage": 9,
-    "ratingCount": 9,
+    "ratingAverage": 4.8,
+    "ratingCount": 28,
     "availability": "TICK",
     "stock": {
       "stockCount": null,
@@ -39,8 +85,8 @@
     "marketHost": "www.galaxus.ch",
     "sourceType": "search",
     "sourceId": "laptop",
-    "sourceUrl": "https://www.galaxus.ch/example/82217",
-    "position": 2,
+    "sourceUrl": "https://www.galaxus.ch/example/67758",
+    "position": 7,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

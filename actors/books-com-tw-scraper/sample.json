@@ -1,0 +1,131 @@
+[
+  {
+    "productId": "9899260718",
+    "url": "https://www.books.com.tw/example/71341",
+    "title": "Example title",
+    "originalTitle": null,
+    "itemType": "book",
+    "itemTypeLabel": "Example item type label",
+    "authors": [
+      "Example authors"
+    ],
+    "authorSearchUrls": [
+      "https://search.books.com.tw/example/5376"
+    ],
+    "translators": null,
+    "illustratorsEditors": null,
+    "publisher": "Example publisher",
+    "publisherId": "flag",
+    "publisherUrl": "https://www.books.com.tw/example/61341",
+    "series": null,
+    "publishDate": "2026-01-15",
+    "language": "Example language",
+    "isbn": "5131437451815",
+    "binding": "Example binding",
+    "pages": 111,
+    "bookSize": null,
+    "dimensions": "Example dimensions",
+    "contentRating": "Example content rating",
+    "printing": "Example printing",
+    "edition": "Example edition",
+    "publicationPlace": "Example publication place",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "listPrice": 255,
+    "salePrice": 726,
+    "discountPercent": 1,
+    "currency": "TWD",
+    "promoEndDate": null,
+    "availability": "IN_STOCK",
+    "rating": 9,
+    "reviewCount": 8,
+    "reviews": [
+      {
+        "reviewId": "2045985",
+        "reviewTitle": "Example review title",
+        "reviewText": "Example review text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewRating": 2,
+        "reviewDate": "2026-01-15",
+        "reviewerName": "Example reviewer name",
+        "reviewerLevel": 9,
+        "reviewHelpfulCount": 0,
+        "reviewSpoiler": false,
+        "reviewUrl": "https://www.books.com.tw/example/76130"
+      },
+      {
+        "reviewId": "1841175",
+        "reviewTitle": "Example review title",
+        "reviewText": "Example review text: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewRating": 2,
+        "reviewDate": "2026-01-15",
+        "reviewerName": "Example reviewer name",
+        "reviewerLevel": 8,
+        "reviewHelpfulCount": 0,
+        "reviewSpoiler": false,
+        "reviewUrl": "https://www.books.com.tw/example/58221"
+      }
+    ],
+    "reviewsDelivered": 1,
+    "imageUrl": "https://im2.book.com.tw/example/38736.jpg",
+    "images": [
+      "https://im2.book.com.tw/example/14464.jpg",
+      "https://im2.book.com.tw/example/38314.jpg"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "authorBio": null
+  },
+  {
+    "productId": "0156141012",
+    "url": "https://www.books.com.tw/example/22547",
+    "title": "Example title",
+    "originalTitle": null,
+    "itemType": "book",
+    "itemTypeLabel": "Example item type label",
+    "authors": [
+      "Example authors"
+    ],
+    "authorSearchUrls": [
+      "https://search.books.com.tw/example/2457"
+    ],
+    "translators": null,
+    "illustratorsEditors": null,
+    "publisher": "Example publisher",
+    "publisherId": "flag",
+    "publisherUrl": "https://www.books.com.tw/example/467",
+    "series": null,
+    "publishDate": "2026-01-15",
+    "language": "Example language",
+    "isbn": "2194393628813",
+    "binding": "Example binding",
+    "pages": 304,
+    "bookSize": null,
+    "dimensions": "Example dimensions",
+    "contentRating": "Example content rating",
+    "printing": "Example printing",
+    "edition": "Example edition",
+    "publicationPlace": "Example publication place",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "listPrice": 318,
+    "salePrice": 574,
+    "discountPercent": 7,
+    "currency": "TWD",
+    "promoEndDate": null,
+    "availability": "IN_STOCK",
+    "rating": null,
+    "reviewCount": null,
+    "reviews": [],
+    "reviewsDelivered": 0,
+    "imageUrl": "https://im2.book.com.tw/example/11265.jpg",
+    "images": [
+      "https://im2.book.com.tw/example/25421.jpg",
+      "https://im2.book.com.tw/example/86410.jpg"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "authorBio": null
+  }
+]

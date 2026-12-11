@@ -59,7 +59,6 @@ Full details on the [scraper page](https://apify.com/abotapi/au-property-agents-
 | `salesSummary` | object |
 | `recentListings` | list |
 | `lastSoldDate` | string |
-| `specialitiesText` | string |
 | `agencyId` | string |
 | `agency` | object |
 | `social` | object |
@@ -70,9 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/au-property-agents-
 | `mostActiveLocation` | object |
 | `phone` | object |
 | `stats` | object |
-| `awardsText` | string |
 | `linkedAgentIds` | list |
-| `communityInvolvement` | string |
 | `compliments` | list |
 | `video` | object |
 | `currentListings` | object |

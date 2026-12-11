@@ -139,8 +139,6 @@
         "followUps": [],
         "footnote": null,
         "specificationValues": {
-          "Product Purchased": "Example product  purchased",
-          "Store Location": "Example store  location",
           "Incentivised Review": "Example incentivised  review"
         },
         "subject": {
@@ -161,7 +159,7 @@
         "author": {
           "id": "id36078153",
           "displayName": "Example display name",
-          "locationName": "Example location name",
+          "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/70059.jpg"
         },
         "comments": [],
@@ -198,12 +196,12 @@
       "id": "id24683951",
       "name": "Example name",
       "slug": "Example slug",
-      "url": "http://www.kingliving.com.au/example/46485",
+      "url": "https://www.blindsonline.com.au/example/46485",
       "isManaged": true
     },
     "contact": {
       "email": "user30@example.com",
-      "website": "http://www.kingliving.com.au/example/91501",
+      "website": "https://www.blindsonline.com.au/example/91501",
       "phone": "+1 555 0100"
     },
     "categories": [
@@ -222,15 +220,15 @@
     ],
     "locations": [],
     "statistics": {
-      "rating": 5.8,
+      "rating": 6.19,
       "numberOfReviews": 4061,
-      "numberOfQuestions": 58,
+      "numberOfQuestions": 598,
       "ratingDistribution": [
         820,
         64
       ],
       "numberOfLeaves": 6,
-      "numberOfReviewsLastYear": 7291
+      "numberOfReviewsLastYear": 991
     },
     "isDiscontinued": false,
     "featuredReview": {
@@ -241,7 +239,7 @@
       "submittedAt": "2026-01-15T10:00:00Z",
       "authorName": "Example author name",
       "authorLocation": "Example author location",
-      "hasVerifiedPurchase": false
+      "hasVerifiedPurchase": true
     },
     "highlightedReviews": [],
     "logoUrl": "https://cdn.productreview.com.au/example/89366.jpg",
@@ -275,22 +273,31 @@
       "isEndDateUnknown": false
     },
     "tags": [
-      "id52253923"
+      "id52253923",
+      "id45106635"
     ],
     "awardYears": [
-      6858
+      6858,
+      7882
     ],
-    "officialLink": "https://www.kingliving.com.au/example/25065",
+    "officialLink": "https://www.blindsonline.com.au/example/25065",
     "specificationValues": {
+      "Type of Blinds Offered": [
+        "Honeycomb",
+        "Venetian"
+      ],
+      "Custom Sizing": "Example custom  sizing",
+      "Offers Free Standard Shipping": "Example offers  free  standard  shipping",
+      "Free Standard Shipping Minimum Order Amount": "178",
+      "Included Installation": "Example included  installation",
       "Shop Type": [
         "Example shop  type"
       ],
-      "Type of Furniture Offered": [
-        "Sofas",
-        "Bedroom"
-      ]
+      "After Sales Service": "Example after  sales  service"
     },
-    "universalIds": [],
+    "universalIds": [
+      "54958672301"
+    ],
     "videos": [],
     "specHighlights": [],
     "capacityText": null,
@@ -310,17 +317,17 @@
         "author": {
           "id": "id24683951",
           "displayName": "Example display name",
-          "locationName": "Example location name",
+          "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/30796.jpg"
         },
         "comments": [],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
-        "isVerified": true,
+        "isVerified": false,
         "firstPublishedAt": "2026-01-15T10:00:00Z",
         "modifiedAt": "2026-01-15T10:00:00Z",
         "tags": [],
-        "wasSolicitedByBrand": true,
+        "wasSolicitedByBrand": false,
         "wasSolicitedByCatalog": false,
         "followUps": [],
         "footnote": null,
@@ -345,17 +352,27 @@
         "author": {
           "id": "id62995661",
           "displayName": "Example display name",
-          "locationName": "Example location name",
+          "locationName": null,
           "avatarUrl": "https://cdn.productreview.com.au/example/79222.jpg"
         },
-        "comments": [],
+        "comments": [
+          {
+            "id": "id62995661",
+            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+            "submittedAt": "2026-01-15T10:00:00Z",
+            "author": {
+              "displayName": "Example display name",
+              "isBrandManager": true
+            }
+          }
+        ],
         "numberOfLikes": 0,
         "numberOfDislikes": 0,
-        "isVerified": true,
+        "isVerified": false,
         "firstPublishedAt": "2026-01-15T10:00:00Z",
         "modifiedAt": "2026-01-15T10:00:00Z",
         "tags": [],
-        "wasSolicitedByBrand": true,
+        "wasSolicitedByBrand": false,
         "wasSolicitedByCatalog": false,
         "followUps": [],
         "footnote": null,

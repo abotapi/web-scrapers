@@ -11,15 +11,43 @@
         "label": "Example label",
         "type": "multiselect",
         "selected": false,
-        "values": [],
-        "id": "Example id"
+        "values": [
+          {
+            "label": "Example label",
+            "count": 789,
+            "selected": false,
+            "url": "Example url: mock text standing in for the real value. Same field and type, made-up content."
+          },
+          {
+            "label": "Example label",
+            "count": 35,
+            "selected": false,
+            "url": "Example url"
+          }
+        ],
+        "id": "availability"
       },
       {
         "label": "Example label",
         "type": "multiselect",
         "selected": false,
-        "values": [],
-        "id": "Example id"
+        "values": [
+          {
+            "label": "Example label",
+            "count": 35,
+            "selected": false,
+            "url": "Example url",
+            "id": "SALE"
+          },
+          {
+            "label": "Example label",
+            "count": 2,
+            "selected": false,
+            "url": "Example url",
+            "id": "CLEARANCE"
+          }
+        ],
+        "id": "deals"
       }
     ],
     "sortBy": [
@@ -60,37 +88,25 @@
   },
   {
     "url": "https://www.canadiantire.ca/example/80883",
-    "type": "Example type",
-    "code": "1217503p",
+    "type": "PRODUCT",
+    "code": "8030917p",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "images": [
       {
         "altText": "Example alt text: mock text standing in for the real value. Same field and type, made-up content.",
-        "mediaType": "GALLERY_IMAGE",
-        "isListingThumbnailImage": false,
-        "url": "https://media-www.canadiantire.ca/example/80883",
-        "displayPriority": 8,
-        "thumbnail": null,
-        "imageShortDescription": null
+        "url": "https://media-www.canadiantire.ca/example/80883"
       },
       {
         "altText": "Example alt text: mock text standing in for the real value. Same field and type, made-up content.",
-        "mediaType": "GALLERY_IMAGE",
-        "isListingThumbnailImage": false,
-        "url": "https://media-www.canadiantire.ca/example/76252",
-        "displayPriority": 4,
-        "thumbnail": null,
-        "imageShortDescription": null
+        "url": "https://media-www.canadiantire.ca/example/76252"
       }
     ],
     "brand": {
-      "label": "DEWALT",
-      "url": "https://www.canadiantire.ca/example/80883",
-      "brandLogo": null,
-      "isBrandShop": false
+      "label": "Example label",
+      "url": null
     },
-    "rating": 5.34,
-    "ratingsCount": 392,
+    "rating": 4.97,
+    "ratingsCount": 2192,
     "options": [],
     "featureBullets": [
       {
@@ -101,9 +117,9 @@
       }
     ],
     "isTire": false,
+    "leafName": "Example leaf name",
     "tireCategory": null,
     "roadRating": {
-      "aggregateValue": null,
       "ratings": []
     },
     "rearVariant": {
@@ -137,128 +153,48 @@
         "minPrice": null
       }
     },
-    "specifications": [
-      {
-        "code": "Example code",
-        "label": "Example label",
-        "value": "Example value",
-        "visibility": true,
-        "position": 3
-      },
-      {
-        "code": "Example code",
-        "label": "Example label",
-        "value": "Example value",
-        "visibility": true,
-        "position": 9
-      }
-    ],
-    "skuId": "536-1837-6",
+    "specifications": [],
+    "skuId": "126-0649-5",
     "productType": null,
-    "skus": [
+    "fitmentTypeCode": null,
+    "lowStockThreshold": 0,
+    "productWheelType": null,
+    "fitmentMarkKey": null,
+    "fitmentCompatibilityKey": null,
+    "fitmentMessageCode": null,
+    "extraInfo": [
       {
-        "code": "4102399",
-        "name": "Example name",
-        "specifications": [
-          {
-            "code": "Example code",
-            "label": "Example label",
-            "value": "Example value",
-            "visibility": true,
-            "position": 3
-          },
-          {
-            "code": "Example code",
-            "label": "Example label",
-            "value": "Example value",
-            "visibility": true,
-            "position": 9
-          }
-        ],
-        "url": "Example url",
-        "optionIds": [],
-        "maxPurchasableQty": null,
-        "isBulk": false,
-        "canonicalUrl": "Example canonical url",
-        "primarySellingChannel": "CTR",
-        "installationEligible": false,
-        "corporateStatus": "ACT",
-        "videoList": [],
-        "formattedCode": "256-4536-4",
-        "repairOrderRequired": false,
-        "variantStatus": "ACTIVE",
-        "isEligibleForExpressDelivery": true,
-        "isAOAEligible": false,
-        "partNumber": "dcd223d8",
-        "primaryVendorPartNumber": null,
-        "isBopisOnly": null,
-        "isEndlessAisle": null,
-        "isEcommOnly": null,
-        "sellable": true,
-        "styleCode": null,
-        "marketingColour": null,
-        "isDefaultColour": false,
-        "bundleTemplates": null,
-        "supportedStoreServiceTypes": [],
-        "badges": [],
-        "restrictionMessage": null,
-        "isUrgentLowStock": null
+        "skuId": "6337771",
+        "skuNumber": "047-4373-9",
+        "partNumbers": "bdc448vaca"
       }
     ],
+    "discriminator": "base",
+    "skus": [],
     "categoryLevel": "Example category level",
-    "fitmentTypeCode": null,
     "currentPrice": {
-      "value": 131.99,
+      "value": 76.99,
       "maxPrice": null,
       "minPrice": null
     },
     "displayWasLabel": false,
     "OfferDesc": null,
-    "breadcrumbList": [
-      {
-        "label": "Example label",
-        "url": "Example url",
-        "categoryId": "dc9428699"
-      },
-      {
-        "label": "Example label",
-        "url": "Example url",
-        "categoryId": "dc4806512"
-      }
-    ],
+    "breadcrumbList": null,
     "priceMessage": [
       {
         "label": "Example label",
         "tooltip": null
       }
     ],
-    "partNumber": "dcd223d8",
+    "partNumber": "bdc682vaca",
     "badges": [
-      "TOPRATED",
-      "PROMO"
+      "EXCLUSIVE",
+      "TOPPICK"
     ],
-    "lowStockThreshold": 0,
-    "productWheelType": null,
-    "fitmentMarkKey": null,
-    "fitmentCompatibilityKey": null,
-    "fitmentMessageCode": null,
     "isMultiSku": false,
     "comparisonEnabled": true,
     "factoryInstalled": false,
-    "extraInfo": [
-      {
-        "skuId": "1998400",
-        "skuNumber": "648-3550-2",
-        "partNumbers": "dcd059d4"
-      }
-    ],
-    "discriminator": "base",
     "feeMessages": [],
-    "isOnSale": true,
-    "originalPrice": {
-      "value": 241.99,
-      "maxPrice": null,
-      "minPrice": null
-    }
+    "isOnSale": true
   }
 ]

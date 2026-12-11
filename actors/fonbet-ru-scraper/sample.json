@@ -1,6 +1,6 @@
 [
   {
-    "rowId": "82879306",
+    "rowId": "69736990",
     "recordType": "event",
     "eventId": 43978575,
     "url": "https://fon.bet/example/88393",
@@ -23,9 +23,9 @@
       "name": "Example name",
       "tournamentInfoId": 990,
       "caption": "Example caption",
-      "icon": null,
+      "icon": "Example icon",
       "sportCategoryId": null,
-      "geoCategoryId": 39,
+      "geoCategoryId": 669,
       "regionId": 935
     },
     "event": {
@@ -52,21 +52,21 @@
       ],
       "matchOfTheDay": false,
       "willStartSoon": false,
-      "statisticsTypes": "Example statistics types",
+      "statisticsTypes": null,
       "state": null,
       "info": null,
       "url": "https://fon.bet/example/88393"
     },
     "live": {
-      "timer": "07:40",
+      "timer": "61:46",
       "timerSeconds": 7104,
       "scoreFunction": "Example score function",
       "scoreComment": "(2-1)",
       "scores": [
         [
           {
-            "c1": "6",
-            "c2": "1"
+            "c1": "7",
+            "c2": "8"
           }
         ],
         [
@@ -76,8 +76,8 @@
             "title": "Example title"
           },
           {
-            "c1": "2",
-            "c2": "5",
+            "c1": "9",
+            "c2": "7",
             "title": "Example title"
           }
         ]
@@ -89,16 +89,16 @@
       "scoreCommentHead": null,
       "scoreCommentTail": null,
       "tvLink": null,
-      "score1": 0,
+      "score1": 6,
       "score2": 4
     },
     "odds": [
       {
         "eventId": 43978575,
         "factorId": 445,
-        "value": 5.54,
-        "param": 906,
-        "paramText": "+2.4",
+        "value": 3.62,
+        "param": null,
+        "paramText": null,
         "marketName": "Example market name",
         "outcome": "0",
         "countAll": 8,
@@ -107,11 +107,11 @@
       {
         "eventId": 62941397,
         "factorId": 814,
-        "value": 0.83,
-        "param": -496,
-        "paramText": "-9.7",
+        "value": 1.08,
+        "param": null,
+        "paramText": null,
         "marketName": "Example market name",
-        "outcome": "1",
+        "outcome": "Example outcome",
         "countAll": 6,
         "isMain": true
       }

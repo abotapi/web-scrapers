@@ -70,6 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/realcommercial-au-s
 | `agents` | list |
 | `agency` | object |
 | `tours` | list |
+| `nearbyPlaces` | list |
 | `lastUpdatedAt` | string |
 | `canonicalPath` | string |
 | `tenureTypeDisplay` | string |

@@ -7,7 +7,7 @@
     "fullName": "Example full name",
     "firstName": "Example first name",
     "avatarUrl": "https://avatars.preply.com/example/93472.jpg",
-    "isOnline": false,
+    "isOnline": true,
     "lastSeen": "2026-01-15T10:00:00Z",
     "dateJoined": "2026-01-15T10:00:00Z",
     "timezone": "Example timezone",
@@ -40,9 +40,9 @@
     "totalLessons": 9793,
     "yearsOfExperience": 1,
     "preplyTenureYears": 3,
-    "responseTime": 0.19,
+    "responseTime": 0.9,
     "lessonsBookedLast48h": 69,
-    "recentLeadsAmount": 74,
+    "recentLeadsAmount": 2,
     "hasAvailability": true,
     "price": 33,
     "currencyCode": "USD",
@@ -56,11 +56,15 @@
         "topLessonsBadge": "top_80",
         "retentionTier": null,
         "retentionTypicalLessons": null,
-        "popularityBookings": null,
-        "popularityWindowHours": null
+        "popularityBookings": 15,
+        "popularityWindowHours": 27
       }
     ],
-    "subjectPopularityNudge": null,
+    "subjectPopularityNudge": {
+      "alias": "english",
+      "numberOfRecentBookings": 42,
+      "windowHours": 99
+    },
     "topLessonsBadge": "top_80"
   }
 ]

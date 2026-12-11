@@ -34,6 +34,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~realtor-ca-scraper/run-sy
 | `bedroomsMin` | integer | Minimum bedrooms |
 | `bedroomsMax` | integer | Maximum bedrooms |
 | `bathroomsMin` | integer | Minimum bathrooms |
+| `bathroomsMax` | integer | Maximum bathrooms |
+| `ownershipType` | string | Ownership type |
+| `storeysMin` | integer | Minimum storeys |
+| `storeysMax` | integer | Maximum storeys |
+| `parkingTypes` | array | Parking types |
+| `listedSinceDays` | integer | Listed within the last N days |
+| `unitsMin` | integer | Minimum units |
+| `unitsMax` | integer | Maximum units |
 | `sortBy` | string | Sort order |
 | `soldWithinDays` | string | Sold within last |
 | `openHouseOnly` | boolean | Open houses only |
@@ -70,6 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/realtor-ca-scraper?
 | `uploadedBy` | string |
 | `urlFr` | string |
 | `photosUpdatedAt` | string |
+| `amenitiesNearby` | list |
 | `address` | object |
 | `coordinates` | object |
 | `price` | object |

@@ -1,14 +1,14 @@
 [
   {
     "recordType": "profile",
-    "id": "597978374502171227",
-    "acct": "gutenberg_org",
+    "id": "934677862901850501",
+    "acct": "Example acct",
     "username": "Example username",
     "displayName": "Example display name",
     "bio": "Example bio: mock text standing in for the real value. Same field and type, made-up content.",
     "bioHtml": "Example bio html: mock text standing in for the real value. Same field and type, made-up content.",
     "followersCount": 54613,
-    "followingCount": 90,
+    "followingCount": 630,
     "statusesCount": 7436,
     "url": "https://mastodon.social/example/20154",
     "avatar": "https://files.mastodon.social/example/8815.jpg",
@@ -19,23 +19,12 @@
     "discoverable": true,
     "createdAt": "2026-01-15T10:00:00Z",
     "lastStatusAt": "2026-01-15",
-    "fields": [
-      {
-        "name": "Example name",
-        "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-        "verified_at": "2026-01-15T10:00:00Z"
-      },
-      {
-        "name": "Example name",
-        "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-        "verified_at": null
-      }
-    ],
+    "fields": [],
     "emojis": [],
     "account": {
-      "id": "597978374502171227",
+      "id": "934677862901850501",
       "username": "Example username",
-      "acct": "gutenberg_org",
+      "acct": "Example acct",
       "display_name": "Example display_name",
       "locked": false,
       "bot": false,
@@ -53,7 +42,7 @@
       "header_static": "https://files.mastodon.social/example/9377",
       "header_description": "",
       "followers_count": 52785,
-      "following_count": 11,
+      "following_count": 461,
       "statuses_count": 9203,
       "last_status_at": "2026-01-15",
       "hide_collections": false,
@@ -70,53 +59,72 @@
       },
       "emojis": [],
       "roles": [],
-      "fields": [
-        {
-          "name": "Example name",
-          "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-          "verified_at": "2026-01-15T10:00:00Z"
-        },
-        {
-          "name": "Example name",
-          "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-          "verified_at": null
-        }
-      ]
+      "fields": []
     },
     "reviews": [
       {
         "recordType": "review",
-        "id": "986929555410785523",
+        "id": "165732311416377315",
         "reviewType": "post",
-        "isReblog": true,
-        "rebloggedByAcct": "gutenberg_org",
-        "contentText": "Example content text: mock text standing in for the real value. Same field and type, made-up content.",
-        "contentHtml": "Example content html: mock text standing in for the real value. Same field and type, made-up content.",
+        "isReblog": false,
+        "rebloggedByAcct": null,
+        "contentText": "",
+        "contentHtml": "",
         "createdAt": "2026-01-15T10:00:00Z",
         "editedAt": null,
         "language": "en",
-        "url": "https://tilde.zone/example/20154",
-        "repliesCount": 6,
-        "reblogsCount": 80,
-        "favouritesCount": 12,
+        "url": "https://mastodon.social/example/20154",
+        "repliesCount": 78,
+        "reblogsCount": 530,
+        "favouritesCount": 642,
         "inReplyToId": null,
         "inReplyToAccountId": null,
         "sensitive": false,
         "spoilerText": "",
         "visibility": "public",
-        "mediaAttachments": [],
+        "mediaAttachments": [
+          {
+            "id": "024372525912033103",
+            "type": "image",
+            "url": "https://files.mastodon.social/example/20154",
+            "preview_url": "https://files.mastodon.social/example/592",
+            "remote_url": null,
+            "preview_remote_url": null,
+            "text_url": null,
+            "meta": {
+              "original": {
+                "width": 9296,
+                "height": 8162,
+                "size": "id37946792",
+                "aspect": 0.96
+              },
+              "small": {
+                "width": 296,
+                "height": 962,
+                "size": "id37946792",
+                "aspect": 0.96
+              },
+              "focus": {
+                "x": -0.26,
+                "y": -0.77
+              }
+            },
+            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+            "blurhash": "Example blurhash"
+          }
+        ],
         "tags": [],
         "mentions": [],
-        "cardUrl": "https://www.gutenberg.org/example/20036",
-        "cardTitle": "Example card title",
-        "authorId": "334246078322472085",
-        "authorAcct": "user90@example.com",
+        "cardUrl": null,
+        "cardTitle": null,
+        "authorId": "646053131624539466",
+        "authorAcct": "Example author acct",
         "authorDisplayName": "Example author display name",
-        "authorUrl": "https://tilde.zone/example/32062",
+        "authorUrl": "https://mastodon.social/example/32062",
         "account": {
-          "id": "400204221377781016",
+          "id": "934677862901850501",
           "username": "Example username",
-          "acct": "user33@example.com",
+          "acct": "Example acct",
           "display_name": "Example display_name",
           "locked": false,
           "bot": false,
@@ -125,22 +133,23 @@
           "group": false,
           "created_at": "2026-01-15T10:00:00Z",
           "note": "Example note: mock text standing in for the real value. Same field and type, made-up content.",
-          "url": "https://tilde.zone/example/20154",
-          "uri": "https://tilde.zone/example/67520",
+          "url": "https://mastodon.social/example/20154",
+          "uri": "https://mastodon.social/example/67520",
           "avatar": "https://files.mastodon.social/example/8815.jpg",
           "avatar_static": "https://files.mastodon.social/example/35191.jpg",
           "avatar_description": "",
           "header": "https://files.mastodon.social/example/28608",
           "header_static": "https://files.mastodon.social/example/9377",
           "header_description": "",
-          "followers_count": 585,
+          "followers_count": 52785,
           "following_count": 461,
-          "statuses_count": 203,
+          "statuses_count": 9203,
           "last_status_at": "2026-01-15",
           "hide_collections": false,
           "show_media": true,
           "show_media_replies": true,
           "show_featured": true,
+          "noindex": false,
           "feature_approval": {
             "automatic": [
               "public"
@@ -149,39 +158,35 @@
             "current_user": "Example current_user"
           },
           "emojis": [],
-          "fields": [
-            {
-              "name": "Example name",
-              "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-              "verified_at": "2026-01-15T10:00:00Z"
-            },
-            {
-              "name": "Example name",
-              "value": "Example value",
-              "verified_at": null
-            }
-          ]
+          "roles": [],
+          "fields": []
         },
-        "uri": "https://tilde.zone/example/67520",
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "uri": "https://mastodon.social/example/67520",
+        "text": "",
         "author": {
-          "id": "400204221377781016",
+          "id": "934677862901850501",
           "username": "Example username",
-          "acct": "user33@example.com",
+          "acct": "Example acct",
           "displayName": "Example display name",
           "avatar": "https://files.mastodon.social/example/8815.jpg",
-          "followersCount": 613,
+          "followersCount": 54613,
           "followingCount": 630,
-          "statusesCount": 236,
-          "url": "https://tilde.zone/example/20154"
+          "statusesCount": 7436,
+          "url": "https://mastodon.social/example/20154"
         },
         "engagement": {
-          "replies": 2,
-          "reblogs": 99,
-          "favourites": 37
+          "replies": 83,
+          "reblogs": 639,
+          "favourites": 577
         },
-        "media": [],
-        "isBoost": true,
+        "media": [
+          {
+            "type": "image",
+            "url": "https://files.mastodon.social/example/20154",
+            "previewUrl": "https://files.mastodon.social/example/77149"
+          }
+        ],
+        "isBoost": false,
         "isReply": false,
         "source": "account",
         "instance": "Example instance",
@@ -189,44 +194,37 @@
       },
       {
         "recordType": "review",
-        "id": "957633027303481615",
+        "id": "107409903856521485",
         "reviewType": "post",
         "isReblog": false,
         "rebloggedByAcct": null,
-        "contentText": "Example content text",
-        "contentHtml": "user55@example.com",
+        "contentText": "Example content text: mock text standing in for the real value. Same field and type, made-up content.",
+        "contentHtml": "Example content html: mock text standing in for the real value. Same field and type, made-up content.",
         "createdAt": "2026-01-15T10:00:00Z",
         "editedAt": null,
         "language": "en",
         "url": "https://mastodon.social/example/44102",
-        "repliesCount": 0,
-        "reblogsCount": 0,
-        "favouritesCount": 0,
-        "inReplyToId": "328549521024989252",
-        "inReplyToAccountId": "603229317367900269",
+        "repliesCount": 1,
+        "reblogsCount": 97,
+        "favouritesCount": 60,
+        "inReplyToId": null,
+        "inReplyToAccountId": null,
         "sensitive": false,
         "spoilerText": "",
         "visibility": "public",
         "mediaAttachments": [],
         "tags": [],
-        "mentions": [
-          {
-            "id": "408476246937095813",
-            "username": "Example username",
-            "url": "https://mastodon.social/example/44102",
-            "acct": "aetataureate"
-          }
-        ],
+        "mentions": [],
         "cardUrl": null,
         "cardTitle": null,
-        "authorId": "221617951740917662",
+        "authorId": "142588252591976688",
         "authorAcct": "Example author acct",
         "authorDisplayName": "Example author display name",
         "authorUrl": "https://mastodon.social/example/91791",
         "account": {
-          "id": "437075303542235135",
+          "id": "994296488340552181",
           "username": "Example username",
-          "acct": "gutenberg_org",
+          "acct": "Example acct",
           "display_name": "Example display_name",
           "locked": false,
           "bot": false,
@@ -244,7 +242,7 @@
           "header_static": "https://files.mastodon.social/example/14520",
           "header_description": "",
           "followers_count": 41764,
-          "following_count": 62,
+          "following_count": 692,
           "statuses_count": 9107,
           "last_status_at": "2026-01-15",
           "hide_collections": false,
@@ -261,45 +259,34 @@
           },
           "emojis": [],
           "roles": [],
-          "fields": [
-            {
-              "name": "Example name",
-              "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-              "verified_at": "2026-01-15T10:00:00Z"
-            },
-            {
-              "name": "Example name",
-              "value": "Example value: mock text standing in for the real value. Same field and type, made-up content.",
-              "verified_at": null
-            }
-          ]
+          "fields": []
         },
         "uri": "https://mastodon.social/example/35569",
-        "text": "Example text",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "author": {
-          "id": "437075303542235135",
+          "id": "994296488340552181",
           "username": "Example username",
-          "acct": "gutenberg_org",
+          "acct": "Example acct",
           "displayName": "Example display name",
           "avatar": "https://files.mastodon.social/example/58364.jpg",
           "followersCount": 38113,
-          "followingCount": 70,
+          "followingCount": 430,
           "statusesCount": 2325,
           "url": "https://mastodon.social/example/44102"
         },
         "engagement": {
-          "replies": 0,
-          "reblogs": 0,
-          "favourites": 0
+          "replies": 4,
+          "reblogs": 82,
+          "favourites": 68
         },
         "media": [],
         "isBoost": false,
-        "isReply": true,
+        "isReply": false,
         "source": "account",
         "instance": "Example instance",
         "crawledAt": "2026-01-15T10:00:00Z"
       }
     ],
-    "reviewCount": 7
+    "reviewCount": 97
   }
 ]

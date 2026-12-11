@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/finn-no-jobs-scrape
 | `employer` | string |
 | `employerUrl` | string |
 | `employerHomepage` | string |
-| `employerLogo` | string |
+| `employerLogo` | null |
 | `streetAddress` | string |
 | `postalCode` | string |
 | `city` | string |

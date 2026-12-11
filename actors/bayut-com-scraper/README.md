@@ -57,6 +57,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bayut-com-scraper/run-syn
 | `maxListings` | integer | Max total listings (default 10, 0  unl |
 | `fetchDetails` | boolean | Enrich each listing with full detail ( |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered listings |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

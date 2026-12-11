@@ -1,9 +1,9 @@
 [
   {
-    "id": "4161333281",
+    "id": "9682257769",
     "url": "https://www.avito.ru/example/88105",
     "title": "Example title",
-    "price": 52276895,
+    "price": 5182276895,
     "currency": "RUB",
     "priceText": "Example price text",
     "availability": "limited",
@@ -11,30 +11,29 @@
     "subcategory": "prodam",
     "region": "moskva",
     "city": "moskva",
-    "address": "Example address",
-    "street": "",
-    "house": "",
+    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
+    "street": "Example street",
+    "house": "Example house",
     "developmentName": "Example development name",
     "metro": "Example metro",
-    "metroId": 9774,
+    "metroId": 774,
     "metroDistanceMin": 63,
     "rooms": 1,
-    "areaSqm": 66.92,
-    "floor": 6,
+    "areaSqm": 541.09,
+    "floor": 78,
     "totalFloors": 82,
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://b20.img.avito.st/example/77449.jpg",
-      "https://c90.img.avito.st/example/77267.jpg"
+      "https://60.img.avito.st/example/77449.jpg",
+      "https://60.img.avito.st/example/77267.jpg"
     ],
     "photoCount": 66,
     "badges": [
-      "Example badges",
       "Example badges"
     ],
     "isVerified": true,
-    "realtyBenefit": "Example realty benefit",
+    "realtyBenefit": "",
     "sellerName": "Example seller name",
     "sellerType": "",
     "sellerRating": null,
@@ -48,7 +47,7 @@
     "lng": null
   },
   {
-    "id": "7728968819",
+    "id": "5256736994",
     "url": "https://www.avito.ru/example/16290",
     "title": "Example title",
     "price": 25519666,
@@ -64,19 +63,19 @@
     "house": "",
     "developmentName": "Example development name",
     "metro": "Example metro",
-    "metroId": 2458,
+    "metroId": 28,
     "metroDistanceMin": 58,
     "rooms": null,
-    "areaSqm": 33.63,
-    "floor": 19,
+    "areaSqm": 34.93,
+    "floor": 1,
     "totalFloors": 79,
     "postedDate": "",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "photoUrls": [
-      "https://c80.img.avito.st/example/40109.jpg",
+      "https://c70.img.avito.st/example/40109.jpg",
       "https://c70.img.avito.st/example/45591.jpg"
     ],
-    "photoCount": 8,
+    "photoCount": 71,
     "badges": [
       "Example badges",
       "Example badges"

@@ -1,17 +1,21 @@
 [
   {
     "kind": "story",
-    "id": "80950470",
+    "id": "18668803",
     "title": "Example title",
     "url": "https://pikabu.ru/example/13859",
     "author": {
-      "id": "44194761",
-      "name": "id85903170",
+      "id": "79687453",
+      "name": "Example name",
       "url": "https://pikabu.ru/example/13859",
-      "avatar": "https://cs20.pikabu.ru/example/83699.jpg",
+      "avatar": "https://cs18.pikabu.ru/example/83699.jpg",
       "subscribers": 0
     },
-    "community": null,
+    "community": {
+      "name": "Example name",
+      "slug": "indie_games",
+      "url": "https://pikabu.ru/example/13859"
+    },
     "tags": [
       "Example tags",
       "Example tags"
@@ -21,9 +25,9 @@
       "https://pikabu.ru/example/68139"
     ],
     "rating": 1,
-    "pluses": null,
-    "minuses": null,
-    "commentsCount": 0,
+    "pluses": 13,
+    "minuses": 9,
+    "commentsCount": 2,
     "createdAtHuman": "Example created at human",
     "publishedAt": "2026-01-15T10:00:00Z",
     "timestamp": 7956211956,
@@ -32,71 +36,78 @@
     "isPinned": false,
     "blocks": [
       {
-        "type": "image",
-        "url": "https://cs5.pikabu.ru/example/13859",
-        "previewUrl": "https://cs5.pikabu.ru/example/72131",
-        "alt": "",
-        "width": 918,
-        "height": 936,
-        "caption": null
-      },
-      {
         "type": "video",
-        "url": "https://www.youtube.com/example/61774",
-        "sources": [],
-        "poster": null,
-        "duration": 109,
-        "width": null,
-        "height": null,
-        "videoId": null,
-        "pageUrl": null,
-        "format": "video",
+        "url": "https://cs18.pikabu.ru/example/13859",
+        "sources": [
+          {
+            "url": "https://cs18.pikabu.ru/example/13859",
+            "type": "Example type"
+          }
+        ],
+        "poster": "https://cs18.pikabu.ru/example/64903",
+        "duration": 68,
+        "width": 8118,
+        "height": 9036,
+        "videoId": "1649120",
+        "pageUrl": "https://pikabu.ru/example/95505",
+        "format": "video-file",
         "webmUrl": null,
         "hlsUrl": null,
-        "fileSize": null
+        "fileSize": 3148517
+      },
+      {
+        "type": "text",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "links": []
       }
     ],
-    "text": "user83@example.com",
-    "images": [
-      "https://cs5.pikabu.ru/example/63959.jpg",
-      "https://cs4.pikabu.ru/example/92252.jpg"
-    ],
+    "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+    "images": [],
     "videos": [
       {
         "type": "video",
-        "url": "https://www.youtube.com/example/13859",
-        "sources": [],
-        "poster": null,
-        "duration": 788,
-        "width": null,
-        "height": null,
-        "videoId": null,
-        "pageUrl": null,
-        "format": "video",
+        "url": "https://cs18.pikabu.ru/example/13859",
+        "sources": [
+          {
+            "url": "https://cs18.pikabu.ru/example/13859",
+            "type": "Example type"
+          }
+        ],
+        "poster": "https://cs18.pikabu.ru/example/64903",
+        "duration": 68,
+        "width": 8118,
+        "height": 9036,
+        "videoId": "1649120",
+        "pageUrl": "https://pikabu.ru/example/95505",
+        "format": "video-file",
         "webmUrl": null,
         "hlsUrl": null,
-        "fileSize": null
+        "fileSize": 3148517
       }
     ],
     "media": {
-      "images": 9,
+      "images": 0,
       "videos": 8
     },
     "detailFetched": true,
-    "channel": null,
-    "views": 810,
-    "storyId": "95096214",
+    "channel": {
+      "name": "Example name",
+      "slug": "indie_games",
+      "url": "https://pikabu.ru/example/13859"
+    },
+    "views": 9810,
+    "storyId": "34848429",
     "searchUrl": "https://pikabu.ru/example/23479",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "content": "user50@example.com",
+    "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
     "detailPageUrl": "https://pikabu.ru/example/21364",
     "createdAt": "2026-01-15T10:00:00Z",
-    "coverImage": "https://cs5.pikabu.ru/example/58431.jpg",
-    "authorId": "59821409",
-    "authorName": "id38100590",
+    "coverImage": "https://cs18.pikabu.ru/example/58431.jpg",
+    "authorId": "06828084",
+    "authorName": "Example author name",
     "authorLink": "https://pikabu.ru/example/38272",
-    "authorAvatar": "https://cs20.pikabu.ru/example/51045.jpg",
-    "communityName": null,
-    "communityLink": null
+    "authorAvatar": "https://cs18.pikabu.ru/example/51045.jpg",
+    "communityName": "Example community name",
+    "communityLink": "https://pikabu.ru/example/46879"
   }
 ]

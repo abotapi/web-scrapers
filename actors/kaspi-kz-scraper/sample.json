@@ -1,8 +1,8 @@
 [
   {
     "kind": "product",
-    "id": "066398963",
-    "productId": "519696184",
+    "id": "083507203",
+    "productId": "372463341",
     "title": "Example title",
     "name": "Example name",
     "brand": "Apple",
@@ -60,75 +60,9 @@
         "large": "https://resources.cdn-kaspi.kz/example/88430.jpg"
       }
     ],
-    "rating": 6,
-    "avgRating": 7,
-    "reviewsQuantity": 73,
-    "reviewsCount": 77
-  },
-  {
-    "kind": "product",
-    "id": "854880335",
-    "productId": "619901629",
-    "title": "Example title",
-    "name": "Example name",
-    "brand": "Apple",
-    "isBrandOfficialPartner": false,
-    "brandOfficialPartner": false,
-    "category": "Example category",
-    "categoryCode": "Smartphones",
-    "categoryId": "73761",
-    "categoryPath": [
-      "Smartphones",
-      "Example category path"
-    ],
-    "breadcrumbs": [
-      "Example breadcrumbs",
-      "Example breadcrumbs"
-    ],
-    "price": 605339,
-    "salePrice": 405321,
-    "originalPrice": null,
-    "priceFormatted": "Example price formatted",
-    "priceMinusBonus": 966622,
-    "priceWithBonus": 170297,
-    "bonusAmount": 72937,
-    "bonusKzt": 40087,
-    "currency": "KZT",
-    "creditMonthlyPrice": 18198,
-    "monthlyInstallmentAmount": 17333,
-    "monthlyInstallment": {
-      "id": 52,
-      "installment": true,
-      "formattedPerMonth": "Example formatted per month"
-    },
-    "installmentMonths": 64,
-    "loanAvailable": true,
-    "inStock": true,
-    "stockCount": 8,
-    "deliveryDuration": "EXPRESS",
-    "city": "Almaty",
-    "cityId": "230455464",
-    "cityName": "Example city name",
-    "image": "https://resources.cdn-kaspi.kz/example/56428.jpg",
-    "images": [
-      "https://resources.cdn-kaspi.kz/example/10432.jpg",
-      "https://resources.cdn-kaspi.kz/example/61142.jpg"
-    ],
-    "galleryImages": [
-      {
-        "small": "https://resources.cdn-kaspi.kz/example/65525.jpg",
-        "medium": "https://resources.cdn-kaspi.kz/example/63620.jpg",
-        "large": "https://resources.cdn-kaspi.kz/example/54775.jpg"
-      },
-      {
-        "small": "https://resources.cdn-kaspi.kz/example/83653.jpg",
-        "medium": "https://resources.cdn-kaspi.kz/example/15397.jpg",
-        "large": "https://resources.cdn-kaspi.kz/example/21456.jpg"
-      }
-    ],
-    "rating": 5.0,
-    "avgRating": 5.83,
-    "reviewsQuantity": 2509,
-    "reviewsCount": 4028
+    "rating": 5.44,
+    "avgRating": 3.72,
+    "reviewsQuantity": 7723,
+    "reviewsCount": 46067
   }
 ]

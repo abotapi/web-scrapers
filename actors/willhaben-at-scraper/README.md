@@ -41,6 +41,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~willhaben-at-scraper/run-
 | `maxItems` | integer | Max items (alias) |
 | `maxPages` | integer | Max pages per search |
 | `proxy` | object | Proxy |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -62,7 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `advertStatus` | string |
 | `category` | string |
 | `title` | string |
-| `description` | string |
+| `description` | null |
 | `price` | integer |
 | `priceDisplay` | string |
 | `country` | string |
@@ -71,27 +77,27 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `postcode` | string |
 | `locationName` | string |
 | `address` | null |
-| `latitude` | float |
-| `longitude` | float |
+| `latitude` | null |
+| `longitude` | null |
 | `publishedDate` | string |
-| `changedDate` | string |
-| `endDate` | string |
+| `changedDate` | null |
+| `endDate` | null |
 | `isPrivate` | boolean |
 | `orgId` | string |
-| `advertiserLabel` | null |
+| `advertiserLabel` | string |
 | `images` | list |
 | `imageCount` | integer |
 | `mainImage` | string |
+| `teaserAttributes` | list |
 | `advertiserInfo` | object |
 | `rawAttributes` | list |
-| `attr_LOCATION` | string |
-| `attr_DISPOSED` | string |
-| `attr_p2penabled` | string |
-| `attr_CHANGED` | string |
-| `attr_CHANGED_String` | string |
-| `attr_POSTCODE` | string |
-| `attr_STATE` | string |
-| `attr_ORGNAME` | string |
+| `make` | string |
+| `model` | string |
+| `mileage` | integer |
+| `year` | integer |
+| `fuel` | string |
+| `transmission` | string |
+| `enginePower` | integer |
 
 ---
 

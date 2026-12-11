@@ -16,6 +16,7 @@ run = client.actor("abotapi/betmgm-com-odds-scraper").call(
         "sports": ["basketball"],
         "stage": "all",
         "state": "NY",
+        "market": "all",
         "maxPages": 1,
         "maxItems": 10,
         "proxy": {"useApifyProxy": True},

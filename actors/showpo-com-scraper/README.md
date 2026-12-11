@@ -55,7 +55,7 @@ Full details on the [scraper page](https://apify.com/abotapi/showpo-com-scraper?
 | `url` | string |
 | `title` | string |
 | `brand` | string |
-| `color` | string |
+| `color` | null |
 | `attributes` | list |
 | `price` | float |
 | `listPrice` | float |
@@ -71,8 +71,8 @@ Full details on the [scraper page](https://apify.com/abotapi/showpo-com-scraper?
 | `description` | string |
 | `imageUrl` | string |
 | `imageUrls` | list |
-| `ratingValue` | integer |
-| `reviewCount` | integer |
+| `ratingValue` | null |
+| `reviewCount` | null |
 | `sizesAvailable` | list |
 | `sizesUnavailable` | list |
 | `descriptionHtml` | string |

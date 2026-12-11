@@ -75,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/s1jobs-com-scraper?
 | `vacancyId` | string |
 | `vacancy_id` | string |
 | `vacancyUuid` | string |
-| `jobReference` | string |
+| `jobReference` | null |
 | `talentPoolId` | integer |
 | `companyUrn` | string |
 | `url` | string |

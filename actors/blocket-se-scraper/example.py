@@ -23,6 +23,7 @@ run = client.actor("abotapi/blocket-se-scraper").call(
         "sortBy": "default",
         "maxPages": 1,
         "maxItems": 10,
+        "maxResults": 10,
         "proxy": {"useApifyProxy": True},
         "changeScope": "all",
     },

@@ -16,20 +16,19 @@
     "playCount": 430,
     "upvoteCount": 13,
     "dislikeCount": null,
-    "commentCount": 9,
+    "commentCount": 81,
     "flagCount": 0,
-    "durationSeconds": 248.64,
+    "durationSeconds": 154.98,
     "styleTags": "Example style tags: mock text standing in for the real value. Same field and type, made-up content.",
     "displayTags": [
-      "Cosmicwave",
-      "etherea"
+      "Example display tags"
     ],
     "lyrics": "Example lyrics: mock text standing in for the real value. Same field and type, made-up content.",
     "modelName": "Example model name",
-    "modelVersion": "v6",
+    "modelVersion": "id68815752",
     "isInstrumental": false,
     "isRemix": true,
-    "canRemix": false,
+    "canRemix": true,
     "hasStems": false,
     "generationType": "gen",
     "isPublic": true,
@@ -49,12 +48,6 @@
         "encoding": "7.7.6"
       }
     ],
-    "albums": [
-      {
-        "id": "id34956720",
-        "name": "Example name",
-        "image_url": "https://cdn2.suno.ai/example/53685.jpg"
-      }
-    ]
+    "albums": []
   }
 ]

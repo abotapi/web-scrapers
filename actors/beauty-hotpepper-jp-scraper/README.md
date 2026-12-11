@@ -28,6 +28,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~beauty-hotpepper-jp-scrap
 | `areas` | array | Areas |
 | `keywords` | array | Keywords |
 | `serviceType` | string | Salon category |
+| `subArea` | string | Sub-area |
 | `minReviewCount` | integer | Minimum reviews |
 | `minRating` | number | Minimum rating |
 | `prefectures` | array | Prefectures |
@@ -67,6 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/beauty-hotpepper-jp
 | `source` | string |
 | `position` | integer |
 | `catchphrase` | string |
+| `description` | string |
 | `image` | string |
 | `thumbnails` | list |
 | `labels` | list |
@@ -94,7 +96,6 @@ Full details on the [scraper page](https://apify.com/abotapi/beauty-hotpepper-jp
 | `subAreaName` | null |
 | `latitude` | float |
 | `longitude` | float |
-| `access` | string |
 
 ---
 

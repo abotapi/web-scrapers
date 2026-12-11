@@ -37,6 +37,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~app-store-reviews-scraper
 | `maxItems` | integer | Max reviews |
 | `maxPages` | integer | Max pages per country |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip reviews already delivered |
 
 `*` required
 

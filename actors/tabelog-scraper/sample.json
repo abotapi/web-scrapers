@@ -12,7 +12,7 @@
     "nearestStation": "Example nearest station",
     "stationDistance": "Example station distance",
     "restaurantArea": "Example restaurant area",
-    "searchArea": "Example search area",
+    "searchArea": "tokyo",
     "searchKeyword": "ramen",
     "genre": "Example genre",
     "restaurantGenre": "Example restaurant genre",
@@ -48,5 +48,56 @@
     "awards": [],
     "promotionTitle": null,
     "imageUrl": "https://tblg.k-img.com/example/8945.jpg"
+  },
+  {
+    "recordType": "restaurant",
+    "restaurantId": "94305865",
+    "url": "https://tabelog.com/example/86777",
+    "restaurantUrl": "https://tabelog.com/example/88458",
+    "name": "Example name",
+    "restaurantName": "Example restaurant name",
+    "title": "Example title",
+    "rank": 8,
+    "station": "Example station",
+    "nearestStation": "Example nearest station",
+    "stationDistance": "Example station distance",
+    "restaurantArea": "Example restaurant area",
+    "searchArea": "tokyo",
+    "searchKeyword": "ramen",
+    "genre": "Example genre: mock text standing in for the real value. Same field and type, made-up content.",
+    "restaurantGenre": "Example restaurant genre: mock text standing in for the real value. Same field and type, made-up content.",
+    "genres": [
+      "Example genres",
+      "Example genres"
+    ],
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "rating": 3.26,
+    "restaurantRating": 2.93,
+    "score": 3.62,
+    "ratingLabel": null,
+    "reviewCount": 730,
+    "totalReviewCount": 115,
+    "dinnerBudget": "Example dinner budget",
+    "budgetDinner": "Example budget dinner",
+    "priceDinner": "Example price dinner",
+    "dinnerBudgetMin": 6830,
+    "dinnerBudgetMax": 7189,
+    "lunchBudget": null,
+    "budgetLunch": null,
+    "priceLunch": null,
+    "lunchBudgetMin": null,
+    "lunchBudgetMax": null,
+    "closedDays": "Example closed days",
+    "smokingPolicy": "Example smoking policy",
+    "tags": [
+      "Example tags",
+      "Example tags"
+    ],
+    "awards": [],
+    "promotionTitle": "Example promotion title: mock text standing in for the real value. Same field and type, made-up content.",
+    "imageUrl": "https://tblg.k-img.com/example/85163.jpg"
   }
 ]

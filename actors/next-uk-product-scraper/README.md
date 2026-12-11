@@ -70,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/next-uk-product-scr
 | `productCategory` | string |
 | `detailFetched` | boolean |
 | `image` | string |
-| `rating` | integer |
+| `rating` | null |
 | `reviewCount` | integer |
 | `reviews` | list |
 | `rank` | integer |

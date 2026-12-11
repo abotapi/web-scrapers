@@ -36,6 +36,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~joom-com-scraper/run-sync
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -52,7 +58,7 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `productId` | string |
 | `url` | string |
 | `title` | string |
-| `price` | integer |
+| `price` | float |
 | `currency` | string |
 | `originalPrice` | null |
 | `onSale` | boolean |
@@ -69,8 +75,8 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `scopeKind` | string |
 | `categoryId` | string |
 | `description` | string |
-| `minPrice` | float |
-| `maxPrice` | float |
+| `minPrice` | integer |
+| `maxPrice` | integer |
 | `shippingMinPrice` | integer |
 | `shippingMaxPrice` | integer |
 | `shippingCurrency` | string |
@@ -82,11 +88,11 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `variantsCount` | integer |
 | `variantSizes` | list |
 | `variantColors` | list |
-| `variantMinPrice` | null |
-| `variantMaxPrice` | null |
+| `variantMinPrice` | integer |
+| `variantMaxPrice` | integer |
 | `inventoryTotal` | integer |
-| `deliveryMinDays` | null |
-| `deliveryMaxDays` | null |
+| `deliveryMinDays` | integer |
+| `deliveryMaxDays` | integer |
 
 ---
 

@@ -69,9 +69,9 @@ Full details on the [scraper page](https://apify.com/abotapi/johnlewis-com-scrap
 | `description` | string |
 | `productTypeHierarchy` | string |
 | `sellingProductType` | string |
-| `averageRating` | null |
+| `averageRating` | float |
 | `reviewCount` | integer |
-| `ratingPercentage` | null |
+| `ratingPercentage` | integer |
 | `mainImageUrl` | string |
 | `imageUrls` | list |
 | `defaultSkuId` | string |

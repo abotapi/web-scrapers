@@ -1,15 +1,15 @@
 [
   {
-    "shopId": "j140891477",
+    "shopId": "j730719083",
     "name": "Example name",
     "displayName": "Example display name",
     "url": "https://www.hotpepper.jp/example/91397",
     "genre": "Example genre",
     "genreCode": "G001",
     "area": "Example area",
-    "areaCode": "Y105",
+    "areaCode": "Y025",
     "subArea": "Example sub area",
-    "subAreaCode": "X210",
+    "subAreaCode": "X080",
     "prefecture": "Example prefecture",
     "city": "Example city",
     "nearestStation": "Example nearest station",
@@ -30,38 +30,26 @@
     "budgetDetail": "Example budget detail",
     "access": "Example access",
     "accessFull": "Example access full",
-    "latitude": 30.57,
-    "longitude": 129.69,
+    "latitude": 30.66,
+    "longitude": 129.97,
     "isPromoted": true,
     "couponTitle": "Example coupon title",
     "couponUrl": "https://www.hotpepper.jp/example/9460",
-    "rating": 5.29,
-    "reviewCount": 121,
+    "rating": 5.17,
+    "reviewCount": 31,
     "reviews": [
       {
-        "reviewId": "88468858a74955",
         "date": "2026-01-15",
         "rating": 6,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "visit": [
-          "Example visit",
-          "Example visit"
-        ],
-        "photos": null
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
       },
       {
-        "reviewId": "67629714a55843",
         "date": "2026-01-15",
         "rating": 7,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "visit": [
-          "Example visit",
-          "Example visit"
-        ],
-        "photos": null
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
       }
     ],
-    "reviewsDelivered": 86,
+    "reviewsDelivered": null,
     "address": "Example address",
     "phone": "+1 555 0100",
     "hours": "Example hours: mock text standing in for the real value. Same field and type, made-up content.",
@@ -69,78 +57,5 @@
     "creditCards": "Example credit cards",
     "eMoney": "Example e money",
     "qrPayments": "Example qr payments"
-  },
-  {
-    "shopId": "j169430606",
-    "name": "Example name",
-    "displayName": "Example display name",
-    "url": "https://www.hotpepper.jp/example/82178",
-    "genre": "Example genre",
-    "genreCode": "G001",
-    "area": "Example area",
-    "areaCode": "Y005",
-    "subArea": "Example sub area",
-    "subAreaCode": "X020",
-    "prefecture": "Example prefecture",
-    "city": "Example city",
-    "nearestStation": "Example nearest station",
-    "tags": [
-      "Example tags",
-      "Example tags"
-    ],
-    "catchphrase": "Example catchphrase",
-    "photo": "https://imgfp.hotp.jp/example/44330.jpg",
-    "badges": [
-      "Example badges",
-      "Example badges"
-    ],
-    "cardAccepted": true,
-    "smokingPolicy": "Example smoking policy",
-    "dinnerBudget": "Example dinner budget",
-    "lunchBudget": "Example lunch budget",
-    "budgetDetail": "Example budget detail",
-    "access": "Example access",
-    "accessFull": "Example access full",
-    "latitude": 33.53,
-    "longitude": 103.42,
-    "isPromoted": true,
-    "couponTitle": "Example coupon title",
-    "couponUrl": "https://www.hotpepper.jp/example/80681",
-    "rating": 3.32,
-    "reviewCount": 657,
-    "reviews": [
-      {
-        "reviewId": "51189852a37907",
-        "date": "2026-01-15",
-        "rating": 2,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "visit": [
-          "Example visit",
-          "Example visit"
-        ],
-        "photos": null
-      },
-      {
-        "reviewId": "39776340a24597",
-        "date": "2026-01-15",
-        "rating": 4,
-        "text": "Example text",
-        "visit": [
-          "Example visit",
-          "Example visit"
-        ],
-        "photos": [
-          "https://imgfp.hotp.jp/example/43137.jpg"
-        ]
-      }
-    ],
-    "reviewsDelivered": 48,
-    "address": "Example address",
-    "phone": "+1 555 0100",
-    "hours": "Example hours: mock text standing in for the real value. Same field and type, made-up content.",
-    "closedDays": "Example closed days",
-    "creditCards": "Example credit cards",
-    "eMoney": "Example e money",
-    "qrPayments": "Example qr payments: mock text standing in for the real value. Same field and type, made-up content."
   }
 ]

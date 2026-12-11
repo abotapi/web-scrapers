@@ -72,7 +72,7 @@ Full details on the [scraper page](https://apify.com/abotapi/thewarehouse-co-nz-
 | `image` | string |
 | `images` | list |
 | `imageCount` | integer |
-| `ratingValue` | integer |
+| `ratingValue` | float |
 | `ratingCount` | null |
 | `reviewCount` | null |
 | `categoryPath` | list |
@@ -86,8 +86,8 @@ Full details on the [scraper page](https://apify.com/abotapi/thewarehouse-co-nz-
 | `specialsCategory` | null |
 | `features` | list |
 | `wasPrice` | null |
-| `promotionFlags` | list |
-| `isClearance` | boolean |
+| `promotionFlags` | null |
+| `isClearance` | null |
 | `inStock` | boolean |
 | `sourceUrl` | string |
 | `scrapedAt` | string |
