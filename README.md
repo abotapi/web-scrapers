@@ -2,14 +2,14 @@
 
 # Web Scrapers
 
-<strong>490 ready-to-run web scrapers, each with a Python example, a cURL call and sample output.</strong>
+<strong>492 ready-to-run web scrapers with Python and cURL examples, plus sample output where available.</strong>
 
-![Scrapers](https://img.shields.io/badge/scrapers-490-blue?style=flat-square) ![Examples](https://img.shields.io/badge/examples-MIT-lightgrey?style=flat-square)
+![Scrapers](https://img.shields.io/badge/scrapers-492-blue?style=flat-square) ![Examples](https://img.shields.io/badge/examples-MIT-lightgrey?style=flat-square)
 
 </div>
 
 Every folder in [`actors/`](actors) is one scraper: what it does, how to call it, its inputs, and the shape of its output.
-All of them run on [Apify](https://apify.com/abotapi?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo), so there are no servers or proxies to manage.
+The scrapers run on Apify under [abotapi](https://apify.com/abotapi) and [abotapi-labs](https://apify.com/abotapi-labs).
 Sample files are mock data with the real field structure.
 
 ## Quick start
@@ -22,7 +22,7 @@ python actors/coupang-scraper/example.py
 
 ## Scrapers by category
 
-[Real Estate](#real-estate) (84) · [Social Media](#social-media) (28) · [Video](#video) (19) · [E-commerce](#e-commerce) (184) · [More](#more) (175)
+[Real Estate](#real-estate) (84) · [Social Media](#social-media) (28) · [Video](#video) (19) · [E-commerce](#e-commerce) (186) · [More](#more) (175)
 
 ### Real Estate
 
@@ -174,6 +174,8 @@ python actors/coupang-scraper/example.py
 
 | Scraper | What it does |
 | --- | --- |
+| [Books.com.tw Scraper](actors/books-com-tw-scraper) | Scrape Books.com.tw (博客來) books, e-books, magazines, music and merchandise by keyword, category or URL. Extract… |
+| [PrettyLittleThing Scraper](actors/prettylittlething-com-scraper) | Scrape PrettyLittleThing (prettylittlething.com) and its brand collections such as boohoo, NastyGal, MissPap, Coast… |
 | [Coupang Scraper](actors/coupang-scraper) | Scrape Coupang.com products by keyword, category or URL. Extract 20+ fields including title, brand, price, discount,… |
 | [Trendyol Scraper](actors/trendyol-scraper) | Scrape Trendyol products, prices, ratings, badges, sellers, full reviews and Q&A. Search by keyword with filters,… |
 | [bol.com Scraper](actors/bol-com-scraper) | Scrape bol.com products: title, price, list price and discount, EAN, brand, images, condition, delivery, full… |
