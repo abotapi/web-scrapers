@@ -12,6 +12,12 @@ Every folder in [`actors/`](actors) is one scraper: what it does, how to call it
 The scrapers run on Apify under [abotapi](https://apify.com/abotapi) and [abotapi-labs](https://apify.com/abotapi-labs).
 Sample files are mock data with the real field structure.
 
+## Apify or RapidAPI?
+
+Use the examples below to run an Apify actor and export a dataset. Keep the publisher name in each example when copying the actor ID. Both Apify accounts belong to AbotAPI.
+
+For on-demand JSON, see the [RapidAPI quickstarts](https://abotapi.com/apis/) for Depop, SEEK, TikTok, Dzen and Lemon8. These standalone APIs use a RapidAPI key. The Apify token below only applies to actor examples.
+
 ## Quick start
 
 ```bash
