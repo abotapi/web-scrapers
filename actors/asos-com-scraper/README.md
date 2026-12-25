@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/asos-com-scraper?ut
 | `brandId` | null |
 | `colour` | string |
 | `colourWayId` | string |
-| `price` | float |
+| `price` | integer |
 | `priceText` | string |
 | `originalPrice` | null |
 | `onSale` | null |

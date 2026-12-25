@@ -90,6 +90,7 @@ Full details on the [scraper page](https://apify.com/abotapi/signal-nfx-investor
 | `voteCount` | integer |
 | `location` | string |
 | `areasOfInterestFreeform` | string |
+| `firmFundSize` | string |
 | `degrees` | list |
 | `fundingRounds` | list |
 | `fundingRoundCount` | integer |

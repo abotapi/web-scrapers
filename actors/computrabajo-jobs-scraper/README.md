@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~computrabajo-jobs-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchQueries": ["ventas"], "countries": ["mx", "co", "pe", "ar", "cl", "ec"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "MX"}}'
+  -d '{"mode": "search", "searchQueries": ["ventas"], "countries": ["mx", "co", "pe", "ar", "cl", "ec"], "sortBy": "relevance", "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "MX"}}'
 ```
 
 ## Inputs
@@ -27,6 +27,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~computrabajo-jobs-scraper
 | `mode` * | string | Mode |
 | `searchQueries` | array | Search keywords |
 | `countries` | array | Country portals |
+| `sortBy` | string | Sort by |
+| `postedWithinDays` | integer | Posted within (days) |
 | `urls` | array | Links |
 | `fetchDetails` | boolean | Fetch offer details |
 | `fetchReviews` | boolean | Fetch company reviews |
@@ -34,6 +36,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~computrabajo-jobs-scraper
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per search |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip offers delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

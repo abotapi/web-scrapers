@@ -2,7 +2,7 @@
   {
     "platform": "goodshort",
     "recordType": "title",
-    "id": "45494583744",
+    "id": "64149851726",
     "slug": "Example slug",
     "title": "Example title",
     "url": "https://www.goodshort.com/example/10988",
@@ -16,7 +16,7 @@
     "follows": 83646,
     "episodeCount": 91,
     "genres": [
-      "Urban"
+      "Fantasy"
     ],
     "tags": [
       "Example tags",
@@ -40,12 +40,12 @@
     "period": "CONTEMPORARY",
     "totalWords": 6057,
     "releaseDate": "2026-01-15",
-    "lastChapterName": "573",
+    "lastChapterName": "552",
     "lastChapterTime": "2026-01-15T10:00:00Z",
     "lastUpdatedAt": "2026-01-15T10:00:00Z",
     "freeEpisodes": 19,
     "hasPaidEpisodes": true,
-    "paidFromEpisode": "140",
+    "paidFromEpisode": "863",
     "totalPlayTimeSec": 4701,
     "detailFetched": true
   }

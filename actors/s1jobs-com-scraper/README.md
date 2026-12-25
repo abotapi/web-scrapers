@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~s1jobs-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": ["Glasgow"], "contractType": "any", "workingHours": "any", "advertiserType": "any", "salaryType": "annual", "sortBy": "relevance", "maxListings": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "locations": ["Glasgow"], "contractType": "any", "workingHours": "any", "advertiserType": "any", "salaryType": "annual", "sortBy": "relevance", "maxListings": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -37,12 +37,15 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~s1jobs-com-scraper/run-sy
 | `postedWithinHours` | integer | Posted within (hours) |
 | `sortBy` | string | Sort by |
 | `urls` | array | Search URLs |
+| `startUrls` | array | Start URLs (alias) |
 | `fetchDetails` | boolean | Fetch full job details |
 | `maxListings` | integer | Max jobs |
+| `maxItems` | integer | Max items (alias) |
 | `maxPages` | integer | Max pages per search |
 | `proxy` | object | Proxy |
 | `maxResidentialRequests` | integer | Residential request cap |
 | `maxResidentialMB` | integer | Residential traffic budget (MB) |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

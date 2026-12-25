@@ -1,0 +1,161 @@
+[
+  {
+    "url": "https://www.warehousestationery.co.nz/example/71831",
+    "productId": "w0212085",
+    "sku": "w7002466",
+    "gtin": "2060281775111",
+    "mpn": null,
+    "title": "Example title",
+    "brand": "WS",
+    "description": "Example description",
+    "category": "Example category",
+    "breadcrumbs": [
+      "Example breadcrumbs",
+      "Example breadcrumbs"
+    ],
+    "price": 1.55,
+    "priceMax": 1.65,
+    "priceText": "Example price text",
+    "currency": "NZD",
+    "availability": "Example availability",
+    "condition": null,
+    "image": "https://www.warehousestationery.co.nz/example/48490.jpg",
+    "images": [
+      "https://www.warehousestationery.co.nz/example/63473.jpg",
+      "https://www.warehousestationery.co.nz/example/6255.jpg"
+    ],
+    "imageCount": 4,
+    "ratingValue": null,
+    "ratingCount": null,
+    "reviewCount": null,
+    "categoryPath": [
+      "officeproducts",
+      "Example category path"
+    ],
+    "marketplaceProduct": false,
+    "sellerName": null,
+    "reviews": null,
+    "attributes": {
+      "bvseo-msg": "Example bvseo-msg"
+    },
+    "rawProduct": {
+      "@context": "http://schema.org/example/33433",
+      "@type": "Product",
+      "@id": "https://www.warehousestationery.co.nz/example/60798",
+      "name": "Example name",
+      "description": "Example description",
+      "sku": "w7002466",
+      "brand": {
+        "@type": "Brand",
+        "name": "Example name"
+      },
+      "image": [
+        "https://www.warehousestationery.co.nz/example/48490.jpg",
+        "https://www.warehousestationery.co.nz/example/18982.jpg"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.warehousestationery.co.nz/example/71831",
+        "availability": "http://schema.org/example/93105",
+        "priceCurrency": "NZD",
+        "price": "4.23"
+      },
+      "gtin13": [
+        "2547322859180"
+      ]
+    },
+    "isOnSpecial": false,
+    "offerEndsAt": null,
+    "dealsCategory": null,
+    "features": [
+      "Example features",
+      "Example features"
+    ],
+    "wasPrice": null,
+    "promotionFlags": null,
+    "isClearance": null,
+    "inStock": true,
+    "sourceUrl": "https://www.warehousestationery.co.nz/example/82854",
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "url": "https://www.warehousestationery.co.nz/example/68729",
+    "productId": "w0085150",
+    "sku": "w5447740",
+    "gtin": null,
+    "mpn": "0363994",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Example brand",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "category": "Example category",
+    "breadcrumbs": [
+      "Example breadcrumbs",
+      "Example breadcrumbs"
+    ],
+    "price": 8.04,
+    "priceMax": 12.98,
+    "priceText": "Example price text",
+    "currency": "NZD",
+    "availability": "Example availability",
+    "condition": null,
+    "image": "https://www.warehousestationery.co.nz/example/94909.jpg",
+    "images": [
+      "https://www.warehousestationery.co.nz/example/40179.jpg",
+      "https://www.warehousestationery.co.nz/example/90513.jpg"
+    ],
+    "imageCount": 1,
+    "ratingValue": 5.14,
+    "ratingCount": null,
+    "reviewCount": null,
+    "categoryPath": [
+      "schoolsupplies",
+      "Example category path"
+    ],
+    "marketplaceProduct": false,
+    "sellerName": null,
+    "reviews": null,
+    "attributes": {
+      "bvseo-msg": "Example bvseo-msg"
+    },
+    "rawProduct": {
+      "@context": "http://schema.org/example/93795",
+      "@type": "Product",
+      "@id": "https://www.warehousestationery.co.nz/example/57189",
+      "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+      "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+      "sku": "w5447740",
+      "brand": {
+        "@type": "Brand",
+        "name": "Example name"
+      },
+      "mpn": "0363994",
+      "image": [
+        "https://www.warehousestationery.co.nz/example/94909.jpg",
+        "https://www.warehousestationery.co.nz/example/82161.jpg"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.warehousestationery.co.nz/example/68729",
+        "availability": "http://schema.org/example/89422",
+        "priceCurrency": "NZD",
+        "price": "33.88"
+      },
+      "gtin12": [
+        "876815470547"
+      ]
+    },
+    "isOnSpecial": false,
+    "offerEndsAt": null,
+    "dealsCategory": null,
+    "features": [
+      "Example features: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example features: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "wasPrice": null,
+    "promotionFlags": null,
+    "isClearance": null,
+    "inStock": true,
+    "sourceUrl": "https://www.warehousestationery.co.nz/example/79375",
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  }
+]

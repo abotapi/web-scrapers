@@ -1,0 +1,345 @@
+[
+  {
+    "id": "554226831115",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://www.etmall.com.tw/example/5895",
+    "imageUrl": "https://media.etmall.com.tw/example/78741.jpg",
+    "images": [
+      "https://media.etmall.com.tw/example/43288.jpg",
+      "https://media.etmall.com.tw/example/21191.jpg"
+    ],
+    "marketingPrice": 3690,
+    "finalPrice": 7356,
+    "finalPriceCN": 567,
+    "discountRate": 9,
+    "discountPercent": 81,
+    "currency": "TWD",
+    "productTags": [
+      "Example product tags",
+      "Example product tags"
+    ],
+    "promoTags": [],
+    "badges": [],
+    "salesSubTitle": "Example sales sub title",
+    "highlights": [
+      "Example highlights",
+      "Example highlights"
+    ],
+    "categoryName": "Example category name",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "categoryIds": [
+      641752,
+      287569
+    ],
+    "brandName": "Example brand name",
+    "shopId": "083908",
+    "shopName": "Example shop name",
+    "shopUrl": "https://www.etmall.com.tw/example/12051",
+    "shopFlag": 9,
+    "shipFrom": "Example ship from",
+    "shipmentMethods": [
+      "Example shipment methods"
+    ],
+    "shippingFees": [
+      "Example shipping fees"
+    ],
+    "paymentTypes": [
+      "Example payment types",
+      "Example payment types"
+    ],
+    "installment": null,
+    "stockStatus": "inStock",
+    "purchasable": true,
+    "isPreorder": true,
+    "maxPerOrder": 19,
+    "variants": [
+      {
+        "sku": "049530161082-5038-7",
+        "styleId": "4281",
+        "styleName": "Example style name",
+        "subStyleId": "7",
+        "subStyleName": "Example sub style name",
+        "inStock": 77,
+        "isDefault": true,
+        "imageUrl": "https://media.etmall.com.tw/example/78741.jpg",
+        "price": 9654
+      },
+      {
+        "sku": "578767229822-5744-7",
+        "styleId": "4974",
+        "styleName": "Example style name",
+        "subStyleId": "9",
+        "subStyleName": "Example sub style name",
+        "inStock": 43,
+        "isDefault": false,
+        "imageUrl": "https://media.etmall.com.tw/example/28846.jpg",
+        "price": 5722
+      }
+    ],
+    "specs": {
+      "類型": [
+        "Example 類型"
+      ],
+      "商品名稱": [
+        "Example 商品名稱: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "長度": [
+        "Example 長度"
+      ],
+      "材質": [
+        "Example 材質"
+      ],
+      "固定方式": [
+        "Example 固定方式"
+      ],
+      "貨號": [
+        "MA30"
+      ],
+      "品牌": [
+        "ULANZI"
+      ],
+      "生產企業": [
+        "Example 生產企業"
+      ],
+      "適用場景": [
+        "Example 適用場景"
+      ],
+      "重量": [
+        "Example 重量"
+      ]
+    },
+    "description": null,
+    "descriptionImages": [
+      "https://gw.alicdn.com/example/98322.jpg",
+      "https://img.alicdn.com/example/60393.jpg"
+    ],
+    "ehsCoin": {
+      "use": 34,
+      "max": 0
+    },
+    "videos": [],
+    "activities": [
+      {
+        "id": "50013",
+        "name": "Example name",
+        "startsAt": "2026-01-15T10:00:00Z",
+        "endsAt": "2026-01-15T10:00:00Z"
+      },
+      {
+        "id": "19052",
+        "name": "Example name",
+        "startsAt": "2026-01-15T10:00:00Z",
+        "endsAt": "2026-01-15T10:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "8525204",
+    "title": "Example title",
+    "url": "https://www.etmall.com.tw/example/34765",
+    "imageUrl": "https://media.etmall.com.tw/example/96008.jpg",
+    "images": [
+      "https://media.etmall.com.tw/example/88472.jpg"
+    ],
+    "marketingPrice": 17224,
+    "finalPrice": 9915,
+    "finalPriceCN": 5208,
+    "discountRate": 0,
+    "discountPercent": 87,
+    "currency": "TWD",
+    "productTags": [],
+    "promoTags": [],
+    "badges": [],
+    "salesSubTitle": "Example sales sub title",
+    "highlights": [
+      "Example highlights",
+      "Example highlights"
+    ],
+    "categoryName": "Example category name",
+    "categoryPath": [
+      "Example category path",
+      "Apple"
+    ],
+    "categoryIds": [
+      202366,
+      404039
+    ],
+    "brandName": "Example brand name",
+    "shopId": "823104",
+    "shopName": "Example shop name",
+    "shopUrl": "https://www.etmall.com.tw/example/82039",
+    "shopFlag": null,
+    "shipFrom": null,
+    "shipmentMethods": [
+      "Example shipment methods"
+    ],
+    "shippingFees": [],
+    "paymentTypes": [
+      "Example payment types",
+      "Example payment types"
+    ],
+    "installment": [
+      {
+        "periods": 8,
+        "amount": 2621,
+        "banks": [
+          "Example banks",
+          "Example banks"
+        ]
+      }
+    ],
+    "stockStatus": "inStock",
+    "purchasable": true,
+    "isPreorder": false,
+    "maxPerOrder": 28,
+    "variants": [
+      {
+        "sku": "2092248-7644-1",
+        "styleId": "7642",
+        "styleName": "Example style name",
+        "subStyleId": "9",
+        "subStyleName": "Example sub style name",
+        "inStock": 9,
+        "isDefault": true,
+        "imageUrl": null,
+        "price": 3331
+      }
+    ],
+    "specs": {
+      "品牌": [
+        "Example 品牌"
+      ],
+      "型號": [
+        "Example 型號"
+      ],
+      "種類": [
+        "Example 種類"
+      ],
+      "ROM/內建儲存空間": [
+        "Example r o m/內建儲存空間"
+      ],
+      "RAM記憶體": [
+        "Example r a m記憶體"
+      ],
+      "螢幕尺寸": [
+        "Example 螢幕尺寸"
+      ],
+      "螢幕解析度": [
+        "Example 螢幕解析度"
+      ],
+      "顏色": [
+        "Example 顏色"
+      ],
+      "主相機畫素": [
+        "Example 主相機畫素"
+      ],
+      "前置鏡頭畫素": [
+        "Example 前置鏡頭畫素"
+      ],
+      "電池容量(mAh)": [
+        "Example 電池容量(m ah)"
+      ],
+      "上網方式": [
+        "Example 上網方式",
+        "Example 上網方式"
+      ],
+      "處理器類型": [
+        "Example 處理器類型"
+      ],
+      "特色": [
+        "Example 特色"
+      ],
+      "機身設計": [
+        "Example 機身設計"
+      ],
+      "記憶卡插槽": [
+        "Example 記憶卡插槽"
+      ],
+      "SIM卡": [
+        "Example s i m卡"
+      ],
+      "處理器": [
+        "Example 處理器"
+      ],
+      "處理器時脈": [
+        "Example 處理器時脈"
+      ],
+      "傳輸介面": [
+        "Example 傳輸介面",
+        "NFC"
+      ],
+      "作業系統": [
+        "Example 作業系統"
+      ],
+      "機身長度": [
+        "Example 機身長度"
+      ],
+      "機身寬度": [
+        "Example 機身寬度"
+      ],
+      "機身厚度": [
+        "Example 機身厚度"
+      ],
+      "機身重量": [
+        "Example 機身重量"
+      ],
+      "待機時間(最大)": [
+        "Example 待機時間(最大)"
+      ],
+      "通話時間(最大)": [
+        "Example 通話時間(最大)"
+      ],
+      "NCC認證碼": [
+        "ccai054g9172t1"
+      ],
+      "標準配備": [
+        "Example 標準配備"
+      ],
+      "福利品": [
+        "Example 福利品"
+      ],
+      "保固": [
+        "Example 保固"
+      ],
+      "保固說明": [
+        "Example 保固說明: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "贈品": [
+        "Example 贈品: mock text standing in for the real value. Same field and type, made-up content."
+      ],
+      "注意事項": [
+        "Example 注意事項"
+      ],
+      "備註": [
+        "Example 備註: mock text standing in for the real value. Same field and type, made-up content."
+      ]
+    },
+    "description": null,
+    "descriptionImages": [
+      "https://media.etmall.com.tw/example/40460.jpg",
+      "https://media.etmall.com.tw/example/74719.jpg"
+    ],
+    "ehsCoin": {
+      "use": 0,
+      "max": 81
+    },
+    "videos": [],
+    "activities": [
+      {
+        "id": "93293",
+        "name": "Example name",
+        "startsAt": "2026-01-15T10:00:00Z",
+        "endsAt": "2026-01-15T10:00:00Z"
+      },
+      {
+        "id": "83039",
+        "name": "Example name",
+        "startsAt": "2026-01-15T10:00:00Z",
+        "endsAt": "2026-01-15T10:00:00Z"
+      }
+    ]
+  }
+]

@@ -1,10 +1,10 @@
 [
   {
-    "product_id": "og-81121-new-gb",
+    "product_id": "opc-pz3vztn-new-gb",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "detail_url": "https://www.onbuy.com/example/59757",
-    "brand": null,
-    "brand_name": null,
+    "brand": "kepptory",
+    "brand_name": "Example brand_name",
     "brand_slug": null,
     "brand_url": null,
     "category_breadcrumbs": [
@@ -25,28 +25,31 @@
     "images": [
       "https://cdn.onbuy.com/example/30022.jpg"
     ],
-    "price_current": 70.19,
-    "price_was": null,
-    "saving_percent": null,
-    "cashback_percent": null,
-    "variation_id": "opc-pdwzgvr-new-gb-974588836",
-    "condition": null,
-    "listing_condition": null,
+    "price_current": 49.12,
+    "price_was": 76.48,
+    "saving_percent": 35.69,
+    "cashback_percent": 5,
+    "variation_id": "opc-pz9vztn-new-gb-535650897",
+    "condition": "new",
+    "listing_condition": "new",
     "description_summary_bullets": null,
-    "description_long_text": null,
+    "description_long_text": "Example description_long_text: mock text standing in for the real value. Same field and type, made-up content.",
     "features": null,
     "tags": null,
-    "delivery_method": null,
-    "delivery_cost": null,
-    "delivery_estimate_date_range": null,
-    "free_delivery_flag": null,
-    "returns_days": null,
+    "delivery_method": "Example delivery_method",
+    "delivery_cost": 0,
+    "delivery_estimate_date_range": "Example delivery_estimate_date_range",
+    "free_delivery_flag": true,
+    "returns_days": 66,
     "free_returns_flag": null,
-    "payment_protection_days": null,
+    "payment_protection_days": 912,
     "rating_avg": null,
     "review_count": null,
-    "related_product_ids": null,
+    "related_product_ids": [
+      "11786659",
+      "95548525"
+    ],
     "stock_quantity": null,
-    "listing_id": null
+    "listing_id": "539569038"
   }
 ]

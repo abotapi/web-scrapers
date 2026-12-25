@@ -66,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pccomponentes-com-s
 | `condition` | null |
 | `conditionType` | string |
 | `availability` | string |
-| `availabilityLocations` | null |
+| `availabilityLocations` | list |
 | `seller` | string |
 | `mpn` | string |
 | `specs` | object |

@@ -4,6 +4,7 @@
     "product_id": "aqfhcn5t",
     "url": "https://www.pinkoi.com/example/14167",
     "title": "Example title",
+    "name": "Example name",
     "short_description": "Example short_description",
     "shop_id": "Example shop_id",
     "shop_name": "Example shop_name",
@@ -59,7 +60,6 @@
       "type": "free_shipping",
       "type_class": "free-shipping",
       "text": "Example text"
-    },
-    "status_badges": []
+    }
   }
 ]

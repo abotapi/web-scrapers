@@ -1,8 +1,8 @@
-# Lemon8 Profile Scraper
+# Lemon8 Scraper
 
-Scrape Lemon8 user profiles with automated multi-profile discovery. Extract profile data, detailed posts, engagement metrics, comments, and high-quality images and videos with download support. Built for influencer research, content analysis, and media archiving.
+Scrape Lemon8 creator profiles, posts and 37 category feeds by keyword, username or URL. Extract bios, followers, post text, hashtags, images, comments and engagement metrics. Supports optional following lists, bulk URLs and JSON, CSV, Excel or API export.
 
-**[Open Lemon8 Profile Scraper on Apify](https://apify.com/abotapi/lemon8-profile-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Lemon8 Scraper on Apify](https://apify.com/abotapi/lemon8-profile-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,29 +17,44 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~lemon8-profile-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"username": "sydneydelreyy", "startUrls": ["https://www.lemon8-app.com/@sydneydelreyy?region=us", "https://www.lemon8-app.com/@sydneydelreyy", "https://www.lemon8-app.com/@sydneydelreyy?region=ca", "https://www.lemon8-app.com/@sydneydelreyy/7499465815561994794?region=us", "https://www.lemon8-app.com/@sydneydelreyy/7499465815561994794", "https://www.lemon8-app.com/@sydneydelreyy/follow?region=us"], "region": "us", "limit": 10, "proxy": {"useApifyProxy": true, "apifyProxyCountry": "US"}, "dev_dataset_name": "default"}'
+  -d '{"mode": "profiles", "region": "us", "username": "sydneydelreyy", "limit": 10, "dev_dataset_name": "default", "proxy": {"useApifyProxy": true, "apifyProxyCountry": "US"}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `username` * | string | Username |
-| `startUrls` | array | Start URLs |
-| `profileUrl` | string | Profile URL |
+| `mode` | string | Mode |
 | `region` | string | Region |
+| `username` | string | Username |
+| `startUrls` | array | Start URLs |
+| `categories` | array | Categories (name and ID) |
+| `keywords` | array | Keywords |
 | `limit` | integer | Post Limit |
 | `getDetails` | boolean | Get Detailed Post Data |
 | `detailsLimit` | integer | Details Post Limit |
 | `commentExpansionTimeout` | integer | Comment Expansion Timeout (seconds) |
+| `maxCommentsPerPost` | integer | Max Comments per Post |
 | `getFollowing` | boolean | Scrape Following Profiles |
 | `followingLimit` | integer | Following Profiles Limit |
 | `saveImages` | boolean | Save Images |
 | `saveVideos` | boolean | Save Videos |
-| `proxy` | object | Proxy Configuration |
+| `downloadMedia` | boolean | Keep media files (Keyword search) |
+| `highQuality` | boolean | High-quality media URLs (Keyword searc |
 | `dev_transform_fields` | array | Transform Fields |
 | `dev_dataset_name` | string | Custom Dataset Name |
 | `dev_dataset_clear` | boolean | Clear Dataset Before Insert |
+| `proxy` | object | Proxy Configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
+| `profileUrl` | string | Profile URL |
+| `searchTerm` | string | Search term |
+| `category` | integer | Category |
+| `categoryName` | string | Category name |
 
 `*` required
 

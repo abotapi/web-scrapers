@@ -1,36 +1,36 @@
 [
   {
-    "sku": "hpd77s8pa",
+    "sku": "hpnm3516mu",
     "name": "Example name",
     "title": "Example title",
     "brand": "HP",
     "url": "https://www.officeworks.com.au/example/56788",
-    "seoPath": "Example seo path",
+    "seoPath": "Example seo path: mock text standing in for the real value. Same field and type, made-up content.",
     "price": 638,
     "currency": "AUD",
-    "gtin": "818243624060",
-    "manufacturerPartNumber": "d25s1pa",
+    "gtin": "046427642750",
+    "manufacturerPartNumber": "d3ng6pa",
     "productType": "STANDARD",
-    "colour": "Silver",
+    "colour": "Grey",
     "multipackSize": null,
     "unitsPerPack": 7,
-    "category": "Example category",
+    "category": "Chromebooks",
     "categoryPath": "Example category path",
     "availableStates": [
-      "NSW",
-      "ACT"
+      "VIC",
+      "NT"
     ],
     "isAvailableInStore": true,
     "availableOnline": true,
     "isClearance": false,
-    "isOnSpecial": true,
+    "isOnSpecial": false,
     "isNew": false,
-    "promoLabel": "Example promo label",
+    "promoLabel": null,
     "wasPrice": null,
     "savingsAmount": null,
     "savingsPercent": null,
-    "rating": 2.67,
-    "reviewCount": 55,
+    "rating": null,
+    "reviewCount": null,
     "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/68553.jpg",
     "images": [
       "https://s3-ap-southeast-2.amazonaws.com/example/79160.jpg",
@@ -42,38 +42,17 @@
     "rangedOnline": true,
     "rangedRetail": true,
     "published": true,
-    "variants": [
-      {
-        "sku": "hpd5fe4pa",
-        "url": "https://www.officeworks.com.au/example/56788",
-        "attributes": {
-          "Variation": "38-core"
-        },
-        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/68553.jpg"
-      },
-      {
-        "sku": "hpd44s8pa",
-        "url": "https://www.officeworks.com.au/example/83672",
-        "attributes": {
-          "Variation": "Example variation"
-        },
-        "imageUrl": "https://s3-ap-southeast-2.amazonaws.com/example/52104.jpg"
-      }
-    ],
-    "variantAxes": {
-      "Variation": [
-        "38-core",
-        "Example variation"
-      ]
-    },
-    "variantCount": 4,
+    "variants": null,
+    "variantAxes": null,
+    "variantCount": null,
     "categoryHierarchy": [
       [
         "Technology",
         "Example category hierarchy"
       ],
       [
-        "Example category hierarchy"
+        "Technology",
+        "Laptops"
       ]
     ]
   }

@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~stepstone-de/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": ["Berlin"], "workType": "any", "contractType": "any", "datePosted": "0", "workFromHome": "any", "jobLanguage": "any", "experienceLevel": "any", "applyMethod": "any", "sortBy": "relevance", "maxListings": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "DE"}}'
+  -d '{"mode": "search", "locations": ["Berlin"], "workType": "any", "contractType": "any", "datePosted": "0", "workFromHome": "any", "jobLanguage": "any", "experienceLevel": "any", "applyMethod": "any", "radius": "0", "sortBy": "relevance", "maxListings": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "DE"}}'
 ```
 
 ## Inputs
@@ -34,6 +34,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~stepstone-de/run-sync-get
 | `jobLanguage` | string | Job ad language |
 | `experienceLevel` | string | Experience level |
 | `applyMethod` | string | How you apply |
+| `radius` | string | Search radius (km) |
 | `sortBy` | string | Sort by |
 | `discipline` | string | Discipline |
 | `sector` | string | Sector ID |
@@ -44,6 +45,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~stepstone-de/run-sync-get
 | `maxListings` | integer | Max jobs |
 | `maxItems` | integer | Max items (alias) |
 | `maxPages` | integer | Max pages per search |
+| `excludeAlreadyDelivered` | boolean | Skip jobs already returned by earlier  |
 | `maxResidentialRequests` | integer | Residential request cap |
 | `proxy` | object | Proxy |
 | `notifyOnlyChanges` | boolean | Alert on changes only |

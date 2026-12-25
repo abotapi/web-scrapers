@@ -39,6 +39,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pbtech-co-nz-scraper/run-
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max result pages per product |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products already returned in earl |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -66,11 +67,26 @@ Full details on the [scraper page](https://apify.com/abotapi/pbtech-co-nz-scrape
 | `rating` | integer |
 | `specifications` | object |
 | `promotion` | null |
-| `imageUrl` | null |
+| `imageUrl` | string |
 | `discountPercent` | null |
 | `searchMode` | string |
 | `specialsCategory` | null |
 | `source` | string |
+| `sku` | string |
+| `gtin` | string |
+| `brand` | string |
+| `description` | string |
+| `images` | list |
+| `basePrice` | float |
+| `availability` | string |
+| `condition` | string |
+| `priceValidUntil` | string |
+| `seller` | string |
+| `categories` | list |
+| `specificationsText` | string |
+| `storeStock` | list |
+| `totalStoreStock` | integer |
+| `ratingBreakdown` | object |
 
 ---
 

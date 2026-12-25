@@ -75,12 +75,12 @@ Full details on the [scraper page](https://apify.com/abotapi/bookmyshow-scraper?
 | `listingSection` | null |
 | `tags` | list |
 | `synopsis` | string |
-| `duration` | string |
-| `censor` | string |
+| `duration` | null |
+| `censor` | null |
 | `releaseDate` | string |
 | `formats` | list |
 | `cast` | list |
-| `director` | string |
+| `director` | null |
 | `priceDisplay` | null |
 | `availability` | null |
 | `dateText` | null |

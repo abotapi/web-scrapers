@@ -65,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/mediamarkt-de-scrap
 | `categoryPath` | list |
 | `category` | string |
 | `url` | string |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `isMarketplace` | boolean |
 | `price` | integer |

@@ -69,8 +69,8 @@ Full details on the [scraper page](https://apify.com/abotapi/immowelt-de-scraper
 | `keyFacts` | list |
 | `pricePerSqm` | string |
 | `rooms` | integer |
-| `livingSpace` | float |
-| `plotArea` | null |
+| `livingSpace` | integer |
+| `plotArea` | float |
 | `floor` | string |
 | `constructionYear` | null |
 | `energyClass` | string |

@@ -41,6 +41,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~resq-club-surplus-food-sc
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max venue pages |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip records returned by earlier runs |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -57,8 +64,8 @@ Full details on the [scraper page](https://apify.com/abotapi/resq-club-surplus-f
 | `url` | string |
 | `offerName` | string |
 | `offerDescription` | string |
-| `price` | float |
-| `currentPrice` | float |
+| `price` | integer |
+| `currentPrice` | integer |
 | `priceMinorUnits` | integer |
 | `currentPriceMinorUnits` | integer |
 | `currency` | string |
@@ -75,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/resq-club-surplus-f
 | `venueId` | integer |
 | `venueUrl` | string |
 | `venueName` | string |
-| `venueDescription` | string |
+| `venueDescription` | null |
 | `address` | string |
 | `country` | string |
 | `countryName` | string |

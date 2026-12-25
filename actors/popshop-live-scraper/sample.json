@@ -14,6 +14,7 @@
     "sellerName": "Example seller name",
     "sellerUsername": "Example seller username",
     "sellerAvatar": "https://firebasestorage.googleapis.com:443/example/74687.jpg",
+    "sellerUrlCode": "Example seller url code",
     "sellerBio": "Example seller bio: mock text standing in for the real value. Same field and type, made-up content.",
     "sellerType": "Example seller type",
     "sellerStoreType": "Example seller store type",

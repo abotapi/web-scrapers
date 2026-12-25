@@ -24,7 +24,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~dotproperty-com-ph-scrape
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | Search mode |
+| `mode` | string | Search mode |
 | `sites` | array | Portals |
 | `operation` | string | Rent or sale |
 | `propertyTypes` | array | Property types |
@@ -39,6 +39,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~dotproperty-com-ph-scrape
 | `maxPages` | integer | Max pages per search |
 | `fetchDetails` | boolean | Fetch detail pages |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `monitoringMode` | boolean | Monitoring mode (new listings only) |
 | `resetMonitoringState` | boolean | Reset monitoring state (one run) |
 
@@ -57,10 +58,8 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `url` | string |
 | `source` | string |
 | `price` | integer |
-| `price_per_sqm` | integer |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `usable_area_sqm` | integer |
 | `agent_name` | string |
 | `agent_verified` | boolean |
 | `latitude` | float |
@@ -88,6 +87,7 @@ Full details on the [scraper page](https://apify.com/abotapi/dotproperty-com-ph-
 | `region` | string |
 | `city` | string |
 | `area` | string |
+| `agent_location` | string |
 | `location_source` | string |
 | `scraped_at` | string |
 

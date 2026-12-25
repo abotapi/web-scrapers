@@ -16,6 +16,8 @@ run = client.actor("abotapi/tunein-radio-podcast-scraper").call(
         "queries": ["jazz"],
         "browseCategories": ["local"],
         "maxItems": 10,
+        "sortBy": "relevance",
+        "sortOrder": "asc",
         "maxPages": 1,
         "proxy": {"useApifyProxy": True},
     },

@@ -93,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/grailed-marketplace
 | `makeOffer` | boolean |
 | `photoCount` | integer |
 | `coverPhoto` | string |
-| `shippingUs` | integer |
+| `shippingUs` | float |
 | `shipping` | object |
 | `heat` | float |
 | `measurementCount` | integer |
@@ -102,7 +102,7 @@ Full details on the [scraper page](https://apify.com/abotapi/grailed-marketplace
 | `sellerId` | integer |
 | `sellerUsername` | string |
 | `sellerUrl` | string |
-| `sellerRating` | float |
+| `sellerRating` | null |
 
 ---
 

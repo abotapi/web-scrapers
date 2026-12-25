@@ -94,11 +94,11 @@ Full details on the [scraper page](https://apify.com/abotapi/rumah123-indonesia-
 | `floors` | integer |
 | `landSize` | null |
 | `buildingSize` | integer |
-| `maidBedrooms` | integer |
-| `maidBathrooms` | integer |
+| `maidBedrooms` | null |
+| `maidBathrooms` | null |
 | `certificate` | string |
 | `electricity` | string |
-| `furnishing` | string |
+| `furnishing` | null |
 | `paymentMethod` | string |
 | `isStudioType` | string |
 | `locationText` | string |

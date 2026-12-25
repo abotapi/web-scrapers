@@ -61,6 +61,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~seek-scraper/run-sync-get
 | `maxItems` | integer | Max items to return |
 | `maxTimeSec` | integer | Max run time (seconds) |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered jobs |
 
 `*` required
 
@@ -91,10 +92,10 @@ Full details on the [scraper page](https://apify.com/abotapi/seek-scraper?utm_so
 | `companyProfileId` | integer |
 | `companyOverview` | string |
 | `companyIndustry` | string |
-| `companySize` | null |
+| `companySize` | string |
 | `companyWebsite` | string |
 | `companySpecialities` | list |
-| `companyPrimaryLocation` | null |
+| `companyPrimaryLocation` | string |
 | `companyLogo` | string |
 | `companyCoverImage` | string |
 | `companyRating` | integer |

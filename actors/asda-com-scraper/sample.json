@@ -33,20 +33,20 @@
     "ratingCount": 4091,
     "icons": [
       {
-        "id": "11580802",
-        "name": "800_noshellfish",
+        "id": "56887538",
+        "name": "_370_livebetter",
         "imageUrl": "https://ui.assets-asda.com/example/41062.jpg",
-        "clickable": false,
-        "priority": 18856,
+        "clickable": true,
+        "priority": -46,
         "startDate": "2026-01-15T10:00:00Z",
         "endDate": "2026-01-15T10:00:00Z"
       },
       {
-        "id": "28623113",
-        "name": "_942_livebetter",
-        "imageUrl": "https://ui.assets-asda.com/example/89426.jpg",
+        "id": "62260262",
+        "name": "Example name",
+        "imageUrl": "https://asdagroceries.scene7.com/example/89426.jpg",
         "clickable": true,
-        "priority": -33,
+        "priority": 663,
         "startDate": "2026-01-15T10:00:00Z",
         "endDate": "2026-01-15T10:00:00Z"
       }

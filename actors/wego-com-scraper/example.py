@@ -17,6 +17,8 @@ run = client.actor("abotapi/wego-com-scraper").call(
         "currency": "USD",
         "sortBy": "popularity",
         "maxReviewsPerHotel": 10,
+        "reviewSort": "newest",
+        "reviewLanguage": "en",
         "maxItems": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True},

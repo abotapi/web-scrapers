@@ -75,10 +75,10 @@ Full details on the [scraper page](https://apify.com/abotapi/nuuly-com-scraper?u
 | `availabilityStatus` | string |
 | `isVintage` | boolean |
 | `previouslyRented` | null |
-| `ratingAverage` | integer |
+| `ratingAverage` | float |
 | `ratingCount` | integer |
 | `ratingHistogram` | object |
-| `fitRatingAverage` | integer |
+| `fitRatingAverage` | float |
 | `sizeDisplayName` | null |
 | `description` | string |
 | `additionalDescription` | string |

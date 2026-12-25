@@ -68,7 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/flashfood-grocery-d
 | `title` | string |
 | `name` | string |
 | `gtin` | string |
-| `price` | float |
+| `price` | integer |
 | `originalPrice` | float |
 | `discountPercent` | integer |
 | `savings` | float |
@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/flashfood-grocery-d
 | `quantityAvailable` | integer |
 | `bestBefore` | string |
 | `department` | string |
-| `departmentFr` | string |
+| `departmentFr` | null |
 | `legacyDepartment` | string |
 | `imageUrl` | string |
 | `imageGallery` | list |
@@ -95,7 +95,7 @@ Full details on the [scraper page](https://apify.com/abotapi/flashfood-grocery-d
 | `countryCode` | string |
 | `latitude` | float |
 | `longitude` | float |
-| `distanceKm` | integer |
+| `distanceKm` | float |
 | `scrapedAt` | string |
 | `queryLocation` | string |
 

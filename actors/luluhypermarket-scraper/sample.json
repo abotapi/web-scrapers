@@ -5,6 +5,8 @@
     "sku": "5022",
     "base_code": "8373",
     "name": "Example name",
+    "id": 349,
+    "title": "Example title",
     "product_title": "Example product_title",
     "url": "https://gcc.luluhypermarket.com/example/37991",
     "brand": "Example brand",
@@ -46,8 +48,6 @@
     "lulu_product_type": "Example lulu_product_type",
     "subcategory_code": "655166691",
     "vegan": false,
-    "organic": false,
-    "gluten_free": false,
-    "lactose_free": false
+    "organic": false
   }
 ]

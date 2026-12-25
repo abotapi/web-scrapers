@@ -69,7 +69,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jumia-marketplace-s
 | `priceDisplay` | string |
 | `oldPrice` | integer |
 | `discountPercent` | integer |
-| `ratingAverage` | float |
+| `ratingAverage` | integer |
 | `ratingCount` | integer |
 | `officialStore` | boolean |
 | `badges` | list |
@@ -85,7 +85,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jumia-marketplace-s
 | `countryCode` | string |
 | `priceText` | string |
 | `oldPriceText` | string |
-| `rating` | float |
+| `rating` | integer |
 | `reviewsCount` | integer |
 | `inStock` | boolean |
 | `isOfficialStore` | boolean |

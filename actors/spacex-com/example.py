@@ -1,4 +1,4 @@
-"""SpaceX Launches Scraper: minimal example. Docs: https://apify.com/abotapi/spacex-com
+"""5channel (5ch.net) Scraper: minimal example. Docs: https://apify.com/abotapi/spacex-com
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -13,10 +13,8 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/spacex-com").call(
     run_input={
         "mode": "search",
-        "statusFilter": "all",
-        "sortBy": "date-desc",
-        "maxListings": 10,
-        "proxy": {"useApifyProxy": True},
+        "maxPages": 1,
+        "proxyConfiguration": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console
 )

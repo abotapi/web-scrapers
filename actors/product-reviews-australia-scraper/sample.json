@@ -9,23 +9,23 @@
       "id": "id87274198",
       "name": "Example name",
       "slug": "Example slug",
-      "url": "https://www.koalaliving.com.au/example/31042",
+      "url": "https://thelightingoutlet.com.au/example/31042",
       "isManaged": true
     },
     "contact": {
-      "email": "user82@example.com",
-      "website": "https://www.koalaliving.com.au/example/52865",
-      "phone": "+1 555 0100"
+      "email": null,
+      "website": "https://thelightingoutlet.com.au/example/52865",
+      "phone": null
     },
     "categories": [
       {
-        "name": "Example name",
+        "name": null,
         "level": 1,
         "hook": "services",
         "ancestors": []
       },
       {
-        "name": "Example name",
+        "name": null,
         "level": 6,
         "hook": "shops",
         "ancestors": []
@@ -34,26 +34,17 @@
     "locations": [],
     "statistics": {
       "rating": 4.66,
-      "numberOfReviews": 85286,
-      "numberOfQuestions": 21,
+      "numberOfReviews": 4286,
+      "numberOfQuestions": 3,
       "ratingDistribution": [
         265,
         72
       ],
-      "numberOfLeaves": 62,
-      "numberOfReviewsLastYear": 7781
+      "numberOfLeaves": 8,
+      "numberOfReviewsLastYear": null
     },
     "isDiscontinued": false,
-    "featuredReview": {
-      "id": "id87274198",
-      "title": null,
-      "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-      "rating": 4,
-      "submittedAt": "2026-01-15T10:00:00Z",
-      "authorName": "Example author name",
-      "authorLocation": null,
-      "hasVerifiedPurchase": false
-    },
+    "featuredReview": null,
     "highlightedReviews": [],
     "logoUrl": "https://cdn.productreview.com.au/example/365.jpg",
     "pictureUrl": "https://cdn.productreview.com.au/example/63716",
@@ -93,24 +84,14 @@
       3051,
       3448
     ],
-    "officialLink": "https://koalaliving.com.au/example/56592",
-    "specificationValues": {
-      "Type of Furniture Offered": [
-        "Living",
-        "Dining"
-      ],
-      "dd789968-7d94-480f-98c9-e99fa8115039": false,
-      "e4fc3476-8ed9-423a-ad5f-298c7f28ed49": true
-    },
-    "universalIds": [
-      "92473227680"
-    ],
+    "officialLink": "https://thelightingoutlet.com.au/example/56592",
+    "specificationValues": {},
+    "universalIds": [],
     "videos": [],
     "specHighlights": [],
     "capacityText": null,
     "rrpPrice": null,
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "searchUrl": "https://www.productreview.com.au/example/45013",
     "reviews": [
       {
         "id": "id87274198",
@@ -124,7 +105,7 @@
         "author": {
           "id": "id87274198",
           "displayName": "Example display name",
-          "locationName": null,
+          "locationName": "Example location name",
           "avatarUrl": "https://cdn.productreview.com.au/example/16768.jpg"
         },
         "comments": [],
@@ -184,209 +165,7 @@
       }
     ],
     "reviewsCollected": 98,
-    "totalReviews": 97044
-  },
-  {
-    "recordType": "listing",
-    "id": "id24683951",
-    "name": "Example name",
-    "slug": "Example slug",
-    "detailsUrl": "https://www.productreview.com.au/example/93119",
-    "brand": {
-      "id": "id24683951",
-      "name": "Example name",
-      "slug": "Example slug",
-      "url": "https://www.blindsonline.com.au/example/46485",
-      "isManaged": true
-    },
-    "contact": {
-      "email": "user30@example.com",
-      "website": "https://www.blindsonline.com.au/example/91501",
-      "phone": "+1 555 0100"
-    },
-    "categories": [
-      {
-        "name": "Example name",
-        "level": 1,
-        "hook": "services",
-        "ancestors": []
-      },
-      {
-        "name": "Example name",
-        "level": 5,
-        "hook": "shops",
-        "ancestors": []
-      }
-    ],
-    "locations": [],
-    "statistics": {
-      "rating": 6.19,
-      "numberOfReviews": 4061,
-      "numberOfQuestions": 598,
-      "ratingDistribution": [
-        820,
-        64
-      ],
-      "numberOfLeaves": 6,
-      "numberOfReviewsLastYear": 991
-    },
-    "isDiscontinued": false,
-    "featuredReview": {
-      "id": "id24683951",
-      "title": null,
-      "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-      "rating": 9,
-      "submittedAt": "2026-01-15T10:00:00Z",
-      "authorName": "Example author name",
-      "authorLocation": "Example author location",
-      "hasVerifiedPurchase": true
-    },
-    "highlightedReviews": [],
-    "logoUrl": "https://cdn.productreview.com.au/example/89366.jpg",
-    "pictureUrl": "https://cdn.productreview.com.au/example/69542",
-    "pictures": [
-      "https://cdn.productreview.com.au/example/96435"
-    ],
-    "createdAt": "2026-01-15T10:00:00Z",
-    "fullName": "Example full name",
-    "shortName": "Example short name",
-    "lowestPrice": null,
-    "lowestPriceFormatted": null,
-    "offers": [],
-    "reviewsSummary": "Example reviews summary: mock text standing in for the real value. Same field and type, made-up content.",
-    "reviewsSummaryUpdatedAt": "2026-01-15T10:00:00Z",
-    "reviewsSummaryHighlights": {
-      "pros": [
-        "Example pros: mock text standing in for the real value. Same field and type, made-up content.",
-        "Example pros: mock text standing in for the real value. Same field and type, made-up content."
-      ],
-      "cons": [
-        "Example cons: mock text standing in for the real value. Same field and type, made-up content.",
-        "Example cons: mock text standing in for the real value. Same field and type, made-up content."
-      ],
-      "verdict": "Example verdict: mock text standing in for the real value. Same field and type, made-up content."
-    },
-    "marketAvailability": {
-      "startDate": null,
-      "endDate": null,
-      "isStartDateUnknown": false,
-      "isEndDateUnknown": false
-    },
-    "tags": [
-      "id52253923",
-      "id45106635"
-    ],
-    "awardYears": [
-      6858,
-      7882
-    ],
-    "officialLink": "https://www.blindsonline.com.au/example/25065",
-    "specificationValues": {
-      "Type of Blinds Offered": [
-        "Honeycomb",
-        "Venetian"
-      ],
-      "Custom Sizing": "Example custom  sizing",
-      "Offers Free Standard Shipping": "Example offers  free  standard  shipping",
-      "Free Standard Shipping Minimum Order Amount": "178",
-      "Included Installation": "Example included  installation",
-      "Shop Type": [
-        "Example shop  type"
-      ],
-      "After Sales Service": "Example after  sales  service"
-    },
-    "universalIds": [
-      "54958672301"
-    ],
-    "videos": [],
-    "specHighlights": [],
-    "capacityText": null,
-    "rrpPrice": null,
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "searchUrl": "https://www.productreview.com.au/example/28128",
-    "reviews": [
-      {
-        "id": "id24683951",
-        "title": null,
-        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-        "rating": 9,
-        "submittedAt": "2026-01-15T10:00:00Z",
-        "hasVerifiedPurchase": false,
-        "attachments": [],
-        "images": [],
-        "author": {
-          "id": "id24683951",
-          "displayName": "Example display name",
-          "locationName": null,
-          "avatarUrl": "https://cdn.productreview.com.au/example/30796.jpg"
-        },
-        "comments": [],
-        "numberOfLikes": 0,
-        "numberOfDislikes": 0,
-        "isVerified": false,
-        "firstPublishedAt": "2026-01-15T10:00:00Z",
-        "modifiedAt": "2026-01-15T10:00:00Z",
-        "tags": [],
-        "wasSolicitedByBrand": false,
-        "wasSolicitedByCatalog": false,
-        "followUps": [],
-        "footnote": null,
-        "specificationValues": {
-          "Incentivised Review": "Example incentivised  review"
-        },
-        "subject": {
-          "subjectId": "id85867516",
-          "name": "Example name",
-          "slug": "Example slug"
-        }
-      },
-      {
-        "id": "id62995661",
-        "title": null,
-        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-        "rating": 2,
-        "submittedAt": "2026-01-15T10:00:00Z",
-        "hasVerifiedPurchase": false,
-        "attachments": [],
-        "images": [],
-        "author": {
-          "id": "id62995661",
-          "displayName": "Example display name",
-          "locationName": null,
-          "avatarUrl": "https://cdn.productreview.com.au/example/79222.jpg"
-        },
-        "comments": [
-          {
-            "id": "id62995661",
-            "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-            "submittedAt": "2026-01-15T10:00:00Z",
-            "author": {
-              "displayName": "Example display name",
-              "isBrandManager": true
-            }
-          }
-        ],
-        "numberOfLikes": 0,
-        "numberOfDislikes": 0,
-        "isVerified": false,
-        "firstPublishedAt": "2026-01-15T10:00:00Z",
-        "modifiedAt": "2026-01-15T10:00:00Z",
-        "tags": [],
-        "wasSolicitedByBrand": false,
-        "wasSolicitedByCatalog": false,
-        "followUps": [],
-        "footnote": null,
-        "specificationValues": {
-          "Incentivised Review": "Example incentivised  review"
-        },
-        "subject": {
-          "subjectId": "id75422873",
-          "name": "Example name",
-          "slug": "Example slug"
-        }
-      }
-    ],
-    "reviewsCollected": 46,
-    "totalReviews": 5950
+    "totalReviews": 7044,
+    "reviewPages": 38
   }
 ]

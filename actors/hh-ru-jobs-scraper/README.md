@@ -1,6 +1,6 @@
 # HH.ru Scraper
 
-Scrape HH.ru (HeadHunter) job listings by filters or URLs. Extract 50+ fields including salaries, experience, schedules, employment types and job roles. Optional enrichment adds full descriptions, required skills, contact details and employer logos.
+Search HeadHunter (HH.ru) jobs by keyword and filters or paste vacancy links and IDs. Collect salary ranges, employers, locations, experience and work schedules. Enable details for full job descriptions and required skills when available.
 
 **[Open HH.ru Scraper on Apify](https://apify.com/abotapi/hh-ru-jobs-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hh-ru-jobs-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["AI"], "searchField": "name", "areas": ["1"], "experience": "any", "orderBy": "relevance", "vacancyInput": ["https://hh.ru/vacancy/123456789", "123456790"], "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "queries": ["AI"], "searchField": "name", "areas": ["1"], "experience": "any", "orderBy": "relevance", "vacancyInput": ["https://hh.ru/vacancy/138970406", "140706908"], "maxPages": 1, "maxListings": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs

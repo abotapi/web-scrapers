@@ -19,6 +19,7 @@ run = client.actor("abotapi/fresha-salon-spa-scraper").call(
         "sort": "RECOMMENDED",
         "maxReviewsPerListing": 10,
         "reviewSorting": "LATEST",
+        "outputFormat": "full",
         "maxItems": 10,
         "proxy": {"useApifyProxy": True},
     },

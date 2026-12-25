@@ -39,6 +39,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~edjoin-scraper/run-sync-g
 | `maxPages` | integer | Max pages per search (0  unlimited) |
 | `proxy` | object | Proxy |
 | `maxResidentialRequests` | integer | Residential request budget (0  unlimit |
+| `excludeAlreadyDelivered` | boolean | Skip jobs already returned in earlier  |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -71,9 +78,9 @@ Full details on the [scraper page](https://apify.com/abotapi/edjoin-scraper?utm_
 | `beginningSalary` | null |
 | `endingSalary` | null |
 | `salaryType` | string |
-| `payRangeFrom` | null |
-| `payRangeTo` | null |
-| `payRangeUnit` | null |
+| `payRangeFrom` | string |
+| `payRangeTo` | string |
+| `payRangeUnit` | string |
 | `singleRate` | null |
 | `singleRateUnit` | null |
 | `employmentType` | string |

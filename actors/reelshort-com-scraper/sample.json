@@ -3,7 +3,7 @@
     "recordType": "title",
     "id": "id21445681",
     "bookId": "id32611825",
-    "transportId": "338381331572290538",
+    "transportId": "765930673815920516",
     "chapterId": "id68839423",
     "title": "Example title",
     "url": "https://www.reelshort.com/example/67234",
@@ -11,12 +11,12 @@
     "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
     "themes": [
       "Example themes",
-      "Example themes: mock text standing in for the real value. Same field and type, made-up content."
+      "Example themes"
     ],
     "tags": [
       {
         "name": "Example name",
-        "category": "316839"
+        "category": "573164"
       },
       {
         "name": "Example name",
@@ -55,12 +55,6 @@
         "photo": "https://v-mps.crazymaplestudios.com/example/78263.jpg",
         "imdbUrl": "https://www.imdb.com/example/26055",
         "profileUrl": "https://www.reelshort.com/example/15562"
-      },
-      {
-        "name": "Example name",
-        "photo": "https://v-mps.crazymaplestudios.com/example/38353.jpg",
-        "imdbUrl": "https://www.imdb.com/example/2185",
-        "profileUrl": "https://www.reelshort.com/example/1422"
       }
     ],
     "hasCast": true,

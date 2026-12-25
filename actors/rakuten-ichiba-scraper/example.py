@@ -1,4 +1,4 @@
-"""Rakuten Ichiba Scraper: minimal example. Docs: https://apify.com/abotapi/rakuten-ichiba-scraper
+"""Rakuten Japan & Taiwan Scraper: minimal example. Docs: https://apify.com/abotapi/rakuten-ichiba-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -12,7 +12,9 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 
 run = client.actor("abotapi/rakuten-ichiba-scraper").call(
     run_input={
+        "country": "jp",
         "mode": "search",
+        "urlSource": "editor",
         "queries": ["コーヒー"],
         "sortBy": "standard",
         "condition": "any",

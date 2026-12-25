@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/interpark-com-leisu
 | `originalPrice` | integer |
 | `discountPercent` | integer |
 | `currency` | string |
-| `rating` | null |
+| `rating` | float |
 | `reviewCount` | integer |
 | `benefitBadges` | list |
 | `thumbnailBadges` | list |

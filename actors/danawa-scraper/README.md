@@ -35,6 +35,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~danawa-scraper/run-sync-g
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `baselineDatasetId` | string | Start from an existing dataset (increm |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
@@ -92,7 +93,7 @@ Full details on the [scraper page](https://apify.com/abotapi/danawa-scraper?utm_
 | `url` | string |
 | `bundleList` | list |
 | `specs` | list |
-| `videoId` | null |
+| `videoId` | string |
 | `kcCertificationCode` | string |
 | `offerCount` | integer |
 | `lowPrice` | integer |

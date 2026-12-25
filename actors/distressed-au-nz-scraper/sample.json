@@ -191,6 +191,38 @@
       "listing-no": "7942054",
       "is-coastal-waterfront": false,
       "bathroom-ensuite-count": 0
-    }
+    },
+    "listingId": "0364998",
+    "propertyType": "House",
+    "bedrooms": 8,
+    "bathrooms": 5,
+    "carSpaces": 8,
+    "address": "Example address",
+    "suburb": "Example suburb",
+    "state": "Auckland",
+    "latitude": -28.9,
+    "longitude": 220.45,
+    "postcode": "4936",
+    "landSize": "Example land size",
+    "priceDisplay": "Example price display",
+    "images": [
+      "https://www.realestate.co.nz/example/5205.jpg",
+      "https://www.realestate.co.nz/example/18534.jpg"
+    ],
+    "agents": [
+      "Example agents"
+    ],
+    "agencyName": "Example agency name",
+    "agencyPhone": "+1 555 0100",
+    "inspections": [
+      {
+        "start": "2026-01-15T10:00:00Z",
+        "end": "2026-01-15T10:00:00Z"
+      },
+      {
+        "start": "2026-01-15T10:00:00Z",
+        "end": "2026-01-15T10:00:00Z"
+      }
+    ]
   }
 ]

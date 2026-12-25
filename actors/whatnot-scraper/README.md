@@ -98,10 +98,10 @@ Full details on the [scraper page](https://apify.com/abotapi/whatnot-scraper?utm
 | `sellerUrl` | string |
 | `sellerIsLive` | boolean |
 | `sellerIsVerified` | boolean |
-| `sellerIsPremierShop` | null |
+| `sellerIsPremierShop` | boolean |
 | `sellerFollowerCount` | integer |
 | `sellerSoldCount` | integer |
-| `sellerRating` | float |
+| `sellerRating` | integer |
 | `sellerReviewCount` | integer |
 | `sellerProfileImageUrl` | string |
 

@@ -28,6 +28,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~boots-com-scraper/run-syn
 | `searchTerms` | array | Search keywords |
 | `categories` | array | Categories |
 | `sortBy` | string | Sort by |
+| `sort` | string | Sort (alternative name) |
 | `brands` | array | Brands |
 | `minPrice` | number | Minimum price |
 | `maxPrice` | number | Maximum price |
@@ -35,10 +36,16 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~boots-com-scraper/run-syn
 | `onlyOffers` | boolean | Offers only |
 | `facetFilters` | object | Other filters |
 | `urls` | array | Links to read |
+| `url` | string | Single link (alternative) |
+| `categoryUrl` | string | Single category link (alternative) |
+| `itemSlug` | string | Single product address (alternative) |
+| `itemId` | string | Single product address, named itemId ( |
+| `productId` | string | Single product address, named productI |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -71,10 +78,10 @@ Full details on the [scraper page](https://apify.com/abotapi/boots-com-scraper?u
 | `currency` | string |
 | `price_current` | integer |
 | `price_regular` | integer |
-| `price_saving` | null |
+| `price_saving` | integer |
 | `price_per_unit` | string |
 | `size` | string |
-| `rating_average` | integer |
+| `rating_average` | float |
 | `rating_count` | integer |
 | `in_stock` | boolean |
 | `can_add_to_basket` | boolean |
@@ -98,6 +105,7 @@ Full details on the [scraper page](https://apify.com/abotapi/boots-com-scraper?u
 | `sourceUrl` | null |
 | `totalResults` | integer |
 | `scrapedAt` | string |
+| `operation` | string |
 
 ---
 

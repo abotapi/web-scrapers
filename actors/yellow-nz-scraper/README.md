@@ -38,6 +38,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~yellow-nz-scraper/run-syn
 | `scrapeDetails` | boolean | Scrape Detail Pages |
 | `maxReviews` | integer | Max Reviews per Business |
 | `proxy` | object | Proxy Configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -56,6 +62,7 @@ Full details on the [scraper page](https://apify.com/abotapi/yellow-nz-scraper?u
 | `categories` | list |
 | `rating` | integer |
 | `reviewCount` | integer |
+| `openStatus` | string |
 | `website` | string |
 | `description` | string |
 | `email` | string |

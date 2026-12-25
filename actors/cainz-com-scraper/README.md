@@ -37,6 +37,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cainz-com-scraper/run-syn
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per category or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered products |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |

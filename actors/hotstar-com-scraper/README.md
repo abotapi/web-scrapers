@@ -30,6 +30,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hotstar-com-scraper/run-s
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max maps per run |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip rows delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -54,6 +55,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hotstar-com-scraper
 | `showTitle` | string |
 | `showId` | string |
 | `contentId` | string |
+| `lastModified` | string |
 | `scrapedAt` | string |
 
 ---

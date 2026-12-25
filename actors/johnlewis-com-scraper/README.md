@@ -33,13 +33,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~johnlewis-com-scraper/run
 | `minRating` | number | Minimum rating |
 | `onlyOffers` | boolean | Offers only |
 | `inStockOnly` | boolean | In stock only |
+| `includeUnavailableProducts` | boolean | Include unavailable products |
 | `urls` | array | Links to read |
+| `targets` | array | Targets (links, keywords or brand name |
 | `fetchDetails` | boolean | Fetch product details |
 | `maxReviews` | integer | Max reviews per product |
 | `maxPages` | integer | Max pages (does not cap on its own) |
+| `maxPagesPerTarget` | integer | Max pages per target |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -69,9 +73,9 @@ Full details on the [scraper page](https://apify.com/abotapi/johnlewis-com-scrap
 | `description` | string |
 | `productTypeHierarchy` | string |
 | `sellingProductType` | string |
-| `averageRating` | float |
+| `averageRating` | null |
 | `reviewCount` | integer |
-| `ratingPercentage` | integer |
+| `ratingPercentage` | null |
 | `mainImageUrl` | string |
 | `imageUrls` | list |
 | `defaultSkuId` | string |

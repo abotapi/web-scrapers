@@ -17,12 +17,12 @@
     "cabins": {
       "economy": {
         "miles": 23509,
-        "taxes": 4.59,
+        "taxes": 7.3,
         "seats": 6,
         "stops": 0,
         "airlines": [
           "AA",
-          "BA"
+          "AS"
         ]
       },
       "premium": {
@@ -50,12 +50,12 @@
     "scrapedAt": "2026-01-15T10:00:00Z",
     "economy": {
       "miles": 23509,
-      "tax": 6.16,
+      "tax": 9.79,
       "seats": 6,
       "stops": 0,
       "airlineCodes": [
         "AA",
-        "BA"
+        "AS"
       ],
       "available": true
     },
@@ -104,7 +104,7 @@
         "name": null
       },
       {
-        "code": "BA",
+        "code": "AS",
         "name": null
       }
     ]

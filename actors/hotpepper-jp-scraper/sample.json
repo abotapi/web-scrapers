@@ -1,15 +1,15 @@
 [
   {
-    "shopId": "j730719083",
+    "shopId": "j846273181",
     "name": "Example name",
     "displayName": "Example display name",
     "url": "https://www.hotpepper.jp/example/91397",
     "genre": "Example genre",
     "genreCode": "G001",
     "area": "Example area",
-    "areaCode": "Y025",
+    "areaCode": "Y110",
     "subArea": "Example sub area",
-    "subAreaCode": "X080",
+    "subAreaCode": "X222",
     "prefecture": "Example prefecture",
     "city": "Example city",
     "nearestStation": "Example nearest station",
@@ -26,27 +26,33 @@
     "cardAccepted": true,
     "smokingPolicy": "Example smoking policy",
     "dinnerBudget": "Example dinner budget",
-    "lunchBudget": "Example lunch budget",
+    "lunchBudget": null,
     "budgetDetail": "Example budget detail",
     "access": "Example access",
     "accessFull": "Example access full",
-    "latitude": 30.66,
-    "longitude": 129.97,
+    "latitude": 30.7,
+    "longitude": 129.66,
     "isPromoted": true,
     "couponTitle": "Example coupon title",
     "couponUrl": "https://www.hotpepper.jp/example/9460",
-    "rating": 5.17,
-    "reviewCount": 31,
+    "rating": 5.29,
+    "reviewCount": 121,
     "reviews": [
       {
         "date": "2026-01-15",
         "rating": 6,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
+        "text": "Example text",
+        "visit": null,
+        "photos": null,
+        "reviewId": null
       },
       {
         "date": "2026-01-15",
         "rating": 7,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "visit": null,
+        "photos": null,
+        "reviewId": null
       }
     ],
     "reviewsDelivered": null,

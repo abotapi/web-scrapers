@@ -40,9 +40,16 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~ounass-scraper/run-sync-g
 | `maxItemsPerSearch` | integer | Max items per keyword, category or lin |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -89,7 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ounass-scraper?utm_
 | `season` | string |
 | `badges` | list |
 | `twoHourDelivery` | boolean |
-| `isExclusive` | null |
+| `isExclusive` | boolean |
 | `isClearance` | boolean |
 | `isPromotion` | boolean |
 | `wishlistCount` | integer |

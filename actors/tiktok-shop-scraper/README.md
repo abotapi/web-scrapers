@@ -65,26 +65,27 @@ Full details on the [scraper page](https://apify.com/abotapi/tiktok-shop-scraper
 | `reviews` | list |
 | `searchMode` | string |
 | `shopId` | string |
+| `product_id` | string |
+| `product_title` | string |
+| `review_count` | integer |
+| `cover_url` | string |
+| `total_sale_cnt` | integer |
+| `min_price` | float |
+| `max_price` | float |
+| `avg_price` | float |
+| `seller` | object |
 | `resultSource` | string |
-| `sellerRating` | integer |
+| `sellerRating` | float |
 | `sellerProductCount` | integer |
-| `sellerFollowers` | integer |
+| `skus` | list |
+| `categories` | list |
 | `id` | string |
 | `sold` | integer |
 | `available` | boolean |
 | `final_price` | float |
-| `initial_price_low` | integer |
-| `initial_price_high` | integer |
+| `initial_price_low` | float |
+| `initial_price_high` | float |
 | `final_price_low` | float |
-| `final_price_high` | float |
-| `colors` | list |
-| `shipping_fee` | integer |
-| `specifications` | list |
-| `category` | string |
-| `category_url` | string |
-| `domain` | string |
-| `store_details` | object |
-| `scrapedAt` | string |
 
 ---
 

@@ -1,6 +1,6 @@
 # eBay Scraper
 
-Scrape eBay by keyword, category, seller or pasted link across 16 country storefronts. Returns id, title, condition, price, buying format, delivery, returns, seller feedback and more, with optional item specifics and full descriptions. Incremental mode tracks changes.
+Track eBay auctions, bid changes, Buy It Now prices and closing times across 16 marketplaces. Filter category and seller listings by title and bid count. Check known auction links for confirmed sales. Export item details, seller feedback and scheduled bid snapshots.
 
 **[Open eBay Scraper on Apify](https://apify.com/abotapi/ebay-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -30,6 +30,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~ebay-com-scraper/run-sync
 | `categoryId` | string | Category id |
 | `condition` | array | Condition |
 | `buyingFormat` | string | Buying format |
+| `minBids` | integer | Minimum bids |
+| `maxBids` | integer | Maximum bids |
+| `includeKeywords` | array | Required title keywords |
+| `excludeKeywords` | array | Exclude title keywords |
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
 | `freeShippingOnly` | boolean | Free delivery only |
@@ -76,22 +80,22 @@ Full details on the [scraper page](https://apify.com/abotapi/ebay-com-scraper?ut
 | `conditionId` | string |
 | `brand` | string |
 | `marketplace` | string |
-| `price` | float |
+| `price` | integer |
 | `priceMax` | null |
 | `priceText` | string |
 | `currency` | string |
 | `originalPrice` | null |
 | `discountPercent` | null |
 | `listingType` | string |
-| `bidCount` | null |
+| `bidCount` | integer |
 | `timeLeft` | null |
-| `shippingCost` | integer |
+| `shippingCost` | float |
 | `shippingText` | string |
 | `freeShipping` | boolean |
 | `itemLocation` | null |
 | `returnsText` | null |
 | `freeReturns` | null |
-| `soldCount` | integer |
+| `soldCount` | null |
 | `sellerName` | null |
 | `sellerUrl` | null |
 | `sellerFeedbackPercent` | null |
@@ -99,6 +103,7 @@ Full details on the [scraper page](https://apify.com/abotapi/ebay-com-scraper?ut
 | `badges` | list |
 | `imageUrl` | string |
 | `attributes` | list |
+| `auctionEndTime` | string |
 | `pageNumber` | integer |
 | `sourceUrl` | string |
 | `sellerUsername` | null |
@@ -107,7 +112,6 @@ Full details on the [scraper page](https://apify.com/abotapi/ebay-com-scraper?ut
 | `categoryPath` | null |
 | `paymentMethods` | null |
 | `mpn` | null |
-| `model` | null |
 
 ---
 

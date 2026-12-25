@@ -1,7 +1,7 @@
 [
   {
     "kind": "product",
-    "product_id": "4325011323247",
+    "product_id": "9650670289263",
     "product_name": "Example product_name",
     "product_url": "https://www.cainz.com/example/49974",
     "category_id": "0621",
@@ -20,12 +20,12 @@
     "line_code": "343",
     "class_code": "2643",
     "description": null,
-    "supplier_code": "586457",
+    "supplier_code": "364640",
     "supplier_name": "Example supplier_name",
     "brand_name": null,
-    "sku": "1904862842203",
-    "jan_code_gtin": "3553047718801",
-    "price": 7092,
+    "sku": "9473796149872",
+    "jan_code_gtin": "2220969275321",
+    "price": 792,
     "price_currency": "JPY",
     "is_on_sale": false,
     "availability_status": "InStock",
@@ -37,23 +37,23 @@
       "https://imgix.cainz.com/example/32132.jpg",
       "https://imgix.cainz.com/example/69899.jpg"
     ],
-    "variation_id": "852079344301384",
+    "variation_id": "321869856500803",
     "variation_label": "Example variation_label",
     "variation_options": [
       {
-        "option_id": "34011719641609900",
+        "option_id": "13088684107998165",
         "name": "Example name",
-        "image_url": "https://imgix.cainz.com/example/28209.jpg"
+        "image_url": null
       },
       {
-        "option_id": "75949686060367409",
+        "option_id": "33664966303842576",
         "name": "Example name",
-        "image_url": "https://imgix.cainz.com/example/32701.jpg"
+        "image_url": null
       }
     ],
     "variant_product_ids": [
-      "7241361316156",
-      "0340827564964"
+      "5425468377203",
+      "8315117219983"
     ],
     "review_score": 0,
     "review_total_reviews": 0,

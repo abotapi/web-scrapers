@@ -1,6 +1,6 @@
 [
   {
-    "listingId": "058836",
+    "listingId": "404692",
     "title": "Example title",
     "subtitle": "Example subtitle",
     "address": "Example address",
@@ -8,12 +8,12 @@
     "price_display": "Example price_display",
     "price_values": [
       45752214,
-      85167512
+      895167512
     ],
     "currency": "INR",
-    "area_value": 246,
+    "area_value": 2946,
     "area_unit": "sq.ft",
-    "latitude": 18.94,
+    "latitude": 18.95,
     "longitude": 76.46,
     "features": [
       "Example features",
@@ -21,12 +21,12 @@
     ],
     "bhk_configs": [
       {
-        "id": "7760014",
+        "id": "2462211",
         "price_display": "Example price_display",
         "label": "Example label"
       },
       {
-        "id": "5665800",
+        "id": "9417622",
         "price_display": "Example price_display",
         "label": "Example label"
       }
@@ -44,7 +44,7 @@
     ],
     "images": [
       "https://is1-2.housingcdn.com/example/41460.jpg",
-      "https://is1-3.housingcdn.com/example/39750.jpg"
+      "https://is1-2.housingcdn.com/example/39750.jpg"
     ],
     "image_count": 23,
     "url": "https://housing.com/example/95874",
@@ -54,10 +54,11 @@
     "updatedAt": "2026-01-15T10:00:00Z",
     "isMostContacted": true,
     "projectName": "Example project name",
-    "projectId": "150564",
+    "projectId": "138162",
     "builderName": "Example builder name",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "launchDate": "Example launch date",
-    "totalImages": 99,
+    "totalImages": 9,
     "saleTag": "Example sale tag",
     "isUnderConstruction": true,
     "isMyGateCertified": false,
@@ -69,18 +70,17 @@
       {
         "type": "school",
         "name": "Example name",
-        "distanceKm": 1.29,
+        "distanceKm": 1.87,
         "travelDistanceKm": null,
         "durationMin": null
       },
       {
         "type": "bus_station",
         "name": "Example name",
-        "distanceKm": 0.37,
-        "travelDistanceKm": 0.98,
+        "distanceKm": 0.28,
+        "travelDistanceKm": 0.86,
         "durationMin": 7
       }
-    ],
-    "city": "Mumbai"
+    ]
   }
 ]

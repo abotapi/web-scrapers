@@ -31,6 +31,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hostelworld-scraper/run-s
 | `sortBy` | string | Sort listings |
 | `startUrls` | array | URLs |
 | `propertyIds` | array | Property IDs |
+| `hostelUrls` | array | Hostel URLs (alias) |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max search pages per location |
 | `includeDetails` | boolean | Property details (charged per property |
@@ -45,6 +46,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hostelworld-scraper/run-s
 | `reviewsOnly` | boolean | Output reviews only |
 | `currency` | string | Currency |
 | `proxy` | object | Proxy |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
 
 `*` required
 
@@ -66,6 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hostelworld-scraper
 | `country` | string |
 | `continent` | string |
 | `avgRating` | float |
+| `categoryRatings` | object |
 | `numberReviews` | integer |
 | `cityCenterDistanceKm` | float |
 | `latitude` | string |
@@ -76,7 +79,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hostelworld-scraper
 | `sharedMinPrice` | float |
 | `privateMinPrice` | float |
 | `currency` | string |
-| `sustainability` | null |
+| `sustainability` | list |
 | `badges` | list |
 | `imageUrls` | list |
 | `totalImagesCount` | integer |
@@ -95,7 +98,6 @@ Full details on the [scraper page](https://apify.com/abotapi/hostelworld-scraper
 | `freeCancellation` | object |
 | `cancellationPolicy` | object |
 | `cancellationPoliciesRaw` | null |
-| `paymentMethods` | list |
 
 ---
 

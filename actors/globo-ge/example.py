@@ -15,6 +15,7 @@ run = client.actor("abotapi/globo-ge").call(
         "mode": "search",
         "queries": ["flamengo"],
         "sportsCategory": "all",
+        "sortBy": "relevance",
         "maxItems": 10,
         "maxPages": 1,
         "proxyConfiguration": {"useApifyProxy": True},

@@ -1,6 +1,6 @@
 # Indigo Scraper
 
-Scrape Indigo (indigo.ca) products: prices, compare-at prices, availability, stock, formats and editions, authors, ISBNs, series, publisher, page counts, categories, ratings, review counts and image galleries. Search by keyword or collection, or paste product, collection, search and sitemap links.
+Scrape Indigo (indigo.ca) products: prices, compare-at prices, availability, stock, formats and editions, authors, ISBNs, series, publisher, page counts, categories, ratings, review counts and image galleries. Search by keyword or collection, or paste product, collection and search links.
 
 **[Open Indigo Scraper on Apify](https://apify.com/abotapi/indigo-ca-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -40,6 +40,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~indigo-ca-scraper/run-syn
 | `fetchDetails` | boolean | Fetch product details |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
 | `changeScope` | string | What counts as a change (incremental m |
@@ -51,6 +52,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~indigo-ca-scraper/run-syn
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `keywords` | array | Keywords (alias) |
+| `sort` | string | Sort (alias) |
+| `language` | string | Language (alias) |
+| `inStockOnlineOnly` | boolean | In stock online only (alias) |
+| `fetchAll` | boolean | Fetch whole catalogue |
+| `includeDescription` | boolean | Include description |
 
 `*` required
 

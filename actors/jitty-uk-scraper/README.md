@@ -1,8 +1,8 @@
-# Jitty Scraper
+# Hemnet Sweden Scraper
 
-Scrape residential property listings from Jitty.com across the UK. Search with 20+ property filters, including AI vision search, and extract clean structured data for homes, prices, locations, features and more.
+Scrape Hemnet.se property listings and sold prices across Sweden. Search by county or municipality and extract homes for sale, historical sales, prices, locations and property details. Includes detail-page enrichment for comprehensive real estate research and market analysis.
 
-**[Open Jitty Scraper on Apify](https://apify.com/abotapi/jitty-uk-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Hemnet Sweden Scraper on Apify](https://apify.com/abotapi/jitty-uk-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jitty-uk-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "location": "london", "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"}}'
+  -d '{"mode": "search", "surface": "both", "locations": ["Stockholms län", "Skåne län"], "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": ["UNBLOCKER"]}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -25,33 +25,28 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jitty-uk-scraper/run-sync
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` * | string | Mode |
-| `location` | string | Location |
-| `radius_miles` | integer | Search Radius (miles) |
-| `area_type` | string | Area Type |
-| `commute_station` | string | Commute Destination (station or place) |
-| `travel_mode` | string | Travel Mode |
-| `travel_minutes` | integer | Travel Minutes |
-| `look_for` | string | AI Search |
-| `property_type` | string | Property Type |
-| `bedrooms` | integer | Min Bedrooms |
-| `max_bedrooms` | integer | Max Bedrooms |
-| `min_bathrooms` | integer | Min Bathrooms |
-| `min_price` | integer | Min Price (GBP) |
-| `max_price` | integer | Max Price (GBP) |
-| `ownership` | string | Ownership |
-| `condition` | string | Condition |
-| `exterior_style` | string | Exterior Style |
-| `date_added` | string | Date Added |
-| `min_area_sqft` | integer | Min Area (sqft) |
-| `max_area_sqft` | integer | Max Area (sqft) |
-| `outside_space` | string | Outside Space |
-| `interior_features` | array | Interior Features |
-| `green_tech` | string | Green Tech |
-| `urls` | array | Search URLs |
-| `include_details` | boolean | Include Full Details |
-| `max_properties` | integer | Max Properties |
-| `max_pages` | integer | Max Pages |
-| `proxy` | object | Proxy Configuration |
+| `surface` | string | Surfaces |
+| `locations` | array | Locations |
+| `priceMin` | integer | Minimum asking price (SEK) |
+| `priceMax` | integer | Maximum asking price (SEK) |
+| `livingAreaMin` | integer | Minimum living area (m²) |
+| `roomsMin` | integer | Minimum rooms |
+| `housingForms` | array | Housing forms |
+| `urls` | array | Links |
+| `maxItems` | integer | Max items |
+| `maxPages` | integer | Max pages per scope |
+| `fetchDetails` | boolean | Enrich each listing from its detail pa |
+| `proxyConfiguration` | object | Proxy configuration |
+| `expireAfterMissedScans` | integer | Expire after missed scans |
+| `compactUpdates` | boolean | Compact update rows |
+| `excludeAlreadyDelivered` | boolean | Exclude already-delivered rows |
+| `changeScope` | string | Change scope |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Alert row limit |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -63,24 +58,46 @@ Full details on the [scraper page](https://apify.com/abotapi/jitty-uk-scraper?ut
 
 | Field | Type |
 | --- | --- |
-| `id` | string |
-| `title` | string |
-| `price` | string |
-| `price_numeric` | integer |
-| `currency` | string |
-| `bedrooms` | integer |
-| `bathrooms` | integer |
-| `price_per_sqft` | string |
-| `tags` | list |
-| `images` | list |
-| `image_count` | integer |
+| `recordType` | string |
+| `recordId` | string |
+| `listingId` | string |
 | `url` | string |
-| `address` | string |
+| `title` | string |
+| `streetAddress` | string |
+| `packageType` | string |
+| `projectId` | string |
+| `location` | string |
+| `housingForm` | string |
+| `price` | integer |
+| `priceFormatted` | string |
+| `pricePerSqm` | integer |
+| `rooms` | string |
+| `livingArea` | integer |
+| `livingAreaText` | string |
+| `fee` | string |
+| `publishedAt` | string |
+| `labels` | list |
+| `description` | string |
+| `isHemnetBusiness` | boolean |
+| `brokerName` | string |
+| `brokerAgencyName` | string |
+| `brokerAvatarUrl` | string |
+| `brokerAgencyLogoUrl` | string |
+| `imageUrl` | string |
+| `imageUrls` | list |
+| `detailFetched` | boolean |
 | `latitude` | float |
 | `longitude` | float |
-| `location_source` | string |
-| `area_sqft` | integer |
-| `features` | list |
+| `postCode` | string |
+| `roomsCount` | integer |
+| `livingAreaFormatted` | string |
+| `tenure` | string |
+| `feeAmount` | integer |
+| `runningCosts` | string |
+| `constructionYear` | string |
+| `energyClass` | string |
+| `brf` | string |
+| `daysOnHemnet` | integer |
 
 ---
 

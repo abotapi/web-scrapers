@@ -80,15 +80,15 @@ Full details on the [scraper page](https://apify.com/abotapi/vinted-fr-scraper?u
 | `categoryBreadcrumbs` | list |
 | `categoryName` | string |
 | `scrapedAt` | string |
-| `manufacturer` | string |
-| `urlKey` | string |
-| `attributes` | object |
-| `stock` | integer |
-| `variants` | list |
 | `description` | string |
 | `brand` | string |
 | `mpn` | string |
 | `imageUrls` | list |
+| `imageCount` | integer |
+| `availability` | string |
+| `rating` | float |
+| `ratingCount` | integer |
+| `reviews` | list |
 
 ---
 

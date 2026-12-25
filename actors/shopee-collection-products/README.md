@@ -28,7 +28,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~shopee-collection-product
 | `maxItems` | integer | Maximum products |
 | `maxPages` | integer | Maximum pages per collection |
 | `sortBy` | string | Sort products by |
+| `minPrice` | number | Minimum price (KHR) |
+| `maxPrice` | number | Maximum price (KHR) |
+| `minRating` | number | Minimum rating |
+| `discountedOnly` | boolean | Discounted products only |
+| `withVideoOnly` | boolean | Products with video only |
+| `shippedFrom` | string | Shipped from |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 
 `*` required
 
@@ -76,6 +83,10 @@ Full details on the [scraper page](https://apify.com/abotapi/shopee-collection-p
 | `location` | string |
 | `hasVariations` | boolean |
 | `variationOptions` | list |
+| `createdAt` | string |
+| `labels` | list |
+| `itemStatus` | string |
+| `isPreview` | boolean |
 
 ---
 

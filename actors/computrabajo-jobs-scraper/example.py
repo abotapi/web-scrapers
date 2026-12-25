@@ -15,6 +15,7 @@ run = client.actor("abotapi/computrabajo-jobs-scraper").call(
         "mode": "search",
         "searchQueries": ["ventas"],
         "countries": ["mx", "co", "pe", "ar", "cl", "ec"],
+        "sortBy": "relevance",
         "maxReviews": 10,
         "maxItems": 10,
         "maxPages": 1,

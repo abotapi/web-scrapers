@@ -8,8 +8,8 @@
     "this_job_from": "jobsmanager",
     "sourceSearchUrl": "https://www.s1jobs.com/example/19820",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "jobId": "201954998",
-    "id": "247949670",
+    "jobId": "730659315",
+    "id": "440851884",
     "company_id": 3595629,
     "companyId": 8205508,
     "vacancyId": "id43323933",
@@ -17,7 +17,7 @@
     "vacancyUuid": "id52679683",
     "jobReference": null,
     "talentPoolId": 88516,
-    "companyUrn": "stc6882480183",
+    "companyUrn": "sac65289gs",
     "url": "https://www.s1jobs.com/example/83273",
     "jobUrl": "https://www.s1jobs.com/example/22377",
     "listingUrl": "https://www.s1jobs.com/example/81161",
@@ -26,7 +26,7 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "description_html": "Example description_html: mock text standing in for the real value. Same field and type, made-up content.",
     "description_text": "Example description_text: mock text standing in for the real value. Same field and type, made-up content.",
-    "company": "Example company",
+    "company": "SACRO",
     "companyName": "Example company name",
     "companyLogo": "https://www.s1jobs.com/example/95890.jpg",
     "company_logo": "https://www.s1jobs.com/example/49756.jpg",
@@ -34,10 +34,32 @@
     "companyImages": [],
     "companyProfileUrl": "https://www.s1jobs.com/example/7654",
     "company_profile_url": "https://www.s1jobs.com/example/89402",
-    "companyAccreditations": [],
-    "accreditations": [],
+    "companyAccreditations": [
+      {
+        "friendly_name": "Example friendly_name",
+        "name": "Example name",
+        "path": "Example path: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      {
+        "friendly_name": "Example friendly_name",
+        "name": "Example name",
+        "path": "Example path: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    ],
+    "accreditations": [
+      {
+        "friendly_name": "Example friendly_name",
+        "name": "Example name",
+        "path": "Example path: mock text standing in for the real value. Same field and type, made-up content."
+      },
+      {
+        "friendly_name": "Example friendly_name",
+        "name": "Example name",
+        "path": "Example path: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    ],
     "companyConfidential": 0,
-    "companyType": "Agency",
+    "companyType": "Employer",
     "companyInsights": [],
     "isPublicSector": false
   }

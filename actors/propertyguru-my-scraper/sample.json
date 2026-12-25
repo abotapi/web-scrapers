@@ -2,7 +2,7 @@
   {
     "id": 983384098,
     "title": "Example title",
-    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
+    "address": "Example address",
     "listing_type": "sale",
     "property_type": "Condo",
     "property_type_group": "N",
@@ -18,13 +18,14 @@
     "is_developer_listing": false,
     "agent_name": "Example agent_name",
     "agent_id": 11737528,
-    "agent_license": "ren66733",
-    "state": "Johor",
-    "region": "Johor",
+    "agent_license": "ren52665",
+    "state": "Example state",
+    "region": "Example region",
     "city": "Example city",
+    "nearby_mrt": "Example nearby_mrt",
     "badges": [
       "Example badges",
-      "Condominium"
+      "Example badges"
     ],
     "posted_date": "Example posted_date",
     "posted_unix": 2767167919,
@@ -39,23 +40,43 @@
     "agency_name": "Example agency_name",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "headline": "Example headline: mock text standing in for the real value. Same field and type, made-up content.",
-    "latitude": 1.18,
-    "longitude": 108.95,
+    "latitude": 2.53,
+    "longitude": 106.8,
+    "nearby_mrts": [
+      {
+        "id": "PY21",
+        "name": "Example name",
+        "latitude": 2.53,
+        "longitude": 106.8,
+        "distance_m": 594,
+        "distance_text": "Example distance_text",
+        "duration_text": "Example duration_text"
+      },
+      {
+        "id": "KJ9",
+        "name": "Example name",
+        "latitude": 3.63,
+        "longitude": 88.5,
+        "distance_m": 584,
+        "distance_text": "Example distance_text",
+        "duration_text": "Example duration_text"
+      }
+    ],
     "nearby_schools": [
       {
-        "id": "6602",
+        "id": "31674",
         "name": "Example name",
-        "latitude": 1.17,
-        "longitude": 108.95,
+        "latitude": 2.53,
+        "longitude": 106.8,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
       },
       {
-        "id": "74167",
+        "id": "22006",
         "name": "Example name",
-        "latitude": 1.68,
-        "longitude": 90.27,
+        "latitude": 3.63,
+        "longitude": 88.5,
         "distance_text": "Example distance_text",
         "duration_text": "Example duration_text",
         "subcategory": "school"
@@ -63,38 +84,33 @@
     ],
     "facilities": [
       "Example facilities",
-      "BBQ"
+      "Example facilities"
     ],
     "amenities": [
-      "Example amenities",
       "Example amenities"
-    ],
-    "images_full": [
-      "https://my1-cdn.pgimgs.com/example/66676.jpg",
-      "https://my1-cdn.pgimgs.com/example/26210.jpg"
-    ],
-    "property_type_text": "Condominium"
+    ]
   },
   {
     "id": 293896177,
     "title": "Example title",
-    "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
+    "address": "Example address",
     "listing_type": "sale",
-    "property_type_group": "L",
+    "property_type": "Condo",
+    "property_type_group": "N",
     "price": 0,
     "price_formatted": "Example price_formatted",
     "currency": "MYR",
     "price_psf": "Example price_psf",
-    "bedrooms": 0,
-    "bathrooms": 0,
+    "bedrooms": 3,
+    "bathrooms": 8,
     "tenure": "Example tenure",
     "developer": "Example developer",
     "is_developer_listing": true,
     "agent_name": "Example agent_name",
     "agent_id": 86877222,
-    "state": "Johor",
-    "region": "Johor",
-    "city": "Kulai",
+    "state": "Selangor",
+    "region": "Selangor",
+    "city": "Example city",
     "badges": [
       "Freehold",
       "Example badges"
@@ -106,7 +122,7 @@
       "https://my1-cdn.pgimgs.com/example/32853.jpg",
       "https://my1-cdn.pgimgs.com/example/54812.jpg"
     ],
-    "image_count": 3,
+    "image_count": 39,
     "url": "https://www.propertyguru.com.my/example/89596",
     "status": "ACT",
     "highlights": [
@@ -119,14 +135,13 @@
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "headline": "Example headline",
-    "latitude": 1.86,
-    "longitude": 100.53,
-    "postal_code": "65172",
+    "latitude": 3.56,
+    "longitude": 98.46,
+    "postal_code": "88207",
     "project_name": "Example project_name",
-    "project_id": "scxeqm",
+    "project_id": "id94270990",
     "project_legacy_id": 27425,
-    "project_status_code": "Example project_status_code",
-    "total_units": 10,
-    "tenure_detail": "Example tenure_detail"
+    "project_status_code": "UCON",
+    "total_units": 550
   }
 ]

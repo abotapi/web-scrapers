@@ -2,8 +2,8 @@
   {
     "kind": "event",
     "recordId": "Example record id",
-    "eventId": "8d15499f001d933a",
-    "discoveryId": "vvg5vzbwhe7k-q",
+    "eventId": "20188601be28c96d",
+    "discoveryId": "8a0zk0sgkex0hac",
     "market": "us",
     "url": "https://www.ticketmaster.com/example/57573",
     "title": "Example title",
@@ -13,22 +13,22 @@
     "timeZone": "Example time zone",
     "cancelled": false,
     "postponed": false,
-    "rescheduled": true,
+    "rescheduled": false,
     "soldOut": false,
     "limitedAvailability": false,
     "ticketingStatus": "UNKNOWN",
     "virtual": false,
     "venueName": "Example venue name",
-    "venueCity": "Estero",
-    "venueState": "FL",
+    "venueCity": "Washington",
+    "venueState": "DC",
     "venueCountry": "US",
     "venueCountryCode": "US",
     "venueAddress": "Example venue address",
-    "venuePostalCode": "31353",
-    "venueLatitude": 20.89,
-    "venueLongitude": -76.05,
+    "venuePostalCode": "25740",
+    "venueLatitude": 30.73,
+    "venueLongitude": -71.65,
     "venueUrl": "https://www.ticketmaster.com/example/17697",
-    "venueImageUrl": "https://s1.ticketm.net/example/45570.jpg",
+    "venueImageUrl": "https://statics.tmconst.com/example/45570.jpg",
     "artists": [
       {
         "name": "Example name",
@@ -39,88 +39,56 @@
     "artistNames": [
       "Example artist names"
     ],
-    "presales": [
-      {
-        "name": "Example name",
-        "startDateTime": "2026-01-15T10:00:00Z",
-        "endDateTime": "2026-01-15T10:00:00Z"
-      },
-      {
-        "name": "Example name",
-        "startDateTime": "2026-01-15T10:00:00Z",
-        "endDateTime": "2026-01-15T10:00:00Z"
-      }
-    ],
+    "presales": [],
     "seatmapImageUrl": "https://mapsapi.tmol.io/example/78.jpg",
     "categoryId": "kzfzniwnsyzfz5v9nj",
-    "raw": {
-      "title": "Example title",
-      "id": "1d07650f834d239a",
-      "discoveryId": "vvg5vzbwhe7k-q",
-      "dates": {
-        "dateDisplay": "Example date display",
-        "startDate": "2026-01-15T10:00:00Z",
-        "onsaleDate": "2026-01-15T10:00:00Z",
-        "spanMultipleDays": false
-      },
-      "presaleDates": [
-        {
-          "name": "Example name",
-          "startDateTime": "2026-01-15T10:00:00Z",
-          "endDateTime": "2026-01-15T10:00:00Z"
-        },
-        {
-          "name": "Example name",
-          "startDateTime": "2026-01-15T10:00:00Z",
-          "endDateTime": "2026-01-15T10:00:00Z"
-        }
-      ],
-      "url": "https://www.ticketmaster.com/example/57573",
-      "seatmapUrl": "https://mapsapi.tmol.io/example/72975.jpg",
-      "partnerEvent": false,
-      "isPartner": false,
-      "showTmButton": true,
-      "venue": {
-        "city": "Estero",
-        "name": "Example name",
-        "country": "US",
-        "countryCode": "US",
-        "countryName": "Example country name",
-        "state": "FL",
-        "url": "https://www.ticketmaster.com/example/57573",
-        "imageUrl": "https://s1.ticketm.net/example/507.jpg",
-        "latitude": 20.09,
-        "longitude": -70.33,
-        "addressLineOne": "Example address line one",
-        "code": "25564"
-      },
-      "timeZone": "Example time zone",
-      "cancelled": false,
-      "postponed": false,
-      "rescheduled": true,
-      "tba": false,
-      "local": true,
-      "sameRegion": false,
-      "soldOut": false,
-      "limitedAvailability": false,
-      "ticketingStatus": "UNKNOWN",
-      "eventChangeStatus": "eventRescheduled",
-      "virtual": false,
-      "artists": [
-        {
-          "name": "Example name",
-          "url": "https://www.ticketmaster.com/example/57573",
-          "imageUrls": {
-            "ARTIST_PAGE_3_2": "https://s1.ticketm.net/example/60113",
-            "RETINA_PORTRAIT_16_9": "https://s1.ticketm.net/example/94998"
-          }
-        }
-      ],
-      "majorCategory": {
-        "id": "kzfzniwnsyzfz2v4nj",
-        "canonicalUrls": {},
-        "major": true
-      }
-    }
+    "segmentName": "Example segment name",
+    "localDate": "2026-01-15",
+    "localTime": "52:97",
+    "timeTBA": false,
+    "dateTBA": false,
+    "image": "https://s1.ticketm.net/example/75356.jpg"
+  },
+  {
+    "kind": "event",
+    "recordId": "Example record id",
+    "eventId": "2b49620dc1b4254f",
+    "discoveryId": "vvg6iz_pmziav1",
+    "market": "us",
+    "url": "https://www.ticketmaster.com/example/38252",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "startDate": "2026-01-15T10:00:00Z",
+    "onsaleDate": "2026-01-15T10:00:00Z",
+    "spanMultipleDays": false,
+    "timeZone": "Example time zone",
+    "cancelled": false,
+    "postponed": false,
+    "rescheduled": false,
+    "soldOut": false,
+    "limitedAvailability": false,
+    "ticketingStatus": "UNKNOWN",
+    "virtual": false,
+    "venueName": "Example venue name",
+    "venueCity": "Example venue city",
+    "venueState": "CA",
+    "venueCountry": "US",
+    "venueCountryCode": "US",
+    "venueAddress": "Example venue address",
+    "venuePostalCode": "39064",
+    "venueLatitude": 43.74,
+    "venueLongitude": -92.7,
+    "venueUrl": "https://www.ticketmaster.com/example/29831",
+    "venueImageUrl": "https://s1.ticketm.net/example/12554.jpg",
+    "artists": [],
+    "artistNames": [],
+    "presales": [],
+    "seatmapImageUrl": "https://mapsapi.tmol.io/example/14093.jpg",
+    "categoryId": "kzfzniwnsyzfz3v5nj",
+    "segmentName": "Example segment name",
+    "localDate": "2026-01-15",
+    "localTime": "81:21",
+    "timeTBA": false,
+    "dateTBA": false,
+    "image": null
   }
 ]

@@ -44,6 +44,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~francetravail-fr-scraper/
 | `maxPages` | integer | Max pages per search (0  unlimited) |
 | `fetchDetails` | boolean | Fetch full job details |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip jobs already delivered in earlier |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -75,19 +76,19 @@ Full details on the [scraper page](https://apify.com/abotapi/francetravail-fr-sc
 | `addressLocality` | string |
 | `addressRegion` | null |
 | `addressCountry` | string |
-| `mapUrl` | null |
+| `mapUrl` | string |
 | `contractType` | string |
 | `workTime` | string |
 | `publishedAt` | string |
 | `updatedAt` | string |
 | `validThrough` | null |
 | `description` | string |
-| `salary` | null |
-| `salaryCurrency` | null |
-| `salaryMin` | null |
-| `salaryMax` | null |
-| `salaryUnit` | null |
-| `salaryText` | null |
+| `salary` | integer |
+| `salaryCurrency` | string |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
+| `salaryUnit` | string |
+| `salaryText` | string |
 | `employmentType` | null |
 | `workHours` | string |
 | `experienceRequirements` | list |
@@ -95,9 +96,9 @@ Full details on the [scraper page](https://apify.com/abotapi/francetravail-fr-sc
 | `skills` | list |
 | `softSkills` | list |
 | `additionalInformation` | list |
-| `companySize` | null |
+| `companySize` | string |
 | `recruiterName` | string |
-| `recruiterDescription` | null |
+| `recruiterDescription` | string |
 | `employerPageUrl` | string |
 | `employerLogoUrl` | null |
 | `employerPhone` | null |

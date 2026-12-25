@@ -44,6 +44,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~onefootball-com-scraper/r
 | `maxItems` | integer | Max records |
 | `maxPages` | integer | Max pages per source |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip news articles you already receive |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

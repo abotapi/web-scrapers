@@ -97,8 +97,8 @@ Full details on the [scraper page](https://apify.com/abotapi/autoscout24-scraper
 | `companyName` | string |
 | `contactName` | string |
 | `phones` | list |
-| `ratingsCount` | null |
-| `ratingsStars` | null |
+| `ratingsCount` | integer |
+| `ratingsStars` | integer |
 | `whatsappNumber` | string |
 | `dealerLogoUrl` | string |
 | `dealerInfoPageUrl` | string |

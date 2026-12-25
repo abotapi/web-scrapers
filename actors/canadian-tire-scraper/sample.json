@@ -88,38 +88,51 @@
   },
   {
     "url": "https://www.canadiantire.ca/example/80883",
-    "type": "PRODUCT",
-    "code": "8030917p",
+    "type": "Example type",
+    "code": "2892466p",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "images": [
       {
         "altText": "Example alt text: mock text standing in for the real value. Same field and type, made-up content.",
-        "url": "https://media-www.canadiantire.ca/example/80883"
+        "mediaType": "GALLERY_IMAGE",
+        "isListingThumbnailImage": false,
+        "url": "https://media-www.canadiantire.ca/example/80883",
+        "displayPriority": 8,
+        "thumbnail": null,
+        "imageShortDescription": null
       },
       {
         "altText": "Example alt text: mock text standing in for the real value. Same field and type, made-up content.",
-        "url": "https://media-www.canadiantire.ca/example/76252"
+        "mediaType": "GALLERY_IMAGE",
+        "isListingThumbnailImage": false,
+        "url": "https://media-www.canadiantire.ca/example/76252",
+        "displayPriority": 4,
+        "thumbnail": null,
+        "imageShortDescription": null
       }
     ],
     "brand": {
       "label": "Example label",
-      "url": null
+      "url": "https://www.canadiantire.ca/example/80883",
+      "brandLogo": null,
+      "isBrandShop": false
     },
-    "rating": 4.97,
-    "ratingsCount": 2192,
+    "rating": 4.95,
+    "ratingsCount": 392,
     "options": [],
     "featureBullets": [
       {
         "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
       },
       {
-        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
+        "description": "Example description"
       }
     ],
     "isTire": false,
     "leafName": "Example leaf name",
     "tireCategory": null,
     "roadRating": {
+      "aggregateValue": null,
       "ratings": []
     },
     "rearVariant": {
@@ -153,8 +166,23 @@
         "minPrice": null
       }
     },
-    "specifications": [],
-    "skuId": "126-0649-5",
+    "specifications": [
+      {
+        "code": "Example code",
+        "label": "Example label",
+        "value": "Example value",
+        "visibility": true,
+        "position": 3
+      },
+      {
+        "code": "Example code",
+        "label": "Example label",
+        "value": "Example value",
+        "visibility": true,
+        "position": 9
+      }
+    ],
+    "skuId": "504-4093-2",
     "productType": null,
     "fitmentTypeCode": null,
     "lowStockThreshold": 0,
@@ -164,32 +192,95 @@
     "fitmentMessageCode": null,
     "extraInfo": [
       {
-        "skuId": "6337771",
-        "skuNumber": "047-4373-9",
-        "partNumbers": "bdc448vaca"
+        "skuId": "2758175",
+        "skuNumber": "138-1276-5",
+        "partNumbers": "bdcdd930c-7"
       }
     ],
     "discriminator": "base",
-    "skus": [],
+    "skus": [
+      {
+        "code": "7271262",
+        "name": "Example name",
+        "specifications": [
+          {
+            "code": "Example code",
+            "label": "Example label",
+            "value": "Example value",
+            "visibility": true,
+            "position": 3
+          },
+          {
+            "code": "Example code",
+            "label": "Example label",
+            "value": "Example value",
+            "visibility": true,
+            "position": 9
+          }
+        ],
+        "url": "Example url",
+        "optionIds": [],
+        "maxPurchasableQty": null,
+        "isBulk": false,
+        "canonicalUrl": "Example canonical url",
+        "primarySellingChannel": "CTR",
+        "installationEligible": false,
+        "corporateStatus": "ACT",
+        "videoList": [],
+        "formattedCode": "209-7649-0",
+        "repairOrderRequired": false,
+        "variantStatus": "ACTIVE",
+        "isEligibleForExpressDelivery": true,
+        "isAOAEligible": false,
+        "partNumber": "bdcdd229c-9",
+        "primaryVendorPartNumber": null,
+        "isBopisOnly": null,
+        "isEndlessAisle": null,
+        "isEcommOnly": null,
+        "sellable": true,
+        "styleCode": null,
+        "marketingColour": null,
+        "isDefaultColour": null,
+        "bundleTemplates": null,
+        "supportedStoreServiceTypes": [],
+        "badges": [
+          "BESTSELLER",
+          "TESTEDFORLIFE"
+        ],
+        "restrictionMessage": null,
+        "isUrgentLowStock": null
+      }
+    ],
     "categoryLevel": "Example category level",
     "currentPrice": {
-      "value": 76.99,
+      "value": 98.99,
       "maxPrice": null,
       "minPrice": null
     },
     "displayWasLabel": false,
     "OfferDesc": null,
-    "breadcrumbList": null,
+    "breadcrumbList": [
+      {
+        "label": "Example label",
+        "url": "Example url",
+        "categoryId": "dc9428699"
+      },
+      {
+        "label": "Example label",
+        "url": "Example url",
+        "categoryId": "dc4806512"
+      }
+    ],
     "priceMessage": [
       {
         "label": "Example label",
         "tooltip": null
       }
     ],
-    "partNumber": "bdc682vaca",
+    "partNumber": "bdcdd229c-9",
     "badges": [
       "EXCLUSIVE",
-      "TOPPICK"
+      "BESTSELLER"
     ],
     "isMultiSku": false,
     "comparisonEnabled": true,

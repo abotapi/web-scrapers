@@ -1,7 +1,7 @@
 [
   {
     "kind": "event",
-    "eventId": "485404967",
+    "eventId": "7709628347",
     "url": "https://www.bandsintown.com/example/84237",
     "title": "Example title",
     "datetime": "2026-01-15T10:00:00Z",
@@ -9,7 +9,7 @@
     "endsAt": null,
     "timezone": null,
     "datetimeDisplayRule": "datetime",
-    "onSaleDatetime": null,
+    "onSaleDatetime": "2026-01-15T10:00:00Z",
     "festivalStartDate": null,
     "festivalEndDate": null,
     "lineup": [
@@ -29,29 +29,29 @@
     "showMultiTicket": false,
     "imageUrl": "https://photos.bandsintown.com/example/91516.jpg",
     "thumbUrl": "https://photos.bandsintown.com/example/39394.jpg",
-    "description": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "rsvpCount": null,
     "genre": null,
-    "artistId": "330407",
+    "artistId": "4289961",
     "artistName": "Example artist name",
     "artistUrl": "https://www.bandsintown.com/example/27519",
     "artistMbid": "id95744892",
     "artistImageUrl": "https://photos.bandsintown.com/example/86548.jpg",
     "artistThumbUrl": "https://photos.bandsintown.com/example/92562.jpg",
     "artistFacebookPageUrl": "http://www.facebook.com/example/76959",
-    "artistTrackerCount": 7564867,
-    "artistUpcomingEventCount": 3,
+    "artistTrackerCount": 364867,
+    "artistUpcomingEventCount": 84,
     "artistGenre": null,
     "artistBio": null,
     "artistLocation": null,
     "artistLinks": [
       {
-        "type": "twitter",
-        "url": "https://x.com/example/84237"
+        "type": "itunes",
+        "url": "https://itunes.apple.com/example/84237"
       },
       {
-        "type": "itunes",
-        "url": "https://music.apple.com/example/74498"
+        "type": "twitter",
+        "url": "https://x.com/example/74498"
       }
     ],
     "artistUpcomingEvents": null,

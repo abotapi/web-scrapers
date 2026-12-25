@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~vivrelle-com-scraper/run-
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip items delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

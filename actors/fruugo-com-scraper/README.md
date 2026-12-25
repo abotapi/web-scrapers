@@ -27,6 +27,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fruugo-com-scraper/run-sy
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search terms |
 | `urls` | array | Fruugo URLs |
+| `maxItemsPerUrl` | integer | Max items per URL |
+| `ignoreUrlFailures` | boolean | Ignore URL failures |
 | `country` | string | Country storefront |
 | `sort` | string | Sort results by |
 | `minPrice` | number | Minimum price |
@@ -35,6 +37,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fruugo-com-scraper/run-sy
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

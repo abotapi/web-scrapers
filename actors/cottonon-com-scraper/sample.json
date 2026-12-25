@@ -1,16 +1,17 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "9286517-06",
-    "familyId": "3436326",
+    "productId": "8500009-39",
+    "familyId": "4413064",
     "url": "https://cottonon.com/example/40243",
     "title": "Example title",
     "brand": "Example brand",
     "brandId": "women",
     "color": "White",
-    "price": 24.74,
+    "price": 39.59,
     "wasPrice": null,
     "discountPercent": null,
+    "discountPercentage": null,
     "currency": "AUD",
     "categories": [
       "Example categories",
@@ -26,10 +27,10 @@
       "https://cottonon.com/example/58689.jpg",
       "https://cottonon.com/example/87371.jpg"
     ],
-    "ean": "0439958388226",
+    "ean": "0407817183896",
     "eans": [
-      "8641590641106",
-      "0349809301349"
+      "3734295207492",
+      "0391803890160"
     ],
     "rmsDivision": "6-cottonon",
     "rmsDepartment": "29-ladieswear",
@@ -38,7 +39,7 @@
     "sourceLabel": "https://cottonon.com/example/79544",
     "position": 5,
     "listName": "Example list name",
-    "colorCount": 38,
+    "colorCount": 2,
     "colorName": "Example color name",
     "colors": [
       {
@@ -49,39 +50,24 @@
       }
     ],
     "sizes": [
-      "Example sizes",
-      "Example sizes"
+      "7",
+      "4"
     ],
     "sizesUnavailable": [],
     "fitFeedback": "Example fit feedback",
     "sizeNote": "Example size note",
     "availability": "Example availability",
-    "reviewsAverage": 3.22,
-    "reviewsCount": 855,
+    "reviewsAverage": 3.41,
+    "reviewsCount": 45,
     "reviewsRecommended": null,
     "ratingDistribution": [
       {
         "stars": 2,
-        "count": 534
+        "count": 84
       },
       {
         "stars": 2,
-        "count": 69
-      }
-    ],
-    "reviews": [
-      {
-        "reviewId": "1589922793",
-        "reviewRating": 3,
-        "reviewTitle": "Example review title",
-        "reviewBody": "Example review body",
-        "reviewAuthor": "Example review author",
-        "reviewDate": "2026-01-15T10:00:00Z",
-        "verifiedBuyer": true,
-        "valueRating": 3,
-        "votesUp": 0,
-        "votesDown": 0,
-        "reviewPhotos": []
+        "count": 6
       }
     ]
   }

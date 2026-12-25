@@ -1,6 +1,6 @@
 # Comparably Scraper
 
-Extract rich company data from comparably.com using company names or profile URLs. Get ratings, culture scores, CEO approval, employee reviews, salary insights, awards, revenue, headquarters, and more in structured JSON, CSV, or Excel format.
+Scrape Comparably (comparably.com) company profiles by name or URL. Extract employee ratings, culture scores, CEO approval, reviews, salaries, awards, revenue, headquarters and company details. Export structured data to JSON, CSV or Excel for employer research and competitor analysis.
 
 **[Open Comparably Scraper on Apify](https://apify.com/abotapi/comparably-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -51,36 +51,36 @@ Full details on the [scraper page](https://apify.com/abotapi/comparably-scraper?
 | `fullName` | string |
 | `mission` | string |
 | `website` | string |
-| `phone` | string |
+| `phone` | null |
 | `address` | string |
 | `revenue` | integer |
 | `logo` | string |
 | `backgroundUrl` | string |
-| `employeeParticipantCount` | integer |
+| `employeeParticipantCount` | null |
 | `totalRatingsCount` | integer |
 | `lastModifiedDate` | string |
 | `isClaimedCompany` | boolean |
-| `isPremiumCompany` | boolean |
+| `isPremiumCompany` | null |
 | `overallRating` | float |
-| `letterGrade` | string |
-| `isChoiceEmployer` | boolean |
-| `cultureScore` | integer |
-| `cultureGrade` | string |
-| `cultureScoreLabel` | string |
-| `totalAnswers` | integer |
-| `lastAnswerLabel` | string |
+| `letterGrade` | null |
+| `isChoiceEmployer` | null |
+| `cultureScore` | null |
+| `cultureGrade` | null |
+| `cultureScoreLabel` | null |
+| `totalAnswers` | null |
+| `lastAnswerLabel` | null |
 | `ceoName` | string |
-| `ceoScore` | string |
-| `ceoTotalScore` | integer |
+| `ceoScore` | null |
+| `ceoTotalScore` | null |
 | `ceoImageUrl` | string |
-| `metroName` | string |
-| `metroGrade` | string |
-| `metroScoreLabel` | string |
+| `metroName` | null |
+| `metroGrade` | null |
+| `metroScoreLabel` | null |
 | `topDimensions` | list |
 | `bottomDimensions` | list |
 | `awardsCount` | integer |
-| `owner` | object |
-| `metro` | object |
+| `owner` | null |
+| `metro` | null |
 | `awards` | list |
 | `relatedCompanies` | list |
 | `reviews` | list |

@@ -1,12 +1,12 @@
 [
   {
     "recordType": "product",
-    "item_id": "j7837536858",
-    "model_id": null,
+    "item_id": "j1900222280",
+    "model_id": "m6941847772",
     "url": "https://kakaku.com/example/12711",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "name": "Example name",
     "description": "Example description",
-    "maker": "Example maker",
+    "maker": "Apple",
     "category": "Example category",
     "category_path": [
       "Example category_path",
@@ -32,91 +32,62 @@
     "price_highest_yen": 646803,
     "msrp_yen": null,
     "release_date": "2026-01-15",
-    "rating": 4.48,
-    "review_count": 5,
-    "bbs_count": 7,
-    "ranking_position": 2,
-    "ranking_total": 76928,
-    "shop_count": 7,
+    "rating": 4.54,
+    "review_count": 77,
+    "bbs_count": 673,
+    "ranking_position": 11,
+    "ranking_total": 4928,
+    "shop_count": 16,
     "specs": {
-      "CPU": "Example c p u",
+      "発売日": "Example 発売日",
       "画面サイズ": "Example 画面サイズ",
-      "解像度": "Example 解像度",
-      "アスペクト比": "Example アスペクト比",
-      "ワイド画面": "Example ワイド画面",
-      "表面処理": "Example 表面処理",
-      "メモリ容量": "Example メモリ容量",
-      "メモリ規格": "Example メモリ規格",
-      "メモリスロット（空き）": "2(1)",
-      "ストレージ容量": "Example ストレージ容量",
-      "GPU・ビデオチップ": "Example g p u・ビデオチップ",
-      "ビデオメモリ": "Example ビデオメモリ",
-      "OS": "Example o s",
-      "Office詳細": "Example office詳細",
-      "駆動時間": "Example 駆動時間",
-      "インターフェース": "Example インターフェース",
-      "USB PD": "Example u s b  p d",
-      "その他": "Example その他",
-      "無線LAN": "Example 無線 l a n",
-      "LAN": "Example l a n",
       "重量": "Example 重量",
-      "幅x高さx奥行": "Example 幅x高さx奥行",
-      "カラー": "Example カラー",
-      "PassMark (CPUスコア)": "41289",
-      "CrossMark (CPUスコア)": "4095"
+      "対応SIM": "Example 対応 s i m",
+      "メーカーサイト": "Example メーカーサイト",
+      "キャリアサイト": "Example キャリアサイト"
     },
     "spec_summary_tags": [
       "Example spec_summary_tags",
       "Example spec_summary_tags"
     ],
     "price_history": null,
-    "maker_site_url": "https://global.fujitsu/example/56297",
-    "variants": null,
+    "maker_site_url": "https://www.apple.com/example/56297",
+    "variants": [
+      {
+        "item_id": "k3427838577",
+        "name": "Example name",
+        "url": "https://kakaku.com/example/12711",
+        "image": "https://img1.kakaku.k-img.com/example/21582.jpg"
+      },
+      {
+        "item_id": "k8982545498",
+        "name": "Example name",
+        "url": "https://kakaku.com/example/4834",
+        "image": "https://img1.kakaku.k-img.com/example/5731.jpg"
+      }
+    ],
     "reviews": [
       {
-        "review_id": "1910365",
+        "review_id": "5813528",
         "title": "Example title",
         "rating": 6,
         "sub_ratings": {
           "デザイン": 7,
-          "処理速度": 3,
-          "グラフィック性能": 2,
-          "拡張性": 9,
-          "使いやすさ": 5,
-          "持ち運びやすさ": 7,
-          "バッテリ": null,
-          "画面": 4,
-          "コストパフォーマンス": 6
+          "携帯性": 3,
+          "レスポンス": 1,
+          "画面表示": 3,
+          "バッテリー": null,
+          "カメラ": 4
         },
         "posted_date": "2026-01-15",
         "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-        "helpful_count": 0,
+        "helpful_count": 7,
         "url": "https://review.kakaku.com/example/12711"
-      },
-      {
-        "review_id": "1133322",
-        "title": "Example title",
-        "rating": 9,
-        "sub_ratings": {
-          "デザイン": 9,
-          "処理速度": 2,
-          "グラフィック性能": 7,
-          "拡張性": 6,
-          "使いやすさ": 8,
-          "持ち運びやすさ": 3,
-          "バッテリ": 6,
-          "画面": 7,
-          "コストパフォーマンス": 1
-        },
-        "posted_date": "2026-01-15",
-        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
-        "helpful_count": 0,
-        "url": "https://review.kakaku.com/example/4834"
       }
     ],
     "shops": [
       {
-        "shop_id": "8102",
+        "shop_id": "2092",
         "shop_name": "Example shop_name",
         "shop_url": "https://kakaku.com/example/3217",
         "price_yen": 511934,
@@ -126,109 +97,24 @@
           "Example payment",
           "Example payment"
         ],
-        "region": null,
-        "comment": "Example comment: mock text standing in for the real value. Same field and type, made-up content.",
+        "region": "Example region",
+        "comment": null,
         "rank": 7
-      }
-    ],
-    "is_ad": false,
-    "scraped_at": "2026-01-15T10:00:00Z"
-  },
-  {
-    "recordType": "product",
-    "item_id": "j3023312927",
-    "model_id": null,
-    "url": "https://kakaku.com/example/13326",
-    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "description": null,
-    "maker": "Dell",
-    "category": "Example category",
-    "category_path": [
-      "Example category_path",
-      "Example category_path"
-    ],
-    "breadcrumbs": [
-      {
-        "name": "Example name",
-        "url": "https://kakaku.com/example/13326"
       },
       {
-        "name": "Example name",
-        "url": "https://kakaku.com/example/15280"
-      }
-    ],
-    "image": "https://gd.image-qoo10.jp/example/44293.jpg",
-    "images": [
-      "https://gd.image-qoo10.jp/example/31770.jpg"
-    ],
-    "price_lowest_yen": 679182,
-    "price_text": "Example price_text",
-    "price_highest_yen": 913818,
-    "msrp_yen": null,
-    "release_date": null,
-    "rating": null,
-    "review_count": null,
-    "bbs_count": 19,
-    "ranking_position": 898,
-    "ranking_total": 30818,
-    "shop_count": 2,
-    "specs": {
-      "CPU": "Example c p u",
-      "画面サイズ": "Example 画面サイズ",
-      "解像度": "Example 解像度",
-      "リフレッシュレート": "Example リフレッシュレート",
-      "アスペクト比": "Example アスペクト比",
-      "ワイド画面": "Example ワイド画面",
-      "表面処理": "Example 表面処理",
-      "メモリ容量": "Example メモリ容量",
-      "ストレージ容量": "Example ストレージ容量",
-      "GPU・ビデオチップ": "Example g p u・ビデオチップ",
-      "OS": "Example o s",
-      "Office詳細": "Example office詳細",
-      "その他": "Example その他",
-      "無線LAN": "Example 無線 l a n",
-      "カラー": "Example カラー",
-      "PassMark (CPUスコア)": "91040",
-      "CrossMark (CPUスコア)": "4952"
-    },
-    "spec_summary_tags": [
-      "Example spec_summary_tags",
-      "Example spec_summary_tags"
-    ],
-    "price_history": null,
-    "maker_site_url": "https://www.dell.com/example/2092",
-    "variants": null,
-    "reviews": [],
-    "shops": [
-      {
-        "shop_id": "0304",
+        "shop_id": "0272",
         "shop_name": "Example shop_name",
-        "shop_url": "https://kakaku.com/example/93692",
-        "price_yen": 855055,
+        "shop_url": "https://kakaku.com/example/47967",
+        "price_yen": 549220,
         "shipping": "Example shipping",
         "stock": "Example stock",
         "payment": [
           "Example payment",
           "Example payment"
         ],
-        "region": null,
-        "comment": "Example comment: mock text standing in for the real value. Same field and type, made-up content.",
-        "rank": 6
-      },
-      {
-        "shop_id": "5309",
-        "shop_name": "Example shop_name",
-        "shop_url": "https://kakaku.com/example/40173",
-        "price_yen": 772549,
-        "shipping": "Example shipping",
-        "stock": "Example stock",
-        "payment": [
-          "Example payment",
-          "Example payment"
-        ],
-        "region": null,
-        "comment": "Example comment",
-        "rank": 8
+        "region": "Example region",
+        "comment": null,
+        "rank": 2
       }
     ],
     "is_ad": false,

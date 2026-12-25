@@ -1,6 +1,6 @@
 [
   {
-    "id": "70462414",
+    "id": "79010913",
     "url": "https://dubai.dubizzle.com/example/618",
     "title": "Example title",
     "price": 5692374,
@@ -9,21 +9,22 @@
     "categorySlug": "apartment",
     "bedrooms": 9,
     "bathrooms": 6,
-    "area": 4204,
+    "area": 604,
     "areaUnit": "sqft",
     "city": "Dubai",
     "neighborhood": [
+      "Example neighborhood",
       "Example neighborhood"
     ],
-    "latitude": 30.78,
-    "longitude": 58.01,
+    "latitude": 30.98,
+    "longitude": 58.03,
     "isVerified": true,
     "agentName": "Example agent name",
     "agencyName": null,
     "phoneNumber": null,
     "whatsapp": null,
     "addedOn": 5259380254,
-    "furnished": true,
+    "furnished": false,
     "completionStatus": "completed",
     "hasDldHistory": false,
     "propertyReference": "Example property reference",
@@ -31,8 +32,8 @@
     "photosCount": 68,
     "isPremium": true,
     "coordinates": {
-      "lat": 30.78,
-      "lng": 41.43
+      "lat": 30.98,
+      "lng": 41.45
     },
     "tourUrl": null,
     "videoUrl": null,
@@ -49,13 +50,16 @@
     },
     "neighborhoods": {
       "ids": [
-        88226
+        26,
+        51045
       ],
       "name": {
         "en": [
+          "Example en",
           "Example en"
         ],
         "ar": [
+          "Example ar",
           "Example ar"
         ]
       }

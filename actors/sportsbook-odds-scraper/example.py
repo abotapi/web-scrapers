@@ -15,6 +15,8 @@ run = client.actor("abotapi/sportsbook-odds-scraper").call(
         "mode": "bulk",
         "bookmakers": ["linebet"],
         "feeds": ["prematch"],
+        "sortBy": "none",
+        "sortOrder": "asc",
         "proxy": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console

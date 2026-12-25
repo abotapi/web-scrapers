@@ -32,11 +32,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~nijobs-scraper/run-sync-g
 | `minSalary` | integer | Minimum salary |
 | `salaryPeriod` | string | Salary period |
 | `sortBy` | string | Sort order |
-| `urls` | array | Results-page URLs |
+| `urls` | array | Results-page or job URLs |
 | `fetchDetails` | boolean | Fetch full detail from each job page |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -72,10 +73,10 @@ Full details on the [scraper page](https://apify.com/abotapi/nijobs-scraper?utm_
 | `location` | string |
 | `postCode` | null |
 | `workFromHome` | null |
-| `latitude` | float |
-| `longitude` | float |
+| `latitude` | null |
+| `longitude` | null |
 | `addressCountry` | string |
-| `addressLocality` | string |
+| `addressLocality` | null |
 | `addressRegion` | string |
 | `streetAddress` | null |
 | `postalCode` | null |

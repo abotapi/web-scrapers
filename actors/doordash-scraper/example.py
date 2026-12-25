@@ -13,6 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/doordash-scraper").call(
     run_input={
         "mode": "search",
+        "storeNames": ["Woolworths", "ALDI", "IGA", "Coles"],
         "search": ["pizza"],
         "storeType": "any",
         "minRating": "any",

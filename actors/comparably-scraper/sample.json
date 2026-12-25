@@ -7,98 +7,136 @@
     "fullName": "Example full name",
     "mission": "Example mission: mock text standing in for the real value. Same field and type, made-up content.",
     "website": "http://www.google.com/example/29272",
-    "phone": "+1 555 0100",
+    "phone": null,
     "address": "Example address",
     "revenue": 317924448219,
     "logo": "https://cdn.comparably.com/example/64656.jpg",
     "backgroundUrl": "https://cdn.comparably.com/example/41484.jpg",
-    "employeeParticipantCount": 8937,
-    "totalRatingsCount": 50770,
+    "employeeParticipantCount": null,
+    "totalRatingsCount": 5770,
     "lastModifiedDate": "2026-01-15T10:00:00Z",
     "isClaimedCompany": true,
-    "isPremiumCompany": false,
-    "overallRating": 3.4,
-    "letterGrade": "Example letter grade",
-    "isChoiceEmployer": true,
-    "cultureScore": 42,
-    "cultureGrade": "Example culture grade",
-    "cultureScoreLabel": "Example culture score label",
-    "totalAnswers": 87611,
-    "lastAnswerLabel": "Example last answer label",
+    "isPremiumCompany": null,
+    "overallRating": 3.33,
+    "letterGrade": null,
+    "isChoiceEmployer": null,
+    "cultureScore": null,
+    "cultureGrade": null,
+    "cultureScoreLabel": null,
+    "totalAnswers": null,
+    "lastAnswerLabel": null,
     "ceoName": "Example ceo name",
-    "ceoScore": "Example ceo score",
-    "ceoTotalScore": 34,
-    "ceoImageUrl": "https://cdn.comparably.com/example/29697.jpg",
-    "metroName": "Example metro name",
-    "metroGrade": "Example metro grade",
-    "metroScoreLabel": "Example metro score label",
+    "ceoScore": null,
+    "ceoTotalScore": null,
+    "ceoImageUrl": "https://s3-us-west-1.amazonaws.com/example/29697.jpg",
+    "metroName": null,
+    "metroGrade": null,
+    "metroScoreLabel": null,
     "topDimensions": [
       {
-        "category": "Example category",
-        "grade": "Example grade",
-        "score": "Example score",
-        "percent": 4,
-        "url": null
+        "category": "Compensation",
+        "grade": null,
+        "score": 4.12,
+        "percent": null,
+        "url": null,
+        "reviewCount": 4378
       },
       {
-        "category": "Compensation",
-        "grade": "Example grade",
-        "score": "Example score",
-        "percent": 5,
-        "url": null
+        "category": "Example category",
+        "grade": null,
+        "score": 5.23,
+        "percent": null,
+        "url": null,
+        "reviewCount": 6281
       }
     ],
     "bottomDimensions": [
       {
         "category": "Example category",
-        "grade": "Example grade",
-        "score": "Example score",
-        "percent": 40,
-        "url": null
+        "grade": null,
+        "score": 3.11,
+        "percent": null,
+        "url": null,
+        "reviewCount": 778
       },
       {
-        "category": "eNPS",
-        "grade": "Example grade",
-        "score": "Example score",
-        "percent": 86,
-        "url": null
+        "category": "Example category",
+        "grade": null,
+        "score": 4.25,
+        "percent": null,
+        "url": null,
+        "reviewCount": 881
       }
     ],
-    "awardsCount": 50,
-    "owner": {
-      "jobTitle": "CEO",
-      "profileUrl": "https://s3-us-west-1.amazonaws.com/example/43293",
-      "name": "Example name"
-    },
-    "metro": {
-      "metroId": 8,
-      "name": "Example name",
-      "mainCityId": 5517,
-      "mainCityStateId": 2,
-      "verified": true,
-      "visibleOnSite": true
-    },
+    "awardsCount": 680,
+    "owner": null,
+    "metro": null,
     "awards": [
       {
-        "filePath": "https://c2-static.comparably.com/example/90673.jpg",
-        "toolTip": "Example tool tip"
+        "badgeId": 9545,
+        "awardName": "Example award name",
+        "badgeTypeCode": "id60779688",
+        "grade": "Example grade",
+        "percentileBucket": 80,
+        "sizeCategory": "large",
+        "year": "5028",
+        "imageUrl": "https://www.comparably.com/example/68596.jpg"
       },
       {
-        "filePath": "https://c4-static.comparably.com/example/46081.jpg",
-        "toolTip": "Example tool tip"
+        "badgeId": 4304,
+        "awardName": "Example award name",
+        "badgeTypeCode": "id3407234",
+        "grade": "Example grade",
+        "percentileBucket": 80,
+        "sizeCategory": "large",
+        "year": "2547",
+        "imageUrl": "https://www.comparably.com/example/73891.jpg"
       }
     ],
     "relatedCompanies": [],
     "reviews": [
       {
-        "reviewId": "7881159",
-        "url": "https://www.comparably.com/example/36926",
-        "question": "Example question",
-        "text": "Example text",
-        "author": "Example author",
+        "reviewId": "7056410",
+        "url": null,
+        "question": null,
+        "text": null,
+        "author": null,
         "date": "2026-01-15",
         "postedAgo": null,
-        "department": null
+        "department": null,
+        "rating": 6,
+        "jobTitle": null,
+        "employmentStatus": "CURRENT",
+        "recommends": "Example recommends",
+        "headline": null,
+        "pros": null,
+        "cons": null,
+        "sentiment": null,
+        "submittedAt": "2026-01-15T10:00:00Z",
+        "helpfulCount": 0,
+        "categoryRatings": [
+          {
+            "categoryId": 5,
+            "categoryKey": "culture_values",
+            "categoryName": "Example category name",
+            "averageRating": 5,
+            "reviewCount": 4
+          }
+        ],
+        "questionAnswers": [
+          {
+            "questionId": 6542,
+            "answerType": "NUMERIC",
+            "answer": "2",
+            "slug": null
+          },
+          {
+            "questionId": 2218,
+            "answerType": "NUMERIC",
+            "answer": "3",
+            "slug": null
+          }
+        ]
       }
     ]
   }

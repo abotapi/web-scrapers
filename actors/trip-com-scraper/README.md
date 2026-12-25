@@ -75,8 +75,8 @@ Full details on the [scraper page](https://apify.com/abotapi/trip-com-scraper?ut
 | `priceCurrent` | integer |
 | `priceOriginal` | integer |
 | `priceTotalWithTaxes` | integer |
-| `discountPercent` | integer |
-| `discountLabel` | string |
+| `discountPercent` | null |
+| `discountLabel` | null |
 | `currency` | string |
 | `images` | list |
 | `image` | string |

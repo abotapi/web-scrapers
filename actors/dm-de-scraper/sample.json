@@ -18,7 +18,7 @@
     "unitPrice": 8,
     "unitPriceBasis": "Example unit price basis",
     "packSize": "Example pack size",
-    "rating": 3.23,
+    "rating": 3.22,
     "reviewCount": 784,
     "isPharmacy": false,
     "image": "https://products.dm-static.com/example/25850.jpg",
@@ -28,7 +28,7 @@
       "https://products.dm-static.com/example/20754.jpg"
     ],
     "reviews": {
-      "averageRating": 5.01,
+      "averageRating": 4.99,
       "totalReviewCount": 734,
       "ratingDistribution": [
         {

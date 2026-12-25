@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sportsbet-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "category": "sports", "sports": ["Australian Rules"], "competitions": ["AFL"], "eventKind": "all", "raceTypes": ["horse"], "raceDate": "today", "raceRegion": "all", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "AU"}, "changeScope": "all"}'
+  -d '{"mode": "search", "category": "sports", "sports": ["Australian Rules"], "competitions": ["AFL"], "eventKind": "all", "raceTypes": ["horse"], "raceDate": "today", "raceRegion": "all", "maxPages": 1, "sortBy": "default", "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "AU"}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -41,8 +41,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sportsbet-au-scraper/run-
 | `urls` | array | Page URLs |
 | `fetchDetails` | boolean | Fetch full market detail |
 | `maxPages` | integer | Max pages per run |
+| `sortBy` | string | Sort by |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip rows delivered before |
 | `changeScope` | string | Change scope |
 | `compactUpdates` | boolean | Compact updates |
 | `expireAfterMissedScans` | integer | Expire after missed scans |

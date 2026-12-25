@@ -15,13 +15,16 @@
     "position": 3,
     "plansUrl": "https://hotel.travel.rakuten.co.jp/example/23393",
     "searchSource": "Example search source",
+    "isPremium": true,
+    "premiumTier": "premium_normal",
     "areaMiddle": "tokyo",
     "areaSmall": "tokyo",
+    "areaDetail": "Example area detail",
     "address": "Example address",
     "phoneNumber": null,
     "faxNumber": null,
-    "checkInTime": null,
-    "checkOutTime": null,
+    "checkInTime": "Example check in time",
+    "checkOutTime": "99:11",
     "parking": "Example parking",
     "totalRooms": null,
     "facilities": [],
@@ -33,6 +36,9 @@
     "planCancellationPolicy": null,
     "description": null,
     "photoUrls": [],
+    "prefecture": "Example prefecture",
+    "area": "Example area",
+    "streetAddress": "Example street address",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

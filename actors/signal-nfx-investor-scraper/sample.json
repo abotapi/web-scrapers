@@ -19,7 +19,7 @@
     ],
     "firstDegreeCount": 3873,
     "firmName": "Example firm name",
-    "firmSlug": "id80141703",
+    "firmSlug": "Example firm slug",
     "firmUrl": "https://signal.nfx.com/example/51753",
     "seniority": "partner",
     "minCheckUsd": 360283,
@@ -50,6 +50,7 @@
     "voteCount": 74,
     "location": "Example location",
     "areasOfInterestFreeform": "Example areas of interest freeform",
+    "firmFundSize": "Example firm fund size",
     "degrees": [
       {
         "degree": "Example degree",

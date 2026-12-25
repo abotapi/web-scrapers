@@ -3,16 +3,16 @@
     "kind": "listing",
     "recordId": "id26004168",
     "listingId": "id93785512",
-    "url": "https://poshmark.com/example/71658",
+    "url": "https://poshmark.com/example/71658.jpg",
     "title": "Example title",
-    "brand": "Coach",
-    "brandPath": "Coach",
+    "brand": "Example brand",
+    "brandPath": "Example brand path",
     "size": "OS",
     "sizeDisplay": "Example size display",
-    "condition": null,
-    "conditionLabel": null,
-    "price": 771,
-    "originalPrice": 0,
+    "condition": "uln",
+    "conditionLabel": "Example condition label",
+    "price": 51,
+    "originalPrice": 2977,
     "currency": "USD",
     "availability": "available",
     "soldAt": null,
@@ -25,19 +25,18 @@
     "category": "Handbags",
     "subcategory": "Totes",
     "colors": [
-      "Tan",
-      "Brown"
+      "White"
     ],
     "styleTags": [
-      "Y2K",
-      "Vintage"
+      "Casual",
+      "Vacation"
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "likeCount": 5,
+    "likeCount": 0,
     "commentCount": 0,
-    "shareCount": 4,
+    "shareCount": 76,
     "offerCount": 0,
-    "sellerUsername": "Example seller username",
+    "sellerUsername": "id32820434",
     "sellerName": "Example seller name",
     "sellerUrl": "https://poshmark.com/example/81838",
     "coverImageUrl": "https://di2ponv0v5otw.cloudfront.net/example/50098.jpg",
@@ -46,8 +45,8 @@
       "https://di2ponv0v5otw.cloudfront.net/example/43182"
     ],
     "poshPassEligible": false,
-    "soldPrice": null,
-    "status": "available",
-    "nwt": null
+    "hasOffer": false,
+    "hasSellerOffer": false,
+    "priceDropPercent": null
   }
 ]

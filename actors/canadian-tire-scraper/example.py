@@ -16,6 +16,7 @@ run = client.actor("abotapi/canadian-tire-scraper").call(
         "searchTerms": ["drill"],
         "sortBy": "relevance",
         "minRating": "any",
+        "language": "en",
         "storeId": "452",
         "maxPages": 1,
         "maxItems": 10,

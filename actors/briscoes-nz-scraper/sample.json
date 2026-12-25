@@ -1,0 +1,213 @@
+[
+  {
+    "recordType": "product",
+    "code": "0739348",
+    "name": "Example name",
+    "url": "https://www.briscoes.co.nz/example/77198",
+    "canonicalUrl": "https://www.briscoes.co.nz/example/27297",
+    "sku": "7796545",
+    "status": "OUT_OF_STOCK",
+    "stockStatus": "OUT_OF_STOCK",
+    "currency": "NZD",
+    "price": 92,
+    "specialPrice": null,
+    "discountPercent": null,
+    "description": null,
+    "metaTitle": null,
+    "metaDescription": null,
+    "imageUrl": "https://www.briscoes.co.nz/example/97244.jpg",
+    "images": [
+      "https://www.briscoes.co.nz/example/31442.jpg",
+      "https://www.briscoes.co.nz/example/14516.jpg"
+    ],
+    "categories": [
+      {
+        "id": "012",
+        "name": "Example name",
+        "url_path": "Example url_path"
+      },
+      {
+        "id": "0200",
+        "name": "Example name",
+        "url_path": "Example url_path"
+      }
+    ],
+    "categoryCode": "727",
+    "rating": null,
+    "averageRating": 4,
+    "reviewCount": 2,
+    "variantCount": 3,
+    "variants": [
+      {
+        "sku": "5189462986",
+        "stockStatus": "OUT_OF_STOCK",
+        "price": 92,
+        "attributes": [
+          {
+            "code": "colourcode",
+            "label": "Example label",
+            "valueIndex": 64143
+          },
+          {
+            "code": "sizecode",
+            "label": "Example label",
+            "valueIndex": 92811
+          }
+        ]
+      },
+      {
+        "sku": "2198378405",
+        "stockStatus": "OUT_OF_STOCK",
+        "price": 75,
+        "attributes": [
+          {
+            "code": "colourcode",
+            "label": "Example label",
+            "valueIndex": 92811
+          },
+          {
+            "code": "sizecode",
+            "label": "Example label",
+            "valueIndex": 81419
+          }
+        ]
+      }
+    ],
+    "keyword": "pan",
+    "position": 4,
+    "searchTotal": 3011,
+    "sourceUrl": null,
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detailFetched": true,
+    "reviews": [
+      {
+        "id": "6523414964",
+        "productId": "2461897",
+        "rating": 8,
+        "title": "Example title",
+        "text": "Example text",
+        "author": "Example author",
+        "authorLocation": null,
+        "submittedAt": "2026-01-15T10:00:00Z",
+        "lastModeratedAt": "2026-01-15T10:00:00Z",
+        "verifiedPurchaser": false,
+        "helpfulVotes": 0,
+        "positiveVotes": null,
+        "photos": [],
+        "secondaryRatings": {}
+      },
+      {
+        "id": "5667455178",
+        "productId": "1368228",
+        "rating": 9,
+        "title": null,
+        "text": null,
+        "author": "Example author",
+        "authorLocation": null,
+        "submittedAt": "2026-01-15T10:00:00Z",
+        "lastModeratedAt": "2026-01-15T10:00:00Z",
+        "verifiedPurchaser": false,
+        "helpfulVotes": 0,
+        "positiveVotes": null,
+        "photos": [],
+        "secondaryRatings": {}
+      }
+    ],
+    "reviewsCollected": 1,
+    "reviewsTotal": 2,
+    "reviewsFetched": true,
+    "changeType": null,
+    "changedFields": null,
+    "firstSeenAt": null,
+    "lastChangedAt": null,
+    "listedAt": null
+  },
+  {
+    "recordType": "product",
+    "code": "9798085",
+    "name": "Example name",
+    "url": "https://www.briscoes.co.nz/example/5174",
+    "canonicalUrl": "https://www.briscoes.co.nz/example/2193",
+    "sku": "5549953",
+    "status": "IN_STOCK",
+    "stockStatus": "IN_STOCK",
+    "currency": "NZD",
+    "price": 28.74,
+    "specialPrice": null,
+    "discountPercent": 52.01,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "metaTitle": "Example meta title",
+    "metaDescription": "Example meta description",
+    "imageUrl": "https://www.briscoes.co.nz/example/94275.jpg",
+    "images": [
+      "https://www.briscoes.co.nz/example/22196.jpg",
+      "https://www.briscoes.co.nz/example/28608.jpg"
+    ],
+    "categories": [
+      {
+        "id": "966",
+        "name": "Example name",
+        "url_path": "Example url_path"
+      },
+      {
+        "id": "770",
+        "name": "Example name",
+        "url_path": "Example url_path"
+      }
+    ],
+    "categoryCode": "535",
+    "rating": null,
+    "averageRating": 5.4,
+    "reviewCount": 35,
+    "variantCount": 0,
+    "variants": null,
+    "keyword": "pan",
+    "position": 5,
+    "searchTotal": 4831,
+    "sourceUrl": null,
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detailFetched": true,
+    "reviews": [
+      {
+        "id": "5141109900",
+        "productId": "5821610",
+        "rating": 7,
+        "title": null,
+        "text": null,
+        "author": "Example author",
+        "authorLocation": null,
+        "submittedAt": "2026-01-15T10:00:00Z",
+        "lastModeratedAt": "2026-01-15T10:00:00Z",
+        "verifiedPurchaser": false,
+        "helpfulVotes": 0,
+        "positiveVotes": null,
+        "photos": [],
+        "secondaryRatings": {}
+      },
+      {
+        "id": "6798918773",
+        "productId": "2724095",
+        "rating": 2,
+        "title": null,
+        "text": null,
+        "author": "Example author",
+        "authorLocation": null,
+        "submittedAt": "2026-01-15T10:00:00Z",
+        "lastModeratedAt": "2026-01-15T10:00:00Z",
+        "verifiedPurchaser": false,
+        "helpfulVotes": 0,
+        "positiveVotes": null,
+        "photos": [],
+        "secondaryRatings": {}
+      }
+    ],
+    "reviewsCollected": 17,
+    "reviewsTotal": 84,
+    "reviewsFetched": true,
+    "changeType": null,
+    "changedFields": null,
+    "firstSeenAt": null,
+    "lastChangedAt": null,
+    "listedAt": null
+  }
+]

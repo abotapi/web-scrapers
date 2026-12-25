@@ -1,13 +1,13 @@
 [
   {
-    "recordId": "62433349",
+    "recordId": "04233730",
     "rowType": "product",
-    "productId": "20510379",
+    "productId": "20735308",
     "url": "https://www.ssense.com/example/68156",
     "title": "Example title",
-    "brand": "Example brand",
-    "brandId": "838",
-    "sku": "166588m552867",
+    "brand": "On",
+    "brandId": "0486",
+    "sku": "477577m710320",
     "gender": "men",
     "categoryIds": [
       "7",
@@ -29,17 +29,17 @@
     "sizes": [
       {
         "name": "Example name",
-        "sku": "200635m73801686",
-        "inStock": false
+        "sku": "994968m28344211",
+        "inStock": true
       },
       {
         "name": "Example name",
-        "sku": "636795m47319261",
-        "inStock": false
+        "sku": "096862m39641052",
+        "inStock": true
       }
     ],
     "composition": "Example composition",
-    "countryOfOrigin": "Italy",
+    "countryOfOrigin": "Example country of origin",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

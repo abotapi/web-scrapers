@@ -18,8 +18,8 @@
     "requiresRefrigeration": false,
     "soldBy": "drogasil",
     "categories": [
-      "Medicamentos",
-      "Example categories"
+      "Example categories",
+      "Medicamentos"
     ],
     "categoryPath": "Example category path",
     "productGroup": "Example product group",

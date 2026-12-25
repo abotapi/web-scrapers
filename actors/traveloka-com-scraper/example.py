@@ -18,6 +18,8 @@ run = client.actor("abotapi/traveloka-com-scraper").call(
         "sortBy": "popularity",
         "maxReviews": 10,
         "reviewSortBy": "DEFAULT",
+        "review_type": "ALL",
+        "rating": "RATING_VALUE_ALL",
         "maxItems": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]},

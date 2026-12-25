@@ -78,6 +78,91 @@
     "isClearance": null,
     "inStock": true,
     "sourceUrl": "https://www.thewarehouse.co.nz/example/65338",
-    "scrapedAt": "2026-01-15T10:00:00Z"
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "name": "Example name",
+    "imageUrl": "https://www.thewarehouse.co.nz/example/91100.jpg"
+  },
+  {
+    "url": "https://www.thewarehouse.co.nz/example/85330",
+    "productId": "r5449310",
+    "sku": "r7673706",
+    "gtin": "8781692437972",
+    "mpn": "ta7923-sa",
+    "title": "Example title",
+    "brand": "Example brand",
+    "description": "Example description",
+    "category": "Example category: mock text standing in for the real value. Same field and type, made-up content.",
+    "breadcrumbs": [
+      "homegarden",
+      "Example breadcrumbs"
+    ],
+    "price": 25.39,
+    "priceMax": 17.39,
+    "priceText": "Example price text",
+    "currency": "NZD",
+    "availability": "Example availability",
+    "condition": null,
+    "image": "https://www.thewarehouse.co.nz/example/18826.jpg",
+    "images": [
+      "https://www.thewarehouse.co.nz/example/75055.jpg"
+    ],
+    "imageCount": 5,
+    "ratingValue": 4.97,
+    "ratingCount": null,
+    "reviewCount": null,
+    "categoryPath": [
+      "homegarden",
+      "Example category path"
+    ],
+    "marketplaceProduct": false,
+    "sellerName": null,
+    "reviews": null,
+    "attributes": {
+      "Standard items": "Example standard items",
+      "Oversized items": "Example oversized items",
+      "Third Party items": "Example third  party items",
+      "bvseo-msg": "Example bvseo-msg"
+    },
+    "rawProduct": {
+      "@context": "http://schema.org/example/33358",
+      "@type": "Product",
+      "@id": "https://www.thewarehouse.co.nz/example/39370",
+      "name": "Example name",
+      "description": "Example description",
+      "sku": "r7673706",
+      "brand": {
+        "@type": "Brand",
+        "name": "Example name"
+      },
+      "mpn": "ta7923-sa",
+      "image": [
+        "https://www.thewarehouse.co.nz/example/18826.jpg"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.thewarehouse.co.nz/example/85330",
+        "availability": "http://schema.org/example/80410",
+        "priceCurrency": "NZD",
+        "price": "19.28"
+      },
+      "gtin13": [
+        "1868370438257"
+      ]
+    },
+    "isOnSpecial": false,
+    "offerEndsAt": null,
+    "specialsCategory": null,
+    "features": [
+      "Example features",
+      "Example features"
+    ],
+    "wasPrice": null,
+    "promotionFlags": null,
+    "isClearance": null,
+    "inStock": true,
+    "sourceUrl": "https://www.thewarehouse.co.nz/example/82088",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "name": "Example name",
+    "imageUrl": "https://www.thewarehouse.co.nz/example/57048.jpg"
   }
 ]

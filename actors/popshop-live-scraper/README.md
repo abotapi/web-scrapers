@@ -33,6 +33,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~popshop-live-scraper/run-
 | `pageSize` | integer | Results per page |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip records delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -64,6 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/popshop-live-scrape
 | `sellerName` | string |
 | `sellerUsername` | string |
 | `sellerAvatar` | string |
+| `sellerUrlCode` | string |
 | `sellerBio` | string |
 | `sellerType` | string |
 | `sellerStoreType` | string |

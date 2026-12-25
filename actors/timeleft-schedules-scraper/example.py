@@ -16,7 +16,7 @@ run = client.actor("abotapi/timeleft-schedules-scraper").call(
         "eventTypes": ["dinner", "drinks"],
         "maxItems": 10,
         "accountKey": "default",
-        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]},
+        "proxy": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console
 )

@@ -40,6 +40,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~joinswitch-rental-scraper
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip pieces delivered by earlier runs |
 
 `*` required
 
@@ -75,8 +76,9 @@ Full details on the [scraper page](https://apify.com/abotapi/joinswitch-rental-s
 | `authenticity` | string |
 | `categoryId` | string |
 | `occasionId` | string |
-| `shopId` | string |
+| `shopId` | null |
 | `sku` | string |
+| `productNote` | null |
 | `dateAdded` | string |
 | `updatedAt` | string |
 | `inventoryUpdatedOn` | string |
@@ -88,9 +90,8 @@ Full details on the [scraper page](https://apify.com/abotapi/joinswitch-rental-s
 | `recordId` | string |
 | `category` | string |
 | `occasion` | string |
-| `shop` | string |
+| `shop` | null |
 | `scrapedAt` | string |
-| `metaTitle` | string |
 
 ---
 

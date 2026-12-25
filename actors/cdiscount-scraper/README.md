@@ -64,13 +64,13 @@ Full details on the [scraper page](https://apify.com/abotapi/cdiscount-scraper?u
 | `price` | float |
 | `currency` | string |
 | `priceWithoutVAT` | float |
-| `originalPrice` | null |
-| `discountPercent` | null |
-| `discountAmount` | null |
+| `originalPrice` | float |
+| `discountPercent` | float |
+| `discountAmount` | integer |
 | `promoLabel` | string |
 | `isAvailable` | boolean |
 | `sponsored` | boolean |
-| `advertiserName` | null |
+| `advertiserName` | string |
 | `freeShipping` | null |
 | `isCdav` | boolean |
 | `isFbc` | boolean |

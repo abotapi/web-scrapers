@@ -12,7 +12,7 @@
     "priceDisplay": "Example price display",
     "oldPrice": 4076961,
     "discountPercent": null,
-    "ratingAverage": 5.06,
+    "ratingAverage": 5.03,
     "ratingCount": 272,
     "sellerId": "Example seller id",
     "sellerName": "Example seller name",
@@ -47,7 +47,6 @@
     "category_id": "g426188",
     "total_reviews": 347,
     "shipping_labels": [
-      "Example shipping_labels",
       "Example shipping_labels"
     ],
     "raw_product": "Example raw_product: mock text standing in for the real value. Same field and type, made-up content.",

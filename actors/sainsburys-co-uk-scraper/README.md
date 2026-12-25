@@ -1,6 +1,6 @@
 # Sainsbury's Scraper
 
-Scrape Sainsbury's (sainsburys.co.uk) groceries: prices, unit prices, Nectar offers and promotions, availability, EANs, full image galleries, categories, descriptions, labels and health data. Search by keyword or category, or paste search, category, promotion, product and sitemap links.
+Scrape Sainsbury's (sainsburys.co.uk) groceries by keyword: prices, unit prices, Nectar offers, promotions, availability, EANs, image galleries, descriptions, labels and health data. Paste search, product or feature links too. Category, promotion and offers pages are not available at the moment.
 
 **[Open Sainsbury's Scraper on Apify](https://apify.com/abotapi/sainsburys-co-uk-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -44,6 +44,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sainsburys-co-uk-scraper/
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword, category or lin |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered before |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -53,6 +54,11 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sainsburys-co-uk-scraper/
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `start_urls` | array | Start URLs (alias of Links) |
+| `search_terms` | array | Search terms (alias of Search keywords |
+| `max_items_per_url` | integer | Max items per URL (alias) |
+| `scrape_additional_data` | boolean | Scrape additional data (alias) |
+| `sortSearchBy` | string | Sort search by (alias) |
 
 `*` required
 

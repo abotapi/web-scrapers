@@ -47,6 +47,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~reverb-scraper/run-sync-g
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max pages per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip results already returned |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
@@ -61,6 +62,11 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~reverb-scraper/run-sync-g
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `query` | string | Search keyword (alias) |
+| `guideIds` | array | Price Guide ids |
+| `maxGuides` | integer | Max guides (alias) |
+| `useProxy` | boolean | Use proxy (alias) |
+| `productType` | string | Product type (accepted, no effect) |
 
 `*` required
 

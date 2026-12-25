@@ -91,7 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/kleinanzeigen-de-sc
 | `street` | string |
 | `adStatus` | string |
 | `sellerSatisfaction` | string |
-| `sellerFriendliness` | string |
+| `sellerFriendliness` | null |
 | `sellerReliability` | string |
 | `sellerBadges` | list |
 | `rentCold` | null |

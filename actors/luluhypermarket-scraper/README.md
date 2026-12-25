@@ -41,6 +41,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~luluhypermarket-scraper/r
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `startUrls` | array | Start URLs (alias of Links to read) |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip products already delivered |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -66,6 +69,8 @@ Full details on the [scraper page](https://apify.com/abotapi/luluhypermarket-scr
 | `sku` | string |
 | `base_code` | string |
 | `name` | string |
+| `id` | integer |
+| `title` | string |
 | `product_title` | string |
 | `url` | string |
 | `brand` | string |
@@ -99,8 +104,6 @@ Full details on the [scraper page](https://apify.com/abotapi/luluhypermarket-scr
 | `subcategory_code` | string |
 | `vegan` | boolean |
 | `organic` | boolean |
-| `gluten_free` | boolean |
-| `lactose_free` | boolean |
 
 ---
 

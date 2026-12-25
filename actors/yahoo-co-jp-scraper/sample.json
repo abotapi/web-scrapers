@@ -1,7 +1,7 @@
 [
   {
     "auctionId": "id37290049",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://auctions.yahoo.co.jp/example/8306",
     "imageUrl": "https://auctions.c.yimg.jp/example/708.jpg",
     "images": [
@@ -25,9 +25,9 @@
     "startTime": "2026-01-15T10:00:00Z",
     "endTime": "2026-01-15T10:00:00Z",
     "endTimeStatus": "SOON",
-    "leftTime": 116.28,
+    "leftTime": 502.73,
     "status": "open",
-    "itemCondition": "used19",
+    "itemCondition": "NEW",
     "conditionName": "Example condition name",
     "isFixedPrice": true,
     "isFleamarketItem": false,
@@ -43,8 +43,8 @@
       "weight": null
     },
     "isWorldwideDelivery": false,
-    "prefectureCode": "20",
-    "categoryId": 5916221691,
+    "prefectureCode": "25",
+    "categoryId": 71691,
     "categoryName": "Example category name",
     "categoryPath": [
       {
@@ -53,6 +53,64 @@
       },
       {
         "id": 76685,
+        "name": "Example name"
+      }
+    ]
+  },
+  {
+    "auctionId": "0450959217",
+    "title": "Example title",
+    "url": "https://auctions.yahoo.co.jp/example/43093",
+    "imageUrl": "https://auctions.c.yimg.jp/example/62641.jpg",
+    "images": [
+      "https://auctions.c.yimg.jp/example/72998.jpg",
+      "https://auctions.c.yimg.jp/example/81890.jpg"
+    ],
+    "currency": "JPY",
+    "price": 7993,
+    "startPrice": 8370,
+    "initPriceNoTax": 9685,
+    "taxinPrice": 9922,
+    "taxinStartPrice": 3167,
+    "taxRate": 99,
+    "finalPrice": null,
+    "buyNowPrice": 5813,
+    "buyNowPriceNoTax": 3492,
+    "bidCount": 0,
+    "bidderCount": 0,
+    "watchCount": 0,
+    "quantity": 5,
+    "startTime": "2026-01-15T10:00:00Z",
+    "endTime": "2026-01-15T10:00:00Z",
+    "endTimeStatus": "SOON",
+    "leftTime": 954.79,
+    "status": "open",
+    "itemCondition": "used32",
+    "conditionName": "Example condition name",
+    "isFixedPrice": true,
+    "isFleamarketItem": false,
+    "isShoppingItem": true,
+    "isFreeShipping": true,
+    "hasShippingFee": false,
+    "currentPriceShippingFee": null,
+    "buyNowPriceShippingFee": null,
+    "chargeForShipping": "seller",
+    "shipping": {
+      "methods": [],
+      "size": null,
+      "weight": null
+    },
+    "isWorldwideDelivery": false,
+    "prefectureCode": "34",
+    "categoryId": 6328759391,
+    "categoryName": "Example category name",
+    "categoryPath": [
+      {
+        "id": 0,
+        "name": "Example name"
+      },
+      {
+        "id": 83070,
         "name": "Example name"
       }
     ]

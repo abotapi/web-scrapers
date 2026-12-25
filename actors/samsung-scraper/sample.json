@@ -60,7 +60,7 @@
           {
             "name": "Example name",
             "values": [
-              "https://samsungbrshop.vteximg.com.br/example/27944.jpg"
+              "Example values: mock text standing in for the real value. Same field and type, made-up content."
             ]
           }
         ]
@@ -71,7 +71,13 @@
           {
             "name": "Example name",
             "values": [
-              "Example values"
+              "https://samsungbrshop.vteximg.com.br/example/27944.jpg"
+            ]
+          },
+          {
+            "name": "Example name",
+            "values": [
+              "https://samsungbrshop.vteximg.com.br/example/78963.jpg"
             ]
           }
         ]

@@ -1,0 +1,54 @@
+[
+  {
+    "kind": "product",
+    "recordType": "product",
+    "id": "le1726156749_9135988903",
+    "productId": "pd33576678",
+    "spdId": "le0140492842",
+    "sitmId": "le6033091599_7411738481",
+    "name": "Example name",
+    "url": "https://www.lotteon.com/example/33796",
+    "brandId": "P306",
+    "brand": "Example brand",
+    "price": 373740,
+    "originalPrice": 317770,
+    "discountPercent": 77,
+    "currency": "KRW",
+    "soldOut": false,
+    "stockQty": 22,
+    "reviewScore": 5,
+    "reviewsCount": 1,
+    "sellerName": "Example seller name",
+    "sellerNo": "le52901",
+    "categoryName": "Example category name",
+    "categoryId": "bc05548290",
+    "promotions": [
+      {
+        "type": "card",
+        "text": "Example text",
+        "value": "3"
+      }
+    ],
+    "flags": [
+      "Example flags"
+    ],
+    "salesFlags": [
+      "Example sales flags"
+    ],
+    "isAd": false,
+    "officialBrandStore": false,
+    "deliveryFee": 0,
+    "storeCode": "LE",
+    "imageUrl": "https://contents.lotteon.com/example/35110.jpg",
+    "deliveryToday": false,
+    "deliveryTomorrow": false,
+    "specifications": [],
+    "rank": 8,
+    "position": 5,
+    "keyword": "Example keyword",
+    "searchTotal": 140409,
+    "sourceUrl": null,
+    "ageLimitCode": "6",
+    "isOversea": false
+  }
+]

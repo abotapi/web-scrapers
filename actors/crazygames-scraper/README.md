@@ -55,7 +55,7 @@ Full details on the [scraper page](https://apify.com/abotapi/crazygames-scraper?
 | `name` | string |
 | `slug` | string |
 | `url` | string |
-| `rating` | float |
+| `rating` | integer |
 | `upvotes` | integer |
 | `downvotes` | integer |
 | `ratingCount` | integer |
@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/crazygames-scraper?
 | `basicLaunchOn` | string |
 | `releaseYear` | integer |
 | `lastFileUpdatedOn` | string |
-| `lastSignificantUpdatedOn` | null |
+| `lastSignificantUpdatedOn` | string |
 | `loaderType` | string |
 | `loaderTypeLabel` | string |
 | `technology` | string |

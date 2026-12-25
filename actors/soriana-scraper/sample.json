@@ -1,0 +1,28 @@
+[
+  {
+    "productId": "24874699",
+    "name": "Example name",
+    "url": "https://www.soriana.com/example/49027",
+    "ean": "4073502307216",
+    "price": 839,
+    "listPrice": 747,
+    "discountPercent": 10.67,
+    "currency": "MXN",
+    "inStock": true,
+    "salesUnit": "PZA",
+    "soldByWeight": false,
+    "minOrderQuantity": 6,
+    "maxOrderQuantity": 1,
+    "promotions": [
+      "Example promotions"
+    ],
+    "categorySlug": "Example category slug",
+    "imageUrl": "https://www.soriana.com/example/59025.jpg",
+    "position": 1,
+    "page": 8,
+    "query": "leche",
+    "sourceUrl": "https://www.soriana.com/example/49954",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detail": null
+  }
+]

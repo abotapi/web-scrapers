@@ -14,13 +14,13 @@
     },
     "price": {
       "current": 986524,
-      "original": 524223,
+      "original": null,
       "recommendedRetail": null,
-      "discountPercent": 0,
+      "discountPercent": null,
       "currency": "TRY"
     },
     "rating": {
-      "score": 4.04,
+      "score": 3.88,
       "totalRatings": 55,
       "totalComments": 72,
       "breakdown": null
@@ -40,11 +40,11 @@
     "campaignId": 421555,
     "listingId": "id41061362",
     "itemNumber": 5685868933,
-    "variantValue": "Example variant value",
-    "variantId": "Example variant id",
+    "variantValue": null,
+    "variantId": null,
     "freeCargo": false,
     "fastDelivery": false,
-    "officialSeller": true,
+    "officialSeller": false,
     "sameDayShipping": false,
     "rushDelivery": false,
     "hasCoupon": false,
@@ -52,18 +52,13 @@
     "hasFlashSale": false,
     "isInfluencerPreferred": false,
     "lowestPriceDays": null,
-    "hasReviewPhoto": true,
+    "hasReviewPhoto": false,
     "dealBadge": null,
     "stripBadge": null,
-    "promotions": [],
-    "stamps": {},
-    "badges": [],
-    "socialProof": [
-      {
-        "key": "Example key",
-        "value": "Example value"
-      }
-    ],
+    "promotions": null,
+    "stamps": null,
+    "badges": null,
+    "socialProof": null,
     "reviews": null
   }
 ]

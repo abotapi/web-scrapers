@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sports-direct-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["nike air max"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["nike air max"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxResults": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -39,11 +39,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sports-direct-scraper/run
 | `onSaleOnly` | boolean | Products on sale only |
 | `inStockOnly` | boolean | In-stock products only |
 | `urls` | array | Links to read |
+| `categoryUrls` | array | Category links (alias of Links to read |
 | `fetchDetails` | boolean | Fetch product details |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
+| `maxResults` | integer | Max results (alias of Max items) |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -86,14 +89,14 @@ Full details on the [scraper page](https://apify.com/abotapi/sports-direct-scrap
 | `activity` | string |
 | `activitygroup` | string |
 | `webstyle` | string |
-| `sellingPrice` | float |
+| `sellingPrice` | integer |
 | `ticketPrice` | float |
-| `discountValue` | integer |
+| `discountValue` | float |
 | `discountPercentage` | float |
 | `frasersPlusPrice` | integer |
 | `currency` | string |
-| `imageSash` | null |
-| `discountsash` | null |
+| `imageSash` | string |
+| `discountsash` | string |
 | `textSashes` | list |
 | `productLink` | string |
 | `url` | string |

@@ -76,8 +76,8 @@ Full details on the [scraper page](https://apify.com/abotapi/redfin-scraper?utm_
 | `priceType` | string |
 | `hideSalePrice` | boolean |
 | `pricePerSqFt` | integer |
-| `hoa` | integer |
-| `hoaDues` | integer |
+| `hoa` | null |
+| `hoaDues` | null |
 | `isHoaFrequencyKnown` | boolean |
 | `beds` | integer |
 | `baths` | float |
@@ -86,7 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/redfin-scraper?utm_
 | `sqFt` | integer |
 | `sqft` | integer |
 | `lotSize` | integer |
-| `stories` | integer |
+| `stories` | float |
 | `yearBuilt` | integer |
 | `streetLine` | string |
 | `address` | string |

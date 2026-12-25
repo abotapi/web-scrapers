@@ -29,23 +29,21 @@
     "product_type": "Example product_type",
     "product_type_ar": "Example product_type_ar",
     "tags": [
-      "Example tags",
-      "DGFridayDeal"
+      "DGFridayDeal",
+      "id74288560"
     ],
-    "tags_ar": [
-      "Example tags_ar"
-    ],
+    "tags_ar": [],
     "market": "uae",
     "country": "Example country",
     "currency": "AED",
-    "price": 5276,
-    "regular_price": 1823,
-    "sale_price": 1848,
+    "price": 4541.53,
+    "regular_price": 6100.86,
+    "sale_price": 4119.06,
     "discount_percent": 4,
     "discount_amount": 409,
-    "savings": null,
+    "savings": "Example savings",
     "store_price": 9096,
-    "store_was_price": 0,
+    "store_was_price": 2191,
     "in_stock": true,
     "free_shipping": true,
     "images": [

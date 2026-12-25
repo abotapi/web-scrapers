@@ -37,6 +37,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~commentsold-com-scraper/r
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max pages per shop or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip results already delivered by earl |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -57,18 +58,43 @@ Full details on the [scraper page](https://apify.com/abotapi/commentsold-com-scr
 | `recordType` | string |
 | `shopSlug` | string |
 | `shopUrl` | string |
-| `showId` | string |
-| `title` | string |
-| `status` | string |
-| `isLiveNow` | boolean |
-| `viewerCount` | integer |
-| `startedAt` | null |
-| `productCount` | integer |
-| `thumbnailUrl` | null |
+| `productId` | string |
+| `name` | string |
+| `slug` | string |
+| `brand` | string |
+| `sku` | string |
+| `brandSku` | null |
+| `badge` | string |
+| `taxCode` | string |
+| `description` | string |
+| `appDescription` | string |
+| `priceMin` | integer |
+| `priceMax` | integer |
+| `currency` | string |
+| `inStock` | boolean |
+| `totalStock` | integer |
+| `variantCount` | integer |
+| `variants` | list |
+| `imageUrl` | string |
+| `imageUrls` | list |
+| `videoUrl` | null |
+| `publishedAt` | string |
+| `isFreeGift` | boolean |
+| `detailCollections` | list |
+| `relatedProductIds` | list |
+| `sizingGuide` | null |
+| `subscriptionOptions` | list |
+| `dropshipProductId` | null |
+| `pdpDisplayOption` | null |
+| `featuredPopClip` | null |
+| `productType` | null |
+| `videoSource` | null |
+| `splitColor` | null |
+| `splitSize` | null |
+| `collectionKey` | string |
 | `url` | string |
 | `searchMode` | string |
-| `searchQuery` | null |
-| `scrapedAt` | string |
+| `searchQuery` | string |
 
 ---
 

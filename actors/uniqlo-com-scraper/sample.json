@@ -55,24 +55,16 @@
     ],
     "sizeCount": 4,
     "images": [
-      "https://image.uniqlo.com/example/19427.jpg"
+      "https://image.uniqlo.com/example/19427.jpg",
+      "https://image.uniqlo.com/example/42279.jpg"
     ],
     "mainImage": "https://image.uniqlo.com/example/51895.jpg",
-    "subImages": [],
-    "flags": [
-      {
-        "code": "Example code",
-        "name": "Example name",
-        "type": "product_flag",
-        "detail": null,
-        "startsAt": "2026-01-15T10:00:00Z",
-        "endsAt": "2026-01-15T10:00:00Z"
-      }
+    "subImages": [
+      "https://image.uniqlo.com/example/84785.jpg"
     ],
-    "flagCodes": [
-      "Example flag codes"
-    ],
-    "isNew": true,
+    "flags": [],
+    "flagCodes": [],
+    "isNew": false,
     "isNewColor": false
   }
 ]

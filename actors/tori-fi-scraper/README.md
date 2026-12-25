@@ -32,6 +32,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~tori-fi-scraper/run-sync-
 | `sortBy` | string | Sort by |
 | `minPrice` | integer | Minimum price (EUR) |
 | `maxPrice` | integer | Maximum price (EUR) |
+| `postedAfter` | string | Posted after |
+| `postedBefore` | string | Posted before |
 | `conditions` | array | Condition |
 | `sellerType` | string | Seller type |
 | `tradeType` | string | Listing type |
@@ -42,10 +44,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~tori-fi-scraper/run-sync-
 | `longitude` | number | Longitude |
 | `radiusMeters` | integer | Radius (meters) |
 | `urls` | array | Tori links |
+| `listingIds` | array | Listing IDs |
 | `fetchDetails` | boolean | Add listing details |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip listings returned by earlier runs |
 | `baselineDatasetId` | string | Start from an existing dataset (increm |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
@@ -81,9 +85,9 @@ Full details on the [scraper page](https://apify.com/abotapi/tori-fi-scraper?utm
 | `flags` | list |
 | `labels` | list |
 | `sellerType` | string |
-| `condition` | string |
+| `condition` | null |
 | `organisationName` | string |
-| `brand` | string |
+| `brand` | null |
 | `location` | string |
 | `postalCode` | string |
 | `postalName` | string |
@@ -97,7 +101,7 @@ Full details on the [scraper page](https://apify.com/abotapi/tori-fi-scraper?utm
 | `images` | list |
 | `categoryId` | integer |
 | `categoryPath` | list |
-| `attributes` | list |
+| `attributes` | null |
 | `isInactive` | boolean |
 | `buyNow` | boolean |
 | `sellerPaysShipping` | boolean |

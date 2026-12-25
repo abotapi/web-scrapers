@@ -1,15 +1,15 @@
 [
   {
-    "id": "gogdqx98bei",
-    "shortSku": "gogdqx90bei",
-    "model": "gogdqx05",
+    "id": "givjw274bck",
+    "shortSku": "givjw207bck",
+    "model": "givjw072",
     "name": "Example name",
     "title": "Example title",
-    "brand": "Example brand",
-    "color": "Beige",
-    "price": 448,
+    "brand": "GIVENCHY",
+    "color": "Black",
+    "price": 3148,
     "discountPrice": null,
-    "currentPrice": 885,
+    "currentPrice": 2685,
     "discountPercentage": null,
     "currency": "EUR",
     "onSale": false,
@@ -21,24 +21,24 @@
     "discountStartDate": null,
     "discountEndDate": null,
     "inStock": true,
-    "stockLevel": 76,
+    "stockLevel": 4,
     "replenishment": false,
     "exclusive": false,
     "sizes": [
       {
         "label": "Example label",
-        "sku": "gogdqx23beii14a397",
+        "sku": "givjw158bcki84a731",
         "inStock": true
       },
       {
         "label": "Example label",
-        "sku": "gogdqx37beiuza1a83",
+        "sku": "givjw843bckuza0a79",
         "inStock": true
       }
     ],
     "skus": [
-      "gogdqx63beija75a57",
-      "gogdqx81beie4a9a54"
+      "givjw941bckuza0a70",
+      "givjw096bckja12a50"
     ],
     "otherColors": [],
     "images": [
@@ -54,7 +54,7 @@
       "https://www.24s.com/example/29375.jpg",
       "https://www.24s.com/example/84243.jpg"
     ],
-    "originalPrice": 268,
+    "originalPrice": 2068,
     "discount": null,
     "sku": null,
     "country": "GB",

@@ -1,25 +1,25 @@
 [
   {
     "kind": "product",
-    "code": "93106824f",
+    "code": "37377307f",
     "title": "Example title",
     "name": "Example name",
     "url": "https://www.sportchek.ca/example/36179",
     "canonicalUrl": "https://www.sportchek.ca/example/36823",
-    "brand": "NIKE",
+    "brand": "SAUCONY",
     "brandUrl": "https://www.sportchek.ca/example/74752",
-    "rating": 3.33,
+    "rating": 3.54,
     "ratingsCount": 83,
-    "price": 50.65,
-    "wasPrice": 53.25,
-    "priceMax": 81.59,
+    "price": 88.87,
+    "wasPrice": 138.74,
+    "priceMax": 71.38,
     "isOnSale": true,
-    "discountPercent": 19.6,
+    "discountPercent": 86,
     "currency": "CAD",
     "shortDescription": "Example short description",
     "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
     "featureBullets": [
-      "Example feature bullets",
+      "Example feature bullets: mock text standing in for the real value. Same field and type, made-up content.",
       "Example feature bullets"
     ],
     "specifications": [
@@ -46,7 +46,7 @@
         "categoryId": "dc8252175"
       }
     ],
-    "categoryId": "dc7269660",
+    "categoryId": "dc8514905",
     "categoryName": "Example category name",
     "images": [
       "https://media-www.sportchek.ca/example/23484.jpg",
@@ -54,84 +54,60 @@
     ],
     "videoList": null,
     "badges": [
-      "SALE",
-      "CLEARANCE"
+      "TOPRATED"
     ],
     "colours": [
       {
         "colourId": "Example colour id",
         "colourName": "Example colour name",
         "colourSwatchImage": "https://media-www.sportchek.ca/example/93277.jpg",
-        "colourPrice": 49.79,
-        "colourWasPrice": null,
+        "colourPrice": 58.08,
+        "colourWasPrice": 87.49,
         "colourIsOnSale": true,
         "colourSaleEndDate": "Example colour sale end date",
-        "colourSalePercent": null,
+        "colourSalePercent": 12,
         "colourInStock": true,
         "skuCodes": [
-          "173115459",
-          "846938370"
+          "615844990",
+          "047776943"
         ],
         "images": [
           "https://media-www.sportchek.ca/example/23484.jpg",
           "https://media-www.sportchek.ca/example/35233.jpg"
         ],
         "badges": [
-          "SALE"
+          "SALE",
+          "TOPRATED"
         ],
         "promoMessage": "Example promo message",
         "pdpUrl": "https://www.sportchek.ca/example/75142"
-      },
-      {
-        "colourId": "Example colour id",
-        "colourName": "Example colour name",
-        "colourSwatchImage": "https://media-www.sportchek.ca/example/99997.jpg",
-        "colourPrice": 55.79,
-        "colourWasPrice": null,
-        "colourIsOnSale": true,
-        "colourSaleEndDate": "Example colour sale end date",
-        "colourSalePercent": null,
-        "colourInStock": true,
-        "skuCodes": [
-          "478784162",
-          "710052080"
-        ],
-        "images": [
-          "https://media-www.sportchek.ca/example/35233.jpg",
-          "https://media-www.sportchek.ca/example/9664.jpg"
-        ],
-        "badges": [
-          "SALE"
-        ],
-        "promoMessage": "Example promo message",
-        "pdpUrl": "https://www.sportchek.ca/example/19773"
       }
     ],
     "skuCodes": [
-      "385183027",
-      "373967902"
+      "032819059",
+      "111291730"
     ],
     "skus": [
       {
-        "code": "578914546",
+        "code": "455762531",
         "colourId": "Example colour id",
         "size": "30",
         "width": "Example width",
         "marketingColour": "Example marketing colour",
-        "styleCode": "948165362",
+        "styleCode": "357881265",
         "sellable": true,
         "isBopisOnly": false,
         "isEcommOnly": false,
-        "isUrgentLowStock": false,
+        "isUrgentLowStock": true,
         "variantStatus": "ACTIVE"
       },
       {
-        "code": "913342312",
+        "code": "837451252",
         "colourId": "Example colour id",
         "size": "58",
         "width": "Example width",
         "marketingColour": "Example marketing colour",
-        "styleCode": "624913505",
+        "styleCode": "069417774",
         "sellable": true,
         "isBopisOnly": false,
         "isEcommOnly": false,
@@ -140,23 +116,23 @@
       }
     ],
     "sizes": [
-      "0",
-      "3.7"
+      "2",
+      "6.3"
     ],
     "availableSizes": [
-      "3",
-      "3.3"
+      "1",
+      "4.8"
     ],
     "width": [
+      "Example width",
       "Example width"
     ],
     "marketingColour": [
-      "Example marketing colour",
       "Example marketing colour"
     ],
     "styleCode": [
-      "948165362",
-      "624913505"
+      "357881265",
+      "069417774"
     ],
     "gender": "Male",
     "options": [
@@ -164,14 +140,15 @@
         "descriptor": "SHOE_SIZE_US_CD",
         "label": "Example label",
         "values": [
-          "1",
-          "7.8"
+          "4",
+          "5.1"
         ]
       },
       {
         "descriptor": "SHOE_WIDTH_CD",
         "label": "Example label",
         "values": [
+          "Example values",
           "Example values"
         ]
       }

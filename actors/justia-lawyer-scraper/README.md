@@ -68,8 +68,32 @@ Full details on the [scraper page](https://apify.com/abotapi/justia-lawyer-scrap
 | `profileImage` | string |
 | `servingLocationText` | null |
 | `scrapedAt` | string |
-| `metadata` | object |
-| `sourceUrl` | string |
+| `jobTitle` | string |
+| `jobTitles` | list |
+| `yearsOfExperience` | integer |
+| `headerFacts` | list |
+| `primaryPhone` | string |
+| `emailContactUrl` | string |
+| `vcardUrl` | string |
+| `badges` | list |
+| `claimedProfile` | boolean |
+| `offersVideoConferencing` | boolean |
+| `connectPro` | boolean |
+| `liiPlatinum` | boolean |
+| `hasSocialMedia` | boolean |
+| `biography` | string |
+| `practiceAreas` | list |
+| `additionalPracticeAreas` | list |
+| `videoConferencing` | list |
+| `fees` | list |
+| `contingentFees` | boolean |
+| `jurisdictions` | list |
+| `languages` | list |
+| `experience` | list |
+| `education` | list |
+| `awards` | list |
+| `associations` | list |
+| `speakingEngagements` | null |
 
 ---
 

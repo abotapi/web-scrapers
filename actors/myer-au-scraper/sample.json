@@ -8,6 +8,7 @@
     "price": 657,
     "priceTo": 645,
     "listPrice": 553,
+    "listPriceTo": 385,
     "wasPrice": null,
     "savedAmount": null,
     "savingsPercent": null,
@@ -41,15 +42,14 @@
     "searchMode": "search",
     "source": "myer.com.au",
     "sourceUrl": "https://www.myer.com.au/example/75560",
+    "ean": "8395766617158",
+    "isServiceRedeemable": false,
+    "isServiceDepositRequired": false,
+    "colourOptions": [],
     "internalId": 40299688,
     "title": "Example title",
     "brandUrl": "Example brand url",
     "shortDescription": null,
-    "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content.",
-    "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
-    "isClearance": null,
-    "afterPayEligible": true,
-    "hummEligible": true,
-    "categoryUri": "Example category uri: mock text standing in for the real value. Same field and type, made-up content."
+    "longDescription": "Example long description: mock text standing in for the real value. Same field and type, made-up content."
   }
 ]

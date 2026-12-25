@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~woolworths-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["milk"], "sortBy": "relevance", "minRating": "0", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "queries": ["milk"], "catalogPostcodes": ["3000"], "sortBy": "relevance", "minRating": "0", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -28,6 +28,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~woolworths-au-scraper/run
 | `queries` | array | Search keywords |
 | `specialsCategory` | string | Specials & offers category |
 | `urls` | array | Woolworths Australia URLs / product co |
+| `catalogPostcodes` | array | Catalogue postcodes |
+| `catalogCategoryIds` | array | Catalogue categories (optional) |
+| `catalogIncludeDetails` | boolean | Catalogue item details |
 | `sortBy` | string | Sort by |
 | `minRating` | string | Minimum average rating |
 | `specialsOnly` | boolean | Only products on special |
@@ -59,46 +62,31 @@ Full details on the [scraper page](https://apify.com/abotapi/woolworths-au-scrap
 
 | Field | Type |
 | --- | --- |
+| `recordType` | string |
+| `catalogItemId` | string |
 | `stockcode` | string |
-| `name` | string |
-| `displayName` | string |
-| `title` | string |
-| `brand` | string |
 | `url` | string |
-| `price` | float |
-| `isOnSpecial` | boolean |
-| `isHalfPrice` | boolean |
-| `isEdrSpecial` | boolean |
-| `cupPrice` | float |
-| `cupMeasure` | string |
-| `cupString` | string |
-| `packageSize` | string |
-| `unit` | string |
-| `currency` | string |
-| `barcode` | string |
-| `gtinFormat` | integer |
-| `isAvailable` | boolean |
-| `isInStock` | boolean |
-| `isNew` | boolean |
-| `isOnlineOnly` | boolean |
-| `ageRestricted` | boolean |
-| `isTobacco` | boolean |
-| `departments` | list |
-| `departmentIds` | list |
-| `departmentNames` | list |
-| `productLimit` | integer |
-| `isMarketProduct` | boolean |
-| `variety` | string |
-| `sponsored` | boolean |
-| `image` | string |
-| `thumbnailImage` | string |
-| `description` | string |
+| `name` | string |
+| `price` | integer |
+| `priceUnit` | string |
+| `promoKind` | string |
 | `promoLabel` | string |
-| `inStorePrice` | float |
-| `inStoreIsOnSpecial` | boolean |
-| `inStoreCupPrice` | float |
-| `inStoreCupString` | string |
-| `richDescription` | string |
+| `wasPrice` | integer |
+| `savingsAmount` | integer |
+| `imageUrl` | string |
+| `catalogueUrl` | string |
+| `saleId` | string |
+| `saleName` | string |
+| `state` | string |
+| `validFrom` | string |
+| `validTo` | string |
+| `publishedAt` | string |
+| `catalogPdfUrl` | string |
+| `detailFetched` | boolean |
+| `changeType` | string |
+| `changedFields` | list |
+| `firstSeenAt` | string |
+| `lastSeenAt` | string |
 
 ---
 

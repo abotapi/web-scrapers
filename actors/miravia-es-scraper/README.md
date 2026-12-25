@@ -60,11 +60,11 @@ Full details on the [scraper page](https://apify.com/abotapi/miravia-es-scraper?
 | `brandId` | string |
 | `price` | float |
 | `priceText` | string |
-| `originalPrice` | float |
+| `originalPrice` | null |
 | `originalPriceText` | string |
-| `onSale` | boolean |
-| `discountPercent` | integer |
-| `discountTag` | string |
+| `onSale` | null |
+| `discountPercent` | null |
+| `discountTag` | null |
 | `currency` | string |
 | `imageUrl` | string |
 | `sellerId` | string |
@@ -72,8 +72,8 @@ Full details on the [scraper page](https://apify.com/abotapi/miravia-es-scraper?
 | `officialStore` | boolean |
 | `rating` | integer |
 | `reviewCount` | null |
-| `soldCount` | null |
-| `soldText` | null |
+| `soldCount` | integer |
+| `soldText` | string |
 | `inStock` | boolean |
 | `isSponsored` | boolean |
 | `promotionTags` | list |

@@ -1,10 +1,10 @@
 [
   {
     "type": "product",
-    "id": "8899484180688060",
+    "id": "0966460236873111",
     "url": "https://www.aliexpress.com/example/85372",
     "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
-    "productId": "7575086405488115",
+    "productId": "7998893962000306",
     "productUrl": "https://www.aliexpress.com/example/19356",
     "sourceUrl": "https://www.aliexpress.com/example/51203",
     "seedType": "query",
@@ -12,10 +12,11 @@
     "shippingCountry": "US",
     "currency": "USD",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 2.77,
+    "price": 4.31,
     "discountPercentage": 70,
+    "rating": 3,
     "totalSold": "Example total sold",
-    "totalSoldCount": 1,
+    "totalSoldCount": 64,
     "imageUrl": "https://ae-pic-a1.aliexpress-media.com/example/19631.jpg",
     "additionalImages": [
       "https://ae-pic-a1.aliexpress-media.com/example/92203.jpg",
@@ -23,10 +24,11 @@
     ],
     "scrapedAt": "2026-01-15T10:00:00Z",
     "productType": "natural",
-    "currentPrice": 3.22,
+    "currentPrice": 5.02,
     "discountPct": 15,
+    "ratingScore": 6,
     "itemSold": "Example item sold",
-    "itemSoldCount": 8,
+    "itemSoldCount": 35,
     "isSponsored": false,
     "sellingPoints": [
       "Example selling points",
@@ -38,6 +40,9 @@
       "https://ae-pic-a1.aliexpress-media.com/example/81531.jpg"
     ],
     "categoryId": "76",
+    "reviewsSummary": {
+      "averageRating": 1
+    },
     "legacy": {
       "image": {
         "imgUrl": "https://ae-pic-a1.aliexpress-media.com/example/52662.jpg",
@@ -45,13 +50,17 @@
         "imgHeight": 914
       },
       "itemType": "productv5",
-      "productId": "7575086405488115",
+      "productId": "7998893962000306",
       "title": {
         "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content.",
         "seoTitle": "Example seo title: mock text standing in for the real value. Same field and type, made-up content."
       },
+      "evaluation": {
+        "starRating": 6,
+        "starUrl": "https://ae-pic-a1.aliexpress-media.com/example/48784"
+      },
       "prices": {
-        "salePrice": 3.25,
+        "salePrice": 5.07,
         "currencyCode": "USD"
       },
       "trade": {
@@ -60,14 +69,15 @@
     },
     "raw": {
       "serp": {
-        "itemId": "5438362470677774",
+        "itemId": "6279528898422394",
         "productUrl": "https://www.aliexpress.com/example/19356",
         "productName": "Example product name: mock text standing in for the real value. Same field and type, made-up content.",
-        "currentPrice": 3.22,
+        "currentPrice": 5.02,
         "discountPct": 15,
         "currency": "USD",
+        "ratingScore": 6,
         "itemSold": "Example item sold",
-        "itemSoldCount": 8,
+        "itemSoldCount": 35,
         "primaryImage": "https://ae-pic-a1.aliexpress-media.com/example/36153.jpg",
         "imageGallery": [
           "https://ae-pic-a1.aliexpress-media.com/example/37615.jpg",
@@ -77,13 +87,13 @@
         "productType": "natural",
         "categoryId": "76",
         "raw": {
-          "redirectedId": "2838126265162151",
+          "redirectedId": "4835274999203899",
           "itemType": "productv5",
           "productType": "natural",
           "nativeCardType": "nt_srp_cell_g",
           "itemCardType": "itemcard_new",
           "transitionaryExpFrame": false,
-          "productId": "7575086405488115",
+          "productId": "7998893962000306",
           "lunchTime": "2026-01-15T10:00:00Z",
           "image": {
             "imgUrl": "Example img url: mock text standing in for the real value. Same field and type, made-up content.",
@@ -97,7 +107,7 @@
             "shortTitle": false
           },
           "prices": {
-            "skuId": "92104210469059729",
+            "skuId": "81917134243873129",
             "pricesStyle": "default",
             "builderType": "skuCoupon",
             "currencySymbol": "Example currency symbol",
@@ -106,7 +116,7 @@
               "discount": 70,
               "priceType": "sale_price",
               "currencyCode": "USD",
-              "minPrice": 2.44,
+              "minPrice": 3.8,
               "formattedPrice": "Example formatted price",
               "cent": 508,
               "priceFormatMap": {
@@ -148,11 +158,18 @@
               ]
             }
           ],
+          "evaluation": {
+            "starRating": 6,
+            "starUrl": "https://ae-pic-a1.aliexpress-media.com/example/48784",
+            "starWidth": 51,
+            "starHeight": 97,
+            "evalNumber": "37"
+          },
           "trade": {
             "tradeDesc": "Example trade desc",
             "dressType": [],
             "tradeFuzzy": [],
-            "realTradeCount": "7",
+            "realTradeCount": "55",
             "hotSales": false
           },
           "images": [
@@ -179,13 +196,17 @@
             "imgHeight": 914
           },
           "itemType": "productv5",
-          "productId": "7575086405488115",
+          "productId": "7998893962000306",
           "title": {
             "displayTitle": "Example display title: mock text standing in for the real value. Same field and type, made-up content.",
             "seoTitle": "Example seo title: mock text standing in for the real value. Same field and type, made-up content."
           },
+          "evaluation": {
+            "starRating": 6,
+            "starUrl": "https://ae-pic-a1.aliexpress-media.com/example/48784"
+          },
           "prices": {
-            "salePrice": 3.25,
+            "salePrice": 5.07,
             "currencyCode": "USD"
           },
           "trade": {

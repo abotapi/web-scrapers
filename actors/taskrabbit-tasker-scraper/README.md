@@ -37,6 +37,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~taskrabbit-tasker-scraper
 | `scrapeServiceInfo` | boolean | Also return service info (FAQ answers) |
 | `maxTaskersPerPage` | integer | Max taskers per city page |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -69,7 +75,7 @@ Full details on the [scraper page](https://apify.com/abotapi/taskrabbit-tasker-s
 | `slug` | string |
 | `url` | string |
 | `metroName` | string |
-| `hoursWorked` | float |
+| `hoursWorked` | integer |
 | `positiveRating` | string |
 | `onDuty` | boolean |
 | `taskCountProfile` | integer |

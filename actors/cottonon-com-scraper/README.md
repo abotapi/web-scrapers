@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cottonon-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "urls", "urls": ["https://cottonon.com/AU/co/women/womens-clothing/womens-tops/", "https://cottonon.com/AU/kids/kids-boys-1-8/boys-1-8-clothing/", "https://cottonon.com/AU/typo/typo-shop-all/", "https://cottonon.com/AU/factorie/f-shop-all/", "https://cottonon.com/AU/co/co-sale/", "https://cottonon.com/AU/co/co-gifts/", "https://cottonon.com/AU/hold-me-cami/2060406-02.html"], "searchTerms": ["denim shorts"], "market": "AU", "sort": "relevance", "maxReviews": 10, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "urls", "urls": ["https://cottonon.com/AU/co/women/womens-clothing/womens-tops/", "https://cottonon.com/AU/kids/kids-boys-1-8/boys-1-8-clothing/", "https://cottonon.com/AU/typo/typo-shop-all/", "https://cottonon.com/AU/factorie/f-shop-all/", "https://cottonon.com/AU/co/co-sale/", "https://cottonon.com/AU/co/co-gifts/", "https://cottonon.com/AU/hold-me-cami/2060406-02.html", "https://cottonon.com/AU/show-variation/?pid=6338872-01&originalPid=6338872-01", "https://cottonon.com/AU/search/?q=denim+shorts", "https://cottonon.com/AU/co/women/womens-clothing/womens-tops/?start=60&sz=60&srule=price_low_to_high", "https://cottonon.com/AU/typo/typo-shop-all/?start=24", "https://cottonon.com/NZ/co/women/womens-clothing/womens-tops/", "https://cottonon.com/SG/co/women/womens-clothing/womens-tops/", "https://cottonon.com/AU/search/?q=denim+shorts&start=60&srule=price_low_to_high", "https://cottonon.com/AU/co/women/", "https://cottonon.com/AU/supre/"], "searchTerms": ["denim shorts"], "market": "AU", "sort": "relevance", "maxReviews": 10, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -34,6 +34,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cottonon-com-scraper/run-
 | `maxReviews` | integer | Max reviews per product |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -62,6 +63,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cottonon-com-scrape
 | `price` | float |
 | `wasPrice` | null |
 | `discountPercent` | null |
+| `discountPercentage` | null |
 | `currency` | string |
 | `categories` | list |
 | `categoryPath` | list |
@@ -90,7 +92,6 @@ Full details on the [scraper page](https://apify.com/abotapi/cottonon-com-scrape
 | `reviewsCount` | integer |
 | `reviewsRecommended` | null |
 | `ratingDistribution` | list |
-| `reviews` | list |
 
 ---
 

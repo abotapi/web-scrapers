@@ -36,6 +36,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fonbet-ru-scraper/run-syn
 | `fetchDetails` | boolean | Fetch full market detail |
 | `includeResults` | boolean | Final scores of past games |
 | `resultsDaysBack` | integer | Results days back |
+| `includeSettlement` | boolean | Settle bets from the final score |
 | `maxPages` | integer | Max pages per run |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |

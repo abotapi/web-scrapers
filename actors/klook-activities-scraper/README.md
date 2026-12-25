@@ -76,14 +76,14 @@ Full details on the [scraper page](https://apify.com/abotapi/klook-activities-sc
 | `price` | float |
 | `currency` | string |
 | `marketPrice` | float |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `location` | string |
 | `cityId` | null |
 | `category` | string |
 | `imageUrls` | list |
 | `promotions` | list |
-| `booked` | string |
+| `booked` | null |
 | `description` | string |
 | `country` | string |
 | `address` | string |
@@ -99,7 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/klook-activities-sc
 | `country_name` | string |
 | `image_url` | string |
 | `review_count` | integer |
-| `booked_count` | integer |
+| `booked_count` | null |
 | `scraped_at` | string |
 | `changeType` | string |
 

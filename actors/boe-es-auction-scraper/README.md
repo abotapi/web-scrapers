@@ -1,8 +1,8 @@
-# Spain Property & Judicial Auctions Scraper
+# BOE Spain Auction Scraper
 
 Scrape Spain's official BOE auction portal: judicial and public auction listings with expediente, dates, claim amounts, valuations, minimum bids, deposits, authority contact, property lots and documents. Monitoring (NEW, UPDATED, EXPIRED), incremental runs, resume, MCP export.
 
-**[Open Spain Property & Judicial Auctions Scraper on Apify](https://apify.com/abotapi/boe-es-auction-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open BOE Spain Auction Scraper on Apify](https://apify.com/abotapi/boe-es-auction-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 

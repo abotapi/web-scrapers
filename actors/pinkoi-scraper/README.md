@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pinkoi-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["tote"], "language": "tw", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["tote"], "language": "tw", "maxReviews": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -30,6 +30,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pinkoi-scraper/run-sync-g
 | `category` | string | Category |
 | `subcategory` | string | Subcategory |
 | `shops` | array | Shops |
+| `shopIds` | array | Shop ids (alias of Shops) |
 | `locations` | array | Shop locations |
 | `characteristics` | array | Product characteristics |
 | `freeShippingTo` | string | Free shipping to |
@@ -37,13 +38,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pinkoi-scraper/run-sync-g
 | `maxPrice` | number | Maximum price |
 | `minRating` | number | Minimum rating |
 | `onSaleOnly` | boolean | On sale only |
+| `includeSponsored` | boolean | Include sponsored products |
 | `urls` | array | Links to read |
 | `fetchDetails` | boolean | Add price range and shop-currency pric |
+| `includeReviews` | boolean | Add product reviews |
+| `maxReviews` | integer | Max reviews per product |
 | `includeFacets` | boolean | Add category counts to every row |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -66,6 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pinkoi-scraper?utm_
 | `product_id` | string |
 | `url` | string |
 | `title` | string |
+| `name` | string |
 | `short_description` | string |
 | `shop_id` | string |
 | `shop_name` | string |
@@ -101,7 +107,6 @@ Full details on the [scraper page](https://apify.com/abotapi/pinkoi-scraper?utm_
 | `feature_badges` | list |
 | `promo_badges` | list |
 | `promo_badge` | object |
-| `status_badges` | list |
 
 ---
 

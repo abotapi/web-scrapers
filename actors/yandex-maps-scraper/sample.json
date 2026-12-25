@@ -1,7 +1,7 @@
 [
   {
     "source": "yandex_maps",
-    "id": "884280957701",
+    "id": "45616563119",
     "title": "Example title",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "searchString": "restaurants",
@@ -11,57 +11,19 @@
     "addressParts": {
       "country": "Example country",
       "locality": "Example locality",
-      "street": "Example street",
-      "house": "330"
+      "street": "Example street"
     },
     "country": "Example country",
     "categoryName": "Example category name",
     "categories": [
-      "Restaurant",
-      "Example categories"
+      "Restaurant"
     ],
     "phone": "+1 555 0100",
     "phones": [
       "+1 555 0100"
     ],
-    "website": "https://www.noburestaurants.com/example/63926",
-    "totalScore": 3.85,
-    "reviewsCount": 4,
-    "photosCount": 1,
-    "photoUrls": [
-      "https://avatars.mds.yandex.net/example/77263.jpg",
-      "https://avatars.mds.yandex.net/example/80214.jpg"
-    ],
-    "logoUrl": "https://avatars.mds.yandex.net/example/34583.jpg",
+    "website": "http://artesanorestaurant.com/example/63926",
     "seoname": "Example seoname",
-    "reviews": [
-      {
-        "authorName": "Example author name",
-        "authorLevel": "Example author level",
-        "rating": 6,
-        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
-        "date": "2026-01-15T10:00:00Z",
-        "reviewId": "9k44zzf8mgwtbb4rnj5fmh0ddrnr4zws",
-        "authorId": "id47890325",
-        "authorAvatarUrl": "https://avatars.mds.yandex.net/example/16430.jpg",
-        "authorProfileUrl": "https://yandex.com/example/45784",
-        "textLanguage": "ru",
-        "likeCount": 1,
-        "dislikeCount": 8,
-        "isPinned": false,
-        "textLanguageName": "Example text language name",
-        "textTranslations": [
-          {
-            "language": "en",
-            "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
-          },
-          {
-            "language": "tr",
-            "text": "Example text: mock text standing in for the real value. Same field and type, made-up content."
-          }
-        ]
-      }
-    ],
     "location": {
       "lat": 30.94,
       "lng": -54.03
@@ -74,30 +36,17 @@
     "region": "new-york",
     "city": "Example city",
     "street": "Example street",
-    "house": "330",
     "timezoneOffset": -13942,
     "latitude": 41.53,
     "longitude": -80.67,
     "isOpenNow": true,
     "isVerifiedOwner": false,
-    "socialLinks": [
-      {
-        "type": "facebook",
-        "url": "http://facebook.com/example/89731",
-        "readableHref": "Example readable href"
-      },
-      {
-        "type": "instagram",
-        "url": "http://instagram.com/example/7906",
-        "readableHref": "Example readable href"
-      }
-    ],
     "nearbyMetro": [
       {
-        "id": "stop__new_york-mta-nyc-subway413n",
+        "id": "stop__new_york-mta-nyc-subwaya84s",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 86.62,
+        "distanceValue": 221.31,
         "type": "metro",
         "coordinates": [
           -71.79,
@@ -106,10 +55,10 @@
         "lineColor": "Example line color"
       },
       {
-        "id": "stop__new_york-mta-nyc-subway750s",
+        "id": "stop__new_york-mta-nyc-subwaya90n",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 70.05,
+        "distanceValue": 178.97,
         "type": "metro",
         "coordinates": [
           -90.29,
@@ -123,7 +72,7 @@
         "id": "id17048496",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 175.48,
+        "distanceValue": 74.04,
         "type": "common",
         "coordinates": [
           -71.79,
@@ -134,102 +83,10 @@
         "id": "id69664006",
         "name": "Example name",
         "distance": "Example distance",
-        "distanceValue": 339.15,
+        "distanceValue": 82.75,
         "type": "common",
         "coordinates": [
           -90.29,
-          34.2
-        ]
-      }
-    ]
-  },
-  {
-    "source": "yandex_maps",
-    "id": "85733729566",
-    "title": "Example title",
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "searchString": "restaurants",
-    "rank": 5,
-    "url": "https://yandex.com/example/68292",
-    "address": "Example address",
-    "addressParts": {
-      "country": "Example country",
-      "locality": "Example locality"
-    },
-    "country": "Example country",
-    "categoryName": "Example category name",
-    "categories": [
-      "Restaurant"
-    ],
-    "phone": "+1 555 0100",
-    "phones": [
-      "+1 555 0100"
-    ],
-    "website": "http://max-ny.com/example/20085",
-    "seoname": "Example seoname",
-    "reviews": [],
-    "location": {
-      "lat": 40.72,
-      "lng": -85.85
-    },
-    "description": "Example description",
-    "shortTitle": "Example short title",
-    "status": "open",
-    "geoId": 246,
-    "regionId": 482,
-    "region": "new-york",
-    "city": "Example city",
-    "timezoneOffset": -31044,
-    "latitude": 41.94,
-    "longitude": -67.35,
-    "isOpenNow": true,
-    "isVerifiedOwner": false,
-    "nearbyMetro": [
-      {
-        "id": "stop__new_york-mta-nyc-subway548n",
-        "name": "Example name",
-        "distance": "Example distance",
-        "distanceValue": 257.92,
-        "type": "metro",
-        "coordinates": [
-          -85.11,
-          38.68
-        ],
-        "lineColor": "Example line color"
-      },
-      {
-        "id": "stop__new_york-mta-nyc-subway577s",
-        "name": "Example name",
-        "distance": "Example distance",
-        "distanceValue": 223.12,
-        "type": "metro",
-        "coordinates": [
-          -70.31,
-          34.2
-        ],
-        "lineColor": "Example line color"
-      }
-    ],
-    "nearbyStops": [
-      {
-        "id": "id92724638",
-        "name": "Example name",
-        "distance": "Example distance",
-        "distanceValue": 136.54,
-        "type": "common",
-        "coordinates": [
-          -85.11,
-          38.68
-        ]
-      },
-      {
-        "id": "id74699751",
-        "name": "Example name",
-        "distance": "Example distance",
-        "distanceValue": 242.11,
-        "type": "common",
-        "coordinates": [
-          -70.31,
           34.2
         ]
       }
@@ -243,23 +100,23 @@
     "bounds": [
       [
         -62.17,
-        50.49
+        42.75
       ],
       [
-        -91.76,
-        28.51
+        -77.7,
+        49.27
       ]
     ],
     "workingHoursText": "Example working hours text: mock text standing in for the real value. Same field and type, made-up content.",
-    "businessId": "57477453633",
+    "businessId": "72985375165",
     "searchQuery": "restaurants",
     "categoryIds": [
-      "233085428"
+      "924149825"
     ],
     "phonesDetailed": [
       {
-        "number": "+7 884 691 4178",
-        "dialable": "+36884137277",
+        "number": "+2 087 622 3381",
+        "dialable": "+65772943234",
         "type": "phone"
       }
     ],
@@ -271,6 +128,128 @@
       {
         "day": "Example day",
         "hours": "Example hours"
+      }
+    ]
+  },
+  {
+    "source": "yandex_maps",
+    "id": "564165361558",
+    "title": "Example title",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "searchString": "restaurants",
+    "rank": 5,
+    "url": "https://yandex.com/example/68292",
+    "address": "Example address",
+    "addressParts": {
+      "country": "Example country",
+      "locality": "Example locality",
+      "street": "Example street",
+      "house": "948"
+    },
+    "country": "Example country",
+    "categoryName": "Example category name",
+    "categories": [
+      "Restaurant",
+      "Example categories"
+    ],
+    "phone": "+1 555 0100",
+    "phones": [
+      "+1 555 0100"
+    ],
+    "website": "https://www.noburestaurants.com/example/20085",
+    "totalScore": 4.63,
+    "reviewsCount": 3,
+    "photosCount": 9,
+    "photoUrls": [
+      "https://avatars.mds.yandex.net/example/48163.jpg",
+      "https://avatars.mds.yandex.net/example/9639.jpg"
+    ],
+    "logoUrl": "https://avatars.mds.yandex.net/example/80529.jpg",
+    "seoname": "Example seoname",
+    "location": {
+      "lat": 40.71,
+      "lng": -85.85
+    },
+    "description": "Example description",
+    "shortTitle": "Example short title",
+    "status": "open",
+    "geoId": 246,
+    "regionId": 482,
+    "region": "new-york",
+    "city": "Example city",
+    "street": "Example street",
+    "house": "948",
+    "timezoneOffset": -31044,
+    "latitude": 41.93,
+    "longitude": -67.35,
+    "isOpenNow": true,
+    "isVerifiedOwner": false,
+    "socialLinks": [
+      {
+        "type": "facebook",
+        "url": "http://facebook.com/example/68292",
+        "readableHref": "Example readable href"
+      },
+      {
+        "type": "instagram",
+        "url": "http://instagram.com/example/45900",
+        "readableHref": "Example readable href"
+      }
+    ],
+    "nearbyMetro": [
+      {
+        "id": "stop__new_york-mta-nyc-subway042n",
+        "name": "Example name",
+        "distance": "Example distance",
+        "distanceValue": 94.9,
+        "type": "metro",
+        "coordinates": [
+          -85.11,
+          38.67
+        ],
+        "lineColor": "Example line color"
+      },
+      {
+        "id": "stop__new_york-mta-nyc-subway467s",
+        "name": "Example name",
+        "distance": "Example distance",
+        "distanceValue": 82.1,
+        "type": "metro",
+        "coordinates": [
+          -70.31,
+          34.2
+        ],
+        "lineColor": "Example line color"
+      }
+    ],
+    "nearbyStops": [
+      {
+        "id": "id92724638",
+        "name": "Example name",
+        "distance": "Example distance",
+        "distanceValue": 192.27,
+        "type": "common",
+        "coordinates": [
+          -85.11,
+          38.67
+        ]
+      },
+      {
+        "id": "id74699751",
+        "name": "Example name",
+        "distance": "Example distance",
+        "distanceValue": 397.5,
+        "type": "common",
+        "coordinates": [
+          -70.31,
+          34.2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "yandex",
+        "name": "Example name"
       }
     ]
   }

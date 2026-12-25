@@ -1,24 +1,24 @@
 [
   {
-    "id": "70162798",
+    "id": "55193890",
     "listingUrl": "https://www.realestate.co.nz/example/96179",
-    "listingNo": "mtw38811",
+    "listingNo": "ell33746",
     "address": {
       "full": "Example full",
       "displayAddress": "Example display address",
-      "streetNumber": "80",
+      "streetNumber": "18",
       "streetName": "Example street name",
       "suburb": "Example suburb",
       "district": "Example district",
       "region": "Auckland",
-      "postcode": "7662",
+      "postcode": "1277",
       "country": "Example country",
       "countryCode": "NZ"
     },
     "price": {
       "display": "Example display",
       "currency": "NZD",
-      "priceType": "deadline_sale",
+      "priceType": "auction",
       "priceCode": 3
     },
     "features": {
@@ -26,7 +26,7 @@
       "bathrooms": 5,
       "totalBathrooms": 5,
       "ensuiteBathrooms": 0,
-      "garages": 1,
+      "garages": 0,
       "carparks": 0,
       "livingAreas": 0,
       "landSizeInSqm": 887,
@@ -34,10 +34,10 @@
         "value": 820,
         "unit": "sqm"
       },
-      "floorAreaInSqm": 95,
+      "floorAreaInSqm": 185,
       "landAreaUnit": "SQM",
       "floorAreaUnit": "sqm",
-      "parking": 3,
+      "parking": 0,
       "storeys": 0,
       "hasPool": false
     },
@@ -62,15 +62,9 @@
         "order": 6
       }
     ],
-    "floorPlans": [
-      {
-        "url": "https://mediaserver.realestate.co.nz/example/86841",
-        "type": "floorplan"
-      }
-    ],
     "agents": [
       {
-        "id": "1388490",
+        "id": "9252",
         "firstName": "Example first name",
         "lastName": "Example last name",
         "name": "Example name",
@@ -79,17 +73,6 @@
         "slug": "Example slug",
         "listingCount": 5,
         "imageUrl": "https://images.realestate.co.nz/example/50872.jpg"
-      },
-      {
-        "id": "8046397",
-        "firstName": "Example first name",
-        "lastName": "Example last name",
-        "name": "Example name",
-        "phone": "+1 555 0100",
-        "email": "user23@example.com",
-        "slug": "Example slug",
-        "listingCount": 4,
-        "imageUrl": "https://images.realestate.co.nz/example/12824.jpg"
       }
     ],
     "office": {
@@ -117,9 +100,19 @@
       }
     ],
     "location": {
-      "lat": -31.04,
-      "lon": 134.66
+      "lat": -31.09,
+      "lon": 134.68
     },
+    "openHomes": [
+      {
+        "startTime": "2026-01-15T10:00:00Z",
+        "endTime": "2026-01-15T10:00:00Z"
+      },
+      {
+        "startTime": "2026-01-15T10:00:00Z",
+        "endTime": "2026-01-15T10:00:00Z"
+      }
+    ],
     "schools": [
       {
         "name": "Example name",
@@ -136,6 +129,8 @@
         "distance": "Example distance"
       }
     ],
+    "auctionDate": "2026-01-15T10:00:00Z",
+    "auctionLocation": "Example auction location: mock text standing in for the real value. Same field and type, made-up content.",
     "publishedDate": "2026-01-15T10:00:00Z",
     "createdDate": "2026-01-15T10:00:00Z",
     "isFeatured": false,

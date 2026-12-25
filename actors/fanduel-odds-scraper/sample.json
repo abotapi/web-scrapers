@@ -1,43 +1,43 @@
 [
   {
     "id": "Example id",
-    "marketId": "637.035418558",
+    "marketId": "047.064132237",
     "kind": "prop",
-    "marketType": "player_x_9st_quarter_alt_rushing_yards",
+    "marketType": "Example market type",
     "marketName": "Example market name",
     "marketStatus": "OPEN",
-    "numberOfRunners": 6,
+    "numberOfRunners": 87,
     "numberOfWinners": 6,
     "bettingType": "ODDS",
     "eventTypeId": 2546,
-    "sport": "Example sport",
-    "competition": "NFL",
-    "eventId": "53170283",
+    "sport": "Basketball",
+    "competition": "NBA",
+    "eventId": "70039534",
     "matchup": "Example matchup",
     "kickoffTime": "2026-01-15T10:00:00Z",
     "inplay": false,
     "selections": [
       {
-        "name": null,
-        "selectionId": 13681444,
+        "name": "Example name",
+        "selectionId": 4681444,
         "handicap": 0,
         "status": "ACTIVE",
         "side": null,
         "odds": {
-          "decimal": 1.52,
-          "fractional": "80/78",
+          "decimal": 1.96,
+          "fractional": "563/070",
           "american": -842
         }
       },
       {
-        "name": null,
+        "name": "Example name",
         "selectionId": 78292994,
         "handicap": 0,
         "status": "ACTIVE",
         "side": null,
         "odds": {
-          "decimal": 1.97,
-          "fractional": "023/219",
+          "decimal": 2.45,
+          "fractional": "008/672",
           "american": -564
         }
       }

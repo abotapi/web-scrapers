@@ -1,14 +1,14 @@
 [
   {
-    "id": "05892936",
-    "sku": "380311",
+    "id": "70801386",
+    "sku": "130082",
     "url": "https://www.currys.co.uk/example/51610",
     "title": "Example title",
-    "brand": "JVC",
-    "price": 217.59,
-    "wasPrice": null,
-    "discount": null,
-    "discountPercent": null,
+    "brand": "HISENSE",
+    "price": 878,
+    "wasPrice": 823,
+    "discount": 77,
+    "discountPercent": 91,
     "currency": "GBP",
     "availabilityStatus": "InStock",
     "searchUrl": "https://www.currys.co.uk/example/1630",
@@ -17,9 +17,9 @@
       "Example categories",
       "Televisions"
     ],
-    "ean": "2666015728512",
-    "rating": 5.25,
-    "reviewCount": 46,
+    "ean": "1654795744818",
+    "rating": 5.86,
+    "reviewCount": 856,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "images": [
       "https://media.currys.biz/example/93410.jpg",
@@ -40,13 +40,13 @@
     "priceValidUntil": "2026-01-15",
     "carePlans": [
       {
-        "id": "03140",
+        "id": "50189",
         "name": "Example name",
-        "price": 1.92,
+        "price": 4.48,
         "currency": "GBP"
       },
       {
-        "id": "40917",
+        "id": "28429",
         "name": "Example name",
         "price": 85,
         "currency": "GBP"
@@ -55,14 +55,14 @@
     "financeOptions": [
       {
         "frequency": "monthly",
-        "amount": 5.5,
+        "amount": 10.34,
         "apr": 30.8,
         "installments": 75,
         "currency": "GBP"
       },
       {
         "frequency": "Example frequency",
-        "amount": 217.59,
+        "amount": 218,
         "apr": 0,
         "installments": 1,
         "currency": "GBP"

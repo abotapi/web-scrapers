@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~saramin-jobs-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["python"], "sortBy": "relation", "location": "any", "experience": "any", "education": "any", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "searchTerms": ["python"], "sortBy": "relation", "location": "any", "experience": "any", "education": "any", "maxPages": 1, "maxItems": 10, "maxResults": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -26,8 +26,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~saramin-jobs-scraper/run-
 | --- | --- | --- |
 | `mode` * | string | What do you want to scrape |
 | `searchTerms` | array | Search keywords |
+| `query` | string | Keyword (single, alias of Search keywo |
 | `sortBy` | string | Sort by |
 | `location` | string | Work area |
+| `locationNames` | array | Work areas by name |
 | `experience` | string | Experience level |
 | `education` | string | Education level |
 | `jobTypes` | array | Employment types |
@@ -38,9 +40,18 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~saramin-jobs-scraper/run-
 | `fetchCompanyProfile` | boolean | Add company profile |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
+| `maxResults` | integer | Max results (alias of Max items) |
 | `proxy` | object | Proxy |
+| `proxyConfiguration` | object | Proxy configuration (alias of Proxy) |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered by earlier runs |
 | `baselineDatasetId` | string | Start from an existing dataset (increm |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

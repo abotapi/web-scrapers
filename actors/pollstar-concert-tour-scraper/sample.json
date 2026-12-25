@@ -1,8 +1,8 @@
 [
   {
     "kind": "event",
-    "recordId": "2171043",
-    "eventId": "9472013",
+    "recordId": "1778070",
+    "eventId": "8016179",
     "url": "https://www.pollstar.com/example/55319",
     "title": "Example title",
     "playDate": "2026-01-15T10:00:00Z",
@@ -11,42 +11,42 @@
     "hasBoxOfficeReport": false,
     "announcedHoursAgo": 89283,
     "note": null,
-    "venueId": "844917",
+    "venueId": "773552240",
     "venueName": "Example venue name",
     "venueUrl": "https://www.pollstar.com/example/58148",
     "venueTypes": [
-      "Casino"
+      "Example venue types"
     ],
-    "venueMarket": "Example venue market",
+    "venueMarket": null,
     "venueStreet": "Example venue street",
     "venueCity": "Example venue city",
     "venueState": "NV",
     "venueStateName": "Example venue state name",
-    "venuePostalCode": "03029",
+    "venuePostalCode": "76090",
     "venueCountry": "Example venue country",
-    "venueLatitude": 33.95,
-    "venueLongitude": -105.95,
-    "venuePhone": "+1 555 0100",
+    "venueLatitude": 33.93,
+    "venueLongitude": -105.96,
+    "venuePhone": null,
     "venueEmail": null,
-    "venueWebsite": "Example venue website: mock text standing in for the real value. Same field and type, made-up content.",
+    "venueWebsite": "Example venue website",
     "headlineArtist": "Example headline artist",
-    "headlineArtistId": "06786",
+    "headlineArtistId": "082944",
     "headlineArtistUrl": "https://www.pollstar.com/example/91374",
-    "headlineArtistType": "Band",
+    "headlineArtistType": "Example headline artist type",
     "genres": [
-      "Example genres"
+      "Theatrical"
     ],
     "supportActs": [],
     "artists": [
       {
-        "artistId": "76382",
+        "artistId": "130802",
         "name": "Example name",
         "url": "https://www.pollstar.com/example/55319",
         "isHeadline": true,
         "genres": [
-          "Example genres"
+          "Theatrical"
         ],
-        "artistType": "Band",
+        "artistType": "Example artist type",
         "sequence": 5
       }
     ],
@@ -57,8 +57,8 @@
         "doorTime": "Example door time"
       },
       {
-        "vendor": "Example vendor",
-        "url": "https://ticketmaster.evyy.net/example/66532",
+        "vendor": "AXS",
+        "url": "https://www.axs.com/example/66532",
         "doorTime": "Example door time"
       }
     ],

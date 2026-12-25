@@ -26,6 +26,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~itch-io-scraper/run-sync-
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `queries` | array | Search keywords |
+| `query` | string | Query (alias) |
+| `action` | string | Action (alias) |
 | `creators` | array | Creators |
 | `jams` | array | Jams |
 | `jamScope` | string | Jam listing (used when no jams are nam |
@@ -46,6 +48,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~itch-io-scraper/run-sync-
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max result pages per scope |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip records delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -74,6 +78,8 @@ Full details on the [scraper page](https://apify.com/abotapi/itch-io-scraper?utm
 | `developerId` | integer |
 | `shortText` | string |
 | `coverImageUrl` | string |
+| `coverColor` | string |
+| `animatedCoverUrl` | null |
 | `genre` | string |
 | `platforms` | list |
 | `rating` | null |

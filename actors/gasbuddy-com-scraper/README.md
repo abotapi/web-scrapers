@@ -49,6 +49,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~gasbuddy-com-scraper/run-
 | `maxStations` | integer | Max stations |
 | `maxPages` | integer | Max pages per location |
 | `proxy` | object | Proxy & connection |
+| `excludeAlreadyDelivered` | boolean | Skip stations already delivered |
 | `changeScope` | string | What counts as a change |
 | `compactUpdates` | boolean | Compact updated rows |
 | `expireAfterMissedScans` | integer | Expire after missed scans |
@@ -72,9 +73,11 @@ Full details on the [scraper page](https://apify.com/abotapi/gasbuddy-com-scrape
 | `stationId` | string |
 | `name` | string |
 | `url` | string |
+| `stationUrl` | string |
 | `brand` | string |
 | `brandId` | string |
 | `brandLogoUrl` | string |
+| `brandingType` | string |
 | `allBrands` | list |
 | `addressLine1` | string |
 | `addressLine2` | null |
@@ -88,7 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/gasbuddy-com-scrape
 | `distance` | null |
 | `distanceMiles` | null |
 | `openStatus` | string |
-| `openingHours` | null |
+| `openingHours` | string |
 | `nextOpenAt` | null |
 | `nextCloseAt` | null |
 | `amenities` | list |
@@ -107,8 +110,6 @@ Full details on the [scraper page](https://apify.com/abotapi/gasbuddy-com-scrape
 | `reviews` | list |
 | `topSpotters` | list |
 | `priceTrend` | list |
-| `offers` | list |
-| `cardPaymentAvailable` | null |
 
 ---
 

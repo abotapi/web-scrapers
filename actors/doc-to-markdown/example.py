@@ -1,4 +1,4 @@
-"""Doc To Markdown Scraper: minimal example. Docs: https://apify.com/abotapi/doc-to-markdown
+"""Mumsnet Scraper: minimal example. Docs: https://apify.com/abotapi/doc-to-markdown
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -12,9 +12,12 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 
 run = client.actor("abotapi/doc-to-markdown").call(
     run_input={
-        "urls": ["https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"],
-        "headingStyle": "atx",
-        "outputFormat": "both",
+        "mode": "search",
+        "keywords": ["toddler sleep"],
+        "searchType": "op",
+        "orderBy": "recently-updated",
+        "maxPages": 1,
+        "proxyConfiguration": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console
 )

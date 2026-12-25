@@ -14,7 +14,7 @@ run = client.actor("abotapi/financial-adviser-osint-au").call(
     run_input={
         "mode": "search",
         "names": ["Todd Stanford"],
-        "adviserNumbers": ["222780"],
+        "adviserNumbers": ["222780", "https://www.adviserratings.com.au/adviser/222883/Michael-Williams", "https://moneysmart.gov.au/financial-advice/financial-advisers-register#!id=0229481"],
         "maxReviewsPerAdviser": 10,
         "maxItems": 10,
     },

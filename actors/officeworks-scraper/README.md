@@ -85,12 +85,12 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `isClearance` | boolean |
 | `isOnSpecial` | boolean |
 | `isNew` | boolean |
-| `promoLabel` | string |
+| `promoLabel` | null |
 | `wasPrice` | null |
 | `savingsAmount` | null |
 | `savingsPercent` | null |
-| `rating` | float |
-| `reviewCount` | integer |
+| `rating` | null |
+| `reviewCount` | null |
 | `imageUrl` | string |
 | `images` | list |
 | `searchMode` | string |
@@ -99,9 +99,9 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `rangedOnline` | boolean |
 | `rangedRetail` | boolean |
 | `published` | boolean |
-| `variants` | list |
-| `variantAxes` | object |
-| `variantCount` | integer |
+| `variants` | null |
+| `variantAxes` | null |
+| `variantCount` | null |
 | `categoryHierarchy` | list |
 
 ---

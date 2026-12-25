@@ -37,6 +37,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~letterboxd-film-reviews-s
 | `maxReviewsPerFilm` | integer | Max reviews per film |
 | `fetchFullText` | boolean | Fetch full review text |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip films already returned by earlier |
 
 `*` required
 
@@ -65,6 +66,8 @@ Full details on the [scraper page](https://apify.com/abotapi/letterboxd-film-rev
 | `tagline` | string |
 | `language` | string |
 | `studios` | list |
+| `imdbId` | string |
+| `tmdbId` | string |
 | `type` | string |
 | `synopsis` | string |
 | `posterUrl` | string |

@@ -3,14 +3,14 @@
     "recordId": "Example record id",
     "url": "https://www.nuuly.com/example/63076",
     "productSlug": "Example product slug",
-    "styleNumber": "399557691",
+    "styleNumber": "599161049",
     "skuId": null,
     "title": "Example title",
     "brand": "Example brand",
     "vendorBrands": [
       "Example vendor brands"
     ],
-    "colorCode": "210",
+    "colorCode": "293",
     "colorName": "Example color name",
     "retailPrice": 169,
     "salePrice": 985,
@@ -20,38 +20,44 @@
     "availabilityStatus": "IN_STOCK",
     "isVintage": false,
     "previouslyRented": null,
-    "ratingAverage": 9,
-    "ratingCount": 1,
+    "ratingAverage": 4.91,
+    "ratingCount": 190,
     "ratingHistogram": {
       "1": 8,
-      "2": 0,
-      "3": 6,
-      "4": 0,
-      "5": 0
+      "2": 47,
+      "3": 33,
+      "4": 33,
+      "5": 22
     },
-    "fitRatingAverage": 4,
+    "fitRatingAverage": 2.23,
     "sizeDisplayName": null,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "additionalDescription": "Example additional description: mock text standing in for the real value. Same field and type, made-up content.",
-    "fabricCare": "Example fabric care",
-    "modelNotes": "Example model notes",
+    "fabricCare": "Example fabric care: mock text standing in for the real value. Same field and type, made-up content.",
+    "modelNotes": "Example model notes: mock text standing in for the real value. Same field and type, made-up content.",
     "colors": [
       {
-        "code": "171",
+        "code": "544",
         "name": "Example name",
         "hex": "Example hex",
         "imageUrl": "https://s7d2.scene7.com/example/40329.jpg"
+      },
+      {
+        "code": "365",
+        "name": "Example name",
+        "hex": null,
+        "imageUrl": "https://s7d2.scene7.com/example/52619.jpg"
       }
     ],
     "sizes": [
       {
-        "size": "XS",
+        "size": "XXS",
         "group": "Example group",
         "available": true,
-        "inventory": 7
+        "inventory": 0
       },
       {
-        "size": "S",
+        "size": "XS",
         "group": "Example group",
         "available": true,
         "inventory": 2
@@ -75,20 +81,20 @@
     "reviews": [
       {
         "reviewId": "id67992766",
-        "reviewAuthor": "Example review author",
+        "reviewAuthor": "id54587723",
         "reviewRating": 6,
-        "reviewFitRating": null,
+        "reviewFitRating": 1,
         "reviewTitle": "Example review title",
         "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
-        "reviewDate": "8674-17-12 13:05:11.489+66",
+        "reviewDate": "4443-99-32 05:28:22.453+50",
         "reviewType": null,
         "reviewPhotos": []
       }
     ],
-    "reviewsTotal": 3,
+    "reviewsTotal": 948,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "choiceId": "id20266934",
     "merchandiseClass": "3099",
-    "brandSlug": "petal-pup"
+    "brandSlug": "mare-mare"
   }
 ]

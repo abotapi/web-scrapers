@@ -37,10 +37,21 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~distressed-au-nz-scraper/
 | `auPriceMin` | integer | AU Min price AUD (optional) |
 | `auPriceMax` | integer | AU Max price AUD (optional) |
 | `auExcludes` | array | AU Exclude words (optional) |
+| `bathroomsMin` | integer | Min bathrooms (optional) |
+| `carSpacesMin` | integer | Min car spaces (optional) |
+| `nzBedroomsMin` | integer | NZ Min bedrooms (optional) |
+| `nzBedroomsMax` | integer | NZ Max bedrooms (optional) |
+| `nzPriceMin` | integer | NZ Min price NZD (optional) |
+| `nzPriceMax` | integer | NZ Max price NZD (optional) |
+| `includeKeywords` | array | Include keywords (optional) |
+| `excludeKeywords` | array | Exclude keywords (optional) |
+| `excludeUnderContract` | boolean | Exclude under contract / sold |
+| `excludeAuctions` | boolean | Exclude auctions |
 | `fetchDetails` | boolean | Fetch detail pages |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per search (0  unlimited) |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings already delivered |
 
 `*` required
 
@@ -68,6 +79,24 @@ Full details on the [scraper page](https://apify.com/abotapi/distressed-au-nz-sc
 | `attachments` | list |
 | `details` | object |
 | `raw` | object |
+| `listingId` | string |
+| `propertyType` | string |
+| `bedrooms` | integer |
+| `bathrooms` | integer |
+| `carSpaces` | integer |
+| `address` | string |
+| `suburb` | string |
+| `state` | string |
+| `latitude` | float |
+| `longitude` | float |
+| `postcode` | string |
+| `landSize` | string |
+| `priceDisplay` | string |
+| `images` | list |
+| `agents` | list |
+| `agencyName` | string |
+| `agencyPhone` | string |
+| `inspections` | list |
 
 ---
 

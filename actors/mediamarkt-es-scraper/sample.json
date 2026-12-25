@@ -1,25 +1,25 @@
 [
   {
-    "productId": "1981537",
-    "sku": "5191180",
-    "ean": "6526580789945",
+    "productId": "2113625",
+    "sku": "3923092",
+    "ean": "9980157246832",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "SAMSUNG",
+    "brand": "HP",
     "categoryPath": [
       "Example category path",
       "Example category path"
     ],
     "category": "Example category",
     "url": "https://www.mediamarkt.es/example/81437",
-    "rating": 5.9,
+    "rating": 5.49,
     "reviewCount": 41,
     "isMarketplace": false,
     "retailer": "mediamarkt",
     "country": "ES",
     "condition": "new",
-    "refurbishedAvailable": true,
+    "refurbishedAvailable": false,
     "deliveryStatus": "Example delivery status",
-    "deliveryDisplayStatus": "Example delivery display status",
+    "deliveryDisplayStatus": "AVAILABLE",
     "isAvailableForDelivery": true,
     "fulfillmentEarliest": "2026-01-15T10:00:00Z",
     "fulfillmentLatest": "2026-01-15T10:00:00Z",
@@ -41,12 +41,12 @@
     "installment": {
       "__typename": "Example __typename",
       "duration": 46,
-      "finalRate": 79.21,
+      "finalRate": 60.13,
       "interestEffective": 20.27,
       "interestNominal": 18.57,
-      "interestTotal": 73.06,
-      "monthlyRate": 75.35,
-      "totalAmount": 873.26
+      "interestTotal": 39.5,
+      "monthlyRate": 57.2,
+      "totalAmount": 552.46
     },
     "image": "https://assets.mmsrg.com/example/91927.jpg",
     "images": [

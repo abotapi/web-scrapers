@@ -40,6 +40,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~extra-com-scraper/run-syn
 | `maxPages` | integer | Max pages per search/URL |
 | `maxItems` | integer | Max products |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 
 `*` required
 

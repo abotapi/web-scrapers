@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~suumo-jp-scraper/run-sync
 | `maxItems` | integer | Max rooms |
 | `maxPages` | integer | Max pages per source |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip rooms delivered by earlier runs |
 | `changeScope` | string | What counts as a change (recurring upd |
 | `compactUpdates` | boolean | Short rows for updated rooms (recurrin |
 | `expireAfterMissedScans` | integer | Missed scans before a room is marked g |
@@ -77,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/suumo-jp-scraper?ut
 | `depositYen` | integer |
 | `keyMoneyYen` | integer |
 | `layout` | string |
-| `areaSqm` | float |
+| `areaSqm` | integer |
 | `url` | string |
 | `sourceType` | string |
 | `sourceId` | string |

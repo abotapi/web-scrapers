@@ -1,4 +1,4 @@
-"""Jitty Scraper: minimal example. Docs: https://apify.com/abotapi/jitty-uk-scraper
+"""Hemnet Sweden Scraper: minimal example. Docs: https://apify.com/abotapi/jitty-uk-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -13,8 +13,12 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/jitty-uk-scraper").call(
     run_input={
         "mode": "search",
-        "location": "london",
-        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "GB"},
+        "surface": "both",
+        "locations": ["Stockholms län", "Skåne län"],
+        "maxItems": 10,
+        "maxPages": 1,
+        "proxyConfiguration": {"useApifyProxy": True, "apifyProxyGroups": ["UNBLOCKER"]},
+        "changeScope": "all",
     },
     logger=None,  # don't stream the run log to your console
 )

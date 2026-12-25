@@ -1,84 +1,49 @@
 [
   {
     "recordType": "title",
-    "id": "8098154449128560757",
-    "slug": "Example slug",
+    "id": "1634203303361262224",
+    "slug": "id15030516",
     "title": "Example title",
     "titleRaw": "Example title raw",
     "isDubbed": false,
     "url": "https://netshort.com/example/84060",
     "fullEpisodesUrl": "https://netshort.com/example/71198",
-    "cover": "https://awscover.netshort.com/example/88804.jpg",
+    "cover": "https://awscover.netshort.com/example/88804",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "genres": [
       {
         "name": "Example name",
-        "id": "9029722267078580977"
+        "id": "3756575549764371818"
       },
       {
         "name": "Example name",
-        "id": "5624787670151631147"
+        "id": "4945602794202132936"
       }
     ],
     "genreIds": [
-      "7178199823192194384",
-      "3736279790221171488"
+      "7528952317168662738",
+      "9127362820406668869"
     ],
     "episodes": 46,
-    "language": "en",
-    "libraryId": "5416940920939984642",
+    "language": "en_US",
+    "libraryId": "0797936055326646383",
     "isDelisted": false,
     "releaseDate": null,
     "mode": "CATALOG",
     "extractionPath": "Example extraction path",
-    "likesDisplay": "Example likes display",
-    "followsDisplay": "Example follows display",
-    "likes": 2001,
-    "follows": 3994,
+    "likesDisplay": null,
+    "followsDisplay": null,
+    "likes": null,
+    "follows": null,
     "detailFetched": true,
-    "resultsReturned": 1,
-    "platform": "NetShort",
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "changeType": "NEW"
-  },
-  {
-    "recordType": "title",
-    "id": "7854570681243428579",
-    "slug": "Example slug",
-    "title": "Example title",
-    "titleRaw": "Example title raw",
-    "isDubbed": false,
-    "url": "https://netshort.com/example/66558",
-    "fullEpisodesUrl": "https://netshort.com/example/20520",
-    "cover": "https://awscover.netshort.com/example/32042.jpg",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "genres": [
+    "reviews": [
       {
-        "name": "Example name",
-        "id": "8139829948906150782"
-      },
-      {
-        "name": "Example name",
-        "id": "3807372029745186432"
+        "reviewTitle": "Example review title",
+        "reviewContent": "Example review content: mock text standing in for the real value. Same field and type, made-up content."
       }
     ],
-    "genreIds": [
-      "0883722449920370287",
-      "2495553566041523823"
-    ],
-    "episodes": 28,
-    "language": "en",
-    "libraryId": "0093245124689891909",
-    "isDelisted": false,
-    "releaseDate": null,
-    "mode": "CATALOG",
-    "extractionPath": "Example extraction path",
-    "likesDisplay": "Example likes display",
-    "followsDisplay": "Example follows display",
-    "likes": 8049,
-    "follows": 2085,
-    "detailFetched": true,
-    "resultsReturned": 7,
+    "reviewsFetched": true,
+    "resultsReturned": 1,
     "platform": "NetShort",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "changeType": "NEW"

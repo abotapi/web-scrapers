@@ -1,49 +1,171 @@
 [
   {
-    "kind": "sitter",
-    "recordId": "a16rdean",
-    "shortName": "Example short name",
-    "headline": "Example headline",
-    "url": "https://www.rover.com/example/16002",
-    "imageUrl": "https://www.rover.com/example/21552.jpg",
-    "serviceType": "Example service type",
-    "currencyCode": "USD",
-    "pricePerUnit": 75,
-    "priceUnit": "night",
-    "neighborhood": "Example neighborhood",
-    "city": "Example city",
-    "state": "CA",
-    "zip": "34443",
-    "latitude": 33.27,
-    "longitude": -148.15,
-    "distanceMi": 2.3,
-    "ratingsAverage": 4,
-    "ratingsCount": 401,
-    "testimonialsCount": 5,
-    "yearsOfExperience": 76,
-    "yearsOfExperienceText": "Example years of experience text",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "engagementLabel": "Example engagement label",
-    "availabilityUpdatedText": "Example availability updated text",
-    "availabilityUpdatedDaysAgo": 0,
-    "badgeTitle": "Example badge title",
-    "badgeSlug": "Example badge slug",
-    "cancellationPolicy": "Example cancellation policy",
-    "repeatClients": 122,
-    "browsableServiceSlugs": [
-      "Example browsable service slugs",
-      "Example browsable service slugs"
+    "recordId": "Example record id",
+    "threadId": "08863170",
+    "url": "https://slickdeals.net/example/16002",
+    "forumId": "1",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "finalPrice": 3.73,
+    "listPrice": 15.95,
+    "source": "keyword",
+    "commentsFetched": 54,
+    "detailFetched": true,
+    "searchKeyword": "costco",
+    "commentAuthors": [
+      {
+        "username": "id14985849",
+        "title": "Example title",
+        "joinDate": "Example join date",
+        "postCount": 6326,
+        "avatarUrl": "https://slickdeals.net/example/19532.jpg",
+        "profileUrl": "https://slickdeals.net/example/78056",
+        "badges": null,
+        "slickdealsVerified": null
+      },
+      {
+        "username": "Example username",
+        "title": "Example title",
+        "joinDate": "Example join date",
+        "postCount": null,
+        "avatarUrl": "https://slickdeals.net/example/61944.jpg",
+        "profileUrl": "https://slickdeals.net/example/93303",
+        "badges": null,
+        "slickdealsVerified": null
+      }
     ],
-    "firstName": "Example first name",
-    "fullDescription": "Example full description: mock text standing in for the real value. Same field and type, made-up content.",
-    "memberSince": "2026-01-15",
-    "responseRatePercent": 217,
-    "responseRateText": "Example response rate text",
-    "responseTimeText": "Example response time text",
-    "photoUpdateRatePercent": 382,
-    "imagesCount": 62,
-    "verificationBadges": [
-      "Example verification badges"
-    ]
+    "posterUsername": "Example poster username",
+    "postedAt": "2026-01-15T10:00:00Z",
+    "dealBody": "Example deal body: mock text standing in for the real value. Same field and type, made-up content.",
+    "dealImages": [
+      "https://slickdeals.net/example/74093.jpg"
+    ],
+    "dealScore": 95,
+    "discountPercent": 13,
+    "views": 5661,
+    "category": "Example category",
+    "store": "Example store",
+    "brand": "Example brand",
+    "dealType": "popular",
+    "getDealUrl": "https://slickdeals.net/example/74851",
+    "poster": {
+      "username": "Example username",
+      "userId": "3629634",
+      "avatarUrl": "https://slickdeals.net/example/19532.jpg",
+      "reputation": 83254,
+      "location": "",
+      "joinDate": "Example join date",
+      "userTitle": "Example user title",
+      "dealsPosted": 4371,
+      "votesGiven": 1388,
+      "commentsPosted": 8185,
+      "isPro": null,
+      "isStaff": null,
+      "expertBadge": {
+        "userId": 6055786,
+        "userName": "Example user name",
+        "avatarUrl": "Example avatar url: mock text standing in for the real value. Same field and type, made-up content.",
+        "category": "Grocery"
+      }
+    },
+    "replyCount": 43,
+    "comments": [
+      {
+        "postId": 527772159,
+        "date": "2026-01-15T10:00:00Z",
+        "dateFormatted": "Example date formatted",
+        "text": "Example text",
+        "permalink": "https://slickdeals.net/example/78045"
+      },
+      {
+        "postId": 707387670,
+        "date": "2026-01-15T10:00:00Z",
+        "dateFormatted": "Example date formatted",
+        "text": "Example text",
+        "permalink": "https://slickdeals.net/example/30611"
+      }
+    ],
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "recordId": "Example record id",
+    "threadId": "05721407",
+    "url": "https://slickdeals.net/example/11324",
+    "forumId": "2",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "finalPrice": 224.99,
+    "listPrice": 189.99,
+    "source": "keyword",
+    "commentsFetched": 38,
+    "detailFetched": true,
+    "searchKeyword": "costco",
+    "commentAuthors": [
+      {
+        "username": "id88778085",
+        "title": "Example title",
+        "joinDate": "Example join date",
+        "postCount": "3",
+        "avatarUrl": "https://slickdeals.net/example/36914.jpg",
+        "profileUrl": "https://slickdeals.net/example/95658",
+        "badges": null,
+        "slickdealsVerified": null
+      },
+      {
+        "username": "id40882902",
+        "title": "Example title",
+        "joinDate": "Example join date",
+        "postCount": null,
+        "avatarUrl": "https://slickdeals.net/example/42720.jpg",
+        "profileUrl": "https://slickdeals.net/example/41713",
+        "badges": null,
+        "slickdealsVerified": null
+      }
+    ],
+    "posterUsername": "Example poster username",
+    "postedAt": "2026-01-15T10:00:00Z",
+    "dealBody": "Example deal body: mock text standing in for the real value. Same field and type, made-up content.",
+    "dealImages": [
+      "https://slickdeals.net/example/18853.jpg"
+    ],
+    "dealScore": 62,
+    "discountPercent": 7,
+    "views": 6972,
+    "category": "Ladders",
+    "store": "Example store",
+    "brand": "Example brand",
+    "dealType": "frontpage",
+    "getDealUrl": "https://slickdeals.net/example/97657",
+    "poster": {
+      "username": "Example username",
+      "userId": "719473",
+      "avatarUrl": "https://slickdeals.net/example/36914.jpg",
+      "reputation": 9714,
+      "location": "",
+      "joinDate": "Example join date",
+      "userTitle": "Example user title",
+      "dealsPosted": 3072,
+      "votesGiven": 9978,
+      "commentsPosted": 35193,
+      "isPro": null,
+      "isStaff": null,
+      "expertBadge": null
+    },
+    "replyCount": 65,
+    "comments": [
+      {
+        "postId": 197838890,
+        "date": "2026-01-15T10:00:00Z",
+        "dateFormatted": "Example date formatted",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "permalink": "https://slickdeals.net/example/56437"
+      },
+      {
+        "postId": 697143932,
+        "date": "2026-01-15T10:00:00Z",
+        "dateFormatted": "Example date formatted",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "permalink": "https://slickdeals.net/example/21958"
+      }
+    ],
+    "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

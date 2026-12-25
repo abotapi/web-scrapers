@@ -60,6 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/realtor-com-scraper
 | `coordinates` | object |
 | `price` | object |
 | `hoaFee` | integer |
+| `estimateDate` | string |
 | `descriptionText` | string |
 | `pricePerSqft` | integer |
 | `features` | object |

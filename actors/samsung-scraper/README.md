@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~samsung-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["galaxy"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["galaxy"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxResults": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -38,7 +38,15 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~samsung-scraper/run-sync-
 | `fetchDetails` | boolean | Read the product page too |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
+| `search` | string | Search keyword (alias) |
+| `category` | string | Category (alias) |
+| `maxResults` | integer | Max results (alias) |
+| `requestDelaySecs` | number | Request delay (seconds) |
+| `historyStoreName` | string | History name (alias) |
+| `includeCategorySummary` | boolean | Add a summary row per category |
+| `onlyChanges` | boolean | Only changed rows (alias) |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products already returned by earl |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |

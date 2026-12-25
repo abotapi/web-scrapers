@@ -4,18 +4,16 @@
     "listing_id": "id84295587",
     "url": "https://www.dotproperty.com.ph/example/79200",
     "source": "dotproperty",
-    "price": 6919083,
-    "price_per_sqm": 61129,
+    "price": 69919083,
     "bedrooms": 6,
     "bathrooms": 6,
-    "usable_area_sqm": 72,
     "agent_name": "Example agent_name",
     "agent_verified": true,
-    "latitude": 11.79,
-    "longitude": 128.31,
+    "latitude": 11.64,
+    "longitude": 128.28,
     "agent_phone": "+1 555 0100",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "floor": 4,
+    "floor": 58,
     "facilities": [
       "Example facilities",
       "Example facilities"
@@ -28,7 +26,7 @@
     "og_image": "https://pix.dotproperty.co.th/example/94830.jpg",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "listing_id_text": "id68322531",
-    "agent_listing_count": 4,
+    "agent_listing_count": 94,
     "agent_url": "https://www.dotproperty.com.ph/example/22347",
     "breadcrumbs": [
       "Example breadcrumbs",
@@ -43,8 +41,9 @@
     "property_type": "Condo",
     "operation": "sale",
     "region": "Example region",
-    "city": "Example city",
+    "city": "Makati",
     "area": "Example area",
+    "agent_location": "Example agent_location",
     "location_source": "detail_page",
     "scraped_at": "2026-01-15T10:00:00Z"
   }

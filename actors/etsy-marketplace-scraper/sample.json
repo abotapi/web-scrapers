@@ -1,9 +1,9 @@
 [
   {
-    "listingId": "1123050534",
+    "listingId": "0298585404",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.etsy.com/example/43631",
-    "shopId": "67382096",
+    "shopId": "5607997",
     "shopName": "Example shop name",
     "shopUrl": "https://www.etsy.com/example/11341",
     "categoryPath": [
@@ -12,11 +12,11 @@
     ],
     "price": 59,
     "currency": "USD",
-    "originalPrice": 642,
+    "originalPrice": 12,
     "discountPercentage": 20,
     "onSale": true,
     "availability": "in_stock",
-    "quantityAvailable": 3,
+    "quantityAvailable": 255,
     "images": [
       "https://i.etsystatic.com/example/33521.jpg",
       "https://i.etsystatic.com/example/25172.jpg"
@@ -25,10 +25,10 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionHTML": "Example description h t m l: mock text standing in for the real value. Same field and type, made-up content.",
     "listedOn": "2026-01-15",
-    "favorites": 26,
+    "favorites": 2276,
     "highlights": [
       "Example highlights",
-      "Example highlights: mock text standing in for the real value. Same field and type, made-up content."
+      "Example highlights"
     ],
     "materials": [
       "Example materials",
@@ -36,27 +36,42 @@
     ],
     "shippingOrigin": {
       "@type": "DefinedRegion",
-      "addressCountry": "Example address country"
+      "addressCountry": "Example address country",
+      "addressRegion": "Example address region"
     },
-    "rating": 5.54,
+    "rating": 6.17,
     "reviewCount": 826,
-    "ratingBreakdown": null,
-    "reviews": [],
-    "variations": [
+    "ratingBreakdown": {
+      "itemQuality": 3.84,
+      "shipping": 3.82,
+      "customerService": 3.77,
+      "buyersRecommend": 41
+    },
+    "reviews": [
       {
-        "name": "Example name",
-        "options": [
-          {
-            "variationId": "4544925857",
-            "label": "Example label"
-          },
-          {
-            "variationId": "9609162518",
-            "label": "Example label"
-          }
-        ]
+        "reviewId": "0902168659",
+        "reviewAuthor": "id50374388",
+        "reviewRating": 5,
+        "reviewDate": "Example review date",
+        "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewPhotos": [],
+        "reviewHelpfulCount": null,
+        "reviewVariantContext": null
+      },
+      {
+        "reviewId": "8208175466",
+        "reviewAuthor": "id60438279",
+        "reviewRating": 9,
+        "reviewDate": "Example review date",
+        "reviewBody": "Example review body: mock text standing in for the real value. Same field and type, made-up content.",
+        "reviewPhotos": [
+          "https://i.etsystatic.com/example/69238.jpg"
+        ],
+        "reviewHelpfulCount": null,
+        "reviewVariantContext": null
       }
     ],
+    "variations": [],
     "searchMode": "search"
   }
 ]

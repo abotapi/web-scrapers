@@ -67,12 +67,12 @@ Full details on the [scraper page](https://apify.com/abotapi/kaufland-de-scraper
 | `image` | string |
 | `price` | float |
 | `currency` | string |
-| `originalPrice` | float |
-| `discountAmount` | float |
-| `discountPercent` | float |
+| `originalPrice` | null |
+| `discountAmount` | null |
+| `discountPercent` | null |
 | `isOnSpecial` | boolean |
 | `unitPrice` | object |
-| `promoLabel` | null |
+| `promoLabel` | string |
 | `seller` | string |
 | `rating` | integer |
 | `reviewCount` | integer |
@@ -89,6 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/kaufland-de-scraper
 | `deliveryEstimate` | object |
 | `inStock` | boolean |
 | `condition` | string |
+| `badges` | list |
 | `scrapedAt` | string |
 
 ---

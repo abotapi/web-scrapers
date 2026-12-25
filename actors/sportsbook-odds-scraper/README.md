@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sportsbook-odds-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "bulk", "bookmakers": ["linebet"], "feeds": ["prematch"], "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "bulk", "bookmakers": ["linebet"], "feeds": ["prematch"], "sortBy": "none", "sortOrder": "asc", "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -34,9 +34,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sportsbook-odds-scraper/r
 | `eventsPerRequest` | integer | Events per request |
 | `maxEvents` | integer | Max events |
 | `maxMatches` | integer | Max matches (alias) |
+| `sortBy` | string | Sort by |
+| `sortOrder` | string | Sort order |
 | `includeOutcomes` | boolean | Include named outcomes |
 | `deepMarkets` | boolean | Deep markets |
+| `useCache` | boolean | Use cache (alias) |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
 
 `*` required
 
@@ -67,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/sportsbook-odds-scr
 | `isLive` | boolean |
 | `oddsHome` | float |
 | `oddsDraw` | float |
-| `oddsAway` | float |
+| `oddsAway` | integer |
 | `totals` | list |
 | `markets` | list |
 | `url` | string |

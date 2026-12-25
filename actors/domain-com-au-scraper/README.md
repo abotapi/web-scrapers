@@ -69,11 +69,11 @@ Full details on the [scraper page](https://apify.com/abotapi/domain-com-au-scrap
 | `priceGuide` | string |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `parkingSpaces` | null |
+| `parkingSpaces` | integer |
 | `landSize` | null |
 | `landSizeUnit` | null |
-| `buildingSize` | null |
-| `buildingSizeUnit` | null |
+| `buildingSize` | integer |
+| `buildingSizeUnit` | string |
 | `propertyType` | string |
 | `headline` | string |
 | `description` | string |

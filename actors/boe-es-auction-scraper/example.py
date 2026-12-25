@@ -1,4 +1,4 @@
-"""Spain Property & Judicial Auctions Scraper: minimal example. Docs: https://apify.com/abotapi/boe-es-auction-scraper
+"""BOE Spain Auction Scraper: minimal example. Docs: https://apify.com/abotapi/boe-es-auction-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

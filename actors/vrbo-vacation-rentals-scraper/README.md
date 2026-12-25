@@ -69,12 +69,12 @@ Full details on the [scraper page](https://apify.com/abotapi/vrbo-vacation-renta
 | `bathrooms` | null |
 | `pricePerNight` | integer |
 | `priceFormatted` | string |
-| `priceStrikeout` | string |
+| `priceStrikeout` | null |
 | `priceCurrency` | string |
-| `rating` | float |
+| `rating` | null |
 | `ratingScale` | integer |
-| `ratingLabel` | string |
-| `reviewCount` | integer |
+| `ratingLabel` | null |
+| `reviewCount` | null |
 | `latitude` | null |
 | `longitude` | null |
 | `image` | null |

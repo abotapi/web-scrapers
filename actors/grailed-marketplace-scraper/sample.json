@@ -1,8 +1,8 @@
 [
   {
-    "recordId": "063798786",
+    "recordId": "345421265",
     "rowType": "product",
-    "listingId": "118625115",
+    "listingId": "509594102",
     "url": "https://www.grailed.com/example/62560",
     "title": "Example title",
     "createdAt": "2026-01-15T10:00:00Z",
@@ -11,15 +11,15 @@
     "designers": [
       "Example designers"
     ],
-    "price": 8761,
+    "price": 661,
     "originalPrice": null,
     "askHistory": [],
     "sold": false,
     "soldAt": null,
     "soldPrice": 0,
-    "size": "l",
-    "condition": "is_gently_used",
-    "conditionLabel": "Example condition label",
+    "size": "s",
+    "condition": "is_used",
+    "conditionLabel": "Used",
     "category": "outerwear",
     "categoryPath": "Example category path",
     "department": "menswear",
@@ -32,12 +32,12 @@
     "badges": [],
     "buyNow": true,
     "makeOffer": true,
-    "photoCount": 70,
+    "photoCount": 7,
     "coverPhoto": "https://media-assets.grailed.com/example/12037.jpg",
-    "shippingUs": 59,
+    "shippingUs": 23.79,
     "shipping": {
       "us": {
-        "amount": 76,
+        "amount": 21.19,
         "enabled": true
       },
       "ca": {
@@ -65,13 +65,13 @@
         "enabled": true
       }
     },
-    "heat": 5129.22,
+    "heat": 5147.15,
     "measurementCount": 0,
     "sellerAvatarUrl": "https://media-assets.grailed.com/example/76414.jpg",
-    "followerCount": 380,
-    "sellerId": 473479,
-    "sellerUsername": "Example seller username",
+    "followerCount": 2,
+    "sellerId": 16673479,
+    "sellerUsername": "vintage_vibe4",
     "sellerUrl": "https://www.grailed.com/example/36439",
-    "sellerRating": 5.31
+    "sellerRating": null
   }
 ]

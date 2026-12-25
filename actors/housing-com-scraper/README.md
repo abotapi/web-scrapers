@@ -81,6 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/housing-com-scraper
 | `projectName` | string |
 | `projectId` | string |
 | `builderName` | string |
+| `description` | string |
 | `launchDate` | string |
 | `totalImages` | integer |
 | `saleTag` | string |
@@ -91,7 +92,6 @@ Full details on the [scraper page](https://apify.com/abotapi/housing-com-scraper
 | `primarySellerDesignation` | string |
 | `sellerPhone` | string |
 | `nearbyPlaces` | list |
-| `city` | string |
 
 ---
 

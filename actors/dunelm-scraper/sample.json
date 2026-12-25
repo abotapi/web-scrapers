@@ -39,7 +39,7 @@
         "author": "Example author",
         "rating": 9,
         "title": "Example title",
-        "text": "Example text",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
         "date": "2026-01-15T10:00:00Z"
       }
     ],
@@ -60,7 +60,7 @@
         "name": "Example name",
         "price": 795,
         "originalPrice": null,
-        "inStock": false,
+        "inStock": true,
         "options": {
           "colour": "Example colour",
           "curtainLining": "Example curtain lining",

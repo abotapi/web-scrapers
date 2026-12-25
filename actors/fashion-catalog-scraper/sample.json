@@ -1,0 +1,101 @@
+[
+  {
+    "offerId": "Example offer id",
+    "productId": "Example product id",
+    "retailer": "Example retailer",
+    "site": "Example site",
+    "market": "GB",
+    "brand": "Example brand",
+    "name": "Example name",
+    "title": "Example title",
+    "url": "https://www.prettylittlething.com/example/53244",
+    "category": "Dresses",
+    "categoryRaw": "Example category raw",
+    "color": "black",
+    "price": 34.22,
+    "originalPrice": 49,
+    "currency": "GBP",
+    "currencyRaw": "GBP",
+    "discountPercent": 24,
+    "isSale": true,
+    "inStock": true,
+    "variants": [
+      {
+        "variantId": "Example variant id",
+        "sku": null,
+        "gtin": null,
+        "size": "12",
+        "color": "black",
+        "price": 34.22,
+        "currency": "GBP",
+        "originalPrice": 49,
+        "inStock": true,
+        "sizeRaw": "81",
+        "sizeSystem": null,
+        "sizeNormalized": "36",
+        "colorRaw": "black",
+        "colorFamily": "Black",
+        "availabilityRaw": true
+      },
+      {
+        "variantId": "Example variant id",
+        "sku": null,
+        "gtin": null,
+        "size": "5",
+        "color": "black",
+        "price": 39.38,
+        "currency": "GBP",
+        "originalPrice": 45,
+        "inStock": true,
+        "sizeRaw": "6",
+        "sizeSystem": null,
+        "sizeNormalized": "6",
+        "colorRaw": "black",
+        "colorFamily": "Black",
+        "availabilityRaw": true
+      }
+    ],
+    "sizes": [
+      "84",
+      "9"
+    ],
+    "availableSizes": [
+      "31",
+      "3"
+    ],
+    "image": "https://mediahub.prettylittlething.com/example/66114.jpg",
+    "galleryImages": [
+      "https://mediahub.prettylittlething.com/example/61485.jpg",
+      "https://mediahub.prettylittlething.com/example/49711.jpg"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "materials": null,
+    "care": null,
+    "fit": null,
+    "occasion": [
+      "Example occasion"
+    ],
+    "rating": null,
+    "ratingCount": null,
+    "details": {
+      "productId": "Example product id",
+      "colorId": null,
+      "discountPercent": 24,
+      "gender": "Female",
+      "subcategory": "Example subcategory"
+    },
+    "sourceTarget": "Example source target",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "sourceProductId": "Example source product id",
+    "styleId": null,
+    "seller": null,
+    "sourceMode": "keyword",
+    "matchedQueries": [
+      "Example matched queries"
+    ],
+    "categoryPathRaw": [
+      "Womens",
+      "Example category path raw"
+    ]
+  }
+]

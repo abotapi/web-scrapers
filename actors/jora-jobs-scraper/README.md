@@ -38,6 +38,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jora-jobs-scraper/run-syn
 | `maxPages` | integer | Max pages |
 | `proxy` | object | Proxy configuration |
 | `proxyConfiguration` | object | Proxy configuration (alias of Proxy) |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered jobs |
 | `startUrl` | string | Start URL (alias of Jora URLs) |
 | `keyword` | string | Keyword (alias of Searches) |
 | `location` | string | Location (alias of Searches) |
@@ -64,11 +65,11 @@ Full details on the [scraper page](https://apify.com/abotapi/jora-jobs-scraper?u
 | `countryCode` | string |
 | `url` | string |
 | `sourceUrl` | string |
-| `salary` | null |
-| `salaryMin` | null |
-| `salaryMax` | null |
+| `salary` | string |
+| `salaryMin` | integer |
+| `salaryMax` | integer |
 | `workType` | string |
-| `workArrangement` | string |
+| `workArrangement` | null |
 | `postedAtText` | string |
 | `quickApply` | boolean |
 | `isSponsored` | boolean |
@@ -80,9 +81,9 @@ Full details on the [scraper page](https://apify.com/abotapi/jora-jobs-scraper?u
 | `descriptionText` | string |
 | `applyUrl` | string |
 | `sourceName` | string |
-| `searchKeywords` | null |
-| `searchLocation` | null |
-| `searchTotalCount` | null |
+| `searchKeywords` | string |
+| `searchLocation` | string |
+| `searchTotalCount` | integer |
 | `detailFetched` | boolean |
 | `scrapedAt` | string |
 | `job_id` | string |
@@ -93,8 +94,8 @@ Full details on the [scraper page](https://apify.com/abotapi/jora-jobs-scraper?u
 | `source` | string |
 | `sponsored` | boolean |
 | `country` | string |
-| `search_keyword` | null |
-| `search_location` | null |
+| `search_keyword` | string |
+| `search_location` | string |
 | `search_page` | integer |
 
 ---

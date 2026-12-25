@@ -6,42 +6,53 @@
     "title": "Example title",
     "distressType": "tax-sale",
     "url": "https://www.taxsales.ca/example/11493",
-    "caseNumber": "1895534383054652197",
+    "caseNumber": "1888636613942918580",
     "deadlineAt": "2026-01-15T10:00:00Z",
     "location": {
       "address": "Example address",
-      "city": "Ottawa",
+      "city": "Gravenhurst",
       "region": "ON",
       "country": "ca"
     },
     "valueText": "Example value text",
-    "valueAmount": 106428.87,
+    "valueAmount": 4758.58,
     "valueCurrency": "CAD",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "attachments": [
       {
         "label": "Example label",
-        "url": "https://scontent-iad3-2.xx.fbcdn.net/example/11493"
+        "url": "https://www.taxsales.ca/example/11493"
       }
     ],
     "details": {
       "saleMethod": "tender",
       "valueKind": "Example value kind",
-      "pin": "65794-8828",
+      "pin": "40829-9780",
       "legalDescription": "Example legal description: mock text standing in for the real value. Same field and type, made-up content.",
-      "assessedValue": 764517,
+      "assessedValue": 44517,
       "submitTenders": "Example submit tenders: mock text standing in for the real value. Same field and type, made-up content.",
       "municipalNotice": "Example municipal notice: mock text standing in for the real value. Same field and type, made-up content.",
       "noticeConditions": [
+        "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content.",
         "Example notice conditions: mock text standing in for the real value. Same field and type, made-up content."
       ],
-      "geo": "28.765406,-00.5087131",
-      "locationApproximate": false,
+      "geo": "03.8531644,-30.127540",
+      "locationApproximate": true,
       "officialSourceUrl": "https://www.ontario.ca/example/81383",
       "statusHistory": [
         "Example status history",
         "Example status history"
       ]
     },
-    "status": "Active"
+    "status": "Active",
+    "address": "Example address",
+    "parcelKey": "4816101554225459685",
+    "signalDate": "2026-01-15T10:00:00Z",
+    "signalTypes": [
+      "tax_sale"
+    ],
+    "latitude": 49.51,
+    "longitude": -88.25,
+    "materialHash": "id41887255"
   }
 ]

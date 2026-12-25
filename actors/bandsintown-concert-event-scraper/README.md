@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~bandsintown-concert-event-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "artistNames": ["Ed Sheeran"], "dateRange": "upcoming", "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "artistNames": ["Billy Strings"], "dateRange": "upcoming", "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -59,7 +59,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bandsintown-concert
 | `endsAt` | null |
 | `timezone` | null |
 | `datetimeDisplayRule` | string |
-| `onSaleDatetime` | null |
+| `onSaleDatetime` | string |
 | `festivalStartDate` | null |
 | `festivalEndDate` | null |
 | `lineup` | list |
@@ -71,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bandsintown-concert
 | `showMultiTicket` | boolean |
 | `imageUrl` | string |
 | `thumbUrl` | string |
-| `description` | null |
+| `description` | string |
 | `rsvpCount` | null |
 | `genre` | null |
 | `artistId` | string |

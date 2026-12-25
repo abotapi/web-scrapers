@@ -26,19 +26,29 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kaspi-kz-scraper/run-sync
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search keywords |
+| `searchQueries` | array | Search queries (alias) |
 | `locations` | array | Locations |
+| `city` | string | City |
+| `category` | array | Category |
 | `sortBy` | string | Sort by |
 | `minPrice` | integer | Minimum price (KZT) |
 | `maxPrice` | integer | Maximum price (KZT) |
 | `minRating` | number | Minimum rating |
 | `urls` | array | Links to read |
+| `startUrls` | array | Start URLs (alias) |
 | `fetchDetails` | boolean | Fetch seller offers and reviews |
+| `scrapeProductDetails` | boolean | Scrape product details (alias) |
+| `scrapeOffers` | boolean | Scrape offers |
+| `scrapeReviews` | boolean | Scrape reviews |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `maxReviews` | integer | Max reviews per product |
 | `discoverMerchants` | boolean | Discover sellers (merchant profiles) |
+| `scrapeMerchants` | boolean | Scrape merchants (alias) |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip products and seller profiles deli |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |

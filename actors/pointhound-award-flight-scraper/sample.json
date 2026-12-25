@@ -2,8 +2,8 @@
   {
     "recordId": "Example record id",
     "kind": "offer",
-    "offerId": "Example offer id",
-    "searchId": "avl_sbssh5vqqr",
+    "offerId": "off_2z2yycqspe",
+    "searchId": "Example search id",
     "originCode": "JFK",
     "originName": "Example origin name",
     "destinationCode": "LHR",
@@ -20,7 +20,7 @@
     "points": 98649,
     "bestPricePoints": 55037,
     "pointsPerPerson": 37982,
-    "taxesUsd": "0.3",
+    "taxesUsd": "742",
     "taxesCurrency": "USD",
     "sourceUpdatedAt": "2026-01-15T10:00:00Z",
     "sourceCreatedAt": "2026-01-15T10:00:00Z",
@@ -50,7 +50,7 @@
     "segments": [
       {
         "order": 0,
-        "flightNumber": "aa4689",
+        "flightNumber": "aa2225",
         "airlineCode": "AA",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",
@@ -68,19 +68,19 @@
         },
         "originCode": "JFK",
         "destination": {
-          "iataCode": "CLT",
+          "iataCode": "CVG",
           "name": "Example name",
-          "city": "Charlotte",
+          "city": "Example city",
           "timezone": "Example timezone",
           "regionName": null,
           "availabilityName": "Example availability name"
         },
-        "destinationCode": "CLT"
+        "destinationCode": "CVG"
       },
       {
         "order": 8,
-        "flightNumber": "AA730",
-        "airlineCode": "AA",
+        "flightNumber": "BA120",
+        "airlineCode": "BA",
         "airlineName": "Example airline name",
         "aircraftName": "Example aircraft name",
         "cabin": "economy",
@@ -88,14 +88,14 @@
         "arrivesAt": "2026-01-15T10:00:00Z",
         "durationMin": null,
         "origin": {
-          "iataCode": "CLT",
+          "iataCode": "CVG",
           "name": "Example name",
-          "city": "Charlotte",
+          "city": "Example city",
           "timezone": "Example timezone",
           "regionName": null,
           "availabilityName": "Example availability name"
         },
-        "originCode": "CLT",
+        "originCode": "CVG",
         "destination": {
           "iataCode": "LHR",
           "name": "Example name",
@@ -105,6 +105,12 @@
           "availabilityName": "Example availability name"
         },
         "destinationCode": "LHR"
+      }
+    ],
+    "layovers": [
+      {
+        "airportCode": "CVG",
+        "durationMin": 955
       }
     ],
     "offerUrl": "https://www.pointhound.com/example/20506",

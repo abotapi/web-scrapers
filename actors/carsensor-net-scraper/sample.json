@@ -1,6 +1,6 @@
 [
   {
-    "carId": "au4763024203",
+    "carId": "au2897946275",
     "detailUrl": "https://www.carsensor.net/example/42438",
     "maker": "Example maker",
     "model": "Example model",
@@ -9,27 +9,27 @@
     "catchCopy": "Example catch copy: mock text standing in for the real value. Same field and type, made-up content.",
     "bodyType": "Example body type",
     "color": "Example color",
-    "totalPriceManYen": 132.98,
-    "basePriceManYen": 124.49,
+    "totalPriceManYen": 921,
+    "basePriceManYen": 458.17,
     "totalPriceJpy": 8960091,
     "basePriceJpy": 3253713,
-    "extraCostsManYen": 14.07,
+    "extraCostsManYen": 6.72,
     "planPrices": [
       {
         "id": "Example id",
         "plan": "A",
-        "totalPriceManYen": 142.86
+        "totalPriceManYen": 443.0
       },
       {
         "id": "Example id",
         "plan": "B",
-        "totalPriceManYen": 147.09
+        "totalPriceManYen": 468.06
       }
     ],
     "year": 4019,
-    "yearJp": "H30",
-    "mileageKm": 97214,
-    "inspection": "Example inspection: mock text standing in for the real value. Same field and type, made-up content.",
+    "yearJp": "R08",
+    "mileageKm": 7214,
+    "inspection": "Example inspection",
     "repairHistory": "Example repair history",
     "warranty": "Example warranty",
     "warrantyDetail": "Example warranty detail: mock text standing in for the real value. Same field and type, made-up content.",
@@ -42,10 +42,10 @@
     "doors": 2,
     "fuel": "Example fuel",
     "engineType": "Example engine type",
-    "chassisNoTail": "497",
+    "chassisNoTail": "973",
     "recycleFee": "Example recycle fee",
     "oneOwner": false,
-    "nonSmoking": false,
+    "nonSmoking": true,
     "recordBook": false,
     "newCar": false,
     "unusedCar": false,

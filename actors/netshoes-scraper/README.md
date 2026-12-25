@@ -84,8 +84,8 @@ Full details on the [scraper page](https://apify.com/abotapi/netshoes-scraper?ut
 | `priceBeforePaymentDiscount` | float |
 | `paymentMethod` | null |
 | `paymentMethodPrice` | null |
-| `discountAmount` | null |
-| `discountPercent` | null |
+| `discountAmount` | integer |
+| `discountPercent` | integer |
 | `onSale` | boolean |
 | `installments` | null |
 | `installmentPlans` | list |

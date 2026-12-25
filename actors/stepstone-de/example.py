@@ -21,6 +21,7 @@ run = client.actor("abotapi/stepstone-de").call(
         "jobLanguage": "any",
         "experienceLevel": "any",
         "applyMethod": "any",
+        "radius": "0",
         "sortBy": "relevance",
         "maxListings": 10,
         "maxItems": 10,

@@ -71,6 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/idealista-scraper?u
 | `propertyType` | string |
 | `price` | integer |
 | `priceText` | string |
+| `previousPrice` | integer |
 | `priceDropped` | boolean |
 | `currency` | string |
 | `size` | integer |
@@ -87,7 +88,6 @@ Full details on the [scraper page](https://apify.com/abotapi/idealista-scraper?u
 | `has3DTour` | boolean |
 | `hasFloorPlan` | boolean |
 | `hasHomeStaging` | boolean |
-| `tags` | list |
 | `source` | string |
 | `scrapedAt` | string |
 | `address` | string |
@@ -98,11 +98,11 @@ Full details on the [scraper page](https://apify.com/abotapi/idealista-scraper?u
 | `energyEmissionsRating` | string |
 | `reference` | string |
 | `features` | list |
+| `hasGarage` | boolean |
 | `hasAC` | boolean |
 | `condition` | string |
 | `orientation` | string |
 | `constructionYear` | integer |
-| `heating` | string |
 
 ---
 

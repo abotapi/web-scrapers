@@ -14,7 +14,7 @@
     "phone": "+1 555 0100",
     "prices": {
       "U95": {
-        "price": 256.4,
+        "price": 245.1,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
@@ -26,7 +26,7 @@
         "relevant": true
       },
       "U91": {
-        "price": 207.24,
+        "price": 224.19,
         "updatedAt": 7189868241045,
         "reportedBy": "Example reported by",
         "relevant": true
@@ -69,9 +69,9 @@
     "postalCode": "1332",
     "latitude": -37.98,
     "longitude": 184.43,
-    "u91Price": 177.9,
+    "u91Price": 192.45,
     "e10Price": null,
-    "u95Price": 167.91,
+    "u95Price": 160.51,
     "u98Price": null,
     "dieselPrice": null,
     "lpgPrice": null,

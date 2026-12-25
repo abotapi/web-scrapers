@@ -87,7 +87,6 @@ Full details on the [scraper page](https://apify.com/abotapi/vogue-com-scraper?u
 | `contentId` | string |
 | `publishDate` | string |
 | `modifiedDate` | string |
-| `subsections` | list |
 | `editorNames` | list |
 | `sourceWordCount` | integer |
 | `isCommerceContent` | boolean |
@@ -96,6 +95,7 @@ Full details on the [scraper page](https://apify.com/abotapi/vogue-com-scraper?u
 | `hasBuyButtons` | boolean |
 | `templateType` | string |
 | `revisions` | integer |
+| `galleryImages` | integer |
 
 ---
 

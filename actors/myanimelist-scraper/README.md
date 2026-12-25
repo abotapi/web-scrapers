@@ -40,6 +40,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~myanimelist-scraper/run-s
 | `maxItems` | integer | Maximum records |
 | `maxPages` | integer | Maximum pages per keyword or chart |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip records already returned by earli |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -58,6 +59,9 @@ Full details on the [scraper page](https://apify.com/abotapi/myanimelist-scraper
 | Field | Type |
 | --- | --- |
 | `malId` | integer |
+| `mal_id` | integer |
+| `title_english` | string |
+| `title_japanese` | string |
 | `rank` | integer |
 | `titleSynonyms` | list |
 | `airedFrom` | string |
@@ -94,9 +98,6 @@ Full details on the [scraper page](https://apify.com/abotapi/myanimelist-scraper
 | `licensors` | list |
 | `studios` | list |
 | `authors` | list |
-| `serialization` | list |
-| `synopsis` | string |
-| `imageUrl` | string |
 
 ---
 

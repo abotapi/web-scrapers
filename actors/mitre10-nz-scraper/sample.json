@@ -1,0 +1,66 @@
+[
+  {
+    "recordType": "product",
+    "code": "1424600",
+    "name": "Example name",
+    "headline": "EXCLUSIVE",
+    "brand": "Stanley",
+    "brandCode": "B_STAN",
+    "url": "https://www.mitre10.co.nz/example/51530",
+    "status": "Active",
+    "itemType": "Continuity",
+    "unit": "EA",
+    "netContent": 9,
+    "netContentUom": "EA",
+    "size": null,
+    "colour": null,
+    "supplierColour": null,
+    "materials": [
+      "plastic",
+      "wood"
+    ],
+    "numberOfVariants": 0,
+    "images": [
+      "https://www.mitre10.co.nz/example/74325.jpg",
+      "https://www.mitre10.co.nz/example/64167.jpg"
+    ],
+    "imageUrl": "https://www.mitre10.co.nz/example/32436.jpg",
+    "breadcrumb": [
+      {
+        "code": "rd3349",
+        "name": "Example name",
+        "url": "Example url"
+      },
+      {
+        "code": "rs6310",
+        "name": "Example name",
+        "url": "Example url: mock text standing in for the real value. Same field and type, made-up content."
+      }
+    ],
+    "categoryCode": "rs4349",
+    "availableNationwide": false,
+    "readilyAvailable": true,
+    "clickAndCollect": false,
+    "homeDelivery": false,
+    "storesWithStockCount": 0,
+    "dangerousGood": false,
+    "blacklisted": true,
+    "essential": null,
+    "shelfStartDate": "PAST",
+    "dimensions": {
+      "height": 627,
+      "length": 235,
+      "width": 933,
+      "weight": 1.97
+    },
+    "dimensionUom": "MMT",
+    "weightUom": "KGM",
+    "price": 521,
+    "listedPriceSource": "nationalRRP",
+    "hasPrice": true,
+    "promoOfferId": "ca3536",
+    "promoStart": "2026-01-15T10:00:00Z",
+    "promoEnd": "2026-01-15T10:00:00Z",
+    "searchPageId": "Example search page id: mock text standing in for the real value. Same field and type, made-up content."
+  }
+]

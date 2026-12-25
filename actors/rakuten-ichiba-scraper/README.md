@@ -1,8 +1,8 @@
-# Rakuten Ichiba Scraper
+# Rakuten Japan & Taiwan Scraper
 
-Scrape Rakuten Ichiba (rakuten.co.jp) by keyword or URL. Extract JPY prices, discounts, Rakuten points, shipping, stock, shops, categories, images, size/colour variants, specifications and customer reviews with star breakdowns and shop replies. Supports incremental tracking.
+Search Rakuten Ichiba Japan and Rakuten Taiwan by keyword, category or URL. Collect prices in JPY or TWD, shop details, stock and customer reviews. Compare variants and shipping fees in Japan, follow daily and weekly bestsellers in Taiwan, and track changes on a schedule.
 
-**[Open Rakuten Ichiba Scraper on Apify](https://apify.com/abotapi/rakuten-ichiba-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Rakuten Japan & Taiwan Scraper on Apify](https://apify.com/abotapi/rakuten-ichiba-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,31 +17,38 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rakuten-ichiba-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["コーヒー"], "sortBy": "standard", "condition": "any", "maxItems": 10, "maxPages": 1, "maxReviewsPerItem": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"country": "jp", "mode": "search", "urlSource": "editor", "queries": ["コーヒー"], "sortBy": "standard", "condition": "any", "maxItems": 10, "maxPages": 1, "maxReviewsPerItem": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | Search mode |
-| `urls` | array | Rakuten URLs |
-| `queries` | array | Search keywords |
-| `genreIds` | array | Genre (category) IDs |
-| `tagIds` | array | Tag IDs (brand and spec filters) |
+| `country` | string | Country |
+| `mode` * | string | How to find products |
+| `urlSource` | string | URL source |
+| `queries` | array | Japan keywords |
+| `jpCategories` | array | Categories |
+| `jpBrands` | array | Brands |
+| `jpShops` | array | Shops |
 | `shopUrlCodes` | array | Shop codes (keyword search by code) |
-| `shopId` | integer | Restrict to one shop (numeric shop ID) |
 | `sortBy` | string | Sort results by |
-| `minPrice` | integer | Min price (JPY) |
-| `maxPrice` | integer | Max price (JPY) |
 | `minRating` | string | Minimum review rating |
 | `condition` | string | Item condition |
+| `japanUrls` | array | Japan URLs |
+| `twQueries` | array | Taiwan keywords |
+| `twCategories` | array | Categories |
+| `twPeriods` | array | Ranking periods (without keywords) |
+| `taiwanUrls` | array | Taiwan URLs |
 | `maxItems` | integer | Max products (total) |
 | `maxPages` | integer | Max result pages per search |
+| `minPrice` | integer | Minimum price |
+| `maxPrice` | integer | Maximum price |
 | `fetchDetails` | boolean | Fetch product details |
-| `shippingPrefecture` | string | Ship-to prefecture |
+| `shippingPrefecture` | string | Ship-to prefecture (Japan only) |
 | `fetchReviews` | boolean | Fetch reviews |
 | `maxReviewsPerItem` | integer | Max reviews per product |
+| `twExcludeAlreadyDelivered` | boolean | Skip previously delivered Taiwan produ |
 | `proxy` | object | Proxy configuration |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
@@ -66,8 +73,8 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-ichiba-scra
 | `url` | string |
 | `variantId` | string |
 | `name` | string |
-| `subtitle` | string |
-| `brand` | string |
+| `subtitle` | null |
+| `brand` | null |
 | `productUrl` | null |
 | `shopId` | string |
 | `shopName` | string |
@@ -82,9 +89,9 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-ichiba-scra
 | `priceMin` | integer |
 | `priceMax` | integer |
 | `hasPriceRange` | boolean |
-| `unitPriceDisplay` | null |
-| `unitCount` | null |
-| `unitLabel` | null |
+| `unitPriceDisplay` | string |
+| `unitCount` | integer |
+| `unitLabel` | string |
 | `subscriptionPrice` | null |
 | `originalPrice` | null |
 | `originalPriceLabel` | null |

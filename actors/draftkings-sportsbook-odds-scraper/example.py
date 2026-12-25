@@ -17,6 +17,7 @@ run = client.actor("abotapi/draftkings-sportsbook-odds-scraper").call(
         "marketGroups": ["game-lines"],
         "state": "auto",
         "maxItems": 10,
+        "oddsFormat": "american",
         "maxPages": 1,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"},
     },

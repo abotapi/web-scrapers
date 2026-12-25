@@ -2,8 +2,8 @@
   {
     "recordType": "post",
     "sourceQuery": "https://truthsocial.com/example/79023",
-    "postId": "724554059381935253",
-    "id": "746397192507357115",
+    "postId": "929681399534590266",
+    "id": "639065904487414186",
     "uri": "https://truthsocial.com/example/28908",
     "postUrl": "https://truthsocial.com/example/76572",
     "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
@@ -13,8 +13,8 @@
     "language": "en",
     "repliesCount": 7536,
     "reTruthsCount": 6838,
-    "likesCount": 39993,
-    "favouritesCount": 86216,
+    "likesCount": 3993,
+    "favouritesCount": 5216,
     "quotesCount": null,
     "inReplyToId": null,
     "inReplyToAccountId": null,
@@ -23,8 +23,38 @@
     "visibility": "public",
     "isReblog": false,
     "rebloggedByAcct": null,
-    "media": [],
-    "mediaUrls": [],
+    "media": [
+      {
+        "id": "884504692094287072",
+        "type": "image",
+        "url": "https://static-assets-1.truthsocial.com/example/53377",
+        "preview_url": "https://static-assets-1.truthsocial.com/example/87212",
+        "external_video_id": null,
+        "remote_url": null,
+        "preview_remote_url": null,
+        "text_url": null,
+        "meta": {
+          "original": {
+            "aspect": 1.41,
+            "height": 848,
+            "size": "id86964199",
+            "width": 5850
+          },
+          "small": {
+            "aspect": 1.41,
+            "height": 848,
+            "size": "id86964199",
+            "width": 450
+          }
+        },
+        "description": null,
+        "blurhash": "user96@example.com",
+        "processing": "complete"
+      }
+    ],
+    "mediaUrls": [
+      "https://static-assets-1.truthsocial.com/example/52516"
+    ],
     "tags": [],
     "mentions": [],
     "poll": null,
@@ -70,7 +100,7 @@
       "tv_account": false,
       "premium": true
     },
-    "upvotesCount": 43664,
+    "upvotesCount": 7664,
     "downvotesCount": 0,
     "pinned": false
   }

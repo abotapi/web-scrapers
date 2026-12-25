@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~tabelog-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["ramen"], "locations": ["Tokyo"], "sortBy": "ranking", "smoking": "any", "maxReviews": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "searchTerms": ["ramen"], "locations": ["Tokyo"], "sortBy": "ranking", "smoking": "any", "maxReviews": 10, "reviewMealType": "any", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -35,10 +35,15 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~tabelog-scraper/run-sync-
 | `urls` | array | Tabelog links |
 | `fetchDetails` | boolean | Add restaurant details |
 | `maxReviews` | integer | Max reviews per restaurant |
+| `reviewMealType` | string | Review meal type |
+| `reviewVisitedAfter` | string | Reviews visited since |
+| `reviewsWithPhotosOnly` | boolean | Reviews with photos only |
+| `includeMenu` | boolean | Include menu |
 | `fullReviewText` | boolean | Full review text |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip restaurants delivered by earlier  |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

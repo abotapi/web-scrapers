@@ -31,6 +31,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~udio-com-scraper/run-sync
 | `playlistIds` | array | Playlist addresses |
 | `maxItems` | integer | Maximum tracks |
 | `proxyConfiguration` | object | Connection |
+| `excludeAlreadyDelivered` | boolean | Skip tracks already delivered by earli |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

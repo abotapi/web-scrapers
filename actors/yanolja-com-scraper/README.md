@@ -37,6 +37,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~yanolja-com-scraper/run-s
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max collection pages per region |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip stays delivered by earlier runs |
 | `changeScope` | string | What counts as a change (incremental m |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
@@ -89,10 +90,10 @@ Full details on the [scraper page](https://apify.com/abotapi/yanolja-com-scraper
 | `dayUseSoldOut` | boolean |
 | `checkInDate` | string |
 | `checkOutDate` | string |
-| `checkInTime` | null |
-| `checkOutTime` | null |
-| `description` | null |
-| `descriptionText` | null |
+| `checkInTime` | string |
+| `checkOutTime` | string |
+| `description` | string |
+| `descriptionText` | string |
 | `facilities` | list |
 | `mainImageUrl` | string |
 | `photoUrls` | list |

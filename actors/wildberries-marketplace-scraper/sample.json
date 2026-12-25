@@ -10,17 +10,17 @@
     "brandId": 1416,
     "subjectId": 120,
     "price": 98944,
-    "priceRetail": 109611,
+    "priceRetail": 19611,
     "priceLogistics": 0,
     "discountPercent": 61,
     "hasDiscount": true,
     "currency": "RUB",
     "rating": 8,
-    "reviewRating": 5.88,
-    "feedbacksCount": 66,
+    "reviewRating": 5.64,
+    "feedbacksCount": 606,
     "stock": 18,
     "volume": 84,
-    "weight": 0.42,
+    "weight": 0.51,
     "warehouseIds": [
       514705
     ],
@@ -33,28 +33,59 @@
     "imageUrlsCount": 50,
     "supplierId": 441786921,
     "supplierName": "Example supplier name",
-    "supplierRating": 3.97,
+    "supplierRating": 3.64,
     "description": null,
     "characteristics": null,
-    "feedbacks": [],
-    "feedbackSummary": {
-      "valuation": null,
-      "valuationSum": 0,
-      "distribution": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+    "feedbacks": [
+      {
+        "id": "Example id",
+        "createdDate": "2026-01-15T10:00:00Z",
+        "updatedDate": "2026-01-15T10:00:00Z",
+        "rating": 8,
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "pros": "",
+        "cons": "",
+        "size": "",
+        "userName": "Example user name",
+        "answerText": null,
+        "helpfulVotes": 0,
+        "unhelpfulVotes": 0,
+        "photosCount": 3
       },
-      "withText": 0,
-      "withPhoto": 0
+      {
+        "id": "7nabydt73rykdydyjwpo",
+        "createdDate": "2026-01-15T10:00:00Z",
+        "updatedDate": "2026-01-15T10:00:00Z",
+        "rating": 3,
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "pros": "",
+        "cons": "",
+        "size": "8",
+        "userName": "Example user name",
+        "answerText": "Example answer text: mock text standing in for the real value. Same field and type, made-up content.",
+        "helpfulVotes": 0,
+        "unhelpfulVotes": 0,
+        "photosCount": 0
+      }
+    ],
+    "feedbackSummary": {
+      "valuation": "2.2",
+      "valuationSum": 229,
+      "distribution": {
+        "1": 9,
+        "2": 8,
+        "3": 1,
+        "4": 4,
+        "5": 627
+      },
+      "withText": 47,
+      "withPhoto": 44
     },
     "siteBrandId": 0,
     "subjectParentId": 8919,
     "kindId": 0,
     "entity": "",
-    "matchId": 0,
+    "matchId": 8972046698,
     "supplierFlags": 9534
   }
 ]

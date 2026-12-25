@@ -17,6 +17,7 @@ run = client.actor("abotapi/sports-direct-scraper").call(
         "sortBy": "relevance",
         "maxPages": 1,
         "maxItems": 10,
+        "maxResults": 10,
         "proxy": {"useApifyProxy": True},
         "changeScope": "all",
     },

@@ -89,7 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/blocket-se-scraper?
 | `mileageUnit` | string |
 | `mileageKm` | integer |
 | `make` | string |
-| `series` | string |
+| `series` | null |
 | `model` | string |
 | `modelSpecification` | string |
 | `bodyType` | string |
@@ -105,7 +105,7 @@ Full details on the [scraper page](https://apify.com/abotapi/blocket-se-scraper?
 | `maxTrailerWeight` | integer |
 | `bootLitres` | integer |
 | `co2` | integer |
-| `fuelConsumption` | float |
+| `fuelConsumption` | integer |
 | `regno` | string |
 | `chassisNumber` | string |
 | `registrationClass` | string |

@@ -16,6 +16,7 @@ run = client.actor("abotapi/officeworks-scraper-lite").call(
         "queries": ["laptop"],
         "sortBy": "relevance",
         "maxReviewsPerProduct": 10,
+        "sort": "newest",
         "maxItems": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True},

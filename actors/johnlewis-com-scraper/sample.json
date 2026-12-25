@@ -1,7 +1,7 @@
 [
   {
     "kind": "product",
-    "productId": "943897154",
+    "productId": "186506910",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": "ASUS",
     "url": "https://www.johnlewis.com/example/31720",
@@ -9,40 +9,41 @@
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "productTypeHierarchy": "Example product type hierarchy",
     "sellingProductType": "Laptops",
-    "averageRating": 5.4,
-    "reviewCount": 6,
-    "ratingPercentage": 98,
+    "averageRating": null,
+    "reviewCount": 0,
+    "ratingPercentage": null,
     "mainImageUrl": "https://media.johnlewiscontent.com/example/47834.jpg",
     "imageUrls": [
       "https://media.johnlewiscontent.com/example/10870.jpg",
       "https://media.johnlewiscontent.com/example/9542.jpg"
     ],
-    "defaultSkuId": "593129168",
+    "defaultSkuId": "864577218",
     "defaultVariantId": "id17981116",
     "currency": "GBP",
-    "priceMin": 165.59,
-    "priceMax": 177.09,
+    "priceMin": 719.99,
+    "priceMax": 769.99,
     "priceDisplay": "Example price display",
     "previousPrice": null,
     "discountPercent": null,
     "reductionHistory": [],
-    "promotions": [],
+    "promotions": [
+      {
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "type": "promotional",
+        "description": null,
+        "group": "Example group",
+        "category": null,
+        "promotionType": "Example promotion type"
+      }
+    ],
     "messaging": [
       {
-        "title": "Example title",
-        "type": "additional",
+        "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+        "type": "promotional",
         "description": null,
-        "group": null,
+        "group": "Example group",
         "category": null,
-        "promotionType": null
-      },
-      {
-        "title": "Example title",
-        "type": "feature",
-        "description": null,
-        "group": null,
-        "category": null,
-        "promotionType": null
+        "promotionType": "Example promotion type"
       }
     ],
     "outOfStock": false,
@@ -65,7 +66,7 @@
         "heroRanking": null
       },
       {
-        "key": "batterylife",
+        "key": "Example key",
         "name": "Example name",
         "values": [
           "Example values"
@@ -123,7 +124,7 @@
         "price": 0,
         "priceDisplay": "Example price display",
         "earliestFulfilment": {
-          "orderByLocalTimeToday": "63:72",
+          "orderByLocalTimeToday": "12:35",
           "collectFromLocalTimeTomorrow": "15:16"
         }
       }

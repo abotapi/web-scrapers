@@ -87,8 +87,8 @@ Full details on the [scraper page](https://apify.com/abotapi/therealreal-scraper
 | `isSold` | boolean |
 | `quantity` | string |
 | `obsessionCount` | integer |
-| `isEditorsPick` | null |
-| `badge` | null |
+| `isEditorsPick` | boolean |
+| `badge` | string |
 | `images` | list |
 | `imageCount` | integer |
 | `sourceUrl` | string |

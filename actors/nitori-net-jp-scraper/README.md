@@ -42,12 +42,21 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~nitori-net-jp-scraper/run
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max result pages per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `keywords` | array | Keywords (alias of Search keywords) |
+| `categoryUrls` | array | Category URLs (alias) |
+| `productUrls` | array | Product URLs (alias) |
+| `sort` | string | Sort (alias of Sort by) |
+| `includeDetails` | boolean | Include details (alias of Read product |
+| `compareWithLastRun` | boolean | Compare with last run (alias of Increm |
+| `outputMode` | string | Output mode |
+| `stores` | array | Stores |
 
 `*` required
 
@@ -93,7 +102,7 @@ Full details on the [scraper page](https://apify.com/abotapi/nitori-net-jp-scrap
 | `categoryUrl` | string |
 | `description` | string |
 | `shortDescription` | null |
-| `catchCopy` | null |
+| `catchCopy` | string |
 | `specifications` | object |
 | `dimensions` | string |
 | `packingSize` | string |

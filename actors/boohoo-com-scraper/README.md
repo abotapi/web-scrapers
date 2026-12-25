@@ -87,7 +87,7 @@ Full details on the [scraper page](https://apify.com/abotapi/boohoo-com-scraper?
 | `length` | string |
 | `design` | list |
 | `detail` | list |
-| `detailsAndCare` | string |
+| `detailsAndCare` | null |
 | `fabrication` | string |
 | `season` | string |
 | `publicationDate` | string |

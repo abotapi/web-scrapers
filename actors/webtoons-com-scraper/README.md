@@ -33,11 +33,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~webtoons-com-scraper/run-
 | `sortOrder` | string | Sort order |
 | `weekday` | string | Weekday |
 | `urls` | array | Page URLs |
+| `startUrls` | array | Start URLs (alias of Page URLs) |
 | `fetchDetails` | boolean | Fetch series details |
 | `includeEpisodes` | boolean | Include episodes |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per series |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip rows delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

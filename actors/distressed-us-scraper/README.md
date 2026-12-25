@@ -42,6 +42,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~distressed-us-scraper/run
 | `maxPages` | integer | Max pages per dataset (0  unlimited) |
 | `proxy` | object | Proxy configuration |
 | `socrata_app_token` | string | Socrata app token (optional) |
+| `excludeAlreadyDelivered` | boolean | Skip records already delivered |
 
 `*` required
 

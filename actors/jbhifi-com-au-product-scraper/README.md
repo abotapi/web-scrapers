@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jbhifi-com-au-product-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "query": "iphone", "sortBy": "relevance", "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "query": "iphone", "sortBy": "relevance", "limit": 10, "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -25,6 +25,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jbhifi-com-au-product-scr
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` | string | Mode |
+| `operation` | string | Operation (alias) |
 | `query` | string | Search keyword |
 | `category` | string | Category handle |
 | `sortBy` | string | Sort |
@@ -32,13 +33,31 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jbhifi-com-au-product-scr
 | `minPrice` | integer | Minimum price (AUD) |
 | `maxPrice` | integer | Maximum price (AUD) |
 | `onPromotionOnly` | boolean | On promotion only |
+| `category_id` | string | Category ID (alias) |
+| `slug` | string | Slug (alias) |
+| `sort` | string | Sort (alias) |
+| `filter` | array | Filter (alias) |
+| `page` | integer | Start page (alias) |
+| `limit` | integer | Limit (alias) |
 | `startUrls` | array | Links |
+| `url` | string | URL (alias) |
+| `item_id` | string | Item ID (alias) |
 | `fetchDetails` | boolean | Fetch product details |
 | `fetchReviews` | boolean | Fetch reviews |
 | `maxReviews` | integer | Max reviews per product |
+| `includeContent` | boolean | Include content (alias) |
+| `includeRaw` | boolean | Include raw (alias) |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per scope |
 | `proxyConfiguration` | object | Proxy configuration |
+| `proxyMode` | string | Proxy mode (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

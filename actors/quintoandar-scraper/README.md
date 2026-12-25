@@ -48,6 +48,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~quintoandar-scraper/run-s
 | `maxPages` | integer | Max pages per search |
 | `maxListings` | integer | Max listings |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

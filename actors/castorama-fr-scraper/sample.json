@@ -73,13 +73,20 @@
     "scrapedAt": "2026-01-15T10:00:00Z",
     "inStock": true,
     "rating": 2,
-    "reviewCount": 5,
+    "reviewCount": 32,
     "reviews": [
       {
         "author": "Example author",
         "title": "Example title",
         "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
         "rating": 2,
+        "date": "2026-01-15T10:00:00Z"
+      },
+      {
+        "author": "Example author",
+        "title": "Example title",
+        "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+        "rating": 9,
         "date": "2026-01-15T10:00:00Z"
       }
     ]

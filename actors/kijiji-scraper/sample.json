@@ -1,9 +1,9 @@
 [
   {
-    "id": "8831657593",
+    "id": "4734355023",
     "listingType": "StandardListing",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
+    "description": "user23@example.com",
     "url": "https://www.kijiji.ca/example/21350",
     "categoryId": 279,
     "adSource": "TOP_AD",
@@ -23,16 +23,16 @@
     "address": "Example address",
     "nearestIntersection": null,
     "latitude": 48.11,
-    "longitude": -68.46,
-    "posterId": "7840389720",
+    "longitude": -68.31,
+    "posterId": "1104548260",
     "posterRating": null,
     "posterVerified": false,
     "sellerType": "Example seller type",
     "posterInfo": {
       "__typename": "Example __typename",
-      "posterId": "7840389720",
+      "posterId": "1104548260",
       "sellerType": "Example seller type",
-      "websiteUrl": "https://www.sell-smart.ca/example/27270",
+      "websiteUrl": "https://flipafone.ca/example/27270",
       "phoneNumber": "+1 555 0100",
       "verified": false
     },

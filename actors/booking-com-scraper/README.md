@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~booking-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "destinations": ["Sydney"], "currency": "USD", "language": "en-us", "minReviewScore": "any", "sortBy": "relevance", "maxReviewsPerProperty": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "destinations": ["Sydney"], "currency": "USD", "language": "en-us", "propertyType": "none", "starsCountFilter": "any", "minReviewScore": "any", "sortBy": "relevance", "maxReviewsPerProperty": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -26,19 +26,26 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~booking-com-scraper/run-s
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `destinations` | array | Destinations |
+| `search` | string | Search (alias of Destinations) |
 | `urls` | array | Booking.com links |
+| `startUrls` | array | Start URLs (alias of Links) |
 | `checkIn` | string | Check-in date |
 | `checkOut` | string | Check-out date |
 | `adults` | integer | Adults |
 | `childrenAges` | array | Children ages |
+| `children` | integer | Children (count) |
 | `rooms` | integer | Rooms |
 | `currency` | string | Currency |
 | `language` | string | Language |
 | `propertyTypes` | array | Property type |
+| `propertyType` | string | Property type (alias of Property types |
 | `starRatings` | array | Property rating (stars) |
+| `starsCountFilter` | string | Stars (alias of Star ratings) |
 | `minReviewScore` | string | Minimum guest review score |
+| `minScore` | string | Min score (alias of Min review score) |
 | `minPricePerNight` | integer | Min price per night |
 | `maxPricePerNight` | integer | Max price per night |
+| `minMaxPrice` | string | Min/max price per night |
 | `mealPlans` | array | Meals |
 | `reservationPolicies` | array | Reservation policy |
 | `amenities` | array | Property amenities |
@@ -50,10 +57,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~booking-com-scraper/run-s
 | `minReviewCount` | integer | Minimum number of reviews |
 | `excludeSoldOut` | boolean | Drop sold-out properties |
 | `fetchDetails` | boolean | Read each property's own page |
+| `extractAdditionalHotelData` | boolean | Extract additional hotel data (alias o |
 | `maxReviewsPerProperty` | integer | Guest reviews per property |
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max pages per destination |
 | `proxy` | object | Connection |
+| `excludeAlreadyDelivered` | boolean | Skip properties already returned |
 | `maxNotifyProperties` | integer | Max properties to export |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
@@ -89,12 +98,12 @@ Full details on the [scraper page](https://apify.com/abotapi/booking-com-scraper
 | `summary` | null |
 | `starRating` | integer |
 | `starRatingSymbol` | string |
-| `reviewScore` | float |
+| `reviewScore` | integer |
 | `reviewScoreLabel` | string |
 | `reviewCount` | integer |
-| `secondaryReviewScore` | integer |
-| `externalReviewScore` | null |
-| `externalReviewCount` | null |
+| `secondaryReviewScore` | float |
+| `externalReviewScore` | float |
+| `externalReviewCount` | integer |
 | `address` | string |
 | `city` | string |
 | `countryCode` | string |

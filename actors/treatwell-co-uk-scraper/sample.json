@@ -1,8 +1,8 @@
 [
   {
-    "venueId": 967072,
+    "venueId": 220567072,
     "basicInfo": {
-      "id": 770555,
+      "id": 226670555,
       "name": "Example name",
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "venueUrl": "https://www.treatwell.co.uk/example/88436"
@@ -20,54 +20,54 @@
     ],
     "address": "Example address",
     "street": "Example street",
-    "city": "London",
-    "region": "London",
+    "city": "Example city",
+    "region": "Example region",
     "country": "Example country",
     "countryCode": "GB",
     "postalCode": "Example postal code",
-    "latitude": 42.27,
-    "longitude": -0.18,
+    "latitude": 42.13,
+    "longitude": -0.02,
     "coordinates": {
-      "lat": 57.23,
-      "lon": -0.22
+      "lat": 57.03,
+      "lon": -0.02
     },
     "location": {
       "address": "Example address",
       "coordinates": {
-        "lat": 57.23,
-        "lon": -0.22
+        "lat": 57.03,
+        "lon": -0.02
       },
       "postalCode": "Example postal code",
       "area": "Example area"
     },
     "rating": {
-      "average": 3.58,
-      "count": 8861,
+      "average": 3.63,
+      "count": 41,
       "dimensions": [
         {
           "name": "Example name",
-          "average": 3.57,
-          "count": 761
+          "average": 3.5,
+          "count": 5
         },
         {
           "name": "Example name",
-          "average": 5.51,
-          "count": 162
+          "average": 5.15,
+          "count": 9
         }
       ]
     },
-    "ratingValue": 3.72,
-    "reviewCount": 4825,
+    "ratingValue": 3.78,
+    "reviewCount": 55,
     "ratingDimensions": [
       {
         "name": "Example name",
-        "average": 3.57,
-        "count": 761
+        "average": 3.5,
+        "count": 5
       },
       {
         "name": "Example name",
-        "average": 5.51,
-        "count": 162
+        "average": 5.15,
+        "count": 9
       }
     ],
     "imageUrl": "https://cdn1.treatwell.net/example/37298.jpg",
@@ -77,16 +77,16 @@
     ],
     "openingHours": [
       {
-        "day": "monday",
-        "open": true,
-        "from": "63:39",
-        "to": "20:42"
-      },
-      {
         "day": "tuesday",
         "open": true,
-        "from": "06:27",
-        "to": "09:98"
+        "from": "48:12",
+        "to": "59:59"
+      },
+      {
+        "day": "wednesday",
+        "open": true,
+        "from": "41:86",
+        "to": "97:88"
       }
     ],
     "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
@@ -96,10 +96,10 @@
     "source": "treatwell.co.uk",
     "services": [
       {
-        "id": 1670555,
+        "id": 3826670555,
         "type": "treatment",
         "name": "Example name",
-        "description": null,
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
         "priceFrom": 24,
         "priceTo": 70,
         "fullPriceFrom": 56,
@@ -117,7 +117,7 @@
         ]
       },
       {
-        "id": 2772926,
+        "id": 7625772926,
         "type": "treatment",
         "name": "Example name",
         "description": null,
@@ -133,17 +133,16 @@
         "displayPrice": "Example display price",
         "discountText": null,
         "categoryIds": [
-          375,
-          367
+          375
         ]
       }
     ],
     "allServices": [
       {
-        "id": 1670555,
+        "id": 3826670555,
         "type": "treatment",
         "name": "Example name",
-        "description": null,
+        "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
         "priceFrom": 24,
         "priceTo": 70,
         "fullPriceFrom": 56,
@@ -161,7 +160,7 @@
         ]
       },
       {
-        "id": 2772926,
+        "id": 7625772926,
         "type": "treatment",
         "name": "Example name",
         "description": null,
@@ -177,8 +176,7 @@
         "displayPrice": "Example display price",
         "discountText": null,
         "categoryIds": [
-          375,
-          367
+          375
         ]
       }
     ],

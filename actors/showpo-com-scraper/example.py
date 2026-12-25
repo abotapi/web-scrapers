@@ -1,4 +1,4 @@
-"""Showpo Scraper: minimal example. Docs: https://apify.com/abotapi/showpo-com-scraper
+"""Ally Scraper: minimal example. Docs: https://apify.com/abotapi/showpo-com-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -13,12 +13,14 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/showpo-com-scraper").call(
     run_input={
         "mode": "search",
+        "retailers": ["showpo", "uniqlo", "glassons", "cottonon", "perfectstranger", "allyfashion", "countryroad"],
+        "market": "AU",
         "searchTerms": ["dress"],
         "collections": ["dresses"],
         "maxReviews": 10,
         "maxItems": 10,
         "maxPages": 1,
-        "proxy": {"useApifyProxy": True},
+        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]},
     },
     logger=None,  # don't stream the run log to your console
 )

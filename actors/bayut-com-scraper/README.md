@@ -98,7 +98,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bayut-com-scraper?u
 | `baths` | integer |
 | `area` | float |
 | `areaUnit` | string |
-| `plotArea` | null |
+| `plotArea` | float |
 | `furnishingStatus` | string |
 | `completionStatus` | string |
 | `isStudio` | null |
@@ -106,7 +106,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bayut-com-scraper?u
 | `country` | string |
 | `city` | string |
 | `neighbourhood` | string |
-| `building` | string |
+| `building` | null |
 | `latitude` | float |
 | `longitude` | float |
 | `geoExact` | null |

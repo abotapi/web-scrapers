@@ -1,115 +1,99 @@
 [
   {
-    "recordId": "Example record id",
-    "productId": "53104081346638",
-    "url": "https://www.showpo.com/example/37663",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "productId": "57644596679744",
+    "title": "Example title",
+    "url": "https://allyfashion.com/example/37663",
     "brand": "Example brand",
-    "color": null,
-    "attributes": [],
-    "price": 121.15,
-    "listPrice": 135.54,
+    "price": 46.45,
+    "currency": "AUD",
     "compareAtPrice": null,
-    "onSale": false,
-    "discountPercent": 0,
-    "currency": "EUR",
-    "availableForSale": true,
-    "inventoryLevel": 598,
-    "gtin": null,
-    "condition": null,
-    "categories": [
-      "Example categories",
-      "Example categories"
+    "variants": [
+      {
+        "variantId": "49199054054800",
+        "sku": "dd5878a-327u-9-9",
+        "gtin": null,
+        "title": "Example title",
+        "options": {
+          "Size": "Example size"
+        },
+        "featuredImage": null,
+        "imageId": null,
+        "size": "Example size",
+        "color": null,
+        "price": 46.45,
+        "originalPrice": null,
+        "inStock": true
+      },
+      {
+        "variantId": "33358172872718",
+        "sku": "dd2447a-437u-7-8",
+        "gtin": null,
+        "title": "Example title",
+        "options": {
+          "Size": "Example size"
+        },
+        "featuredImage": null,
+        "imageId": null,
+        "size": "Example size",
+        "color": null,
+        "price": 40.93,
+        "originalPrice": null,
+        "inStock": true
+      }
+    ],
+    "images": [
+      "https://cdn.shopify.com/example/79176.jpg",
+      "https://cdn.shopify.com/example/5957.jpg"
+    ],
+    "imageDetails": [
+      {
+        "imageId": 14113146504404,
+        "url": "https://cdn.shopify.com/example/37663",
+        "width": 535,
+        "height": 4956,
+        "variantIds": []
+      },
+      {
+        "imageId": 29624255931920,
+        "url": "https://cdn.shopify.com/example/90858",
+        "width": 616,
+        "height": 9585,
+        "variantIds": []
+      }
+    ],
+    "handle": "id12130087",
+    "options": [
+      {
+        "name": "Example name",
+        "position": 4,
+        "values": [
+          "Example values",
+          "Example values"
+        ]
+      }
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "imageUrl": "https://cdn.shopify.com/example/81116.jpg",
+    "productType": "Example product type",
+    "tags": [
+      "id25314452",
+      "Example tags"
+    ],
+    "recordId": "Example record id",
+    "retailer": "allyfashion",
+    "market": "AU",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "reviewsCount": null,
     "imageUrls": [
       "https://cdn.shopify.com/example/17404.jpg",
       "https://cdn.shopify.com/example/34758.jpg"
     ],
-    "ratingValue": null,
-    "reviewCount": null,
+    "listPrice": null,
+    "availableForSale": true,
     "sizesAvailable": [
       "Example sizes available",
       "Example sizes available"
     ],
-    "sizesUnavailable": [],
-    "descriptionHtml": "Example description html: mock text standing in for the real value. Same field and type, made-up content.",
-    "subTitle": "Example sub title: mock text standing in for the real value. Same field and type, made-up content.",
-    "styleName": "Example style name: mock text standing in for the real value. Same field and type, made-up content.",
-    "seoTitle": null,
-    "seoDescription": null,
-    "canonicalUrl": null,
-    "collections": [
-      "Example collections",
-      "dresses"
-    ],
-    "options": [
-      {
-        "name": "Example name",
-        "values": []
-      }
-    ],
-    "variants": [
-      {
-        "variantId": "39228769214602",
-        "title": "Example title",
-        "sku": "sd97068087-994",
-        "size": "Example size",
-        "price": 121.15,
-        "compareAtPrice": 112.75,
-        "onSale": false,
-        "availableForSale": true,
-        "quantityAvailable": 73,
-        "restockLabel": "Example restock label: mock text standing in for the real value. Same field and type, made-up content.",
-        "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
-      },
-      {
-        "variantId": "14070576657685",
-        "title": "Example title",
-        "sku": "sd12239642-791",
-        "size": "Example size",
-        "price": 106.76,
-        "compareAtPrice": 89.96,
-        "onSale": false,
-        "availableForSale": true,
-        "quantityAvailable": 71,
-        "restockLabel": "Example restock label: mock text standing in for the real value. Same field and type, made-up content.",
-        "imageUrl": "https://cdn.shopify.com/example/49999.jpg"
-      }
-    ],
-    "swatches": [
-      {
-        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
-        "image": "https://cdn.shopify.com/example/87340.jpg",
-        "pdpColor": "Example pdp color",
-        "plpSwatchColor": "Example plp swatch color"
-      },
-      {
-        "handle": "Example handle",
-        "image": "https://cdn.shopify.com/example/68273.jpg",
-        "pdpColor": "Pink",
-        "plpSwatchColor": "Example plp swatch color"
-      }
-    ],
-    "colorways": [
-      {
-        "handle": "Example handle: mock text standing in for the real value. Same field and type, made-up content.",
-        "color": "Example color",
-        "imageUrl": "https://cdn.shopify.com/example/81116.jpg"
-      },
-      {
-        "handle": "Example handle",
-        "color": "Pink",
-        "imageUrl": "https://cdn.shopify.com/example/49999.jpg"
-      }
-    ],
-    "tags": [
-      "Example tags",
-      "Example tags"
-    ],
-    "sizingGuide": null,
-    "restockLabel": null,
-    "sizeInformation": null
+    "reviews": [],
+    "reviewsCountLoaded": 0
   }
 ]

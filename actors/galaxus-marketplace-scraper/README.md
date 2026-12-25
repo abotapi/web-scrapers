@@ -41,6 +41,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~galaxus-marketplace-scrap
 | `changeScope` | string | Change scope (recurring updates only) |
 | `compactUpdates` | boolean | Slim UPDATED and EXPIRED rows (recurri |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (recurring |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -67,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/galaxus-marketplace
 | `currency` | string |
 | `oldPrice` | integer |
 | `discountPercent` | integer |
-| `ratingAverage` | float |
+| `ratingAverage` | null |
 | `ratingCount` | integer |
 | `availability` | string |
 | `stock` | object |

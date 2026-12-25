@@ -46,7 +46,7 @@
     "categoryUrl": "Example category url",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "shortDescription": null,
-    "catchCopy": null,
+    "catchCopy": "Example catch copy",
     "specifications": {
       "assuranceYears": "Example assurance years",
       "color": "Example color",

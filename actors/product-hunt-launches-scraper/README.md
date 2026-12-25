@@ -86,6 +86,7 @@ Full details on the [scraper page](https://apify.com/abotapi/product-hunt-launch
 | `wasInYCombinator` | boolean |
 | `appStoreUrl` | string |
 | `googlePlayUrl` | string |
+| `pricingType` | string |
 | `ratingBreakdown` | list |
 | `badges` | list |
 | `media` | list |
@@ -97,7 +98,6 @@ Full details on the [scraper page](https://apify.com/abotapi/product-hunt-launch
 | `searchContext` | object |
 | `shortDescription` | string |
 | `upvotes` | integer |
-| `launchName` | string |
 
 ---
 

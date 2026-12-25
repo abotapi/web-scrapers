@@ -66,14 +66,14 @@ Full details on the [scraper page](https://apify.com/abotapi/takealot-com-scrape
 | `url` | string |
 | `title` | string |
 | `subtitle` | string |
-| `brand` | null |
+| `brand` | string |
 | `price` | integer |
 | `priceMax` | null |
 | `prettyPrice` | string |
 | `listingPrice` | integer |
-| `savingPercent` | integer |
+| `savingPercent` | null |
 | `currency` | string |
-| `starRating` | float |
+| `starRating` | integer |
 | `reviewCount` | integer |
 | `ratingDistribution` | object |
 | `inStock` | boolean |
@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/takealot-com-scrape
 | `isPreorder` | boolean |
 | `addToCartAvailable` | boolean |
 | `isDeal` | boolean |
-| `badges` | list |
+| `badges` | null |
 | `imageUrl` | string |
 | `imageCount` | integer |
 | `shippingMessage` | string |

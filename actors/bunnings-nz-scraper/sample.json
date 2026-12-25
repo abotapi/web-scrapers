@@ -1,0 +1,110 @@
+[
+  {
+    "recordType": "product",
+    "code": "9847010",
+    "name": "Example name",
+    "url": "https://www.bunnings.co.nz/example/11512",
+    "brand": "AEG",
+    "brandUrl": "https://www.bunnings.co.nz/example/11336",
+    "brandIconUrl": "https://media.bunnings.com.au/example/63524",
+    "colour": null,
+    "fsc": false,
+    "promotionalCampaign": "id90210785",
+    "promotionalCampaignStart": "2026-01-15T10:00:00Z",
+    "promotionalCampaignEnd": "2026-01-15T10:00:00Z",
+    "productOffers": null,
+    "currency": "NZD",
+    "price": 196,
+    "rating": 5.37,
+    "ratingCount": 51,
+    "badges": null,
+    "keySellingPoints": [
+      "Example key selling points",
+      "Example key selling points: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "categoryPath": [
+      "tools",
+      "power-tools"
+    ],
+    "productRanges": [
+      "Example product ranges",
+      "Example product ranges"
+    ],
+    "unitOfPrice": "EA",
+    "variantCount": 0,
+    "colourCount": 0,
+    "sizeCount": 8,
+    "forHire": false,
+    "isTradeOnly": false,
+    "transactable": false,
+    "stockStatus": "inStoreOnly",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "imageUrl": "https://media.bunnings.com.au/example/98027.jpg",
+    "images": [
+      "https://media.bunnings.com.au/example/98732.jpg",
+      "https://media.bunnings.com.au/example/44408.jpg"
+    ],
+    "keyword": "drill",
+    "position": 36,
+    "searchTotal": 921,
+    "sourceUrl": null,
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detailFetched": true,
+    "reviews": null,
+    "reviewsTotal": null
+  },
+  {
+    "recordType": "product",
+    "code": "4219974",
+    "name": "Example name",
+    "url": "https://www.bunnings.co.nz/example/78634",
+    "brand": "Example brand",
+    "brandUrl": "https://www.bunnings.co.nz/example/65554",
+    "brandIconUrl": "https://media.bunnings.com.au/example/17093",
+    "colour": null,
+    "fsc": false,
+    "promotionalCampaign": "id72861442",
+    "promotionalCampaignStart": "2026-01-15T10:00:00Z",
+    "promotionalCampaignEnd": "2026-01-15T10:00:00Z",
+    "productOffers": null,
+    "currency": "NZD",
+    "price": 814,
+    "rating": 4,
+    "ratingCount": 1,
+    "badges": null,
+    "keySellingPoints": [
+      "Example key selling points",
+      "Example key selling points"
+    ],
+    "categoryPath": [
+      "tools",
+      "power-tools"
+    ],
+    "productRanges": [
+      "Example product ranges",
+      "Example product ranges"
+    ],
+    "unitOfPrice": "EA",
+    "variantCount": 0,
+    "colourCount": 0,
+    "sizeCount": 9,
+    "forHire": false,
+    "isTradeOnly": false,
+    "transactable": true,
+    "stockStatus": "inStock",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "imageUrl": "https://media.bunnings.com.au/example/56997.jpg",
+    "images": [
+      "https://media.bunnings.com.au/example/46508.jpg",
+      "https://media.bunnings.com.au/example/54141.jpg"
+    ],
+    "keyword": "drill",
+    "position": 21,
+    "searchTotal": 185,
+    "sourceUrl": null,
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detailFetched": true,
+    "reviews": null,
+    "reviewsTotal": null
+  }
+]

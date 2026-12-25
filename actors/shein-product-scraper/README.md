@@ -38,6 +38,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~shein-product-scraper/run
 | `maxPages` | integer | Maximum listing pages per URL |
 | `enableLegacyBrowserLane` | boolean | Retired option (no effect) |
 | `proxy` | object | Connection |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -83,7 +89,7 @@ Full details on the [scraper page](https://apify.com/abotapi/shein-product-scrap
 | `reviewsCountText` | string |
 | `fit` | object |
 | `soldCountText` | string |
-| `rankLabel` | string |
+| `rankLabel` | null |
 | `badges` | list |
 | `dealEndsAt` | null |
 | `promotions` | list |

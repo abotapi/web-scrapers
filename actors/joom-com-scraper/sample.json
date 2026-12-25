@@ -4,9 +4,9 @@
     "rowType": "product",
     "productId": "id87722408",
     "url": "https://www.joom.com/example/66797",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": 27.98,
-    "currency": "USD",
+    "title": "Example title",
+    "price": 502064,
+    "currency": "COP",
     "originalPrice": null,
     "onSale": false,
     "discountPercent": 0,
@@ -16,40 +16,37 @@
       "https://img.joomcdn.net/example/91236.jpg"
     ],
     "inStock": true,
-    "averageRating": 5.07,
-    "reviewCountText": "/ 5",
+    "averageRating": 3,
+    "reviewCountText": "/ 4",
     "isAd": true,
     "storeId": "id92854479",
     "position": 0,
     "searchTerm": "headphones",
     "scopeKind": "search",
-    "categoryId": "8950079356367079686-948-6-7303-4919382822",
+    "categoryId": "1647652172620840197-836-2-2-5811159344",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "minPrice": 44,
-    "maxPrice": 57,
+    "minPrice": 22.44,
+    "maxPrice": 26.38,
     "shippingMinPrice": 4,
     "shippingMaxPrice": 1,
-    "shippingCurrency": "EUR",
-    "category": "Jeans",
+    "shippingCurrency": "USD",
+    "category": "Blazers",
     "storeName": "Example store name",
-    "storeRating": 4.2,
+    "storeRating": 4.15,
     "reviewCount": 1,
     "ratingDistribution": {
       "all": 8,
-      "withPhoto": 8
+      "fiveStars": 6,
+      "twoStars": 3,
+      "oneStar": 6
     },
-    "variantsCount": 41,
-    "variantSizes": [
-      "S",
-      "M"
-    ],
-    "variantColors": [
-      "Example variant colors"
-    ],
-    "variantMinPrice": 32,
-    "variantMaxPrice": 54,
-    "inventoryTotal": 1528,
-    "deliveryMinDays": 60,
-    "deliveryMaxDays": 95
+    "variantsCount": 0,
+    "variantSizes": [],
+    "variantColors": [],
+    "variantMinPrice": null,
+    "variantMaxPrice": null,
+    "inventoryTotal": 0,
+    "deliveryMinDays": null,
+    "deliveryMaxDays": null
   }
 ]

@@ -10,6 +10,15 @@
     "country": "Germany",
     "continent": "Example continent",
     "avgRating": 6.67,
+    "categoryRatings": {
+      "security": 6.75,
+      "location": 9.49,
+      "staff": 9.25,
+      "atmosphere": 7.15,
+      "cleanliness": 7.24,
+      "valueForMoney": 10.9,
+      "facilities": 10.65
+    },
     "numberReviews": 6764,
     "cityCenterDistanceKm": 1.06,
     "latitude": "55.1475423",
@@ -17,10 +26,10 @@
     "hasAvailability": true,
     "isNew": false,
     "intro": "Example intro: mock text standing in for the real value. Same field and type, made-up content.",
-    "sharedMinPrice": 11.81,
-    "privateMinPrice": 19.25,
+    "sharedMinPrice": 12.72,
+    "privateMinPrice": 21.88,
     "currency": "EUR",
-    "sustainability": null,
+    "sustainability": [],
     "badges": [
       "Example badges",
       "hoscar"
@@ -58,10 +67,6 @@
         "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
       }
     },
-    "cancellationPoliciesRaw": null,
-    "paymentMethods": [
-      "Example payment methods",
-      "JCB"
-    ]
+    "cancellationPoliciesRaw": null
   }
 ]

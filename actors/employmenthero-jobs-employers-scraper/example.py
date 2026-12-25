@@ -17,6 +17,7 @@ run = client.actor("abotapi/employmenthero-jobs-employers-scraper").call(
         "countries": ["AU", "CA", "GB", "NZ"],
         "sortBy": "relevance",
         "resourceTypes": ["webinars"],
+        "descriptionFormat": "html",
         "maxItems": 10,
         "maxPages": 1,
         "proxyConfiguration": {"useApifyProxy": True},

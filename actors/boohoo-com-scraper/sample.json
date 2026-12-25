@@ -1,8 +1,8 @@
 [
   {
-    "id": "gzz03844",
-    "productKey": "gzz86715",
-    "sku": "gzz07429-566-75",
+    "id": "hzz43762",
+    "productKey": "hzz63391",
+    "sku": "hzz61525-043-45",
     "name": "Example name",
     "slug": "id40495491",
     "url": "https://www.boohoo.com/example/61548",
@@ -36,12 +36,10 @@
     "design": [
       "Example design"
     ],
-    "detail": [
-      "Example detail"
-    ],
-    "detailsAndCare": "Example details and care",
+    "detail": [],
+    "detailsAndCare": null,
     "fabrication": "polyester",
-    "season": "SS24",
+    "season": "AW26",
     "publicationDate": "2026-01-15T10:00:00Z",
     "isNew": false,
     "isNextDay": true,
@@ -55,27 +53,27 @@
       "Example derived features",
       "Example derived features"
     ],
-    "colour": "chocolate",
+    "colour": "espresso",
     "colourFacet": "Brown",
     "colourVariants": [
       {
-        "colour": "chocolate",
+        "colour": "espresso",
         "colourFacet": "Brown",
-        "sku": "gzz07429-566-75",
+        "sku": "hzz61525-043-45",
         "image": "https://mediahub.boohoo.com/example/32723.jpg",
         "swatchImage": "https://mediahub.boohoo.com/example/61764.jpg",
         "video": null,
         "isOnStock": true,
         "sizesInStock": [
-          "2",
-          "77"
+          "52",
+          "49"
         ]
       }
     ],
-    "size": "7",
+    "size": "57",
     "sizes": [
-      "96",
-      "95"
+      "63",
+      "06"
     ]
   }
 ]

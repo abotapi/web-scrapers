@@ -61,7 +61,7 @@ Full details on the [scraper page](https://apify.com/abotapi/fever-com-scraper?u
 | `citySlug` | string |
 | `locale` | string |
 | `category` | null |
-| `priceFrom` | float |
+| `priceFrom` | integer |
 | `priceText` | string |
 | `originalPrice` | null |
 | `onSale` | null |
@@ -75,8 +75,8 @@ Full details on the [scraper page](https://apify.com/abotapi/fever-com-scraper?u
 | `venueAddress` | null |
 | `latitude` | null |
 | `longitude` | null |
-| `rating` | float |
-| `ratingCount` | integer |
+| `rating` | null |
+| `ratingCount` | null |
 | `isNew` | boolean |
 | `imageUrl` | string |
 | `description` | null |

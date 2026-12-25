@@ -42,6 +42,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~theiconic-com-au-scraper/
 | `maxPages` | integer | Max pages per list |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `baselineDatasetId` | string | Start from an existing dataset (option |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
@@ -68,21 +69,21 @@ Full details on the [scraper page](https://apify.com/abotapi/theiconic-com-au-sc
 | `name` | string |
 | `brand` | string |
 | `url` | string |
-| `price` | integer |
-| `special_price` | integer |
+| `price` | float |
+| `special_price` | null |
 | `final_price` | integer |
-| `markdown_price` | integer |
+| `markdown_price` | null |
 | `currency` | string |
 | `is_on_sale` | boolean |
-| `price_range` | object |
+| `price_range` | null |
 | `image` | string |
 | `images` | list |
 | `thumbnails` | list |
-| `color_name` | string |
-| `color_hex` | string |
-| `variants_count` | integer |
+| `color_name` | null |
+| `color_hex` | null |
+| `variants_count` | null |
 | `variants_details` | list |
-| `variants_message` | null |
+| `variants_message` | string |
 | `sizes` | list |
 | `size_universal` | list |
 | `size_code` | list |
@@ -90,19 +91,19 @@ Full details on the [scraper page](https://apify.com/abotapi/theiconic-com-au-sc
 | `size_price` | list |
 | `size_sku` | list |
 | `size_details` | list |
-| `dispatch_time` | string |
-| `supplier` | string |
-| `gender` | string |
-| `department` | string |
-| `category` | string |
-| `subcategory` | string |
-| `category_path` | string |
+| `dispatch_time` | null |
+| `supplier` | null |
+| `gender` | null |
+| `department` | null |
+| `category` | null |
+| `subcategory` | null |
+| `category_path` | null |
 | `breadcrumbs` | list |
-| `description` | string |
+| `description` | null |
 | `composition_material` | null |
 | `fabric_material` | null |
-| `measurements` | string |
-| `care_label` | string |
+| `measurements` | null |
+| `care_label` | null |
 
 ---
 

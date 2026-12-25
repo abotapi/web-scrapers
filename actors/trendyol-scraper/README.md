@@ -1,6 +1,6 @@
 # Trendyol Scraper
 
-Scrape Trendyol products, prices, ratings, badges, sellers, full reviews and Q&A. Search by keyword with filters, paste search, category, store or product URLs, or use reviews-only mode for a list of products.
+Scrape Trendyol products by keyword, filters or URL. Extract prices, ratings, badges, seller details, full customer reviews and Q&A. Supports search, category, store and product URLs, plus reviews-only mode for bulk product review extraction.
 
 **[Open Trendyol Scraper on Apify](https://apify.com/abotapi/trendyol-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -87,8 +87,8 @@ Full details on the [scraper page](https://apify.com/abotapi/trendyol-scraper?ut
 | `campaignId` | integer |
 | `listingId` | string |
 | `itemNumber` | integer |
-| `variantValue` | string |
-| `variantId` | string |
+| `variantValue` | null |
+| `variantId` | null |
 | `freeCargo` | boolean |
 | `fastDelivery` | boolean |
 | `officialSeller` | boolean |
@@ -102,10 +102,10 @@ Full details on the [scraper page](https://apify.com/abotapi/trendyol-scraper?ut
 | `hasReviewPhoto` | boolean |
 | `dealBadge` | null |
 | `stripBadge` | null |
-| `promotions` | list |
-| `stamps` | object |
-| `badges` | list |
-| `socialProof` | list |
+| `promotions` | null |
+| `stamps` | null |
+| `badges` | null |
+| `socialProof` | null |
 | `reviews` | null |
 
 ---

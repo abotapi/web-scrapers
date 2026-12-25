@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~employmenthero-jobs-employers-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locationRadiusKm": "25", "countries": ["AU", "CA", "GB", "NZ"], "sortBy": "relevance", "resourceTypes": ["webinars"], "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "locationRadiusKm": "25", "countries": ["AU", "CA", "GB", "NZ"], "sortBy": "relevance", "resourceTypes": ["webinars"], "descriptionFormat": "html", "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -35,14 +35,23 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~employmenthero-jobs-emplo
 | `experienceLevels` | array | Experience levels |
 | `datePostedDays` | string | Posted within (days) |
 | `sortBy` | string | Sort |
+| `keywords` | array | Keywords (list) |
+| `teams` | array | Teams |
+| `workTypes` | array | Work types (alias) |
+| `postedWithinDays` | integer | Posted within days (alias) |
 | `organisationSlugs` | array | Employers |
+| `boards` | array | Boards (alias) |
 | `resourceTypes` | array | Resource types |
 | `resourceSearch` | string | Resource keywords |
 | `urls` | array | URLs |
 | `fetchOrgDetails` | boolean | Add employer details |
+| `includeDescription` | boolean | Include job description |
+| `descriptionFormat` | string | Description format |
+| `redactContacts` | boolean | Redact emails and phone numbers |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per search |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 
 `*` required
 
@@ -61,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/employmenthero-jobs
 | `url` | string |
 | `title` | string |
 | `description` | string |
-| `companyOverview` | null |
+| `companyOverview` | string |
 | `postedAt` | string |
 | `employmentType` | string |
 | `employmentTerm` | string |
@@ -77,21 +86,23 @@ Full details on the [scraper page](https://apify.com/abotapi/employmenthero-jobs
 | `countryCode` | string |
 | `sectorId` | integer |
 | `sectorName` | string |
-| `teamName` | null |
+| `teamName` | string |
 | `eoi` | boolean |
 | `organisationId` | string |
 | `organisationName` | string |
 | `organisationSlug` | string |
 | `organisationUrl` | string |
-| `organisationLogo` | null |
-| `recruiterLogoUrl` | null |
+| `organisationLogo` | string |
+| `recruiterLogoUrl` | string |
 | `isDemoJob` | boolean |
 | `attachmentUrl` | null |
 | `locationCity` | string |
 | `locationRegion` | string |
 | `locationPostcode` | string |
 | `salaryDisplay` | string |
-| `scrapedAt` | string |
+| `salary` | object |
+| `bulletPoints` | list |
+| `teaser` | string |
 
 ---
 

@@ -1,11 +1,11 @@
 [
   {
-    "id": "060066431",
+    "id": "544581818",
     "url": "https://auto.drom.ru/example/19131",
     "title": "Example title",
     "make": "Audi",
-    "model": "Q2",
-    "year": "6120",
+    "model": "A3",
+    "year": "3438",
     "price": 8795893,
     "currency": "RUB",
     "engine": "Example engine",
@@ -18,36 +18,41 @@
     "minimalPrice": 0,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "images": {
-      "total": 6,
+      "total": 33,
       "items": [
         {
-          "src": "https://s12.auto.drom.ru/example/82918.jpg",
-          "src2x": "https://s12.auto.drom.ru/example/5304.jpg",
+          "src": "https://s31.auto.drom.ru/example/82918.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/5304.jpg",
           "width": 930,
           "height": 546,
-          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+          "alt": "Example alt"
         },
         {
-          "src": "https://s12.auto.drom.ru/example/14082.jpg",
-          "src2x": "https://s12.auto.drom.ru/example/82133.jpg",
+          "src": "https://s31.auto.drom.ru/example/14082.jpg",
+          "src2x": "https://s31.auto.drom.ru/example/82133.jpg",
           "width": 540,
           "height": 334,
-          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
+          "alt": "Example alt"
         }
       ]
     },
-    "frameType": 7,
+    "frameType": 79,
     "showPlaceholder": false,
-    "dealType": 3,
+    "dealType": null,
     "sold": false,
     "marks": [
       {
-        "type": 99
+        "type": 99,
+        "locationCountryId": 6,
+        "locationCountryIn": "Example location country in"
+      },
+      {
+        "type": 59
       }
     ],
     "info": null,
-    "dealerName": null,
-    "hasDealerName": false,
+    "dealerName": "Example dealer name",
+    "hasDealerName": true,
     "subtitle": "Example subtitle",
     "attributes": [
       {
@@ -59,20 +64,20 @@
         "payload": "Example payload"
       }
     ],
+    "promotionStatus": 3,
     "date": "Example date",
     "location": "Example location",
     "carState": [],
-    "region": "millerovo",
+    "region": "vladivostok",
     "category": "auto",
-    "engineVolume": 5,
+    "engineVolume": 1.33,
     "powerHp": 664,
     "photos": [
-      "https://s12.auto.drom.ru/example/19516.jpg",
-      "https://s12.auto.drom.ru/example/47880.jpg"
+      "https://s31.auto.drom.ru/example/19516.jpg",
+      "https://s31.auto.drom.ru/example/47880.jpg"
     ],
-    "photoCount": 6,
-    "imageUrl": "https://s12.auto.drom.ru/example/22959.jpg",
-    "recordType": "listing",
-    "mode": "SEARCH"
+    "photoCount": 42,
+    "imageUrl": "https://s31.auto.drom.ru/example/22959.jpg",
+    "recordType": "listing"
   }
 ]

@@ -56,7 +56,7 @@ Full details on the [scraper page](https://apify.com/abotapi/bayt-com-jobs-scrap
 | `location` | string |
 | `countrySlug` | string |
 | `logo` | string |
-| `salary` | string |
+| `salary` | null |
 | `careerLevel` | string |
 | `experience` | null |
 | `workStyle` | null |
@@ -75,11 +75,11 @@ Full details on the [scraper page](https://apify.com/abotapi/bayt-com-jobs-scrap
 | `validThrough` | string |
 | `vacancies` | integer |
 | `companySize` | string |
-| `companyIndustry` | null |
+| `companyIndustry` | string |
 | `jobCountryCode` | string |
 | `directApply` | boolean |
-| `residenceLocation` | null |
-| `nationality` | null |
+| `residenceLocation` | string |
+| `nationality` | string |
 | `gender` | null |
 | `age` | null |
 | `degree` | null |

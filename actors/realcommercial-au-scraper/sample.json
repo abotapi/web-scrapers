@@ -1,34 +1,36 @@
 [
   {
-    "propertyId": "140120195",
+    "propertyId": "586481863",
     "url": "https://www.realcommercial.com.au/example/13642",
     "listingType": "for-sale",
     "propertyTypes": [
-      "Retail"
+      "Example property types",
+      "Offices"
     ],
     "tenureType": "vacant",
+    "title": "Example title",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "highlights": [
+      "Example highlights",
+      "Example highlights"
+    ],
     "status": "New",
     "daysActive": 6,
     "hasTour": false,
-    "product": "enhanced",
+    "product": "eliteplus",
     "address": {
       "street": "Example street",
       "suburb": "Example suburb",
       "state": "VIC",
-      "postcode": "2207",
-      "full": "Example full"
+      "postcode": "4132",
+      "full": "Example full: mock text standing in for the real value. Same field and type, made-up content."
     },
     "price": {
-      "display": "Example display",
-      "value": 353329,
-      "min": 468125,
-      "max": 996756,
-      "isRange": false
+      "display": "Example display"
     },
     "attributes": {
       "area": "Example area",
-      "areaValue": 704,
+      "areaValue": 3404,
       "areaUnit": "Example area unit",
       "listingAttributes": [
         {
@@ -43,59 +45,71 @@
       "images": [
         {
           "url": "https://i1.au.reastatic.net/example/13642.jpg",
-          "alt": "Example alt"
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
         },
         {
           "url": "https://i1.au.reastatic.net/example/35715.jpg",
-          "alt": "Example alt"
+          "alt": "Example alt: mock text standing in for the real value. Same field and type, made-up content."
         }
       ]
     },
     "agents": [
       {
-        "id": "899095",
+        "id": "1566907",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/25208.jpg",
         "phone": {
-          "display": "7873258123",
-          "dial": "+22095795036"
+          "display": "1107261406",
+          "dial": "+55015961291"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/32363"
       },
       {
-        "id": "9973939",
+        "id": "7807032",
         "name": "Example name",
         "photoUrl": "https://i1.au.reastatic.net/example/2060.jpg",
         "phone": {
-          "display": "1079415281",
-          "dial": "+57003156587"
+          "display": "0974383371",
+          "dial": "+03882753974"
         },
         "profileUrl": "https://www.realcommercial.com.au/example/55741"
       }
     ],
     "agency": {
-      "id": "FILHFX",
+      "id": "NEFKXI",
       "name": "Example name",
       "logoUrl": "https://i1.au.reastatic.net/example/36817.jpg",
       "brandingColor": "Example branding color",
       "phone": {
-        "display": "34 3968 3282",
-        "dial": "+25500536954"
+        "display": "40 2345 9283",
+        "dial": "+40898277043"
       },
       "address": "Example address"
     },
     "tours": [
       {
-        "type": "MediaFloorPlan",
-        "id": "id67444577",
-        "alt": "Example alt",
-        "url": "https://i1.au.reastatic.net/example/13642"
-      },
-      {
-        "type": "MediaFloorPlan",
-        "id": "id9137176",
-        "alt": "Example alt",
-        "url": "https://i1.au.reastatic.net/example/35715"
+        "type": "AgentPromo",
+        "title": "Example title",
+        "enquireButtonLabel": "Example enquire button label",
+        "templatedBackgroundUrl": "https://i1.au.reastatic.net{options}/example/76885.jpg",
+        "branding": {
+          "agencyId": "NEFKXI",
+          "agencyName": "Example agency name",
+          "brandColor": "Example brand color",
+          "templatedLogoUrl": "https://i1.au.reastatic.net{options}/example/39871.jpg"
+        },
+        "agents": [
+          {
+            "id": "5292977",
+            "name": "Example name",
+            "templatedAvatarUrl": "https://i1.au.reastatic.net{options}/example/36276.jpg"
+          },
+          {
+            "id": "6784949",
+            "name": "Example name",
+            "templatedAvatarUrl": "https://i1.au.reastatic.net{options}/example/54170.jpg"
+          }
+        ]
       }
     ],
     "nearbyPlaces": [
@@ -105,11 +119,21 @@
           {
             "id": "Example id",
             "title": "Example title",
-            "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+            "description": "Example description",
             "icon": {
               "name": "Example name",
               "backgroundColourToken": "backgroundPink",
               "fillColourToken": "textPink"
+            }
+          },
+          {
+            "id": "Example id",
+            "title": "Example title",
+            "description": "Example description",
+            "icon": {
+              "name": "Example name",
+              "backgroundColourToken": "backgroundBlue",
+              "fillColourToken": "textBlue"
             }
           }
         ]
@@ -122,8 +146,8 @@
       "precision": "STREET",
       "zoomLevel": 73
     },
-    "latitude": -47.92,
-    "longitude": 155.7,
+    "latitude": -48.67,
+    "longitude": 156.63,
     "detailFetched": true,
     "scrapedAt": "2026-01-15T10:00:00Z"
   }

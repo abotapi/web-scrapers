@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pisos-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": ["Madrid Capital"], "operation": "sale", "propertyType": "homes", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "locations": ["Madrid Capital"], "operation": "sale", "propertyType": "homes", "advertiserType": "all", "maxPages": 1, "maxItems": 10, "maxListings": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -33,11 +33,20 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pisos-com-scraper/run-syn
 | `minRooms` | integer | Minimum bedrooms |
 | `minBathrooms` | integer | Minimum bathrooms |
 | `minArea` | integer | Minimum area (m2) |
+| `maxArea` | integer | Maximum area (m2) |
+| `maxRooms` | integer | Maximum bedrooms |
+| `advertiserType` | string | Advertiser type |
+| `keyword` | string | Keyword |
+| `location` | string | Single location (alias) |
+| `transactionType` | string | Transaction type (alias) |
 | `urls` | array | pisos.com links |
 | `fetchDetails` | boolean | Add property details |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
+| `maxListings` | integer | Maximum listings (alias) |
 | `proxy` | object | Proxy |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip properties delivered by earlier r |
 | `baselineDatasetId` | string | Start from an existing dataset (increm |
 | `changeScope` | string | What counts as a change (incremental m |
 | `expireAfterMissedScans` | integer | Expire after N missed full scans (incr |
@@ -75,7 +84,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pisos-com-scraper?u
 | `isNew` | boolean |
 | `operationType` | string |
 | `price` | integer |
-| `previousPrice` | integer |
+| `previousPrice` | null |
 | `currency` | string |
 | `temporaryRental` | boolean |
 | `vacationRental` | boolean |

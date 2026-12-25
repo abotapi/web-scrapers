@@ -28,7 +28,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~curtsy-app-scraper/run-sy
 | `query` | string | Keyword search (optional) |
 | `brand` | string | Brand (optional) |
 | `category` | string | Category (optional) |
-| `startUrls` | array | Item, closet or collection links |
+| `startUrls` | array | Item, closet, collection, browse, cate |
 | `urls` | array | Links (alias) |
 | `priceMin` | integer | Min price (USD, optional) |
 | `priceMax` | integer | Max price (USD, optional) |
@@ -41,6 +41,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~curtsy-app-scraper/run-sy
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per scope (0  no cap) |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -60,10 +67,10 @@ Full details on the [scraper page](https://apify.com/abotapi/curtsy-app-scraper?
 | `brand` | string |
 | `brandId` | string |
 | `price` | integer |
-| `retailPrice` | float |
+| `retailPrice` | integer |
 | `suggestedPrice` | integer |
 | `priceWithFees` | float |
-| `shippingPrice` | integer |
+| `shippingPrice` | float |
 | `shippingCost` | float |
 | `size` | string |
 | `sizeCategory` | string |

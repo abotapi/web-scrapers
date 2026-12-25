@@ -38,6 +38,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~avito-auto-listings-scrap
 | `maxPages` | integer | Max pages per search |
 | `fetchDetails` | boolean | Fetch detail pages |
 | `proxy` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -83,12 +89,12 @@ Full details on the [scraper page](https://apify.com/abotapi/avito-auto-listings
 | `sellerRating` | null |
 | `sellerReviewsCount` | null |
 | `sellerSince` | string |
-| `viewsCount` | null |
-| `todayViews` | null |
+| `viewsCount` | integer |
+| `todayViews` | integer |
 | `postedDateFull` | string |
 | `attributes` | object |
-| `lat` | null |
-| `lng` | null |
+| `lat` | float |
+| `lng` | float |
 
 ---
 

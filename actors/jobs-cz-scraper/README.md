@@ -38,6 +38,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobs-cz-scraper/run-sync-
 | `maxPages` | integer | Max pages per search |
 | `fetchDetails` | boolean | Fetch full job details |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered in earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

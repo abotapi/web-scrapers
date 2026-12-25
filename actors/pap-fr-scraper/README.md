@@ -81,7 +81,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `floor` | integer |
 | `hoaChargesYearly` | null |
 | `propertyTaxYearly` | null |
-| `heatingType` | null |
+| `heatingType` | string |
 | `description` | string |
 | `streetAddress` | string |
 | `city` | string |
@@ -93,18 +93,18 @@ Full details on the [scraper page](https://apify.com/abotapi/pap-fr-scraper?utm_
 | `latitude` | float |
 | `longitude` | float |
 | `energyClass` | string |
-| `ghgClass` | string |
+| `ghgClass` | null |
 | `isActive` | boolean |
 | `reference` | string |
-| `sellerPhone` | null |
+| `sellerPhone` | string |
 | `seller` | object |
 | `refusesCommercialSolicitation` | boolean |
 | `propertyCategory` | string |
-| `badge` | string |
+| `badge` | null |
 | `isExclusive` | boolean |
 | `isFeatured` | boolean |
 | `hasVirtualTour` | boolean |
-| `virtualTourUrl` | null |
+| `virtualTourUrl` | string |
 | `phones` | list |
 | `hasEmail` | boolean |
 

@@ -32,6 +32,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rakuten-travel-scraper/ru
 | `minPriceYen` | integer | Minimum price (JPY) |
 | `maxPriceYen` | integer | Maximum price (JPY) |
 | `minRating` | string | Minimum review score (0 to 5) |
+| `minReviewCount` | integer | Minimum number of guest reviews |
+| `minReviewScore` | number | Minimum review score, number (0 to 5) |
+| `propertyTypes` | array | Property types |
+| `facilities` | array | Facilities |
 | `sortResultsBy` | string | Order the returned rows by |
 | `fetchDetails` | boolean | Fetch full hotel details |
 | `fetchReviews` | boolean | Fetch reviews |
@@ -48,7 +52,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rakuten-travel-scraper/ru
 | `childCounts` | object | Child counts by age band |
 | `rooms` | integer | Rooms |
 | `includeSoldOut` | boolean | Keep sold-out entries |
+| `breakfastOnly` | boolean | Breakfast included only |
+| `dinnerOnly` | boolean | Dinner included only |
+| `refundableOnly` | boolean | Free cancellation only |
+| `roomType` | string | Room type contains |
+| `maxPricePerNightYen` | integer | Maximum price per night (JPY) |
+| `maxStayTotalYen` | integer | Maximum price for the whole stay (JPY) |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip hotels delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -81,13 +92,16 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-travel-scra
 | `position` | integer |
 | `plansUrl` | string |
 | `searchSource` | string |
+| `isPremium` | boolean |
+| `premiumTier` | string |
 | `areaMiddle` | string |
 | `areaSmall` | string |
+| `areaDetail` | string |
 | `address` | string |
 | `phoneNumber` | null |
 | `faxNumber` | null |
-| `checkInTime` | null |
-| `checkOutTime` | null |
+| `checkInTime` | string |
+| `checkOutTime` | string |
 | `parking` | string |
 | `totalRooms` | null |
 | `facilities` | list |
@@ -99,6 +113,9 @@ Full details on the [scraper page](https://apify.com/abotapi/rakuten-travel-scra
 | `planCancellationPolicy` | null |
 | `description` | null |
 | `photoUrls` | list |
+| `prefecture` | string |
+| `area` | string |
+| `streetAddress` | string |
 | `scrapedAt` | string |
 
 ---

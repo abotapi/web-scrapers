@@ -65,9 +65,9 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `currency` | string |
 | `rating` | float |
 | `reviewsCount` | integer |
-| `ratingDistribution` | object |
-| `availability` | null |
-| `inStock` | null |
+| `ratingDistribution` | null |
+| `availability` | string |
+| `inStock` | boolean |
 | `features` | list |
 | `description` | null |
 | `categories` | null |
@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `images` | list |
 | `thumbnailImage` | string |
 | `sponsored` | boolean |
-| `promoLabel` | null |
+| `promoLabel` | string |
 | `searchMode` | string |
 | `originalAsin` | string |
 | `loadedCountryCode` | string |
@@ -90,12 +90,12 @@ Full details on the [scraper page](https://apify.com/abotapi/amazon-au-scraper?u
 | `visitStoreLink` | string |
 | `delivery` | string |
 | `shippingPrice` | string |
+| `fastestDelivery` | string |
 | `returnPolicy` | string |
 | `variantAttributes` | object |
 | `galleryThumbnails` | list |
 | `stars` | float |
-| `starsBreakdown` | object |
-| `highResolutionImages` | list |
+| `inStockText` | string |
 
 ---
 

@@ -37,6 +37,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~aldi-com-au-scraper/run-s
 | `minPrice` | number | Minimum price (AUD) |
 | `maxPrice` | number | Maximum price (AUD) |
 | `urls` | array | URLs |
+| `catalogIncludeDetails` | boolean | Read each catalogue item's product det |
+| `recipeCategories` | array | Recipe categories |
+| `holidayTypes` | array | Holiday types |
+| `holidayDestinations` | array | Holiday destinations |
+| `holidayMaxPrice` | number | Holiday price up to (AUD) |
+| `holidayMinNights` | integer | Minimum nights |
+| `holidayMaxNights` | integer | Maximum nights |
 | `fetchDetails` | boolean | Fetch product details |
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per term/category |

@@ -9,7 +9,7 @@
     "listingDetailUrl": "https://homes.co.nz/example/93232",
     "title": "Example title",
     "headline": "Example headline",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": "user17@example.com",
     "price": "Example price",
     "displayPrice": "Example display price",
     "currency": "NZD",
@@ -31,7 +31,7 @@
     },
     "bedrooms": 6,
     "bathrooms": 1,
-    "carSpaces": 0,
+    "carSpaces": 7,
     "floorArea": 97,
     "landArea": 0,
     "latitude": -32.21,
@@ -59,14 +59,15 @@
         "inspiring": null
       }
     ],
-    "media": [],
-    "mediaCount": 0,
-    "openHomes": [
+    "media": [
       {
-        "date": "2026-01-15",
-        "start_time": "27:52",
-        "end_time": "85:42"
+        "url": "http://www.youtube.com/example/88940",
+        "type": "video"
       }
-    ]
+    ],
+    "videoUrls": [
+      "http://www.youtube.com/example/66765"
+    ],
+    "mediaCount": 8
   }
 ]

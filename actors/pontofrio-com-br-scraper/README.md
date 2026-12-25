@@ -79,13 +79,13 @@ Full details on the [scraper page](https://apify.com/abotapi/pontofrio-com-br-sc
 | `price` | float |
 | `originalPrice` | float |
 | `discountPercent` | integer |
-| `discountAmount` | float |
+| `discountAmount` | integer |
 | `listPrice` | float |
 | `currency` | string |
 | `onSale` | boolean |
-| `cashPrice` | integer |
-| `cashPriceLabel` | string |
-| `cashDiscountPercent` | integer |
+| `cashPrice` | null |
+| `cashPriceLabel` | null |
+| `cashDiscountPercent` | null |
 | `hasPixDiscount` | boolean |
 | `hasBoletoDiscount` | boolean |
 | `installmentText` | string |
@@ -102,7 +102,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pontofrio-com-br-sc
 | `sellerName` | string |
 | `sellerCount` | integer |
 | `offerCount` | integer |
-| `minOfferPrice` | integer |
+| `minOfferPrice` | float |
 | `maxOfferPrice` | float |
 | `image` | string |
 | `images` | list |

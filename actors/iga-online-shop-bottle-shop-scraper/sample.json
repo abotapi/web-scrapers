@@ -1,0 +1,387 @@
+[
+  {
+    "rowKey": "49241:476151",
+    "productId": "499909",
+    "sku": "600836",
+    "url": "https://www.igashop.com.au/example/86118",
+    "name": "Example name",
+    "brand": "Example brand",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "currency": "AUD",
+    "price": "Example price",
+    "priceNumeric": 8.5,
+    "wasPrice": null,
+    "wasPriceNumeric": null,
+    "priceLabel": null,
+    "isOnSpecial": false,
+    "promotions": [],
+    "promoStartDate": null,
+    "promoEndDate": null,
+    "unitPrice": "Example unit price",
+    "unitOfMeasure": {
+      "abbreviation": "Example abbreviation",
+      "label": "Example label",
+      "size": 7,
+      "type": "litre"
+    },
+    "unitOfSize": {
+      "abbreviation": "Example abbreviation",
+      "label": "Example label",
+      "size": 7,
+      "type": "litre"
+    },
+    "sellBy": "each",
+    "available": true,
+    "categories": [
+      {
+        "categoryId": "id3968719",
+        "retailerId": "Example retailer id",
+        "category": "Grocery",
+        "categoryBreadcrumb": "Grocery"
+      },
+      {
+        "categoryId": "id4916473",
+        "retailerId": "Example retailer id",
+        "category": "Example category",
+        "categoryBreadcrumb": "Example category breadcrumb"
+      }
+    ],
+    "categoryBreadcrumb": "Example category breadcrumb",
+    "defaultCategory": "Example default category",
+    "categoryId": "id3968719",
+    "categoryName": "Example category name",
+    "imageUrl": "https://cdn.metcash.media/example/20145.jpg",
+    "additionalImages": [
+      "https://cdn.metcash.media/example/97695.jpg",
+      "https://cdn.metcash.media/example/56998.jpg"
+    ],
+    "ingredients": "Example ingredients",
+    "nutritionProfiles": {
+      "Per 100g / Per 100mL": {
+        "Dietary Fiber": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 0,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Energy": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 862,
+          "traceAmount": false,
+          "unit": "kilojoule"
+        },
+        "Protein": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 3.7,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Saturated Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 2.69,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Sodium": {
+          "abbreviation": "mg",
+          "percentDailyValue": null,
+          "size": 52,
+          "traceAmount": false,
+          "unit": "milligram"
+        },
+        "Total Carbohydrate": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 7,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 3.92,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Sugars": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 5.26,
+          "traceAmount": false,
+          "unit": "gram"
+        }
+      },
+      "Per serve": {
+        "Dietary Fiber": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 0,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Energy": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 862,
+          "traceAmount": false,
+          "unit": "kilojoule"
+        },
+        "Protein": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 9.3,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Saturated Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 7,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Sodium": {
+          "abbreviation": "mg",
+          "percentDailyValue": null,
+          "size": 52,
+          "traceAmount": false,
+          "unit": "milligram"
+        },
+        "Total Carbohydrate": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 14.0,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 9.86,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Sugars": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 13.22,
+          "traceAmount": false,
+          "unit": "gram"
+        }
+      }
+    },
+    "servingSize": null,
+    "numberOfServings": null,
+    "aisle": "7",
+    "bay": "2",
+    "shelf": "7",
+    "section": "Example section",
+    "alcoholRestricted": false,
+    "isLiquor": false,
+    "facets": [
+      {
+        "name": "Example name",
+        "value": "Example value"
+      },
+      {
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ]
+  },
+  {
+    "rowKey": "45900:213605",
+    "productId": "511773",
+    "sku": "782346",
+    "url": "https://www.igashop.com.au/example/44306",
+    "name": "Example name",
+    "brand": "A2",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "currency": "AUD",
+    "price": "Example price",
+    "priceNumeric": 5.77,
+    "wasPrice": null,
+    "wasPriceNumeric": null,
+    "priceLabel": null,
+    "isOnSpecial": false,
+    "promotions": [],
+    "promoStartDate": null,
+    "promoEndDate": null,
+    "unitPrice": "Example unit price",
+    "unitOfMeasure": {
+      "abbreviation": "Example abbreviation",
+      "label": "Example label",
+      "size": 6,
+      "type": "litre"
+    },
+    "unitOfSize": {
+      "abbreviation": "Example abbreviation",
+      "label": "Example label",
+      "size": 6,
+      "type": "litre"
+    },
+    "sellBy": "each",
+    "available": true,
+    "categories": [
+      {
+        "categoryId": "id23891854",
+        "retailerId": "Example retailer id",
+        "category": "Grocery",
+        "categoryBreadcrumb": "Grocery"
+      },
+      {
+        "categoryId": "id2033916",
+        "retailerId": "Example retailer id",
+        "category": "Example category",
+        "categoryBreadcrumb": "Example category breadcrumb"
+      }
+    ],
+    "categoryBreadcrumb": "Example category breadcrumb",
+    "defaultCategory": "Example default category",
+    "categoryId": "id23891854",
+    "categoryName": "Example category name",
+    "imageUrl": "https://cdn.metcash.media/example/39200.jpg",
+    "additionalImages": [],
+    "ingredients": null,
+    "nutritionProfiles": {
+      "Per 100g / Per 100mL": {
+        "Dietary Fiber": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 0,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Energy": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 555,
+          "traceAmount": false,
+          "unit": "kilojoule"
+        },
+        "Protein": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 3.46,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Saturated Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 2.52,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Sodium": {
+          "abbreviation": "mg",
+          "percentDailyValue": null,
+          "size": 15,
+          "traceAmount": false,
+          "unit": "milligram"
+        },
+        "Total Carbohydrate": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 6,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 3.67,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Sugars": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 4.93,
+          "traceAmount": false,
+          "unit": "gram"
+        }
+      },
+      "Per serve": {
+        "Dietary Fiber": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 0,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Energy": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 555,
+          "traceAmount": false,
+          "unit": "kilojoule"
+        },
+        "Protein": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 8.71,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Saturated Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 6,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Sodium": {
+          "abbreviation": "mg",
+          "percentDailyValue": null,
+          "size": 15,
+          "traceAmount": false,
+          "unit": "milligram"
+        },
+        "Total Carbohydrate": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 13.12,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Fat": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 9.24,
+          "traceAmount": false,
+          "unit": "gram"
+        },
+        "Total Sugars": {
+          "abbreviation": "Example abbreviation",
+          "percentDailyValue": null,
+          "size": 12.39,
+          "traceAmount": false,
+          "unit": "gram"
+        }
+      }
+    },
+    "servingSize": null,
+    "numberOfServings": null,
+    "aisle": "4",
+    "bay": "3",
+    "shelf": "1",
+    "section": "Example section",
+    "alcoholRestricted": false,
+    "isLiquor": false,
+    "facets": [
+      {
+        "name": "Example name",
+        "value": "A2"
+      },
+      {
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ]
+  }
+]

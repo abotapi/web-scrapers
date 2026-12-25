@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/homedepot-mx-scrape
 | `deliveryLeadTimeDays` | integer |
 | `sameDayDelivery` | null |
 | `promotions` | list |
-| `rating` | null |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `recommendationCount` | integer |
 | `color` | string |

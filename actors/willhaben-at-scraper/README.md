@@ -68,7 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `advertStatus` | string |
 | `category` | string |
 | `title` | string |
-| `description` | null |
+| `description` | string |
 | `price` | integer |
 | `priceDisplay` | string |
 | `country` | string |
@@ -77,27 +77,27 @@ Full details on the [scraper page](https://apify.com/abotapi/willhaben-at-scrape
 | `postcode` | string |
 | `locationName` | string |
 | `address` | null |
-| `latitude` | null |
-| `longitude` | null |
+| `latitude` | float |
+| `longitude` | float |
 | `publishedDate` | string |
-| `changedDate` | null |
-| `endDate` | null |
+| `changedDate` | string |
+| `endDate` | string |
 | `isPrivate` | boolean |
 | `orgId` | string |
-| `advertiserLabel` | string |
+| `advertiserLabel` | null |
 | `images` | list |
 | `imageCount` | integer |
 | `mainImage` | string |
-| `teaserAttributes` | list |
 | `advertiserInfo` | object |
 | `rawAttributes` | list |
-| `make` | string |
-| `model` | string |
-| `mileage` | integer |
-| `year` | integer |
-| `fuel` | string |
-| `transmission` | string |
-| `enginePower` | integer |
+| `attr_LOCATION` | string |
+| `attr_DISPOSED` | string |
+| `attr_p2penabled` | string |
+| `attr_CHANGED` | string |
+| `attr_CHANGED_String` | string |
+| `attr_categorytreeattributeids` | string |
+| `attr_POSTCODE` | string |
+| `attr_PRICE_REDUCTION_SET_DATE` | string |
 
 ---
 

@@ -17,23 +17,34 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~wine-searcher-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"inputType": "auto", "wineNames": ["Domaine Leflaive Puligny-Montrachet Les Pucelles 2020", "Petrus 2015"], "urls": ["https://www.wine-searcher.com/find/petrus/2015", "https://www.wine-searcher.com/find/lwin11316442021"], "lwins": ["11316442021", "11084042019", "1131644"], "targetCurrency": "USD", "maxReviewsPerWine": 10, "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "FR"}}'
+  -d '{"wineNames": ["Domaine Leflaive Puligny-Montrachet Les Pucelles 2020", "Petrus"], "urls": ["https://www.wine-searcher.com/find/petrus/2015", "https://www.wine-searcher.com/find/lwin11316442021"], "lwins": ["11316442021", "11084042019", "1131644"], "inputType": "auto", "maxItems": 10, "targetCurrency": "USD", "maxReviewsPerWine": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "FR"}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `inputType` * | string | Input type |
 | `wineNames` | array | Wine names |
-| `urls` | array | Wine-Searcher URLs |
-| `lwins` | array | LWIN codes |
+| `urls` | array | Wine-Searcher links (optional) |
+| `lwins` | array | LWIN codes (optional) |
+| `inputType` * | string | Input type (leave on Auto-detect) |
+| `vintageFrom` | integer | Vintage from (first year) |
+| `vintageTo` | integer | Vintage to (last year) |
+| `maxItems` | integer | Max wines (each wine-year counts as 1) |
 | `fetchOffers` | boolean | Fetch merchant offers |
 | `targetCurrency` | string | Display currency for converted prices |
 | `fetchReviews` | boolean | Fetch critic reviews |
 | `maxReviewsPerWine` | integer | Max reviews per wine |
+| `onlyWithRatings` | boolean | Only wines with critic ratings |
+| `sessionCookie` | string | Your session cookie (optional) |
+| `jsDirectMode` | boolean | Walk the James Suckling index |
+| `jsSessionCookie` | string | JamesSuckling.com session cookie (opti |
+| `jsKeywords` | array | James Suckling keywords |
+| `jsCountry` | string | James Suckling country filter |
+| `jsVintageFrom` | integer | James Suckling vintage from |
+| `jsVintageTo` | integer | James Suckling vintage to |
+| `jsMaxNotes` | integer | Max James Suckling notes |
 | `concurrency` | integer | Parallel lookups (no longer used) |
-| `maxItems` | integer | Max wines |
 | `proxy` | object | Proxy configuration |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
@@ -72,6 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/wine-searcher-scrap
 | `criticReviewsCount` | integer |
 | `criticReviews` | list |
 | `criticScores` | object |
+| `criticNotes` | null |
 | `avgPrice` | integer |
 | `avgPriceCurrency` | string |
 | `cheapestPriceAmount` | null |
@@ -91,7 +103,6 @@ Full details on the [scraper page](https://apify.com/abotapi/wine-searcher-scrap
 | `merchantCount` | null |
 | `wineryName` | string |
 | `searchLocation` | string |
-| `scrapedAt` | string |
 
 ---
 

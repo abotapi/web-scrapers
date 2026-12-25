@@ -53,6 +53,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~property24-scraper/run-sy
 | `maxListings` | integer | Max Listings |
 | `maxItems` | integer | Max items (alias of Max Listings) |
 | `proxy` | object | Proxy Configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -70,20 +76,13 @@ Full details on the [scraper page](https://apify.com/abotapi/property24-scraper?
 | `listingType` | string |
 | `title` | string |
 | `displayPrice` | string |
-| `price` | integer |
 | `currency` | string |
-| `bedrooms` | integer |
-| `bathrooms` | integer |
-| `parkingSpaces` | integer |
-| `floorSize` | integer |
+| `erfSize` | integer |
 | `suburbName` | string |
 | `description` | string |
 | `mainImage` | string |
 | `source` | string |
 | `scrapedAt` | string |
-| `latitude` | float |
-| `longitude` | float |
-| `streetAddress` | string |
 | `provinceName` | string |
 | `provinceId` | string |
 | `cityName` | string |
@@ -103,7 +102,14 @@ Full details on the [scraper page](https://apify.com/abotapi/property24-scraper?
 | `propertyType` | string |
 | `listingDate` | string |
 | `details` | list |
-| `keyFeatures` | list |
+| `photos` | list |
+| `photoCount` | integer |
+| `listingMedia` | object |
+| `nearbySuburbs` | list |
+| `auction` | boolean |
+| `onShow` | boolean |
+| `repossessed` | boolean |
+| `datePosted` | string |
 
 ---
 

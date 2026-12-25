@@ -4,7 +4,7 @@
     "id": "id13754876",
     "showId": "id7411354",
     "url": "https://www.whatnot.com/example/51586",
-    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "title": "Example title",
     "description": null,
     "status": "PLAYING",
     "isLiveNow": true,
@@ -12,7 +12,7 @@
     "startTime": "2026-01-15T10:00:00Z",
     "endTime": null,
     "activeViewers": 83,
-    "watchlistUsers": 59,
+    "watchlistUsers": 5,
     "isHiddenBySeller": false,
     "categories": [
       "Example categories"
@@ -33,15 +33,15 @@
     "searchMode": "search",
     "searchQuery": "charizard",
     "scrapedAt": "2026-01-15T10:00:00Z",
-    "sellerId": "10223077",
-    "sellerUsername": "Example seller username",
+    "sellerId": "0260234",
+    "sellerUsername": "id27582373",
     "sellerUrl": "https://www.whatnot.com/example/13597",
     "sellerIsLive": true,
     "sellerIsVerified": false,
-    "sellerIsPremierShop": null,
-    "sellerFollowerCount": 82565,
+    "sellerIsPremierShop": true,
+    "sellerFollowerCount": 1565,
     "sellerSoldCount": 98050,
-    "sellerRating": 4.66,
+    "sellerRating": 7,
     "sellerReviewCount": 5228,
     "sellerProfileImageUrl": "https://images.whatnot.com/example/93692.jpg"
   }

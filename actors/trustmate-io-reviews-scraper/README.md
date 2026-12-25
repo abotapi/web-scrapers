@@ -35,6 +35,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~trustmate-io-reviews-scra
 | `includeTranslations` | boolean | Include machine translations |
 | `fetchDetails` | boolean | Fetch company profile enrichment |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip reviews delivered by earlier runs |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -59,16 +66,12 @@ Full details on the [scraper page](https://apify.com/abotapi/trustmate-io-review
 | `language` | string |
 | `verified` | boolean |
 | `notVerified` | boolean |
-| `companyReply` | string |
-| `companyReplyDate` | string |
-| `companyReplyUpdatedAt` | string |
-| `companyResponseTimeHours` | float |
 | `helpfulCount` | integer |
 | `unhelpfulCount` | integer |
 | `pinned` | boolean |
 | `shared` | boolean |
 | `imported` | boolean |
-| `importSource` | null |
+| `importSource` | string |
 | `orderNumber` | null |
 | `isOrderLinked` | boolean |
 | `reviewStatus` | integer |
@@ -86,6 +89,10 @@ Full details on the [scraper page](https://apify.com/abotapi/trustmate-io-review
 | `companyEmail` | string |
 | `companyNip` | string |
 | `companyLanguage` | string |
+| `companySubtype` | string |
+| `companyRatingAvg` | float |
+| `companyRatingDistribution` | object |
+| `companyCombinedReviewCount` | integer |
 
 ---
 

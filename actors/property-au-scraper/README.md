@@ -56,9 +56,6 @@ Full details on the [scraper page](https://apify.com/abotapi/property-au-scraper
 | --- | --- |
 | `id` | string |
 | `address` | string |
-| `suburb` | string |
-| `state` | string |
-| `postcode` | string |
 | `latitude` | float |
 | `longitude` | float |
 | `listing_type` | string |
@@ -69,7 +66,6 @@ Full details on the [scraper page](https://apify.com/abotapi/property-au-scraper
 | `features` | object |
 | `description` | string |
 | `timeline` | list |
-| `value_estimates` | object |
 | `schools` | object |
 | `planning_overlays` | object |
 | `land_description` | string |
@@ -83,7 +79,6 @@ Full details on the [scraper page](https://apify.com/abotapi/property-au-scraper
 | `status` | string |
 | `bedrooms` | integer |
 | `bathrooms` | integer |
-| `carSpaces` | integer |
 | `landSize` | string |
 | `propertyType` | string |
 | `councilArea` | string |

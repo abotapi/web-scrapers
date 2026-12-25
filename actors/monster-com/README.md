@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~monster-com/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "query": "software engineer", "location": "New York, NY", "workplace": "all", "datePosted": "all", "postedWithinDays": "any", "country": "US", "employmentType": "all", "sortBy": "relevance", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
+  -d '{"mode": "search", "query": "software engineer", "location": "New York, NY", "workplace": "all", "datePosted": "all", "postedWithinDays": "any", "country": "US", "employmentType": "all", "sortBy": "relevance", "descriptionFormat": "all", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
 ```
 
 ## Inputs
@@ -36,7 +36,16 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~monster-com/run-sync-get-
 | `country` | string | Country |
 | `employmentType` | string | Employment type |
 | `company` | string | Company contains |
+| `companyName` | string | Company name (alias of Company contain |
+| `lat` | number | Latitude |
+| `lon` | number | Longitude |
+| `radiusKm` | integer | Radius in km |
+| `skipReposts` | boolean | Skip reposts |
 | `sortBy` | string | Sort |
+| `descriptionFormat` | string | Description format |
+| `descriptionMaxLength` | integer | Description max length |
+| `compact` | boolean | Compact rows |
+| `excludeEmptyFields` | boolean | Exclude empty fields |
 | `enrichEmails` | boolean | Extract public emails |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages |
@@ -44,6 +53,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~monster-com/run-sync-get-
 | `startPage` | integer | Start page |
 | `pageSize` | integer | Page size |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered by earlier runs |
 
 `*` required
 
@@ -60,7 +70,7 @@ Full details on the [scraper page](https://apify.com/abotapi/monster-com?utm_sou
 | `title` | string |
 | `companyName` | string |
 | `companyUrl` | null |
-| `companyLogo` | null |
+| `companyLogo` | string |
 | `companyDescription` | string |
 | `location` | string |
 | `streetAddress` | string |
@@ -82,8 +92,8 @@ Full details on the [scraper page](https://apify.com/abotapi/monster-com?utm_sou
 | `educationRequirements` | null |
 | `employmentTypes` | list |
 | `employmentTypesText` | string |
-| `salaryMin` | integer |
-| `salaryMax` | integer |
+| `salaryMin` | null |
+| `salaryMax` | null |
 | `salaryCurrency` | string |
 | `salaryUnit` | string |
 | `remote` | boolean |

@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~costco-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["laptop"], "sortBy": "relevance", "minRating": "0", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "market": "au", "queries": ["laptop"], "sortBy": "relevance", "minRating": "0", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "limit": 10}'
 ```
 
 ## Inputs
@@ -25,34 +25,45 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~costco-au-scraper/run-syn
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` * | string | Mode |
+| `market` | string | Costco country |
 | `queries` | array | Search keywords |
-| `sortBy` | string | Sort by |
+| `category` | string | Category (code or category link) |
 | `specialsCategory` | string | Specials / offers |
 | `brand` | string | Brand |
-| `category` | string | Category code |
-| `categoryCode` | string | Category code or URL |
-| `parentId` | string | Parent category code |
+| `sortBy` | string | Sort by |
+| `minRating` | string | Minimum average rating |
 | `filters` | array | Facet filters |
 | `rawQuery` | string | Raw query expression |
-| `productCode` | string | Product code or URL |
-| `minRating` | string | Minimum average rating |
-| `urls` | array | Costco Australia URLs |
+| `page` | integer | Start from results page |
+| `urls` | array | Costco links or product codes (any cou |
+| `listCategories` | boolean | List categories |
 | `level` | integer | Category depth |
 | `includeNonCos` | boolean | Include promotional collections |
-| `minPrice` | integer | Minimum price (AUD) |
-| `maxPrice` | integer | Maximum price (AUD) |
+| `minPrice` | integer | Minimum price (market currency, AUD fo |
+| `maxPrice` | integer | Maximum price (market currency, AUD fo |
 | `fetchDetails` | boolean | Fetch product details |
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per search |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products already delivered by ear |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `operation` | string | Old name of Mode |
+| `query` | string | Old name of Search keywords |
+| `limit` | integer | Old name of Max products |
+| `sort` | string | Old name of Sort by |
+| `details` | boolean | Old name of Fetch product details |
+| `refresh` | boolean | Old option skip the delivered-products |
+| `customProxyUrl` | string | Old name of Custom proxy URL |
+| `proxyCountry` | string | Old name of Proxy country |
+| `categoryCode` | string | Old name of Category (kept for saved i |
+| `parentId` | string | Old name of Category, whole branch (ke |
 
 `*` required
 

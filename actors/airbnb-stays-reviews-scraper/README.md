@@ -103,7 +103,7 @@ Full details on the [scraper page](https://apify.com/abotapi/airbnb-stays-review
 | `priceCurrencyRequested` | string |
 | `priceQualifier` | string |
 | `nights` | integer |
-| `bedrooms` | null |
+| `bedrooms` | integer |
 | `beds` | integer |
 | `bathrooms` | integer |
 | `cardHighlights` | list |

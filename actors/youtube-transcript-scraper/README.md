@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~youtube-transcript-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "url", "videoUrls": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtu.be/dQw4w9WgXcQ", "https://m.youtube.com/watch?v=dQw4w9WgXcQ", "https://www.youtube.com/shorts/jNQXAC9IVRw", "https://www.youtube.com/live/IoL51xLkMSY", "https://www.youtube.com/embed/dQw4w9WgXcQ", "https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI", "https://www.youtube.com/playlist?list=PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI", "https://www.youtube.com/@YouTube", "https://www.youtube.com/@YouTube/videos", "https://www.youtube.com/channel/UCBR8-60-B28hp2BmDPdntcQ", "https://www.youtube.com/user/YouTube", "https://www.youtube.com/c/YouTubeCreators", "https://www.youtube.com/results?search_query=python+tutorial"], "searchQueries": ["python tutorial"], "maxVideos": 10, "languages": ["en"], "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
+  -d '{"mode": "url", "videoUrls": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ"], "maxVideos": 10, "languages": ["en"], "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
 ```
 
 ## Inputs
@@ -53,7 +53,7 @@ Full details on the [scraper page](https://apify.com/abotapi/youtube-transcript-
 | `videoTitle` | string |
 | `channelName` | string |
 | `channelUrl` | string |
-| `durationSeconds` | integer |
+| `durationSeconds` | null |
 | `source` | string |
 | `sourceType` | string |
 | `fetchedAt` | string |

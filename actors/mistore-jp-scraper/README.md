@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~mistore-jp-scraper/run-sy
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max result pages per keyword, departme |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact updated rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |

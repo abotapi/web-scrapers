@@ -82,6 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/viagogo-events-scra
 | `formattedDateWithoutYear` | string |
 | `notificationSignupLinkMessage` | object |
 | `notificationSignupModalMessage` | object |
+| `notificationModalContent` | object |
 | `isFavorite` | boolean |
 | `aggregateFavorites` | integer |
 | `userDistanceFromVenue` | string |

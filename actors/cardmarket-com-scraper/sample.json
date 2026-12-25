@@ -1,82 +1,33 @@
 [
   {
     "id": "Example id",
-    "kind": "product",
-    "title": "Example title",
+    "productId": "437920",
     "game": "Example game",
-    "expansion": null,
-    "rarity": null,
-    "fromPrice": 1.09,
-    "imageUrl": "https://product-images.s3.cardmarket.com/example/11802.jpg",
-    "url": "https://www.cardmarket.com/example/69867",
-    "sourceType": "search",
-    "sourceTitle": "Example source title",
-    "sourceUrl": "https://www.cardmarket.com/example/1126",
+    "title": "Example title",
+    "kind": "product",
+    "category": "Example category",
+    "expansionId": 3490,
+    "catalogUpdatedAt": "2026-01-15T10:00:00Z",
+    "sourceType": "catalog",
+    "sourceUrl": "https://downloads.s3.cardmarket.com/example/1126",
+    "detailFetched": false,
+    "priceGuideUpdatedAt": "2026-01-15T10:00:00Z",
     "scrapedAt": "2026-01-15T10:00:00Z",
     "position": 1,
-    "detailFetched": true,
-    "offers": [
-      {
-        "offerId": "6140396446",
-        "sellerComment": "Example seller comment",
-        "sellerName": "Example seller name",
-        "sellerUrl": "https://www.cardmarket.com/example/19960",
-        "salesCount": null,
-        "availableFromSeller": null,
-        "sellerCountry": null,
-        "condition": null,
-        "conditionCode": null,
-        "language": null,
-        "quantity": 5,
-        "price": 0.94
-      },
-      {
-        "offerId": "5438114686",
-        "sellerComment": "Example seller comment",
-        "sellerName": "cg0300",
-        "sellerUrl": "https://www.cardmarket.com/example/60300",
-        "salesCount": null,
-        "availableFromSeller": null,
-        "sellerCountry": null,
-        "condition": null,
-        "conditionCode": null,
-        "language": null,
-        "quantity": 9,
-        "price": 6
-      }
-    ],
-    "productId": "793301",
-    "availableCount": 2308,
-    "priceTrend": 2.91,
-    "avg30": 4.08,
-    "avg7": 2.81,
-    "avg1": 2.51,
-    "chart30d": [
-      {
-        "date": "32.50.0498",
-        "price": 1.99
-      },
-      {
-        "date": "18.01.9991",
-        "price": 4.97
-      }
-    ],
-    "chart14d": [
-      {
-        "date": "11.23.5300",
-        "price": 2.7
-      },
-      {
-        "date": "65.24.3662",
-        "price": 2.72
-      }
-    ],
-    "offersCount": 10,
+    "priceGuideAvailable": true,
+    "fromPrice": 80,
+    "priceTrend": 236.02,
+    "averagePrice": null,
+    "avg1": 61,
+    "avg7": 717,
+    "avg30": 319.04,
+    "holoPriceTrend": 54.17,
+    "holoFromPrice": null,
     "cardName": "Example card name",
     "setName": null,
     "currency": "EUR",
-    "price1dChangePct": -18.19,
-    "price7dVs30dChangePct": -7.92,
-    "rawPriceEur": 4.3
+    "price1dChangePct": -109.75,
+    "price7dVs30dChangePct": -21.67,
+    "rawPriceEur": 348.27
   }
 ]

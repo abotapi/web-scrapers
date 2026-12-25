@@ -15,6 +15,7 @@ run = client.actor("abotapi/pinkoi-scraper").call(
         "mode": "search",
         "searchTerms": ["tote"],
         "language": "tw",
+        "maxReviews": 10,
         "maxPages": 1,
         "maxItems": 10,
         "proxy": {"useApifyProxy": True},

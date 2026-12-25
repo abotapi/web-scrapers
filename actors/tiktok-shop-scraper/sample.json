@@ -1,13 +1,13 @@
 [
   {
-    "productId": "4640521387586306408",
+    "productId": "5399999653103865099",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://shop.tiktok.com/example/88621",
     "categoryPath": [
       "Example category path",
       "Example category path"
     ],
-    "price": 15.22,
+    "price": 1.62,
     "currency": "USD",
     "originalPrice": null,
     "discountPercent": null,
@@ -25,7 +25,98 @@
       {
         "name": "Example name",
         "options": [
+          "black_dm8961_24b",
+          "white_dm6037_66b"
+        ]
+      },
+      {
+        "name": "Example name",
+        "options": [
           "Example options",
+          "Example options"
+        ]
+      }
+    ],
+    "reviews": [],
+    "searchMode": "search",
+    "shopId": "0393140996414015079",
+    "product_id": "3167342772460708245",
+    "product_title": "Example product_title: mock text standing in for the real value. Same field and type, made-up content.",
+    "review_count": 0,
+    "cover_url": "https://p16-oec-general-useast5.ttcdn-us.com/example/32066",
+    "total_sale_cnt": 4,
+    "min_price": 2.2,
+    "max_price": 6.49,
+    "avg_price": 5.46,
+    "seller": {
+      "id": "5658928365944587300",
+      "name": "Example name",
+      "url": "https://shop.tiktok.com/example/88621",
+      "rating": 5.67
+    },
+    "resultSource": "search",
+    "sellerRating": 4.68,
+    "sellerProductCount": 3687,
+    "skus": [
+      {
+        "id": "5490448793114669324",
+        "price": 1.62,
+        "originalPrice": null,
+        "stock": 4635,
+        "props": {
+          "color": "black_dm0072_30b",
+          "model": "Example model"
+        }
+      },
+      {
+        "id": "8853353563259967100",
+        "price": 8.63,
+        "originalPrice": null,
+        "stock": 8811,
+        "props": {
+          "color": "black_dm2209_99b",
+          "model": "Example model"
+        }
+      }
+    ],
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "id": "5306001019145552866",
+    "sold": 7,
+    "available": true,
+    "final_price": 1.47,
+    "initial_price_low": 17.2,
+    "initial_price_high": 15.62,
+    "final_price_low": 2.41
+  },
+  {
+    "productId": "2019919964662659062",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "url": "https://shop.tiktok.com/example/27704",
+    "categoryPath": [
+      "Example category path",
+      "Example category path"
+    ],
+    "price": 5.03,
+    "currency": "USD",
+    "originalPrice": 7.82,
+    "discountPercent": 68,
+    "soldCount": 30,
+    "rating": null,
+    "reviewCount": 0,
+    "ratingHistogram": null,
+    "images": [
+      "https://p16-oec-general.ttcdn-us.com/example/38896.jpg",
+      "https://p16-oec-general.ttcdn-us.com/example/18772.jpg"
+    ],
+    "shopName": "Example shop name",
+    "description": null,
+    "variations": [
+      {
+        "name": "Example name",
+        "options": [
           "Example options"
         ]
       },
@@ -39,48 +130,55 @@
     ],
     "reviews": [],
     "searchMode": "search",
-    "shopId": "3069588187174102860",
+    "shopId": "3732513101676386482",
+    "product_id": "2907376156419914023",
+    "product_title": "Example product_title: mock text standing in for the real value. Same field and type, made-up content.",
+    "review_count": 0,
+    "original_price": 9.74,
+    "cover_url": "https://p16-oec-general.ttcdn-us.com/example/42449",
+    "total_sale_cnt": 89,
+    "min_price": 3.99,
+    "max_price": 2.87,
+    "avg_price": 3.59,
+    "seller": {
+      "id": "4200933601032135818",
+      "name": "Example name",
+      "url": "https://shop.tiktok.com/example/27704"
+    },
     "resultSource": "search",
-    "sellerRating": 8,
-    "sellerProductCount": 87,
-    "sellerFollowers": 18,
-    "id": "0592384231896279337",
-    "sold": 7,
-    "available": true,
-    "final_price": 13.81,
-    "initial_price_low": 38,
-    "initial_price_high": 89,
-    "final_price_low": 22.66,
-    "final_price_high": 20.35,
-    "colors": [
-      "Silver",
-      "Pink"
-    ],
-    "shipping_fee": 0,
-    "specifications": [
+    "sellerProductCount": 25,
+    "sellerFollowers": 0,
+    "skus": [
       {
-        "name": "Example name",
-        "value": "Example value"
+        "id": "1811582475713189936",
+        "price": 5.03,
+        "originalPrice": 7.82,
+        "stock": 88,
+        "props": {
+          "Color": "Clear",
+          "Size": "Example size"
+        }
       },
       {
-        "name": "Example name",
-        "value": "Example value"
+        "id": "3677484910987118114",
+        "price": 2.87,
+        "originalPrice": 9.18,
+        "stock": 76,
+        "props": {
+          "Color": "Clear",
+          "Size": "Example size"
+        }
       }
     ],
-    "category": "Example category",
-    "category_url": "https://shop.tiktok.com/example/24458",
-    "domain": "shop.tiktok.com",
-    "store_details": {
-      "name": "Example name",
-      "id": "2793246658734441069",
-      "url": "https://shop.tiktok.com/example/88621",
-      "rating": 3,
-      "soldCount": 38,
-      "followers": 36,
-      "productCount": 38,
-      "reviewCount": 1,
-      "region": "US"
-    },
-    "scrapedAt": "2026-01-15T10:00:00Z"
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "id": "7376321503635001207",
+    "sold": 44,
+    "available": true,
+    "final_price": 3.11,
+    "initial_price_low": 7.66,
+    "initial_price_high": 7.98
   }
 ]

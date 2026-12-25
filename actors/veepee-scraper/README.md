@@ -34,6 +34,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~veepee-scraper/run-sync-g
 | `maxConcurrency` | integer | Max concurrency |
 | `requestDelaySecs` | number | Delay between requests (seconds) |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip records delivered by earlier runs |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -64,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/veepee-scraper?utm_
 | `saleTypeId` | integer |
 | `url` | string |
 | `saleUrl` | string |
-| `logo` | null |
+| `logo` | string |
 | `logos` | object |
 | `image` | string |
 | `webImage` | string |

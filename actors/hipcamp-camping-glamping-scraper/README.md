@@ -34,6 +34,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hipcamp-camping-glamping-
 | `maxReviewsPerListing` | integer | Max reviews per listing |
 | `fetchDetails` | boolean | Read full detail for front-page listin |
 | `proxyConfiguration` | object | Proxy configuration |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

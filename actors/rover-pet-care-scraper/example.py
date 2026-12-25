@@ -1,4 +1,4 @@
-"""Rover Pet Care Scraper: minimal example. Docs: https://apify.com/abotapi/rover-pet-care-scraper
+"""Slickdeals Scraper: minimal example. Docs: https://apify.com/abotapi/rover-pet-care-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -13,11 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/rover-pet-care-scraper").call(
     run_input={
         "mode": "search",
-        "locations": ["San Francisco, CA, USA"],
-        "serviceType": "overnight-boarding",
-        "petType": "dog",
-        "maxReviewsPerSitter": 10,
-        "maxItems": 10,
+        "keywords": ["costco"],
         "maxPages": 1,
         "proxyConfiguration": {"useApifyProxy": True},
     },

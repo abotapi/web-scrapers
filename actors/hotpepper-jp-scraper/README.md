@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hotpepper-jp-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": ["東京"], "sortBy": "default", "maxReviewsPerShop": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "locations": ["東京"], "sortBy": "default", "maxReviewsPerShop": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "maxResults": 10}'
 ```
 
 ## Inputs
@@ -38,12 +38,19 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~hotpepper-jp-scraper/run-
 | `maxPages` | integer | Max list pages per list |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip restaurants delivered by earlier  |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `prefecture` | string | Prefecture (alias) |
+| `genre` | string | Genre (alias) |
+| `subArea` | string | Sub-area (alias) |
+| `startUrls` | array | Start URLs (alias) |
+| `maxResults` | integer | Max results (alias) |
+| `includeDetails` | boolean | Include details (alias) |
 
 `*` required
 
@@ -75,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/hotpepper-jp-scrape
 | `cardAccepted` | boolean |
 | `smokingPolicy` | string |
 | `dinnerBudget` | string |
-| `lunchBudget` | string |
+| `lunchBudget` | null |
 | `budgetDetail` | string |
 | `access` | string |
 | `accessFull` | string |

@@ -15,6 +15,7 @@ run = client.actor("abotapi/fanduel-odds-scraper").call(
         "mode": "popular",
         "sports": ["American Football", "Basketball"],
         "region": "NJ",
+        "sortOrder": "asc",
         "maxItems": 10,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"},
     },

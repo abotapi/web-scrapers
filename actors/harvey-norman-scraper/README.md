@@ -38,9 +38,16 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~harvey-norman-scraper/run
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per listing |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after N missed scans (increment |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -61,20 +68,21 @@ Full details on the [scraper page](https://apify.com/abotapi/harvey-norman-scrap
 | `imageUrl` | string |
 | `rating` | float |
 | `reviewCount` | integer |
-| `promotion` | null |
+| `promotion` | string |
 | `searchMode` | string |
 | `source` | string |
 | `price` | integer |
 | `currency` | string |
-| `wasPrice` | null |
+| `wasPrice` | integer |
 | `discountAmount` | integer |
-| `discountPercent` | integer |
+| `discountPercent` | float |
 | `urlKey` | string |
 | `urlSuffix` | string |
 | `hidePrice` | integer |
 | `smallImage` | object |
 | `offers` | object |
 | `priceRange` | object |
+| `promotionData` | object |
 | `title` | string |
 | `isOnSpecial` | boolean |
 

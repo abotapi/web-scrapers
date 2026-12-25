@@ -1,4 +1,4 @@
-"""Yahoo Japan Scraper: minimal example. Docs: https://apify.com/abotapi/yahoo-co-jp-scraper
+"""Yahoo Auctions Japan & Shopping Scraper: minimal example. Docs: https://apify.com/abotapi/yahoo-co-jp-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py

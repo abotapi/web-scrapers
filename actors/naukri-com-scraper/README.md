@@ -52,6 +52,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~naukri-com-scraper/run-sy
 | `maxPages` | integer | Max pages per search |
 | `maxReviewsPerJob` | integer | Max AmbitionBox reviews per job |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered by earlier runs |
 | `skipReposts` | boolean | Skip reposted jobs (incremental mode o |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
@@ -95,6 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/naukri-com-scraper?
 | `isTopGroup` | boolean |
 | `listingSource` | string |
 | `externalApply` | boolean |
+| `applyUrl` | string |
 | `companyJobsUrl` | string |
 | `roleCategoryId` | string |
 | `hasApplyQuestionnaire` | boolean |
@@ -109,7 +111,6 @@ Full details on the [scraper page](https://apify.com/abotapi/naukri-com-scraper?
 | `locationIds` | list |
 | `companyDetails` | object |
 | `education` | string |
-| `educationDetails` | object |
 
 ---
 

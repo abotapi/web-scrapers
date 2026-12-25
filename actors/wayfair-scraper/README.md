@@ -101,7 +101,7 @@ Full details on the [scraper page](https://apify.com/abotapi/wayfair-scraper?utm
 | `priceLabel` | null |
 | `rating` | float |
 | `reviewCount` | integer |
-| `imageUrl` | string |
+| `imageUrl` | null |
 
 ---
 

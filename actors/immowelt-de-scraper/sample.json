@@ -1,6 +1,6 @@
 [
   {
-    "id": "289d21ax4z3z",
+    "id": "27696rvafvnw",
     "legacyId": "id34108388",
     "url": "https://www.immowelt.de/example/31010",
     "listingType": "Buy",
@@ -18,16 +18,16 @@
     ],
     "pricePerSqm": "Example price per sqm",
     "rooms": 4,
-    "livingSpace": 58.15,
-    "plotArea": null,
+    "livingSpace": 461,
+    "plotArea": 83.71,
     "floor": "Example floor",
     "constructionYear": null,
-    "energyClass": "Example energy class",
+    "energyClass": "A_PLUS",
     "energyValue": null,
     "country": "DEU",
     "city": "Berlin",
     "district": "Example district",
-    "postcode": "58226",
+    "postcode": "46173",
     "street": "Example street",
     "latitude": null,
     "longitude": null,
@@ -43,7 +43,7 @@
     "agentRating": 5.45,
     "agentReviews": 9,
     "agentAddress": "Example agent address",
-    "imageCount": 42,
+    "imageCount": 6,
     "images": [
       "https://mms.immowelt.de/example/9588.jpg",
       "https://mms.immowelt.de/example/98335.jpg"

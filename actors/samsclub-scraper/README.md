@@ -31,6 +31,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~samsclub-scraper/run-sync
 | `categoryKeywords` | array | Words in the category name |
 | `maxCategories` | integer | Max categories |
 | `urls` | array | Sam's Club links |
+| `products` | array | Product ids (products mode, US store) |
 | `searchTerms` | array | Search keywords (Mexico) |
 | `departments` | array | Departments (Mexico) |
 | `brands` | array | Brands (Mexico, optional) |
@@ -42,7 +43,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~samsclub-scraper/run-sync
 | `minRating` | number | Minimum rating |
 | `skipSponsored` | boolean | Skip sponsored products |
 | `onlyOffers` | boolean | Only products on offer (Mexico) |
-| `inStockOnly` | boolean | Only products in stock (Mexico) |
+| `inStockOnly` | boolean | Only products in stock |
+| `onlyInStock` | boolean | Only in stock (US store) |
+| `clubs` | array | Only these clubs (US) |
 | `fetchDetails` | boolean | Read each product's page |
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
@@ -52,6 +55,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~samsclub-scraper/run-sync
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max result pages per keyword, category |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products already returned by earl |
 | `changeScope` | string | Changes to watch (incremental mode onl |
 | `watchStock` | boolean | Count stock changes (incremental mode  |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
@@ -92,12 +96,12 @@ Full details on the [scraper page](https://apify.com/abotapi/samsclub-scraper?ut
 | `priceString` | string |
 | `priceChannel` | null |
 | `currency` | string |
-| `wasPrice` | null |
-| `wasPriceString` | null |
+| `wasPrice` | float |
+| `wasPriceString` | string |
 | `onSale` | boolean |
-| `discountPercent` | null |
-| `savingsAmount` | null |
-| `savingsText` | null |
+| `discountPercent` | float |
+| `savingsAmount` | integer |
+| `savingsText` | string |
 | `promotions` | list |
 | `unitPrice` | null |
 | `unitPriceText` | string |

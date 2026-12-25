@@ -287,6 +287,7 @@
         "slug": "Example slug",
         "name": "Example name",
         "capacity": 16891,
+        "stadiumType": "retractable",
         "country": {
           "alpha2": "ES",
           "alpha3": "ESP",
@@ -339,9 +340,9 @@
       "timeActive": []
     },
     "pregameForm": {
-      "avgRating": "1.88",
+      "avgRating": "6.66",
       "position": 1,
-      "value": "40",
+      "value": "00",
       "form": [
         "Example form",
         "Example form"

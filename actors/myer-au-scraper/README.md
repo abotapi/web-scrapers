@@ -17,14 +17,15 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~myer-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["perfume"], "sortBy": "relevance", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"productMode": "search", "queries": ["perfume"], "urls": ["https://www.myer.com.au/c/beauty/skincare", "https://www.myer.com.au/c/beauty/skincare/eye-creams", "https://www.myer.com.au/c/beauty/skincare?pageNumber=2", "https://www.myer.com.au/c/beauty/skincare?pageNumber=1&sort=price-desc&brand=Clarins", "https://www.myer.com.au/search?query=nike%20shoes", "https://www.myer.com.au/search?query=nike%20shoes&pageNumber=2", "https://www.myer.com.au/search?query=perfume", "https://www.myer.com.au/p/chanel-nourish-soften-illuminate", "https://www.myer.com.au/b/chanel", "https://www.myer.com.au/c/beauty/featured-beauty-brands/featured-brand-chanel", "https://www.myer.com.au/shop/mystore/beauty", "https://m.myer.com.au/c/beauty/skincare", "https://myer.com.au/c/beauty/skincare", "https://www.myer.com.au/c/offers/wardrobe-wins/wardrobe-wins-men/wardrobe-wins-men-clothing?facets=mv--sale_type--402520off", "https://www.myer.com.au/promo/SH27-WK12-KIDS-BUY-2-SAVE-40-411917"], "sortBy": "relevance", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | Mode |
+| `productMode` | string | Mode |
+| `includeDeals` | boolean | Include current deals and promotions |
 | `queries` | array | Search keywords |
 | `specialsCategory` | string | Specials / sale category |
 | `urls` | array | Myer URLs |
@@ -39,6 +40,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~myer-au-scraper/run-sync-
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per search |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -64,6 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/myer-au-scraper?utm
 | `price` | integer |
 | `priceTo` | integer |
 | `listPrice` | integer |
+| `listPriceTo` | integer |
 | `wasPrice` | null |
 | `savedAmount` | null |
 | `savingsPercent` | null |
@@ -86,16 +89,15 @@ Full details on the [scraper page](https://apify.com/abotapi/myer-au-scraper?utm
 | `searchMode` | string |
 | `source` | string |
 | `sourceUrl` | string |
+| `ean` | string |
+| `isServiceRedeemable` | boolean |
+| `isServiceDepositRequired` | boolean |
+| `colourOptions` | list |
 | `internalId` | integer |
 | `title` | string |
 | `brandUrl` | string |
 | `shortDescription` | null |
 | `longDescription` | string |
-| `metaDescription` | string |
-| `isClearance` | null |
-| `afterPayEligible` | boolean |
-| `hummEligible` | boolean |
-| `categoryUri` | string |
 
 ---
 

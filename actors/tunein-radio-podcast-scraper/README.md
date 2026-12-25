@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~tunein-radio-podcast-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["jazz"], "browseCategories": ["local"], "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "queries": ["jazz"], "browseCategories": ["local"], "maxItems": 10, "sortBy": "relevance", "sortOrder": "asc", "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -41,9 +41,18 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~tunein-radio-podcast-scra
 | `fetchEpisodes` | boolean | Fetch podcast episodes |
 | `maxEpisodesPerPodcast` | integer | Max episodes per podcast |
 | `maxItems` | integer | Max results |
+| `sortBy` | string | Sort results by |
+| `sortOrder` | string | Sort order |
 | `maxPages` | integer | Max result pages per category or link |
 | `maxBrowseDepth` | integer | Sub-category depth |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip results delivered before |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

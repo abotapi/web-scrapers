@@ -19,6 +19,7 @@ run = client.actor("abotapi/gowork-eu-scraper").call(
         "output": "company",
         "maxPages": 1,
         "maxListings": 10,
+        "maxItems": 10,
         "maxReviewsPerCompany": 10,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "FR"},
     },

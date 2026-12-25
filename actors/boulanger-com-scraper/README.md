@@ -68,9 +68,9 @@ Full details on the [scraper page](https://apify.com/abotapi/boulanger-com-scrap
 | `price` | integer |
 | `currency` | string |
 | `priceExclTax` | float |
-| `originalPrice` | float |
-| `discountAmount` | float |
-| `discountPercent` | integer |
+| `originalPrice` | null |
+| `discountAmount` | null |
+| `discountPercent` | null |
 | `isOnSpecial` | boolean |
 | `promoLabel` | null |
 | `unitPrice` | null |

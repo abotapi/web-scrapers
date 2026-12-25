@@ -25,20 +25,20 @@
     "pickUpInstructions": null,
     "productCount": 367,
     "storeOfferCount": 152,
+    "storeLastCallOfferCount": 0,
+    "storeDelivery": false,
+    "storeEatIn": false,
+    "storePickUp": true,
     "offerId": "id65016451",
     "url": "https://foodhero.app.link/example/49342",
     "productName": "Example product name",
-    "productBrand": "St-hubert",
+    "productBrand": null,
     "productDescription": "Example product description",
     "productSize": "Example product size",
     "productImageUrl": "https://s3.amazonaws.com/example/8989.jpg",
     "departmentName": "Example department name",
-    "uniqueProductId": "5691339411758",
-    "price": 4.45,
-    "discountPrice": 2.12,
-    "discountPercent": 90,
-    "currency": "CAD",
-    "itemLeft": 3,
-    "isSoldOut": false
+    "uniqueProductId": "6661210410622",
+    "price": 5.05,
+    "discountPrice": 2.4
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "rowId": "69736990",
+    "rowId": "58049809",
     "recordType": "event",
     "eventId": 43978575,
     "url": "https://fon.bet/example/88393",
@@ -9,8 +9,8 @@
     "tournamentName": "Example tournament name",
     "startTimeIso": "2026-01-15T10:00:00Z",
     "isLive": true,
-    "oddsCount": 7,
-    "subEventCount": 0,
+    "oddsCount": 529,
+    "subEventCount": 27,
     "sport": {
       "id": 3,
       "parentId": null,
@@ -23,9 +23,9 @@
       "name": "Example name",
       "tournamentInfoId": 990,
       "caption": "Example caption",
-      "icon": "Example icon",
+      "icon": "Example icon: mock text standing in for the real value. Same field and type, made-up content.",
       "sportCategoryId": null,
-      "geoCategoryId": 669,
+      "geoCategoryId": 39,
       "regionId": 935
     },
     "event": {
@@ -48,36 +48,37 @@
       "priority": 4,
       "hasPromos": [],
       "tv": [
-        5
+        5,
+        2
       ],
       "matchOfTheDay": false,
       "willStartSoon": false,
-      "statisticsTypes": null,
+      "statisticsTypes": "Example statistics types",
       "state": null,
       "info": null,
       "url": "https://fon.bet/example/88393"
     },
     "live": {
-      "timer": "61:46",
+      "timer": "66:85",
       "timerSeconds": 7104,
       "scoreFunction": "Example score function",
-      "scoreComment": "(2-1)",
+      "scoreComment": "(3-8)",
       "scores": [
         [
           {
-            "c1": "7",
+            "c1": "3",
             "c2": "8"
           }
         ],
         [
           {
             "c1": "8",
-            "c2": "2",
+            "c2": "7",
             "title": "Example title"
           },
           {
             "c1": "9",
-            "c2": "7",
+            "c2": "5",
             "title": "Example title"
           }
         ]
@@ -85,7 +86,22 @@
       "liveDelay": 4,
       "timerDirection": 1,
       "finished": null,
-      "subscores": [],
+      "subscores": [
+        {
+          "kindId": "270525",
+          "kindName": "Example kind name",
+          "c1": "6",
+          "c2": "2"
+        },
+        {
+          "kindId": "894662",
+          "kindName": "Example kind name",
+          "alias": "Example alias",
+          "c1": "94",
+          "c2": "9",
+          "comment": "(5-1 0-1)"
+        }
+      ],
       "scoreCommentHead": null,
       "scoreCommentTail": null,
       "tvLink": null,
@@ -96,27 +112,104 @@
       {
         "eventId": 43978575,
         "factorId": 445,
-        "value": 3.62,
-        "param": null,
-        "paramText": null,
+        "value": 4.69,
+        "param": 906,
+        "paramText": "8.7",
         "marketName": "Example market name",
-        "outcome": "0",
-        "countAll": 8,
-        "isMain": true
+        "outcome": "Example outcome",
+        "countAll": 251,
+        "isMain": false
       },
       {
         "eventId": 62941397,
         "factorId": 814,
-        "value": 1.08,
+        "value": 0.87,
         "param": null,
         "paramText": null,
         "marketName": "Example market name",
-        "outcome": "Example outcome",
-        "countAll": 6,
+        "outcome": "9",
+        "countAll": 141,
         "isMain": true
       }
     ],
-    "subEvents": [],
+    "subEvents": [
+      {
+        "id": 36964695,
+        "parentId": 82380294,
+        "level": 6,
+        "num": 44813,
+        "kind": 714812,
+        "rootKind": 877045,
+        "name": "Example name",
+        "startTime": 1743503056,
+        "priority": 4,
+        "place": "live",
+        "sportId": 28525,
+        "state": null,
+        "odds": [
+          {
+            "eventId": 43978575,
+            "factorId": 445,
+            "value": 1.31,
+            "param": null,
+            "paramText": null,
+            "marketName": "Example market name",
+            "outcome": "Example outcome",
+            "countAll": 71,
+            "isMain": false
+          },
+          {
+            "eventId": 62941397,
+            "factorId": 814,
+            "value": 1.48,
+            "param": null,
+            "paramText": null,
+            "marketName": "Example market name",
+            "outcome": "Example outcome",
+            "countAll": 51,
+            "isMain": false
+          }
+        ]
+      },
+      {
+        "id": 51149734,
+        "parentId": 82085348,
+        "level": 6,
+        "num": 29157,
+        "kind": 694169,
+        "rootKind": 438039,
+        "name": "Example name",
+        "startTime": 6585762660,
+        "priority": 2,
+        "place": "live",
+        "sportId": 58772,
+        "state": null,
+        "odds": [
+          {
+            "eventId": 62941397,
+            "factorId": 814,
+            "value": 3.6,
+            "param": null,
+            "paramText": null,
+            "marketName": "Example market name",
+            "outcome": "9",
+            "countAll": 51,
+            "isMain": true
+          },
+          {
+            "eventId": 69771271,
+            "factorId": 563,
+            "value": 2.54,
+            "param": null,
+            "paramText": null,
+            "marketName": "Example market name",
+            "outcome": "Example outcome",
+            "countAll": 16,
+            "isMain": true
+          }
+        ]
+      }
+    ],
     "publicPromos": [
       "6"
     ],

@@ -17,6 +17,7 @@ run = client.actor("abotapi/jobkorea-job-scraper").call(
         "sortBy": "relevance",
         "maxPages": 1,
         "maxItems": 10,
+        "maxResults": 10,
         "proxy": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console

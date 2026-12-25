@@ -29,12 +29,19 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pchome-24h-scraper/run-sy
 | `sortBy` | string | Sort by |
 | `minPrice` | integer | Minimum price (TWD) |
 | `maxPrice` | integer | Maximum price (TWD) |
+| `keywords` | array | Keywords (alias) |
+| `bulkInput` | string | Bulk keywords (alias) |
+| `sort` | string | Sort (alias) |
+| `priceMin` | integer | Minimum price (alias) |
+| `priceMax` | integer | Maximum price (alias) |
 | `urls` | array | PChome 24h links |
 | `fetchDetails` | boolean | Add product details |
 | `maxReviews` | integer | Max reviews per product |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `baselineDatasetId` | string | Start from an existing dataset (increm |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
@@ -75,10 +82,10 @@ Full details on the [scraper page](https://apify.com/abotapi/pchome-24h-scraper?
 | `discount_pct` | integer |
 | `discount_text` | null |
 | `currency` | string |
-| `rating` | null |
-| `review_count` | null |
-| `reviews` | null |
-| `reviews_delivered` | null |
+| `rating` | integer |
+| `review_count` | integer |
+| `reviews` | list |
+| `reviews_delivered` | integer |
 | `stock_qty` | integer |
 | `stock_status` | string |
 | `sale_status` | string |

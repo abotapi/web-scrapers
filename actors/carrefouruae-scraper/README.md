@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~carrefouruae-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["milk"], "language": "en", "sortBy": "relevance", "delivery": "any", "sellerType": "all", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["milk"], "language": "en", "sortBy": "relevance", "delivery": "any", "sellerType": "all", "maxPages": 1, "maxItems": 10, "descriptionFormat": "all", "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -46,7 +46,11 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~carrefouruae-scraper/run-
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
+| `compact` | boolean | Compact rows |
+| `excludeEmptyFields` | boolean | Leave out empty fields |
+| `descriptionFormat` | string | Description format |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products already delivered by ear |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -78,10 +82,10 @@ Full details on the [scraper page](https://apify.com/abotapi/carrefouruae-scrape
 | `discountPercentage` | null |
 | `discountValue` | null |
 | `discountText` | null |
-| `promotionTag` | string |
+| `promotionTag` | null |
 | `badges` | list |
-| `unitPrice` | float |
-| `unitPriceMeasureText` | string |
+| `unitPrice` | null |
+| `unitPriceMeasureText` | null |
 | `packSize` | string |
 | `stockLevelStatus` | string |
 | `inStock` | boolean |

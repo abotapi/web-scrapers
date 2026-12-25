@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~mvideo-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["телевизор"], "sortBy": "relevance", "categories": ["1682"], "maxReviews": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["телевизор"], "sortBy": "relevance", "condition": "any", "categories": ["1682"], "maxReviews": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -27,10 +27,15 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~mvideo-scraper/run-sync-g
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search keywords |
 | `sortBy` | string | Sort by |
+| `sortOrder` | string | Sort order (alias) |
 | `brands` | array | Brands |
 | `inStockOnly` | boolean | In stock only |
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
+| `minRating` | number | Minimum rating |
+| `minDiscount` | integer | Minimum discount, % |
+| `condition` | string | Condition |
+| `sellers` | array | Sellers |
 | `categories` | array | Categories |
 | `urls` | array | Links to read |
 | `fetchDetails` | boolean | Fetch product details |
@@ -38,7 +43,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~mvideo-scraper/run-sync-g
 | `maxReviews` | integer | Max reviews per product |
 | `maxPages` | integer | Max pages |
 | `maxItems` | integer | Max items |
+| `failOnEmpty` | boolean | Fail when nothing matches |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products already delivered by ear |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -71,7 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/mvideo-scraper?utm_
 | `categoryName` | string |
 | `categoryPath` | list |
 | `categoryPathIds` | list |
-| `description` | null |
+| `description` | string |
 | `specifications` | list |
 | `keySpecs` | list |
 | `image` | string |
@@ -90,15 +97,15 @@ Full details on the [scraper page](https://apify.com/abotapi/mvideo-scraper?utm_
 | `ratingStar` | float |
 | `ratingCount` | integer |
 | `weightKg` | float |
-| `sellerId` | null |
-| `sellerName` | null |
+| `sellerId` | string |
+| `sellerName` | string |
 | `certificates` | list |
 | `instructions` | list |
 | `videos` | list |
-| `currency` | string |
-| `basePrice` | integer |
-| `salePrice` | integer |
-| `basePromoPrice` | integer |
+| `brandNameTranslit` | string |
+| `materialSource` | string |
+| `multiofferCount` | integer |
+| `otherOffers` | list |
 
 ---
 

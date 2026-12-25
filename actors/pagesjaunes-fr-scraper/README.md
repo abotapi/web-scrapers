@@ -27,7 +27,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pagesjaunes-fr-scraper/ru
 | `mode` * | string | Mode |
 | `searchTerms` | string | Search Terms (quoiqui) |
 | `location` | string | Location (ou) |
-| `urls` | array | PagesJaunes search URLs |
+| `urls` | array | PagesJaunes URLs |
 | `minRating` | integer | Minimum rating |
 | `minReviewCount` | integer | Minimum review count |
 | `hasWebsite` | boolean | Only with a website |
@@ -73,8 +73,13 @@ Full details on the [scraper page](https://apify.com/abotapi/pagesjaunes-fr-scra
 | `services` | list |
 | `products` | list |
 | `website` | string |
-| `instagram` | string |
 | `photos` | list |
+| `siret` | string |
+| `nafCode` | string |
+| `establishmentType` | string |
+| `siren` | string |
+| `legalForm` | string |
+| `companyCreationDate` | string |
 | `searchTerms` | string |
 | `searchLocation` | string |
 | `detailFetched` | boolean |

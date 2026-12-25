@@ -36,9 +36,11 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~avito-ru-scraper/run-sync
 | `urls` | array | Direct URLs |
 | `maxPages` | integer | Max pages per search |
 | `maxListings` | integer | Max listings |
+| `deepSearch` | boolean | Search beyond the visible results |
 | `fetchDetails` | boolean | Fetch detail pages |
 | `fetchPhones` | boolean | Reveal seller phones |
 | `proxy` | object | Proxy configuration |
+| `reuseRecentDetails` | boolean | Skip recent detail reads for unchanged |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

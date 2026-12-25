@@ -67,9 +67,9 @@ Full details on the [scraper page](https://apify.com/abotapi/mercadona-es-scrape
 | `image` | string |
 | `price` | integer |
 | `currency` | string |
-| `previousPrice` | null |
-| `discountAmount` | null |
-| `discountPercent` | null |
+| `previousPrice` | float |
+| `discountAmount` | float |
+| `discountPercent` | float |
 | `isOnSpecial` | boolean |
 | `unitPrice` | integer |
 | `unitPriceFormat` | string |

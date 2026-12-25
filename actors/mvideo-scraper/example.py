@@ -15,6 +15,7 @@ run = client.actor("abotapi/mvideo-scraper").call(
         "mode": "search",
         "searchTerms": ["телевизор"],
         "sortBy": "relevance",
+        "condition": "any",
         "categories": ["1682"],
         "maxReviews": 10,
         "maxPages": 1,

@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~klekt-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "urls", "searchTerms": ["니트"], "sortBy": "relevance", "urls": ["https://www.ssfshop.com/New-In/list?dspCtgryNo=SFMA41A14", "https://www.ssfshop.com/8seconds/main?dspCtgryNo=&brandShopNo=BDMA07A01&brndShopId=8SBSS", "https://www.ssfshop.com/search/result?keyword=%EB%82%A8%EB%B0%94%EC%A7%80", "https://www.ssfshop.com/8-seconds/GM0025062354402/good"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "urls", "searchTerms": ["니트"], "sortBy": "relevance", "urls": ["https://www.ssfshop.com/New-In/list?dspCtgryNo=SFMA41A14", "https://www.ssfshop.com/New-In/list?dspCtgryNo=SFMA41A14&currentPage=2", "https://www.ssfshop.com/New-In/list?dspCtgryNo=SFMA41A14&sortColumn=LWET_PRC_SEQ", "https://www.ssfshop.com/8seconds/main?dspCtgryNo=&brandShopNo=BDMA07A01&brndShopId=8SBSS", "https://www.ssfshop.com/search/result?keyword=%EB%82%A8%EB%B0%94%EC%A7%80", "https://www.ssfshop.com/8-seconds/GM0025062354402/good"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -34,6 +34,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~klekt-com-scraper/run-syn
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -78,6 +79,10 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `description` | string |
 | `descriptionImages` | list |
 | `membersOnly` | boolean |
+| `material` | string |
+| `categoryPath` | string |
+| `styleCode` | string |
+| `releaseDate` | string |
 | `soldOut` | boolean |
 | `reviewsAverage` | null |
 | `reviewsCount` | null |
@@ -87,7 +92,6 @@ Full details on the [scraper page](https://apify.com/abotapi/klekt-com-scraper?u
 | `position` | integer |
 | `listName` | string |
 | `detailFetched` | boolean |
-| `scrapedAt` | string |
 
 ---
 

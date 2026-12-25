@@ -1,6 +1,7 @@
 [
   {
     "productId": "785017608",
+    "gid": "Example gid",
     "handle": "Example handle",
     "baseHandle": "Example base handle",
     "url": "https://www.fashionnova.com/example/29397",
@@ -81,9 +82,8 @@
     "publishedAt": "2026-01-15T10:00:00Z",
     "updatedAt": "2026-01-15T10:00:00Z",
     "source": "search",
-    "searchQuery": "dresses",
-    "reviewCount": 4877,
-    "reviewsRating": 4.46,
-    "reviewsFit": "Example reviews fit"
+    "vendor": "Example vendor",
+    "product_type": "Dresses",
+    "description_html": "Example description_html: mock text standing in for the real value. Same field and type, made-up content."
   }
 ]

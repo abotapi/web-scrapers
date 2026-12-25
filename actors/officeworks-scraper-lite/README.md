@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~officeworks-scraper-lite/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["laptop"], "sortBy": "relevance", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "queries": ["laptop"], "sortBy": "relevance", "maxReviewsPerProduct": 10, "sort": "newest", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -36,8 +36,12 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~officeworks-scraper-lite/
 | `includeOutOfStock` | boolean | Include unavailable products |
 | `detailEnrichment` | boolean | Fetch full product detail  reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
+| `sort` | string | Review sort order |
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max pages per search |
+| `products` | array | Review products (SKUs or product links |
+| `searchQueries` | array | Review search keywords |
+| `maxProductsPerSearch` | integer | Max products per keyword |
 | `deliveryPostcode` | string | Delivery postcode |
 | `verifyHomeDelivery` | boolean | Check home delivery live |
 | `pickupStoreId` | string | Pickup store (optional) |
@@ -86,12 +90,12 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `isClearance` | boolean |
 | `isOnSpecial` | boolean |
 | `isNew` | boolean |
-| `promoLabel` | string |
+| `promoLabel` | null |
 | `wasPrice` | null |
 | `savingsAmount` | null |
 | `savingsPercent` | null |
-| `rating` | float |
-| `reviewCount` | integer |
+| `rating` | null |
+| `reviewCount` | null |
 | `imageUrl` | string |
 | `images` | list |
 | `searchMode` | string |
@@ -100,9 +104,9 @@ Full details on the [scraper page](https://apify.com/abotapi/officeworks-scraper
 | `rangedOnline` | boolean |
 | `rangedRetail` | boolean |
 | `published` | boolean |
-| `variants` | list |
-| `variantAxes` | object |
-| `variantCount` | integer |
+| `variants` | null |
+| `variantAxes` | null |
+| `variantCount` | null |
 | `categoryHierarchy` | list |
 
 ---

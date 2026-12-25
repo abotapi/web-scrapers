@@ -64,7 +64,7 @@ Full details on the [scraper page](https://apify.com/abotapi/product-reviews-aus
 | `locations` | list |
 | `statistics` | object |
 | `isDiscontinued` | boolean |
-| `featuredReview` | object |
+| `featuredReview` | null |
 | `highlightedReviews` | list |
 | `logoUrl` | string |
 | `pictureUrl` | string |
@@ -89,10 +89,10 @@ Full details on the [scraper page](https://apify.com/abotapi/product-reviews-aus
 | `capacityText` | null |
 | `rrpPrice` | null |
 | `scrapedAt` | string |
-| `searchUrl` | string |
 | `reviews` | list |
 | `reviewsCollected` | integer |
 | `totalReviews` | integer |
+| `reviewPages` | integer |
 
 ---
 

@@ -39,6 +39,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~yodobashi-com-scraper/run
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Maximum reviews per product |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
@@ -67,7 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/yodobashi-com-scrap
 | `inStock` | boolean |
 | `deliveryMessage` | string |
 | `deliveryBadge` | string |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `storeStockCount` | integer |
 | `categoryBreadcrumb` | list |

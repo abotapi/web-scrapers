@@ -1,13 +1,9 @@
 [
   {
-    "propertyId": "357770759",
+    "propertyId": "306759583",
     "url": "https://www.realestate.com.au/example/41457",
     "listingType": "buy",
-    "propertyType": "apartment",
-    "status": {
-      "label": "Example label",
-      "type": "new_listing"
-    },
+    "propertyType": "unit",
     "address": {
       "street": "Example street",
       "suburb": "Example suburb",
@@ -17,7 +13,7 @@
     },
     "coordinates": {
       "latitude": -27.43,
-      "longitude": 164.82
+      "longitude": 164.81
     },
     "price": {
       "display": "Example display"
@@ -27,24 +23,18 @@
       "bathrooms": 2,
       "parkingSpaces": 6,
       "hasStudy": false,
-      "hasBalcony": true,
-      "hasPool": true,
-      "hasGarage": true
+      "hasBalcony": false,
+      "hasPool": false,
+      "hasGarage": false
     },
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "description": "user75@example.com",
     "headline": "Example headline: mock text standing in for the real value. Same field and type, made-up content.",
     "propertyFeatures": [
-      "Example property features",
       "Example property features"
     ],
     "propertyFeaturesStructured": {
       "outdoorFeatures": [
-        "Example outdoor features",
         "Example outdoor features"
-      ],
-      "indoorFeatures": [
-        "Example indoor features",
-        "Example indoor features"
       ]
     },
     "media": {
@@ -62,7 +52,7 @@
       "floorplanUrl": "https://i3.au.reastatic.net/example/5859.jpg"
     },
     "agent": {
-      "id": "8857081",
+      "id": "3730289",
       "name": "Example name",
       "phone": "+1 555 0100",
       "officePhone": "+1 555 0100",
@@ -75,7 +65,7 @@
     },
     "agents": [
       {
-        "id": "8857081",
+        "id": "3730289",
         "name": "Example name",
         "phone": "+1 555 0100",
         "officePhone": "+1 555 0100",
@@ -89,14 +79,14 @@
     ],
     "agency": {
       "name": "Example name",
-      "id": "KGZLSH",
+      "id": "TCMLHR",
       "phone": "+1 555 0100",
       "email": "user75@example.com",
       "website": "",
-      "address": "Example address",
+      "address": "Example address: mock text standing in for the real value. Same field and type, made-up content.",
       "addressStructured": {
         "streetAddress": "Example street address",
-        "postcode": "7429",
+        "postcode": "9692",
         "suburb": "Example suburb",
         "state": "NSW"
       },
@@ -109,25 +99,28 @@
         "endTime": "2026-01-15T10:00:00Z",
         "dateDisplay": "",
         "isAuction": false
+      },
+      {
+        "startTime": "2026-01-15T10:00:00Z",
+        "endTime": "2026-01-15T10:00:00Z",
+        "dateDisplay": "",
+        "isAuction": false
       }
     ],
     "constructionStatus": "established",
-    "productDepth": "standard",
+    "productDepth": "signature",
     "featured": false,
-    "agencyListingId": "id72097539",
+    "agencyListingId": "15911840",
     "channel": "buy",
     "isBuy": true,
     "isRent": false,
     "isSold": false,
     "isProject": false,
     "tier": {
-      "signature": false,
+      "signature": true,
       "midtier": false,
-      "standard": true
+      "standard": false
     },
-    "scrapedAt": "2026-01-15T10:00:00Z",
-    "badge": "Example badge",
-    "dateListed": "+1 555 0100",
-    "dateListedPrecision": "+1 555 0100"
+    "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

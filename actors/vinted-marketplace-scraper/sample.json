@@ -1,18 +1,18 @@
 [
   {
-    "itemId": "53550553113",
+    "itemId": "42356236845",
     "title": "Example title",
     "url": "https://www.vinted.de/example/48352",
     "path": "Example path",
     "brandTitle": "Nike",
-    "priceAmount": 3,
-    "serviceFee": 0.72,
-    "totalPrice": 4.17,
+    "priceAmount": 12,
+    "serviceFee": 1.03,
+    "totalPrice": 10.04,
     "currency": "EUR",
-    "size": "XS",
-    "condition": "Example condition",
+    "size": "XL",
+    "condition": "Gut",
     "viewCount": null,
-    "favouriteCount": 81,
+    "favouriteCount": 0,
     "promoted": false,
     "photos": [
       {
@@ -28,7 +28,7 @@
     "image": "https://images1.vinted.net/example/60314.jpg",
     "sellerUrl": "https://www.vinted.de/example/65962",
     "seller": {
-      "id": 616167783,
+      "id": 7816167783,
       "username": "id33160266",
       "business": false
     },

@@ -1,15 +1,15 @@
 [
   {
-    "recordId": "652168071",
+    "recordId": "755053686",
     "rowType": "product",
-    "productId": "310423660",
+    "productId": "824906206",
     "url": "https://www.asos.com/example/66710",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Mango",
+    "brand": "Example brand",
     "brandId": null,
     "colour": "BLACK",
-    "colourWayId": "881839522",
-    "price": 42.31,
+    "colourWayId": "873784060",
+    "price": 92,
     "priceText": "Example price text",
     "originalPrice": null,
     "onSale": null,
@@ -21,7 +21,7 @@
     "isPromotion": false,
     "hasMultipleColours": false,
     "imageUrl": "https://www.asos.com/example/92130.jpg",
-    "productCode": "937670752",
+    "productCode": "530820883",
     "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

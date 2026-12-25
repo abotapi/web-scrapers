@@ -1,6 +1,6 @@
 [
   {
-    "vacancyId": "658073010",
+    "vacancyId": "132114403",
     "url": "https://hh.ru/example/94842",
     "name": "Example name",
     "publicationDate": "2026-01-15T10:00:00Z",
@@ -10,25 +10,16 @@
     "searchUrl": "https://hh.ru/example/24790",
     "searchSessionId": "id10441228",
     "company": {
-      "id": 1201970,
+      "id": 4970,
       "name": "Example name",
       "visibleName": "Example visible name",
       "isAccreditedIT": false,
       "isTrusted": true,
       "category": "COMPANY",
       "state": "APPROVED",
-      "siteUrl": "https://sbermobile.ru/example/71246",
-      "logoUrl": "https://hh.ru/example/69494.jpg",
-      "logos": [
-        {
-          "type": "ORIGINAL",
-          "url": "https://hh.ru/example/94842.jpg"
-        },
-        {
-          "type": "employerPage",
-          "url": "https://hh.ru/example/52918.jpg"
-        }
-      ],
+      "siteUrl": "http://hr.pecom.ru/example/71246",
+      "logoUrl": null,
+      "logos": [],
       "badges": []
     },
     "salaryFrom": null,
@@ -53,25 +44,20 @@
     "address": {
       "city": "Example city",
       "street": "Example street",
-      "building": "3",
+      "building": "Example building",
       "displayName": "Example display name",
-      "lat": 57.45,
-      "lng": 43.98,
+      "lat": null,
+      "lng": null,
       "metroStations": [
         {
-          "id": 20,
-          "name": "Example name",
-          "lineColor": "Example line color"
-        },
-        {
-          "id": 41,
+          "id": null,
           "name": "Example name",
           "lineColor": "Example line color"
         }
       ],
-      "district": "Example district"
+      "district": null
     },
-    "workExperience": "between6and6",
+    "workExperience": "between0and9",
     "employment": "FULL",
     "employmentForm": "FULL",
     "workSchedule": "Example work schedule",
@@ -82,7 +68,7 @@
       "hours_0"
     ],
     "workFormats": [
-      "HYBRID"
+      "ON_SITE"
     ],
     "workingDays": [],
     "workingTimeIntervals": [],
@@ -97,6 +83,6 @@
     "ageRestriction": null,
     "responseLetterRequired": false,
     "showContact": false,
-    "inboxPossibility": false
+    "inboxPossibility": true
   }
 ]

@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobkorea-job-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["python"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "searchTerms": ["python"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxResults": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -26,16 +26,29 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobkorea-job-scraper/run-
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search keywords |
+| `searchQueries` | array | Search keywords (alias) |
 | `locations` | array | Regions |
 | `careerType` | string | Career level |
 | `employmentTypes` | array | Employment types |
 | `sortBy` | string | Sort by |
 | `urls` | array | Links |
+| `startUrls` | array | Links (alias) |
 | `fetchDetails` | boolean | Fetch posting details |
+| `includeJobDetails` | boolean | Fetch posting details (alias) |
+| `includeCompanyDetails` | boolean | Include company details |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
+| `maxResults` | integer | Max items (alias) |
+| `maxResultsPerQuery` | integer | Max items per keyword |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip postings delivered by earlier run |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

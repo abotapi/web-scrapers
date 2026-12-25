@@ -88,7 +88,7 @@ Full details on the [scraper page](https://apify.com/abotapi/opentable-reviews-s
 | `reviewerLocation` | string |
 | `reviewerApprovedReviewCount` | integer |
 | `reviewerProfileColor` | string |
-| `reviewerPhotoUrl` | null |
+| `reviewerPhotoUrl` | string |
 | `reviewPhotoUrls` | list |
 | `reviewPhotoCount` | integer |
 | `restaurantId` | integer |

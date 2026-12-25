@@ -84,11 +84,11 @@ Full details on the [scraper page](https://apify.com/abotapi/superprof-tutor-scr
 | `response_time_sec` | integer |
 | `offer_lesson_first_is_free` | boolean |
 | `offer_lesson_first_lesson_duration` | string |
-| `stat_count_recommendations` | integer |
+| `stat_count_recommendations` | null |
 | `status` | string |
-| `price_5H` | integer |
-| `price_10H` | integer |
-| `price_webcam` | integer |
+| `price_5H` | null |
+| `price_10H` | null |
+| `price_webcam` | null |
 | `price_with_travel` | null |
 | `offers` | list |
 

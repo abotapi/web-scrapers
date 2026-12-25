@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/businessesforsale-c
 | `labels` | list |
 | `searchCountry` | string |
 | `locationText` | string |
-| `locationDetail` | string |
+| `locationDetail` | null |
 | `country` | null |
 | `region` | null |
 | `locality` | null |
@@ -96,7 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/businessesforsale-c
 | `cashFlowValue` | null |
 | `tenure` | null |
 | `sizeSqFt` | null |
-| `tradingHours` | string |
+| `tradingHours` | null |
 | `employees` | null |
 | `yearsEstablished` | null |
 | `description` | string |

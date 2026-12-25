@@ -1,7 +1,7 @@
 [
   {
     "recordType": "product",
-    "product_id": "dyajnq-a647kpz5r",
+    "product_id": "dyajnr-a362kpz6k",
     "product_url": "https://24h.pchome.com.tw/example/70752",
     "title": "Example title",
     "nick": "Example nick",
@@ -22,10 +22,22 @@
     "discount_pct": 0,
     "discount_text": null,
     "currency": "TWD",
-    "rating": null,
-    "review_count": null,
-    "reviews": null,
-    "reviews_delivered": null,
+    "rating": 3,
+    "review_count": 6,
+    "reviews": [
+      {
+        "review_id": "id41506231",
+        "rating": 3,
+        "date": "2026-01-15",
+        "text": "Example text",
+        "author": "Example author",
+        "variant": "Example variant",
+        "seller_reply": null,
+        "likes": 0,
+        "photo_urls": null
+      }
+    ],
+    "reviews_delivered": 3,
     "stock_qty": 9,
     "stock_status": "in_stock",
     "sale_status": "ForSale",
@@ -45,7 +57,7 @@
       "Example category_path",
       "APPLE"
     ],
-    "store_id": "DYAJNQ",
+    "store_id": "DYAJNR",
     "seller": "Example seller",
     "author": null,
     "publish_date": null

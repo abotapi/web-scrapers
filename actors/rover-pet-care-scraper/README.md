@@ -1,8 +1,8 @@
-# Rover Pet Care Scraper
+# Slickdeals Scraper
 
-Scrape Rover.com pet-care providers: sitter search by city, rates per stay type, ratings and review history, verification badges, repeat clients, response times, service policies and availability signals.
+Scrape Slickdeals (slickdeals.net) deals and forum discussions. Browse live deal feeds with prices, search thread titles across selected forums, and extract full threads with all comments, authors, badges, dates and text. No login required.
 
-**[Open Rover Pet Care Scraper on Apify](https://apify.com/abotapi/rover-pet-care-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Slickdeals Scraper on Apify](https://apify.com/abotapi/rover-pet-care-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,28 +17,32 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~rover-pet-care-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": ["San Francisco, CA, USA"], "serviceType": "overnight-boarding", "petType": "dog", "maxReviewsPerSitter": 10, "maxItems": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "keywords": ["costco"], "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | Mode |
-| `locations` | array | Locations |
-| `serviceType` | string | Service type |
-| `petType` | string | Pet type |
-| `urls` | array | URLs |
-| `minRating` | integer | Minimum rating |
-| `minPrice` | integer | Minimum rate |
-| `maxPrice` | integer | Maximum rate |
-| `starSitter` | boolean | Star Sitters only |
-| `fetchDetails` | boolean | Fetch full profiles |
-| `fetchReviews` | boolean | Fetch reviews |
-| `maxReviewsPerSitter` | integer | Max reviews per sitter |
-| `maxItems` | integer | Max items |
-| `maxPages` | integer | Max pages per search |
+| `mode` | string | Mode |
+| `keywords` | array | Search keywords (Search mode) |
+| `urls` | array | Forum and thread links (URL mode) |
+| `maxThreads` | integer | Threads per forum |
+| `minReplies` | integer | Min comments |
+| `maxPages` | integer | Max feed pages per forum |
+| `includeThreadDetails` | boolean | Read full thread text and comments |
+| `includeComments` | boolean | Include comments |
+| `maxCommentsPerThread` | integer | Comments per thread |
 | `proxyConfiguration` | object | Proxy configuration |
+| `expireAfterMissedScans` | integer | Scans before a missing thread counts a |
+| `compactUpdates` | boolean | Compact updated rows (incremental mode |
+| `excludeAlreadyDelivered` | boolean | Exclude threads delivered in previous  |
+| `notifyOnlyChanges` | boolean | Alert on new rows only |
+| `notificationLimit` | integer | Alert cap per run |
+| `slackWebhookUrl` | string | Slack webhook URL |
+| `discordWebhookUrl` | string | Discord webhook URL |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -50,46 +54,34 @@ Full details on the [scraper page](https://apify.com/abotapi/rover-pet-care-scra
 
 | Field | Type |
 | --- | --- |
-| `kind` | string |
 | `recordId` | string |
-| `shortName` | string |
-| `headline` | string |
+| `threadId` | string |
 | `url` | string |
-| `imageUrl` | string |
-| `serviceType` | string |
-| `currencyCode` | string |
-| `pricePerUnit` | integer |
-| `priceUnit` | string |
-| `neighborhood` | string |
-| `city` | string |
-| `state` | string |
-| `zip` | string |
-| `latitude` | float |
-| `longitude` | float |
-| `distanceMi` | float |
-| `ratingsAverage` | integer |
-| `ratingsCount` | integer |
-| `testimonialsCount` | integer |
-| `yearsOfExperience` | integer |
-| `yearsOfExperienceText` | string |
-| `description` | string |
-| `engagementLabel` | string |
-| `availabilityUpdatedText` | string |
-| `availabilityUpdatedDaysAgo` | integer |
-| `badgeTitle` | string |
-| `badgeSlug` | string |
-| `cancellationPolicy` | string |
-| `repeatClients` | integer |
-| `browsableServiceSlugs` | list |
-| `firstName` | string |
-| `fullDescription` | string |
-| `memberSince` | string |
-| `responseRatePercent` | integer |
-| `responseRateText` | string |
-| `responseTimeText` | string |
-| `photoUpdateRatePercent` | integer |
-| `imagesCount` | integer |
-| `verificationBadges` | list |
+| `forumId` | string |
+| `title` | string |
+| `finalPrice` | float |
+| `listPrice` | float |
+| `source` | string |
+| `commentsFetched` | integer |
+| `detailFetched` | boolean |
+| `searchKeyword` | string |
+| `commentAuthors` | list |
+| `posterUsername` | string |
+| `postedAt` | string |
+| `dealBody` | string |
+| `dealImages` | list |
+| `dealScore` | integer |
+| `discountPercent` | integer |
+| `views` | integer |
+| `category` | string |
+| `store` | string |
+| `brand` | string |
+| `dealType` | string |
+| `getDealUrl` | string |
+| `poster` | object |
+| `replyCount` | integer |
+| `comments` | list |
+| `scrapedAt` | string |
 
 ---
 

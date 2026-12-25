@@ -83,7 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/etsy-marketplace-sc
 | `shippingOrigin` | object |
 | `rating` | float |
 | `reviewCount` | integer |
-| `ratingBreakdown` | null |
+| `ratingBreakdown` | object |
 | `reviews` | list |
 | `variations` | list |
 | `searchMode` | string |

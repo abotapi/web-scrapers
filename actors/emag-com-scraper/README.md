@@ -27,7 +27,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~emag-com-scraper/run-sync
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search terms |
 | `urls` | array | Store URLs |
+| `startUrls` | array | Start URLs (alias of Store URLs) |
 | `store` | string | Store |
+| `country` | string | Country (alias of Store) |
 | `sortBy` | string | Sort the store's results by |
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
@@ -36,7 +38,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~emag-com-scraper/run-sync
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `maxReviews` | integer | Max reviews per product |
+| `includeReviewTexts` | boolean | Include review texts (alias) |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

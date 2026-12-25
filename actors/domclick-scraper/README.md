@@ -82,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/domclick-scraper?ut
 | `floor` | integer |
 | `totalFloors` | integer |
 | `buildYear` | integer |
-| `isApartment` | null |
+| `isApartment` | boolean |
 | `address` | string |
 | `latitude` | float |
 | `longitude` | float |
@@ -96,13 +96,13 @@ Full details on the [scraper page](https://apify.com/abotapi/domclick-scraper?ut
 | `complexId` | integer |
 | `complexName` | string |
 | `complexSlug` | string |
-| `buildingReleased` | null |
-| `buildingEndYear` | null |
-| `buildingEndQuarter` | null |
+| `buildingReleased` | boolean |
+| `buildingEndYear` | integer |
+| `buildingEndQuarter` | integer |
 | `sellerName` | string |
 | `sellerCasId` | integer |
 | `sellerExperience` | integer |
-| `sellerPhotoUrl` | null |
+| `sellerPhotoUrl` | string |
 | `isAgent` | boolean |
 | `isAgency` | boolean |
 | `isSbolVerified` | boolean |

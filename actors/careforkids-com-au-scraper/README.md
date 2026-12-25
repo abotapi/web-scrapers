@@ -1,8 +1,8 @@
-# Care for Kids Scraper
+# DCInside Scraper
 
-Scrape Australia’s largest childcare directory careforkids.com.au with long day care, preschool, family day care, OSHC, and vacation care services. Returns centre profiles with addresses, fees, ratings, vacancies, features, images, and ACECQA approval numbers.
+Scrape DCInside (디시인사이드) posts across Korean community galleries. Search by keyword, browse gallery feeds, real-time best (실시간 베스트) and popular posts (개념글). Extract full post text, images, votes and threaded comments. No login required.
 
-**[Open Care for Kids Scraper on Apify](https://apify.com/abotapi/careforkids-com-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open DCInside Scraper on Apify](https://apify.com/abotapi/careforkids-com-au-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,30 +17,38 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~careforkids-com-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locations": [{"suburb": "Sydney", "postcode": "2000"}], "careTypes": ["all"], "maxListings": 10, "maxReviewsPerCentre": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "keywords": ["아이폰"], "sortBy": "latest", "searchIn": "search_subject_memo", "maxPosts": 10, "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | 1. Search mode |
-| `locations` | array | Suburb  postcode pairs |
-| `careTypes` | array | Care types |
-| `verifiedOnly` | boolean | Verified centres only |
-| `vacanciesOnly` | boolean | Centres with vacancies only |
-| `minRating` | integer | Minimum parent rating |
-| `maxDailyFee` | integer | Maximum average daily fee, AUD |
-| `urls` | array | Search URLs (URL mode) |
-| `maxListings` | integer | Max listings (total) |
-| `fetchDetails` | boolean | Fetch detail pages (richer data) |
-| `reviewsOnly` | boolean | Reviews-only output (one record per re |
-| `maxReviewsPerCentre` | integer | Max reviews per centre |
-| `proxy` | object | Proxy configuration |
-| `notifyOnlyChanges` | boolean | Alert on changes only |
-| `notificationLimit` | integer | Rows listed per alert |
-| `slackWebhookUrl` | string | Slack incoming webhook |
-| `discordWebhookUrl` | string | Discord channel webhook |
+| `mode` | string | Mode |
+| `keywords` | array | Search keywords (Search mode) |
+| `sortBy` | string | Keyword results order (Search mode) |
+| `searchInGalleries` | boolean | Search keywords inside the galleries ( |
+| `searchIn` | string | Where to look inside galleries (with t |
+| `galleryLinks` | array | Gallery links, ids or Korean names (UR |
+| `postUrls` | array | Post links (URL mode) |
+| `recommendedOnly` | boolean | Only popular posts in galleries (개념글) |
+| `maxPosts` | integer | Max posts (whole run) |
+| `maxPages` | integer | Max pages per scope (0  no limit) |
+| `startDate` | string | From date |
+| `endDate` | string | To date |
+| `minViews` | integer | Min views |
+| `minUpvotes` | integer | Min upvotes |
+| `includeComments` | boolean | Include comments |
+| `maxCommentsPerPost` | integer | Comments per post |
+| `includePostDetails` | boolean | Full post text and counts |
+| `proxyConfiguration` | object | Proxy configuration |
+| `expireAfterMissedScans` | integer | Scans before a missing post counts as  |
+| `compactUpdates` | boolean | Compact updated rows (incremental mode |
+| `excludeAlreadyDelivered` | boolean | Exclude posts delivered in previous ru |
+| `notifyOnlyChanges` | boolean | Alert on new rows only |
+| `notificationLimit` | integer | Alert cap per run |
+| `slackWebhookUrl` | string | Slack webhook URL |
+| `discordWebhookUrl` | string | Discord webhook URL |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
 
@@ -54,46 +62,31 @@ Full details on the [scraper page](https://apify.com/abotapi/careforkids-com-au-
 
 | Field | Type |
 | --- | --- |
-| `id` | string |
-| `url` | string |
-| `name` | string |
-| `suburb` | string |
-| `postcode` | string |
-| `state` | string |
-| `address` | string |
-| `latitude` | float |
-| `longitude` | float |
-| `phone` | string |
-| `rating` | integer |
-| `reviewCount` | integer |
-| `dailyFee` | integer |
-| `hasVacancies` | boolean |
-| `isVerified` | boolean |
-| `isRecommended` | boolean |
-| `listingType` | string |
-| `careTypes` | list |
-| `requestedCareType` | null |
-| `services` | list |
-| `nqsRating` | string |
-| `hoursSummary` | string |
-| `logoUrl` | string |
-| `cardImageUrl` | string |
-| `centreGroupId` | string |
-| `description` | null |
-| `descriptionHtml` | null |
-| `contactName` | null |
-| `contactTime` | null |
-| `websiteUrl` | null |
-| `facebookUrl` | null |
-| `instagramUrl` | null |
-| `serviceApprovalNumber` | null |
-| `approvedPlaces` | null |
-| `nqsRatingOverall` | null |
-| `nqsRatingLabel` | null |
-| `nqsAreaRatings` | list |
-| `nqsLastUpdated` | null |
-| `providerGroup` | null |
-| `providerGroupId` | null |
+| `recordId` | string |
+| `postUrl` | string |
+| `galleryId` | string |
+| `galleryName` | string |
+| `galleryType` | string |
+| `postNo` | integer |
+| `title` | string |
+| `snippet` | string |
+| `dateRaw` | string |
+| `source` | string |
+| `searchKeyword` | string |
+| `author` | string |
+| `date` | string |
+| `views` | integer |
+| `upvotes` | integer |
+| `upvotesByFixedNicks` | integer |
+| `downvotes` | integer |
+| `commentCount` | integer |
+| `imageCount` | integer |
+| `videoCount` | integer |
+| `text` | string |
+| `detailFetched` | boolean |
+| `comments` | list |
+| `commentsFetched` | integer |
+| `scrapedAt` | string |
 
 ---
 

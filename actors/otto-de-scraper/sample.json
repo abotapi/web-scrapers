@@ -1,8 +1,8 @@
 [
   {
-    "productId": "383218342",
-    "variationId": "1115212642",
-    "articleNumber": "01455103",
+    "productId": "s01ef60h",
+    "variationId": "s53ef30h3h8i",
+    "articleNumber": "s62ef46h2dn",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "brand": null,
     "url": "https://www.otto.de/example/92532",
@@ -29,9 +29,24 @@
     "breadcrumb": null,
     "returnPolicy": null,
     "reviews": {
-      "averageRating": null,
-      "reviewCount": 0,
-      "items": []
+      "averageRating": 9,
+      "reviewCount": 49,
+      "items": [
+        {
+          "reviewId": "id19181106",
+          "rating": 5,
+          "verifiedPurchase": true,
+          "author": "Example author",
+          "location": "Example location",
+          "date": "94.25.4487",
+          "title": "Example title",
+          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "helpfulVotes": 3,
+          "helpfulVotesTotal": 9,
+          "variantPurchased": "Example variant purchased",
+          "seller": "Example seller"
+        }
+      ]
     },
     "link": "https://www.otto.de/example/1439",
     "priceCurrency": "EUR",

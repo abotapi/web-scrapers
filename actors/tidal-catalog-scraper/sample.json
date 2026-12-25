@@ -47,7 +47,7 @@
       "duration": 9103,
       "streamReady": true,
       "payToStream": false,
-      "adSupportedStreamReady": true,
+      "adSupportedStreamReady": false,
       "djReady": true,
       "stemReady": false,
       "streamStartDate": "2026-01-15T10:00:00Z",

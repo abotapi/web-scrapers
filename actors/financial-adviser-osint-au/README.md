@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~financial-adviser-osint-au/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "names": ["Todd Stanford"], "adviserNumbers": ["222780"], "maxReviewsPerAdviser": 10, "maxItems": 10}'
+  -d '{"mode": "search", "names": ["Todd Stanford"], "adviserNumbers": ["222780", "https://www.adviserratings.com.au/adviser/222883/Michael-Williams", "https://moneysmart.gov.au/financial-advice/financial-advisers-register#!id=0229481"], "maxReviewsPerAdviser": 10, "maxItems": 10}'
 ```
 
 ## Inputs
@@ -28,6 +28,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~financial-adviser-osint-a
 | `names` | array | Adviser names |
 | `state` | string | State or territory |
 | `includeCeased` | boolean | Include ceased advisers |
+| `queries` | array | Free-form queries |
+| `statusFilter` | string | Status filter |
+| `stateFilter` | string | State filter |
+| `maxResultsPerQuery` | integer | Max results per query |
 | `adviserNumbers` | array | Adviser numbers or profile links |
 | `fetchReviewPortal` | boolean | Add review profile |
 | `maxReviewsPerAdviser` | integer | Max reviews per adviser |
@@ -35,6 +39,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~financial-adviser-osint-a
 | `fetchPlannerDirectory` | boolean | Add planner directory profile (office  |
 | `fetchAdviserDirectory` | boolean | Add third-party adviser directory cont |
 | `maxItems` | integer | Max advisers |
+| `excludeAlreadyDelivered` | boolean | Skip advisers already delivered |
 
 `*` required
 
@@ -72,20 +77,20 @@ Full details on the [scraper page](https://apify.com/abotapi/financial-adviser-o
 | `registerRowsFolded` | integer |
 | `registerDatasetDate` | string |
 | `registerDatasetMonth` | string |
+| `query` | string |
+| `queryType` | string |
+| `adviserName` | string |
+| `adviserNumber` | string |
+| `roleStatus` | string |
+| `licenceName` | string |
+| `suburb` | string |
+| `state` | string |
+| `overallRegistrationStatus` | string |
 | `registerDatasetAgeDays` | integer |
 | `liveRegister` | object |
 | `sources` | list |
 | `sourceStatus` | object |
 | `sourcesUnavailable` | list |
-| `profileMatches` | object |
-| `adviserRatings` | object |
-| `plannerProfiles` | list |
-| `adviserDirectoryProfiles` | list |
-| `officeAddresses` | list |
-| `phones` | list |
-| `emails` | list |
-| `websites` | list |
-| `phoneDetails` | list |
 
 ---
 

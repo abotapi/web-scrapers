@@ -21,6 +21,7 @@ run = client.actor("abotapi/sportsbet-au-scraper").call(
         "raceDate": "today",
         "raceRegion": "all",
         "maxPages": 1,
+        "sortBy": "default",
         "maxItems": 10,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "AU"},
         "changeScope": "all",

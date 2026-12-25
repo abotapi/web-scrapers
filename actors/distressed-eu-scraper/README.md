@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~distressed-eu-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "country": ["de"], "deLand": "be", "deSort": "2", "esAuctionStatus": "EJ", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "country": ["de"], "deLand": "be", "deSort": "2", "esAuctionStatus": "EJ", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -36,6 +36,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~distressed-eu-scraper/run
 | `deAuctionType` | string | DE Auction type (optional) |
 | `deAuctionDateFrom` | string | DE Auction date from (optional) |
 | `deAuctionDateTo` | string | DE Auction date to (optional) |
+| `deMinValue` | integer | DE Minimum Verkehrswert (EUR, optional |
 | `deSort` | string | DE Sort order |
 | `plEntityName` | string | PL Entity name |
 | `plIdentifier` | string | PL Identifier (KRS/NIP/PESEL) |
@@ -53,6 +54,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~distressed-eu-scraper/run
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per search (0  unlimited) |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered listings |
+| `changeScope` | string | What counts as a change (incremental m |
 
 `*` required
 
@@ -68,11 +71,20 @@ Full details on the [scraper page](https://apify.com/abotapi/distressed-eu-scrap
 | `stateName` | string |
 | `objectType` | string |
 | `propertyType` | string |
-| `areaSqm` | float |
-| `areaBasis` | string |
-| `pricePerSqmEur` | float |
+| `areaSqm` | null |
+| `areaBasis` | null |
+| `pricePerSqmEur` | null |
 | `daysUntilAuction` | integer |
 | `isNewSinceLastRun` | null |
+| `verkehrswert_num` | integer |
+| `limit50Percent` | integer |
+| `limit70Percent` | integer |
+| `limit_50_percent_fmt` | string |
+| `limit_70_percent_fmt` | string |
+| `google_maps_url` | string |
+| `file_url` | string |
+| `detail_url` | string |
+| `cancellation_reason` | null |
 | `recordId` | string |
 | `country` | string |
 | `source` | string |

@@ -14,6 +14,7 @@ run = client.actor("abotapi/woolworths-au-scraper").call(
     run_input={
         "mode": "search",
         "queries": ["milk"],
+        "catalogPostcodes": ["3000"],
         "sortBy": "relevance",
         "minRating": "0",
         "maxReviewsPerProduct": 10,

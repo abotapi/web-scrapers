@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cdon-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["iphone"], "market": "SE", "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxReviews": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["iphone"], "market": "SE", "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxResults": 10, "maxReviews": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -26,20 +26,25 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cdon-scraper/run-sync-get
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search keywords |
+| `searchQueries` | array | Search queries (alias of Search terms) |
 | `market` | string | Market |
 | `sortBy` | string | Sort by |
+| `sort` | string | Sort (alias of Sort by) |
 | `brands` | array | Brands |
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
 | `minRating` | number | Minimum rating |
 | `minDiscount` | integer | Minimum discount (%) |
 | `urls` | array | Links to read |
+| `startUrls` | array | Start URLs (alias of Links) |
 | `fetchDetails` | boolean | Fetch product details |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
+| `maxResults` | integer | Max results (alias of Max items) |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `maxReviews` | integer | Max reviews per product |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products returned by earlier runs |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -62,7 +67,7 @@ Full details on the [scraper page](https://apify.com/abotapi/cdon-scraper?utm_so
 | `articleId` | string |
 | `shopArticleId` | string |
 | `productId` | string |
-| `legacyArticleId` | string |
+| `legacyArticleId` | null |
 | `sku` | string |
 | `gtin` | string |
 | `title` | string |
@@ -89,10 +94,10 @@ Full details on the [scraper page](https://apify.com/abotapi/cdon-scraper?utm_so
 | `description` | string |
 | `properties` | list |
 | `specifications` | object |
-| `rating` | integer |
-| `reviewsCount` | integer |
-| `reviews` | list |
-| `ratingDistribution` | object |
+| `rating` | null |
+| `reviewsCount` | null |
+| `reviews` | null |
+| `ratingDistribution` | null |
 | `variants` | list |
 | `variationalProperties` | list |
 | `badges` | list |

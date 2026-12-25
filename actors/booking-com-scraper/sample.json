@@ -1,6 +1,6 @@
 [
   {
-    "propertyId": "57406",
+    "propertyId": "7698825",
     "propertyName": "Example property name",
     "propertyUrl": "https://www.booking.com/example/77053",
     "pageName": "Example page name",
@@ -17,12 +17,12 @@
     "summary": null,
     "starRating": 5,
     "starRatingSymbol": "STARS",
-    "reviewScore": 8.53,
+    "reviewScore": 9,
     "reviewScoreLabel": "Example review score label",
     "reviewCount": 4177,
-    "secondaryReviewScore": 0,
-    "externalReviewScore": null,
-    "externalReviewCount": null,
+    "secondaryReviewScore": 11.62,
+    "externalReviewScore": 9.82,
+    "externalReviewCount": 52,
     "address": "Example address",
     "city": "Sydney",
     "countryCode": "au",
@@ -38,30 +38,30 @@
     "thumbnailPhoto": "https://cf.bstatic.com/example/89235.jpg",
     "price": {
       "currency": "USD",
-      "perStay": 232.59,
+      "perStay": 233.45,
       "perStayFormatted": "Example per stay formatted",
-      "perNight": 86.65,
+      "perNight": 86.97,
       "beforeDiscount": 0,
       "label": "Example label",
       "chargesInfo": "Example charges info",
       "propertyCurrency": "AUD",
-      "perStayInPropertyCurrency": 324.39,
+      "perStayInPropertyCurrency": 331.47,
       "badges": []
     },
     "rooms": [
       {
-        "roomId": "3140067",
+        "roomId": "286963052",
         "occupancy": 2,
         "mealPlanId": 0,
         "mealPlan": null,
-        "price": 257.67,
+        "price": 258.62,
         "currency": "USD",
-        "propertyCurrencyPrice": 324.39,
+        "propertyCurrencyPrice": 331.47,
         "propertyCurrency": "AUD",
-        "freeCancellationUntil": null,
+        "freeCancellationUntil": "2026-01-15T10:00:00Z",
         "hasCrib": false,
         "urgencyMessage": null,
-        "isThirdPartyInventory": false
+        "isThirdPartyInventory": true
       }
     ],
     "matchedUnit": {

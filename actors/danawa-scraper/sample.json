@@ -1,9 +1,9 @@
 [
   {
     "recordType": "product",
-    "productCode": "623458272",
+    "productCode": "048876182",
     "productName": "Example product name",
-    "modelName": "52u57u-gsowk",
+    "modelName": "37zd84u-gx49k",
     "brandName": "Example brand name",
     "makerName": "Example maker name",
     "makerCode": 5348,
@@ -28,10 +28,10 @@
     "priceCompareStatusType": "Example price compare status type",
     "wishlistCount": 73478,
     "reviewCount": 38,
-    "commentCount": 0,
+    "commentCount": 12,
     "rating": 5.14,
-    "makeDate": "15.57",
-    "inputDate": "79.13",
+    "makeDate": "19.23",
+    "inputDate": "57.01",
     "priceModifyDate": "2026-01-15",
     "imageUrl": "https://img.danuri.io/example/79647.jpg",
     "images": [
@@ -42,7 +42,7 @@
     "url": "https://prod.danawa.com/example/28699",
     "bundleList": [
       {
-        "productSeq": "056585671",
+        "productSeq": "840646876",
         "bundleName": "Example bundle name",
         "minPrice": 2582053,
         "totalPrice": 8271113,
@@ -55,16 +55,16 @@
         "linkUrl": "https://prod.danawa.com/example/70457"
       },
       {
-        "productSeq": "442800762",
+        "productSeq": "086445705",
         "bundleName": "Example bundle name",
         "minPrice": 7314860,
         "totalPrice": 1413059,
         "memberPrice": 7486488,
-        "shopCount": 37,
+        "shopCount": 397,
         "productPopularRank": 9,
         "priceModifyDate": "2026-01-15",
         "makeDate": "2026-01-15",
-        "cntSave": 46333,
+        "cntSave": 1333,
         "linkUrl": "https://prod.danawa.com/example/33232"
       }
     ],
@@ -72,87 +72,9 @@
       "Example specs",
       "Example specs"
     ],
-    "videoId": null,
-    "kcCertificationCode": "r-r-lge-27u64u",
+    "videoId": "xq0gzvszdvs",
+    "kcCertificationCode": "r-r-lge-74z75t",
     "offerCount": 373,
     "lowPrice": 6792027
-  },
-  {
-    "recordType": "product",
-    "productCode": "64847980",
-    "productName": "Example product name",
-    "modelName": "Example model name",
-    "brandName": "Example brand name",
-    "makerName": "Example maker name",
-    "makerCode": 8634,
-    "makerWebsite": "http://kr.msi.com/example/61630",
-    "categorySeq1": 140,
-    "categorySeq2": 817,
-    "categorySeq3": 45891,
-    "categorySeq4": 0,
-    "categoryNameList": [
-      "Example category name list",
-      "Example category name list"
-    ],
-    "uiCategoryNavigation": "Example ui category navigation",
-    "minPrice": 6522410,
-    "averagePrice": 8701086,
-    "memberPrice": 7528914,
-    "totalPrice": 5674509,
-    "postPrice": 0,
-    "initialPrice": 4745119,
-    "priceTypeName": "Example price type name",
-    "shopCount": 42,
-    "priceCompareStatusType": "Example price compare status type",
-    "wishlistCount": 69093,
-    "reviewCount": 528,
-    "commentCount": 101,
-    "rating": 4.26,
-    "makeDate": "87.60",
-    "inputDate": "51.62",
-    "priceModifyDate": "2026-01-15",
-    "imageUrl": "https://img.danuri.io/example/74976.jpg",
-    "images": [
-      "https://img.danuri.io/example/69923.jpg",
-      "https://img.danuri.io/example/76490.jpg"
-    ],
-    "linkUrl": "https://prod.danawa.com/example/62166",
-    "url": "https://prod.danawa.com/example/52926",
-    "bundleList": [
-      {
-        "productSeq": "05341315",
-        "bundleName": "Example bundle name",
-        "minPrice": 6522410,
-        "totalPrice": 5674509,
-        "memberPrice": 7528914,
-        "shopCount": 42,
-        "productPopularRank": 1,
-        "priceModifyDate": "2026-01-15",
-        "makeDate": "2026-01-15",
-        "cntSave": 77784,
-        "linkUrl": "https://prod.danawa.com/example/62166"
-      },
-      {
-        "productSeq": "93627197",
-        "bundleName": "Example bundle name",
-        "minPrice": 1159935,
-        "totalPrice": 5696298,
-        "memberPrice": 2681529,
-        "shopCount": 79,
-        "productPopularRank": 4,
-        "priceModifyDate": "2026-01-15",
-        "makeDate": "2026-01-15",
-        "cntSave": 99776,
-        "linkUrl": "https://prod.danawa.com/example/40387"
-      }
-    ],
-    "specs": [
-      "Example specs",
-      "Example specs"
-    ],
-    "videoId": "u9mb0yxed1g",
-    "kcCertificationCode": "r-r-msi-ms-58l",
-    "offerCount": 80,
-    "lowPrice": 2775632
   }
 ]

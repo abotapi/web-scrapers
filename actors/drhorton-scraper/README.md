@@ -44,6 +44,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~drhorton-scraper/run-sync
 | `maxItems` | integer | Max records |
 | `proxy` | object | Proxy |
 | `maxResidentialMB` | integer | Residential traffic budget (MB) |
+| `excludeAlreadyDelivered` | boolean | Skip records delivered by earlier runs |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -73,7 +80,7 @@ Full details on the [scraper page](https://apify.com/abotapi/drhorton-scraper?ut
 | `minBeds` | integer |
 | `maxBeds` | integer |
 | `minBaths` | integer |
-| `maxBaths` | float |
+| `maxBaths` | integer |
 | `minCars` | integer |
 | `maxCars` | integer |
 | `minStories` | integer |
@@ -84,7 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/drhorton-scraper?ut
 | `maxPrice` | integer |
 | `callForPrice` | boolean |
 | `amenities` | list |
-| `badges` | null |
+| `badges` | string |
 | `location` | object |
 | `raw` | object |
 

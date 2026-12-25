@@ -26,6 +26,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~easyauto123-cars-scraper/
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `urls` | array | EasyAuto123 URLs |
+| `startUrls` | array | Start URLs (alias of URLs) |
 | `keywords` | array | Keywords |
 | `makes` | array | Makes |
 | `models` | array | Models |
@@ -46,9 +47,11 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~easyauto123-cars-scraper/
 | `maxOdometer` | integer | Maximum odometer |
 | `sort` | string | Sort |
 | `fetchDetails` | boolean | Fetch detail fields |
+| `includeListingDetails` | boolean | Include listing details (alias) |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered vehicles |
 
 `*` required
 
@@ -83,7 +86,6 @@ Full details on the [scraper page](https://apify.com/abotapi/easyauto123-cars-sc
 | `vehicleTypes` | list |
 | `fuelConsumption` | string |
 | `carType` | string |
-| `banner` | string |
 | `status` | string |
 | `updatedAt` | string |
 | `primaryImage` | string |
@@ -94,12 +96,13 @@ Full details on the [scraper page](https://apify.com/abotapi/easyauto123-cars-sc
 | `storeEmail` | string |
 | `storePhone` | string |
 | `storeAddress` | string |
-| `storeRating` | float |
+| `storeRating` | integer |
 | `storeRaw` | object |
 | `detailFetched` | boolean |
 | `productCategory` | string |
 | `availableSince` | string |
 | `ancapRating` | string |
+| `co2Emission` | string |
 
 ---
 

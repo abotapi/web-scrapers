@@ -26,11 +26,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~preply-scraper/run-sync-g
 | --- | --- | --- |
 | `mode` * | string | What do you want to scrape |
 | `subjects` | array | Subjects |
+| `subject` | string | Subject (single) |
 | `searchText` | string | Keyword within the subject |
 | `specialties` | array | Specialties |
 | `sortBy` | string | Sort by |
 | `minPrice` | integer | Minimum price per hour (USD) |
 | `maxPrice` | integer | Maximum price per hour (USD) |
+| `priceRange` | string | Price range (text) |
 | `countryOfBirth` | string | Tutor country of birth |
 | `alsoSpeaks` | string | Tutor also speaks |
 | `nativeSpeaker` | boolean | Native speakers only |
@@ -41,7 +43,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~preply-scraper/run-sync-g
 | `maxReviews` | integer | Max reviews per tutor |
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
+| `maxTutors` | integer | Max tutors (alias) |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip tutors returned by earlier runs |
 | `baselineDatasetId` | string | Start from an existing dataset (increm |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact update rows (incremental mode  |
@@ -101,7 +105,7 @@ Full details on the [scraper page](https://apify.com/abotapi/preply-scraper?utm_
 | `priceTrial` | integer |
 | `seoPriceUsd` | integer |
 | `subjects` | list |
-| `subjectPopularityNudge` | object |
+| `subjectPopularityNudge` | null |
 | `topLessonsBadge` | string |
 
 ---

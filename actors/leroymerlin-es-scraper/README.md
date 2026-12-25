@@ -73,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/leroymerlin-es-scra
 | `sellerName` | string |
 | `sellerType` | string |
 | `offerType` | string |
-| `rating` | float |
+| `rating` | integer |
 | `totalOfferCount` | integer |
 | `sellersComposition` | string |
 | `sponsored` | boolean |

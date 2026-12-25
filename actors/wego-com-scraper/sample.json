@@ -1,7 +1,7 @@
 [
   {
-    "recordId": "85183",
-    "hotelId": 39440,
+    "recordId": "932289",
+    "hotelId": 759440,
     "rowType": "hotel",
     "name": "Example name",
     "url": "https://www.wego.com/example/67559",
@@ -12,11 +12,11 @@
     "cityCode": "DXB",
     "cityName": "Example city name",
     "countryCode": null,
-    "districtId": 600,
-    "latitude": 26.52,
-    "longitude": 44.26,
-    "distanceToCityCentreKm": 9.2,
-    "distanceToNearestAirportKm": 33.92,
+    "districtId": 42900,
+    "latitude": 26.45,
+    "longitude": 44.21,
+    "distanceToCityCentreKm": 2.33,
+    "distanceToNearestAirportKm": 9.06,
     "reviewScore": 66,
     "reviewCount": 2567,
     "reviewBreakdown": [
@@ -25,15 +25,9 @@
         "score": 71,
         "count": 4265,
         "percentage": 446
-      },
-      {
-        "group": "BUSINESS",
-        "score": 83,
-        "count": 589,
-        "percentage": 1
       }
     ],
-    "latestPositiveComment": "Example latest positive comment",
+    "latestPositiveComment": "",
     "aiReviewHighlights": [
       {
         "text": "Example text",
@@ -75,9 +69,93 @@
     "bedsCount": 0,
     "bathroomsCount": 0,
     "newHotel": false,
-    "newlyRenovated": true,
+    "newlyRenovated": false,
     "priceAmount": 649,
     "priceCurrency": "USD",
-    "priceUsd": 110.14
+    "priceUsd": 762.71
+  },
+  {
+    "recordId": "201851",
+    "hotelId": 627410,
+    "rowType": "hotel",
+    "name": "Example name",
+    "url": "https://www.wego.com/example/25727",
+    "star": 4,
+    "propertyTypeId": 8,
+    "brandId": 0,
+    "chainId": 0,
+    "cityCode": "DXB",
+    "cityName": "Example city name",
+    "countryCode": null,
+    "districtId": 15234,
+    "latitude": 22.71,
+    "longitude": 44.77,
+    "distanceToCityCentreKm": 3.12,
+    "distanceToNearestAirportKm": 10.86,
+    "reviewScore": 97,
+    "reviewCount": 8399,
+    "reviewBreakdown": [
+      {
+        "group": "ALL",
+        "score": 21,
+        "count": 3107,
+        "percentage": 487
+      },
+      {
+        "group": "BUSINESS",
+        "score": 68,
+        "count": 172,
+        "percentage": 1
+      }
+    ],
+    "latestPositiveComment": "Example latest positive comment",
+    "aiReviewHighlights": [
+      {
+        "text": "Example text",
+        "sentiment": "positive"
+      },
+      {
+        "text": "Example text",
+        "sentiment": "positive"
+      }
+    ],
+    "badges": [
+      "Example badges",
+      "Example badges"
+    ],
+    "imageUrl": "https://zen.wego.com/example/15639.jpg",
+    "imageUrls": [
+      "https://zen.wego.com/example/66016.jpg",
+      "https://zen.wego.com/example/84575.jpg"
+    ],
+    "images": [
+      {
+        "url": "https://zen.wego.com/example/25727",
+        "primary": true,
+        "description": "Example description"
+      },
+      {
+        "url": "https://zen.wego.com/example/87420",
+        "primary": false,
+        "description": "Example description"
+      }
+    ],
+    "imagesCount": 90,
+    "amenityIds": [
+      6,
+      93
+    ],
+    "tagIds": [],
+    "roomAmenityIds": [],
+    "themeIds": [],
+    "capacity": 0,
+    "bedroomsCount": 0,
+    "bedsCount": 0,
+    "bathroomsCount": 0,
+    "newHotel": false,
+    "newlyRenovated": false,
+    "priceAmount": 279,
+    "priceCurrency": "USD",
+    "priceUsd": 155.92
   }
 ]

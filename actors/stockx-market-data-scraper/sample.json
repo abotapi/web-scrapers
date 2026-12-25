@@ -31,13 +31,13 @@
     "highestBidUpdatedAt": "2026-01-15T10:00:00Z",
     "lastSale": 891,
     "bidAskSpread": null,
-    "salesLast72Hours": 790,
-    "salesLast90Days": 4669,
+    "salesLast72Hours": 5290,
+    "salesLast90Days": 85669,
     "averagePriceLast90Days": null,
     "salesLast12Months": null,
     "averagePriceLast12Months": 419,
-    "priceVolatility": 0.37,
-    "pricePremium": 1.14,
+    "priceVolatility": 0.06,
+    "pricePremium": 0.1,
     "annualRangeHigh": 653,
     "annualRangeLow": 864
   }

@@ -1,8 +1,8 @@
-# Doc To Markdown Scraper
+# Mumsnet Scraper
 
-Convert documents (PDF, Word, PowerPoint, Excel, HTML, images) to clean Markdown. Supports batch processing, metadata extraction, and customizable output formatting.
+Scrape Mumsnet (mumsnet.com) parenting discussions by keyword or board. Search posts and replies across 245 Talk boards, browse threads with seven sorting options, and extract full thread text, quotes, polls and all replies for community research and sentiment analysis.
 
-**[Open Doc To Markdown Scraper on Apify](https://apify.com/abotapi/doc-to-markdown?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Mumsnet Scraper on Apify](https://apify.com/abotapi/doc-to-markdown?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,20 +17,36 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~doc-to-markdown/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"urls": ["https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"], "headingStyle": "atx", "outputFormat": "both"}'
+  -d '{"mode": "search", "keywords": ["toddler sleep"], "searchType": "op", "orderBy": "recently-updated", "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `files` | array | Upload Files |
-| `urls` | array | URLs |
-| `includeMetadata` | boolean | Include Metadata |
-| `includeToc` | boolean | Generate Table of Contents |
-| `headingStyle` | string | Heading Style |
-| `outputFormat` | string | Output Format |
-| `memoryMbytes` | integer | Memory (MB) |
+| `mode` | string | Mode |
+| `keywords` | array | Search keywords (Search mode) |
+| `searchType` | string | What to match (Search mode) |
+| `urls` | array | Board and thread links (URL mode) |
+| `orderBy` | string | Board feed order (URL mode) |
+| `maxThreads` | integer | Threads per scope |
+| `dateFrom` | string | From date |
+| `dateTo` | string | To date |
+| `minReplies` | integer | Min replies |
+| `maxPages` | integer | Max pages per board feed |
+| `includeThreadDetails` | boolean | Full thread text and facts |
+| `includeReplies` | boolean | Include replies |
+| `maxRepliesPerThread` | integer | Replies per thread |
+| `proxyConfiguration` | object | Proxy configuration |
+| `expireAfterMissedScans` | integer | Scans before a missing thread counts a |
+| `compactUpdates` | boolean | Compact updated rows (incremental mode |
+| `excludeAlreadyDelivered` | boolean | Exclude threads delivered in previous  |
+| `notifyOnlyChanges` | boolean | Alert on new rows only |
+| `notificationLimit` | integer | Alert cap per run |
+| `slackWebhookUrl` | string | Slack webhook URL |
+| `discordWebhookUrl` | string | Discord webhook URL |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -42,14 +58,25 @@ Full details on the [scraper page](https://apify.com/abotapi/doc-to-markdown?utm
 
 | Field | Type |
 | --- | --- |
-| `filename` | string |
-| `success` | boolean |
-| `error` | null |
-| `format` | string |
-| `size_bytes` | integer |
-| `conversion_time_ms` | integer |
-| `markdown` | string |
-| `metadata` | object |
+| `recordId` | string |
+| `threadId` | integer |
+| `postUrl` | string |
+| `boardSlug` | string |
+| `boardName` | string |
+| `title` | string |
+| `author` | string |
+| `date` | string |
+| `updatedAt` | string |
+| `replyCount` | integer |
+| `tags` | list |
+| `text` | string |
+| `linkCount` | integer |
+| `source` | string |
+| `repliesFetched` | integer |
+| `detailFetched` | boolean |
+| `searchKeyword` | string |
+| `replies` | list |
+| `scrapedAt` | string |
 
 ---
 

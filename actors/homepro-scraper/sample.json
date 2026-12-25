@@ -1,0 +1,146 @@
+[
+  {
+    "id": "0631049",
+    "sku": "4807871",
+    "url": "https://www.homepro.co.th/example/75271",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "nameEn": "Example name en: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "TCL",
+    "seller": "Example seller",
+    "sellerId": "1",
+    "price": 71726,
+    "netPrice": 98323,
+    "finalPrice": 11410.21,
+    "originalPrice": 54913,
+    "discount": 0,
+    "discountPercent": 21,
+    "isNetPrice": true,
+    "currency": "THB",
+    "availability": "Example availability",
+    "stockQty": 4,
+    "categories": [
+      "Appliances",
+      "Example categories"
+    ],
+    "categoryCodes": [
+      "APP",
+      "APP13"
+    ],
+    "mchId": "ma818297",
+    "image": "https://statice.homepro.co.th/example/89800.jpg",
+    "images": [
+      "https://statice.homepro.co.th/example/81770.jpg",
+      "https://statice.homepro.co.th/example/8555.jpg"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "features": [
+      "Example features: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example features: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "specifications": [
+      {
+        "code": "MA_BRAND",
+        "name": "Example name",
+        "value": "TCL"
+      },
+      {
+        "code": "MA_COLORGROUP",
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ],
+    "warranty": [
+      {
+        "name": "Example name",
+        "value": "22"
+      },
+      {
+        "name": "Example name",
+        "value": "9"
+      }
+    ],
+    "promotionTags": [
+      "Trade-in",
+      "Example promotion tags"
+    ],
+    "deliveryOptions": [],
+    "soldCount": 992,
+    "searchKeyword": "tcl",
+    "searchRank": 1,
+    "searchPage": 5,
+    "searchTotalItems": 43,
+    "sourceCategory": null,
+    "detailFetched": true,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "id": "9625656",
+    "sku": "8902462",
+    "url": "https://www.homepro.co.th/example/62303",
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "nameEn": "Example name en",
+    "brand": "TCL",
+    "seller": "Example seller",
+    "sellerId": "5",
+    "price": 29603,
+    "netPrice": 62647,
+    "finalPrice": 25822.47,
+    "originalPrice": 95318,
+    "discount": 0,
+    "discountPercent": 2,
+    "isNetPrice": true,
+    "currency": "THB",
+    "availability": "Example availability",
+    "stockQty": 71,
+    "categories": [
+      "Example categories",
+      "Televisions"
+    ],
+    "categoryCodes": [
+      "TVA",
+      "TVA07"
+    ],
+    "mchId": "vs475669",
+    "image": "https://statice.homepro.co.th/example/75378.jpg",
+    "images": [
+      "https://statice.homepro.co.th/example/93437.jpg",
+      "https://statice.homepro.co.th/example/92147.jpg"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "features": [
+      "Example features: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example features: mock text standing in for the real value. Same field and type, made-up content."
+    ],
+    "specifications": [
+      {
+        "code": "VS_BRAND",
+        "name": "Example name",
+        "value": "TCL"
+      },
+      {
+        "code": "VS_SERIES",
+        "name": "Example name",
+        "value": "Example value"
+      }
+    ],
+    "warranty": [
+      {
+        "name": "Example name",
+        "value": "6"
+      }
+    ],
+    "promotionTags": [
+      "Trade-in",
+      "Example promotion tags"
+    ],
+    "deliveryOptions": [],
+    "soldCount": 6,
+    "searchKeyword": "tcl",
+    "searchRank": 2,
+    "searchPage": 8,
+    "searchTotalItems": 54,
+    "sourceCategory": null,
+    "detailFetched": true,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  }
+]

@@ -36,6 +36,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~thewarehouse-co-nz-scrape
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered products |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -91,6 +92,8 @@ Full details on the [scraper page](https://apify.com/abotapi/thewarehouse-co-nz-
 | `inStock` | boolean |
 | `sourceUrl` | string |
 | `scrapedAt` | string |
+| `name` | string |
+| `imageUrl` | string |
 
 ---
 

@@ -70,11 +70,13 @@ Full details on the [scraper page](https://apify.com/abotapi/netshort-scraper?ut
 | `releaseDate` | null |
 | `mode` | string |
 | `extractionPath` | string |
-| `likesDisplay` | string |
-| `followsDisplay` | string |
-| `likes` | integer |
-| `follows` | integer |
+| `likesDisplay` | null |
+| `followsDisplay` | null |
+| `likes` | null |
+| `follows` | null |
 | `detailFetched` | boolean |
+| `reviews` | list |
+| `reviewsFetched` | boolean |
 | `resultsReturned` | integer |
 | `platform` | string |
 | `scrapedAt` | string |

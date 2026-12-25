@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~coles-au-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "inputMode": "search", "queries": ["milk"], "categories": ["dairy-eggs-fridge"], "sortBy": "relevance", "minRating": "0", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "inputMode": "search", "queries": ["milk"], "departments": ["dairy-eggs-fridge"], "catalogPostcodes": ["3000"], "sortBy": "relevance", "minRating": "0", "maxReviewsPerProduct": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -27,9 +27,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~coles-au-scraper/run-sync
 | `mode` | string | Legacy input mode |
 | `inputMode` | string | What do you want to scrape |
 | `queries` | array | Keywords (optional) |
-| `categories` | array | Category slugs (optional) |
-| `specialsCategory` | string | Specials / offers category |
-| `urls` | array | Coles Australia URLs / product ids |
+| `departments` | array | Departments (optional) |
+| `categories` | array | Sub-categories (optional) |
+| `featuredPages` | array | Featured pages (optional) |
+| `specialsCategory` | string | Specials (optional) |
+| `urls` | array | Coles links or product IDs |
+| `catalogPostcodes` | array | Catalogue postcodes |
+| `catalogIncludeDetails` | boolean | Catalogue item details |
 | `sortBy` | string | Sort by |
 | `minRating` | string | Minimum average rating |
 | `specialsOnly` | boolean | Only products on special |
@@ -41,7 +45,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~coles-au-scraper/run-sync
 | `fetchReviews` | boolean | Fetch customer reviews |
 | `maxReviewsPerProduct` | integer | Max reviews per product |
 | `maxItems` | integer | Max products |
-| `maxPages` | integer | Max pages per search or category |
+| `maxPages` | integer | Max pages per keyword, department or l |
 | `proxy` | object | Proxy configuration |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |

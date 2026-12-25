@@ -1,6 +1,6 @@
 [
   {
-    "id": "254033657",
+    "id": "449946992",
     "url": "https://www.immobilienscout24.de/example/32244",
     "listingType": "buy",
     "propertyType": "apartment",
@@ -11,14 +11,15 @@
     "postcode": null,
     "city": null,
     "quarter": null,
-    "latitude": 48.85,
-    "longitude": 13.88,
-    "priceValue": null,
+    "latitude": 48.9,
+    "longitude": 13.95,
+    "priceValue": 462276,
+    "priceValueScope": null,
     "priceCurrency": "EUR",
-    "priceDisplay": "",
+    "priceDisplay": "Example price display",
     "marketingType": null,
-    "rooms": null,
-    "livingSpace": null,
+    "rooms": 7,
+    "livingSpace": 49.52,
     "constructionYear": null,
     "balcony": false,
     "builtInKitchen": false,
@@ -26,22 +27,20 @@
     "lift": false,
     "guestToilet": false,
     "cellar": false,
-    "barrierFree": false,
-    "hasCourtage": true,
+    "barrierFree": true,
+    "hasCourtage": false,
     "hasFloorplan": false,
     "hasVideo": false,
-    "imageCount": 86,
+    "imageCount": 5,
     "images": [
-      "https://pictures.immobilienscout24.de/example/14321.jpg",
-      "https://pictures.immobilienscout24.de/example/32701.jpg"
+      "https://pictures.immobilienscout24.de/example/14321.jpg"
     ],
-    "floorplanUrl": "https://pictures.immobilienscout24.de/example/1427.jpg",
+    "floorplanUrl": null,
     "contactName": null,
     "contactPhone": null,
     "contactCompany": null,
     "projectName": null,
-    "projectUrl": null,
-    "tags": [],
-    "isNew": false
+    "projectUrl": "https://www.immobilienscout24.de/example/94332",
+    "tags": []
   }
 ]

@@ -15,6 +15,7 @@ run = client.actor("abotapi/elpalaciodehierro-scraper").call(
         "mode": "search",
         "searchTerms": ["camisa"],
         "sortBy": "relevance",
+        "maxReviewsPerProduct": 10,
         "maxPages": 1,
         "maxItems": 10,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "MX"},

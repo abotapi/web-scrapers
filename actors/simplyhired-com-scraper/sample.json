@@ -1,6 +1,6 @@
 [
   {
-    "id": "iyyt9rp3o8qsn6lvuykfcslipjo3so9ujeetzf3ud_ly_urhb1cyjq",
+    "id": "3n-nznt-qgvzieo54agaceu8ncdez0kdfepm8nuoh7qsx15-lkzt_g",
     "url": "https://www.simplyhired.com/example/1985",
     "title": "Example title",
     "displayTitle": "Example display title",
@@ -12,10 +12,10 @@
     "employerHomepage": null,
     "location": "Example location",
     "formattedLocation": "Example formatted location",
-    "city": "Casper",
-    "state": "WY",
-    "latitude": 40.72,
-    "longitude": -110.57,
+    "city": "Omak",
+    "state": "WA",
+    "latitude": 45.99,
+    "longitude": -124.31,
     "country": "us",
     "jobTypes": [
       "Part-time",

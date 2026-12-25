@@ -34,13 +34,26 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~naver-map-scraper/run-syn
 | `wheelchairAccessible` | boolean | Wheelchair accessible only |
 | `searchRadiusKm` | number | Radius around search centre (km) |
 | `reviewCutoffDate` | string | Reviews on or after (YYYY-MM-DD) |
+| `sortBy` | string | Sort by (alias) |
+| `searchLocation` | string | Search location (alias) |
+| `includeAds` | boolean | Include ads |
 | `startUrls` | array | URLs |
+| `urls` | array | URLs (alias of Start URLs) |
 | `includeDetails` | boolean | Include place details |
+| `scrapePlaceDetails` | boolean | Scrape place details (alias) |
 | `includeReviews` | boolean | Include visitor reviews |
 | `maxReviews` | integer | Max reviews per place |
 | `maxItems` | integer | Max records |
+| `maxResultsPerKeyword` | integer | Max results per keyword |
 | `proxy` | object | Proxy |
 | `maxResidentialMB` | integer | Residential traffic budget (MB) |
+| `excludeAlreadyDelivered` | boolean | Skip places delivered by earlier runs |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

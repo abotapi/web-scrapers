@@ -41,6 +41,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~biccamera-com-scraper/run
 | `maxPages` | integer | Max result pages per search |
 | `maxItems` | integer | Max products total |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -61,17 +68,17 @@ Full details on the [scraper page](https://apify.com/abotapi/biccamera-com-scrap
 | `pointAmount` | integer |
 | `pointRate` | integer |
 | `effectivePrice` | integer |
-| `rating` | null |
-| `reviewCount` | null |
+| `rating` | integer |
+| `reviewCount` | integer |
 | `thumbnail` | string |
 | `images` | list |
 | `deliveryText` | string |
-| `arrivalDate` | null |
+| `arrivalDate` | string |
 | `freeShipping` | boolean |
 | `availabilityText` | null |
-| `inStock` | null |
-| `usedPrice` | null |
-| `usedOfferCount` | null |
+| `inStock` | boolean |
+| `usedPrice` | integer |
+| `usedOfferCount` | integer |
 | `isSponsored` | boolean |
 | `rank` | integer |
 | `variant` | null |

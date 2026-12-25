@@ -58,14 +58,14 @@ Full details on the [scraper page](https://apify.com/abotapi/finn-no-jobs-scrape
 | `subtitle` | string |
 | `employer` | string |
 | `employerUrl` | string |
-| `employerHomepage` | string |
-| `employerLogo` | null |
+| `employerHomepage` | null |
+| `employerLogo` | string |
 | `streetAddress` | string |
 | `postalCode` | string |
 | `city` | string |
 | `addressCountry` | string |
 | `locationDisplay` | string |
-| `locationLink` | null |
+| `locationLink` | string |
 | `latitude` | float |
 | `longitude` | float |
 | `datePosted` | string |

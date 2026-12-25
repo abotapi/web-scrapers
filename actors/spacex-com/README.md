@@ -1,8 +1,8 @@
-# SpaceX Launches Scraper
+# 5channel (5ch.net) Scraper
 
-Pull the full SpaceX launch catalog from spacex.com in clean JSON. Filter by vehicle, mission type, status, launch site, or date range. Returns vehicle, mission status, sites, date/time, images, mission links, and optional write-ups, webcasts, timelines, and carousel imagery.
+Scrape 5channel (5ch.net), Japan's anonymous forum, across 900+ boards. Browse live thread feeds, search thread titles across selected boards, and extract full discussions with every post, author ID, date and text. Ideal for Japanese community research and sentiment analysis.
 
-**[Open SpaceX Launches Scraper on Apify](https://apify.com/abotapi/spacex-com?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open 5channel (5ch.net) Scraper on Apify](https://apify.com/abotapi/spacex-com?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,26 +17,32 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~spacex-com/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "statusFilter": "all", "sortBy": "date-desc", "maxListings": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "maxPages": 1, "proxyConfiguration": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | Mode |
-| `vehicle` | string | Vehicle |
-| `missionType` | string | Mission type |
-| `statusFilter` | string | Launch status |
-| `launchSiteContains` | string | Launch site contains |
-| `dateFrom` | string | Launch date from |
-| `dateTo` | string | Launch date to |
-| `year` | integer | Launch year |
-| `sortBy` | string | Sort by |
-| `urls` | array | Mission URLs |
-| `fetchDetails` | boolean | Fetch mission details |
-| `maxListings` | integer | Max launches |
-| `proxy` | object | Proxy |
+| `mode` | string | Mode |
+| `keywords` | array | Search keywords (Search mode) |
+| `urls` | array | Board and thread links (URL mode) |
+| `maxThreads` | integer | Threads per scope |
+| `minReplies` | integer | Min replies |
+| `maxPages` | integer | Max threads per board feed |
+| `includeThreadDetails` | boolean | Read full thread text |
+| `includePosts` | boolean | Include posts |
+| `maxPostsPerThread` | integer | Posts per thread |
+| `proxyConfiguration` | object | Proxy configuration |
+| `expireAfterMissedScans` | integer | Scans before a missing thread counts a |
+| `compactUpdates` | boolean | Compact updated rows (incremental mode |
+| `excludeAlreadyDelivered` | boolean | Exclude threads delivered in previous  |
+| `notifyOnlyChanges` | boolean | Alert on new rows only |
+| `notificationLimit` | integer | Alert cap per run |
+| `slackWebhookUrl` | string | Slack webhook URL |
+| `discordWebhookUrl` | string | Discord webhook URL |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -48,46 +54,15 @@ Full details on the [scraper page](https://apify.com/abotapi/spacex-com?utm_sour
 
 | Field | Type |
 | --- | --- |
-| `id` | integer |
-| `documentId` | string |
-| `correlationId` | string |
-| `endDate` | null |
-| `endTime` | null |
-| `title` | string |
-| `shortTitle` | null |
-| `link` | string |
-| `callToAction` | string |
-| `missionStatus` | string |
-| `vehicle` | string |
-| `returnSite` | string |
-| `launchSite` | string |
-| `launchDate` | string |
-| `launchTime` | string |
-| `missionType` | string |
-| `directToCell` | boolean |
-| `isLive` | boolean |
-| `returnDateTime` | null |
-| `showLaunchTimeInsteadOfWindow` | string |
-| `imageDesktop` | object |
-| `imageMobile` | object |
-| `ongoingMissionImageDesktop` | null |
-| `ongoingMissionImageMobile` | null |
-| `videoDesktop` | null |
-| `videoMobile` | null |
-| `override` | null |
-| `missionId` | string |
+| `recordId` | string |
+| `threadId` | string |
 | `url` | string |
-| `launchDateTime` | string |
-| `imageDesktopUrl` | string |
-| `imageMobileUrl` | string |
-| `ongoingMissionImageDesktopUrl` | null |
-| `ongoingMissionImageMobileUrl` | null |
-| `hasDetails` | boolean |
-| `name` | string |
-| `status` | string |
-| `status_description` | string |
-| `net` | string |
-| `window_start` | string |
+| `board` | string |
+| `boardHost` | string |
+| `source` | string |
+| `postsFetched` | integer |
+| `detailFetched` | boolean |
+| `scrapedAt` | string |
 
 ---
 

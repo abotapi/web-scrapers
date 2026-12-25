@@ -1,9 +1,9 @@
 [
   {
-    "id": "12d0fuk27gpb",
-    "legacy_id": "771076536",
+    "id": "98sxvybc0ahu",
+    "legacy_id": "033615712",
     "title": "Example title",
-    "headline": "Example headline",
+    "headline": "appartement",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "price": "Example price",
     "price_numeric": 151672,
@@ -14,10 +14,10 @@
     "property_type_label": "Appartement",
     "rooms": 9,
     "bedrooms": 7,
-    "area_m2": 31,
+    "area_m2": 481,
     "floor": "Example floor",
     "city": "Example city",
-    "zipcode": "40739",
+    "zipcode": "82817",
     "district": "Example district",
     "region": "Ile-de-France",
     "key_facts": [
@@ -28,8 +28,7 @@
       "Example agency_legal_info",
       "Example agency_legal_info"
     ],
-    "agency_website": "https://www.iadfrance.fr/example/72228",
-    "agency_fee_url": "https://bareme.iadfrance.fr/example/43334",
+    "agency_website": "http://www.br-immo.fr/example/72228",
     "country": "FRA",
     "transport": [
       "Example transport",
@@ -39,74 +38,22 @@
     "agent_name": "Example agent_name",
     "agent_phone": "+1 555 0100",
     "agent_address": "Example agent_address",
-    "is_exclusive": true,
-    "has_3d_visit": true,
-    "publisher_type": "Example publisher_type",
-    "images": [
-      "https://cdnihddipa.cloudimg.io/example/97918.jpg",
-      "https://cdnihddipa.cloudimg.io/example/44130.jpg"
-    ],
-    "image_count": 44,
-    "url": "https://www.seloger.com/example/82834",
-    "portal": "seloger",
-    "created_at": "2026-01-15T10:00:00Z",
-    "updated_at": "2026-01-15T10:00:00Z",
-    "source": "seloger.com"
-  },
-  {
-    "id": "44haew8au3cw",
-    "legacy_id": "912502881",
-    "title": "Example title",
-    "headline": "Example headline",
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "price": "Example price",
-    "price_numeric": 622202,
-    "price_per_m2": "Example price_per_m2",
-    "currency": "EUR",
-    "distribution_type": "BUY",
-    "property_type": "APARTMENT",
-    "property_type_label": "Appartement",
-    "rooms": 9,
-    "bedrooms": 2,
-    "area_m2": 96,
-    "floor": "Example floor",
-    "city": "Example city",
-    "zipcode": "79600",
-    "district": "Example district",
-    "region": "Ile-de-France",
-    "building_state": "WELL_KEPT",
-    "key_facts": [
-      "Example key_facts",
-      "Example key_facts"
-    ],
-    "agency_legal_info": [
-      "Example agency_legal_info",
-      "Example agency_legal_info"
-    ],
-    "country": "FRA",
-    "transport": [
-      "Example transport",
-      "Example transport"
-    ],
-    "energy_class": "Example energy_class",
-    "agent_name": "Example agent_name",
-    "agent_phone": "+1 555 0100",
-    "agent_address": "Example agent_address",
-    "is_exclusive": true,
     "has_3d_visit": true,
     "is_new": true,
     "publisher_type": "AGENCY",
     "images": [
-      "https://cdnihddipa.cloudimg.io/example/2194.jpg",
-      "https://cdnihddipa.cloudimg.io/example/61699.jpg"
+      "https://cdnihddipa.cloudimg.io/example/97918.jpg",
+      "https://cdnihddipa.cloudimg.io/example/44130.jpg"
     ],
     "floorplans": [
-      "https://cdnihddipa.cloudimg.io/example/52589.jpg"
+      "https://cdnihddipa.cloudimg.io/example/94827.jpg",
+      "https://cdnihddipa.cloudimg.io/example/25805.jpg"
     ],
-    "image_count": 31,
-    "url": "https://www.seloger.com/example/12450",
-    "portal": "seloger",
+    "image_count": 44,
+    "url": "https://www.bellesdemeures.com/example/82834",
+    "portal": "Example portal",
     "created_at": "2026-01-15T10:00:00Z",
-    "updated_at": "2026-01-15T10:00:00Z"
+    "updated_at": "2026-01-15T10:00:00Z",
+    "source": "seloger.com"
   }
 ]

@@ -1,8 +1,8 @@
-# Yahoo Japan Scraper
+# Yahoo Auctions Japan & Shopping Scraper
 
 Scrape Yahoo Japan Auctions and Shopping by keyword or URL. Extract current and final prices, bids, watchers, shipping, condition, PayPay points, brands, stores, images, descriptions and seller ratings. Supports active and sold auctions, filters and API export.
 
-**[Open Yahoo Japan Scraper on Apify](https://apify.com/abotapi/yahoo-co-jp-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Yahoo Auctions Japan & Shopping Scraper on Apify](https://apify.com/abotapi/yahoo-co-jp-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -44,6 +44,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~yahoo-co-jp-scraper/run-s
 | `fetchDetails` | boolean | Fetch auction details |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
+| `excludeAlreadyDelivered` | boolean | Skip what earlier runs returned |
 | `proxy` | object | Proxy configuration |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |

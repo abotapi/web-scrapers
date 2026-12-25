@@ -12,7 +12,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 
 run = client.actor("abotapi/cardmarket-com-scraper").call(
     run_input={
-        "mode": "search",
+        "mode": "catalog",
         "game": "Pokemon",
         "searchStrings": ["Blastoise ex"],
         "minCondition": "any",
@@ -20,7 +20,6 @@ run = client.actor("abotapi/cardmarket-com-scraper").call(
         "sellerCountry": "any",
         "maxResults": 10,
         "maxItems": 10,
-        "proxyConfiguration": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console
 )

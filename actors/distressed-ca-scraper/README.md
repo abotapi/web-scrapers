@@ -32,11 +32,16 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~distressed-ca-scraper/run
 | `maxTender` | integer | Maximum tender amount |
 | `closingIn` | integer | Closing within (days) |
 | `sort` | string | Sort |
+| `municipalities` | array | Municipalities |
+| `deadlineFrom` | string | Deadline or auction date from |
+| `deadlineTo` | string | Deadline or auction date to |
+| `addressContains` | string | Address contains |
 | `urls` | array | URLs |
 | `fetchDetails` | boolean | Fetch detail pages |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per search (0  unlimited) |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Exclude already delivered listings |
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact updated rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after N missed scans (increment |
@@ -63,9 +68,17 @@ Full details on the [scraper page](https://apify.com/abotapi/distressed-ca-scrap
 | `valueText` | string |
 | `valueAmount` | float |
 | `valueCurrency` | string |
+| `description` | string |
 | `attachments` | list |
 | `details` | object |
 | `status` | string |
+| `address` | string |
+| `parcelKey` | string |
+| `signalDate` | string |
+| `signalTypes` | list |
+| `latitude` | float |
+| `longitude` | float |
+| `materialHash` | string |
 
 ---
 

@@ -1,19 +1,72 @@
 [
   {
-    "recordType": "show",
+    "recordType": "product",
     "shopSlug": "Example shop slug",
     "shopUrl": "https://shopthemasonjar.commentsold.com/example/17151",
-    "showId": "livesale5-shopthemasonjar",
-    "title": "Example title",
-    "status": "idle",
-    "isLiveNow": false,
-    "viewerCount": 0,
-    "startedAt": null,
-    "productCount": 0,
-    "thumbnailUrl": null,
+    "productId": "25719",
+    "name": "Example name",
+    "slug": "id18435568",
+    "brand": "Bluivy",
+    "sku": "b92970",
+    "brandSku": null,
+    "badge": "Example badge",
+    "taxCode": "pc181321",
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "appDescription": "Example app description: mock text standing in for the real value. Same field and type, made-up content.",
+    "priceMin": 16,
+    "priceMax": 62,
+    "currency": "USD",
+    "inStock": true,
+    "totalStock": 3,
+    "variantCount": 1,
+    "variants": [
+      {
+        "variantId": 653604,
+        "color": "Nude",
+        "size": "Small",
+        "price": 73,
+        "salePrice": null,
+        "quantity": 0,
+        "inStock": false
+      },
+      {
+        "variantId": 222259,
+        "color": "Nude",
+        "size": "Medium",
+        "price": 31,
+        "salePrice": null,
+        "quantity": 7,
+        "inStock": true
+      }
+    ],
+    "imageUrl": "https://s3.commentsold.com/example/40793.jpg",
+    "imageUrls": [
+      "https://s3.commentsold.com/example/44442.jpg",
+      "https://s3.commentsold.com/example/19458.jpg"
+    ],
+    "videoUrl": null,
+    "publishedAt": "2026-01-15T10:00:00Z",
+    "isFreeGift": false,
+    "detailCollections": [
+      "Example detail collections",
+      "Example detail collections"
+    ],
+    "relatedProductIds": [
+      "55127",
+      "25710"
+    ],
+    "sizingGuide": null,
+    "subscriptionOptions": [],
+    "dropshipProductId": null,
+    "pdpDisplayOption": null,
+    "featuredPopClip": null,
+    "productType": null,
+    "videoSource": null,
+    "splitColor": null,
+    "splitSize": null,
+    "collectionKey": "Example collection key",
     "url": "https://shopthemasonjar.commentsold.com/example/49605",
-    "searchMode": "live",
-    "searchQuery": null,
-    "scrapedAt": "2026-01-15T10:00:00Z"
+    "searchMode": "search",
+    "searchQuery": ""
   }
 ]

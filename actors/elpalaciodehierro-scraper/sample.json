@@ -1,7 +1,7 @@
 [
   {
-    "productId": "80683765",
-    "variantId": "15180035",
+    "productId": "33847016",
+    "variantId": "56672706",
     "name": "Example name",
     "brand": "Example brand",
     "url": "https://www.elpalaciodehierro.com/example/79184",
@@ -13,22 +13,22 @@
     "priceMax": 706.5,
     "inStock": true,
     "stockStatus": "IN_STOCK",
-    "stockQuantity": 5,
-    "gtin": "5276561767050",
+    "stockQuantity": 77,
+    "gtin": "4477280883427",
     "sizes": [
-      "81 4/0",
-      "51"
+      "68",
+      "56 8/9"
     ],
     "colors": [
       "MULTICOLOR"
     ],
     "variants": [
       {
-        "variantId": "98390770",
-        "size": "12 4/2",
+        "variantId": "68977565",
+        "size": "14",
         "size2": "0/0",
         "color": "MULTICOLOR",
-        "gtin": "5672724078565",
+        "gtin": "3991558262931",
         "price": 706.5,
         "listPrice": 8573,
         "stockStatus": "IN_STOCK",
@@ -36,11 +36,11 @@
         "url": "https://www.elpalaciodehierro.com/example/79184"
       },
       {
-        "variantId": "04991770",
-        "size": "73",
+        "variantId": "36744680",
+        "size": "71 0/9",
         "size2": "2/6",
         "color": "MULTICOLOR",
-        "gtin": "4531284109211",
+        "gtin": "5118319669034",
         "price": 622.55,
         "listPrice": 6916,
         "stockStatus": "IN_STOCK",
@@ -60,12 +60,12 @@
       "Example categories"
     ],
     "categoryIds": [
-      "7663538451",
-      "508515"
+      "94755447",
+      "7446858917"
     ],
     "categoryPaths": [
       {
-        "id": "5109409537",
+        "id": "25637662",
         "name": "Example name",
         "path": [
           "HOMBRE",
@@ -73,10 +73,10 @@
         ]
       },
       {
-        "id": "345864",
+        "id": "0273484414",
         "name": "Example name",
         "path": [
-          "Example path",
+          "MARCAS",
           "Example path"
         ]
       }

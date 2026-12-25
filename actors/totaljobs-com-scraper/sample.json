@@ -7,9 +7,9 @@
     "scrapedAt": "2026-01-15T10:00:00Z",
     "jobId": 891282577,
     "harmonisedId": "id29805642",
-    "jobUrl": "https://www.caterer.com/example/19007",
-    "applyUrl": "https://www.caterer.com/example/10054",
-    "sourceSite": "Caterer.com",
+    "jobUrl": "https://www.totaljobs.com/example/19007",
+    "applyUrl": "https://www.totaljobs.com/example/10054",
+    "sourceSite": "Totaljobs.com",
     "title": "Example title",
     "datePosted": "2026-01-15T10:00:00Z",
     "publishFromDate": "2026-01-15T10:00:00Z",
@@ -18,7 +18,7 @@
       "id": 5169432,
       "name": "Example name",
       "url": "https://www.totaljobs.com/example/38354",
-      "logoUrl": "https://recruit.caterer.com/example/94940.jpg",
+      "logoUrl": "https://tjgliveassets.s3.eu-west-1.amazonaws.com/example/94940.jpg",
       "isAnonymous": false
     },
     "location": {
@@ -34,11 +34,11 @@
       "streetAddress": null
     },
     "salary": {
-      "rawText": "Example raw text",
-      "min": 13.62,
-      "max": 15.93,
-      "currency": "GBP",
-      "period": "hour"
+      "rawText": null,
+      "min": null,
+      "max": null,
+      "currency": null,
+      "period": null
     },
     "workFromHome": null,
     "skills": [],
@@ -49,10 +49,10 @@
     "isTopJob": false,
     "isTrafficFromPartner": false,
     "partnership": {
-      "isBackfilled": true,
+      "isBackfilled": false,
       "isCrossPosted": false,
       "isPartnershipJob": false,
-      "sourceSiteFriendlyName": "Example source site friendly name"
+      "sourceSiteFriendlyName": ""
     },
     "travelTime": null,
     "labels": [],

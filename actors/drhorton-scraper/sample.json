@@ -7,18 +7,18 @@
     "brand": "Example brand",
     "propertyType": "Example property type",
     "address": "Example address",
-    "city": "Burnet",
+    "city": "Nolanville",
     "url": "https://www.drhorton.com/example/76920",
     "imageUrl": "https://www.drhorton.com/example/23056.jpg",
     "sellingStatus": "Example selling status",
     "statusColor": "Example status color",
-    "availableHomes": 0,
-    "latitude": 21.82,
-    "longitude": -108.07,
+    "availableHomes": 30,
+    "latitude": 22.05,
+    "longitude": -107.39,
     "minBeds": 2,
     "maxBeds": 9,
     "minBaths": 5,
-    "maxBaths": 4.02,
+    "maxBaths": 7,
     "minCars": 7,
     "maxCars": 5,
     "minStories": 6,
@@ -32,18 +32,18 @@
       "HOA",
       "Example amenities"
     ],
-    "badges": null,
+    "badges": "Example badges",
     "location": {
-      "latitude": 21.82,
-      "longitude": -108.07
+      "latitude": 22.05,
+      "longitude": -107.39
     },
     "raw": {
       "commZoomLevel": 24,
-      "commCoordsLat": 27.66,
-      "commCoordsLng": -100.21,
+      "commCoordsLat": 27.96,
+      "commCoordsLng": -99.58,
       "coordinates_pin": {
-        "Coordinate.Latitude": 39.64,
-        "Coordinate.Longitude": -91.37
+        "Coordinate.Latitude": 40.07,
+        "Coordinate.Longitude": -90.79
       },
       "commName": "Example comm name",
       "commBrand": "Example comm brand",
@@ -52,11 +52,11 @@
       "commImageLink": "Example comm image link: mock text standing in for the real value. Same field and type, made-up content.",
       "commSellingStatus": "Example comm selling status",
       "commStatusColor": "Example comm status color",
-      "commAvailableHomes": 0,
+      "commAvailableHomes": 46,
       "commMinBeds": 2,
       "commMaxBeds": 3,
       "commMinBaths": 9,
-      "commMaxBaths": 4.41,
+      "commMaxBaths": 3,
       "commMinCars": 9,
       "commMaxCars": 9,
       "commMinStories": 2,
@@ -71,7 +71,7 @@
         "Example comm amenities list"
       ],
       "commPropertyType": "Example comm property type",
-      "commBadgeList": null
+      "commBadgeList": "Example comm badge list"
     }
   }
 ]

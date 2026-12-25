@@ -1,6 +1,6 @@
 [
   {
-    "clientId": "58526931",
+    "clientId": "05650346",
     "name": "Example name",
     "detailUrl": "https://www.pagesjaunes.fr/example/86621",
     "activities": [
@@ -8,15 +8,15 @@
     ],
     "address": "Example address",
     "rating": 5.83,
-    "reviewCount": 4,
+    "reviewCount": 85,
     "phone": "+1 555 0100",
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "paymentAccepted": "Example payment accepted",
-    "businessType": "Example business type",
+    "paymentAccepted": "Example payment accepted: mock text standing in for the real value. Same field and type, made-up content.",
+    "businessType": "Example business type: mock text standing in for the real value. Same field and type, made-up content.",
     "fullAddress": {
       "street": "Example street",
       "locality": "Example locality",
-      "postalCode": "40167",
+      "postalCode": "56604",
       "country": "FR"
     },
     "openingHours": [
@@ -41,15 +41,20 @@
       "Example services"
     ],
     "products": [
-      "Example products",
-      "robinetterie"
+      "wc",
+      "Example products"
     ],
-    "website": "https://www.atie-bat.fr/example/96652",
-    "instagram": "https://www.instagram.com/example/83479",
+    "website": "https://maps.google.com/example/96652",
     "photos": [
       "https://www.pagesjaunes.fr/example/82501.jpg",
       "https://www.pagesjaunes.fr/example/6767.jpg"
     ],
+    "siret": "13108107781703",
+    "nafCode": "Example naf code",
+    "establishmentType": "Example establishment type",
+    "siren": "502878703",
+    "legalForm": "Example legal form",
+    "companyCreationDate": "Example company creation date",
     "searchTerms": "plombier",
     "searchLocation": "Example search location",
     "detailFetched": true

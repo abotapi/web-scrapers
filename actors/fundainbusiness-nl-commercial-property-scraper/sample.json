@@ -1,7 +1,7 @@
 [
   {
     "record_type": "property_listing",
-    "record_id": "78602854",
+    "record_id": "46955011",
     "source_context": {
       "source_domain": "Example source_domain",
       "source_url": "https://www.fundainbusiness.nl/example/96186",
@@ -14,8 +14,8 @@
       "language": "nl",
       "country": "NL",
       "external_ids": {
-        "listing_id": "10906434",
-        "global_id": "7154568"
+        "listing_id": "26945814",
+        "global_id": "1056066"
       },
       "search": {
         "property_type": "all",
@@ -27,15 +27,15 @@
       "title": "Example title",
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "url": "https://www.fundainbusiness.nl/example/73857",
-      "category": "Kantoor",
+      "category": "Horeca",
       "status": "Beschikbaar"
     },
     "listing": {
-      "listing_id": "10906434",
+      "listing_id": "26945814",
       "listing_type": "Example listing_type",
-      "deal_type": "both",
-      "offer_type": "rent",
-      "source_category": "Kantoor",
+      "deal_type": "buy",
+      "offer_type": "buy",
+      "source_category": "Example source_category",
       "source_listing_type": "regular",
       "is_featured": false,
       "labels": [
@@ -44,10 +44,10 @@
       "available_from": "Example available_from"
     },
     "pricing": {
-      "price": 654,
+      "price": 2093154,
       "currency": "EUR",
       "price_text": "Example price_text",
-      "service_costs": "Example service_costs"
+      "service_costs": null
     },
     "location": {
       "address": "Example address",
@@ -55,46 +55,51 @@
       "city": "Amsterdam",
       "region": "Noord-Holland",
       "country": "Netherlands",
-      "latitude": 46.63,
-      "longitude": 4.86,
+      "latitude": 46.6,
+      "longitude": 4.83,
       "map_marker_title": "Example map_marker_title"
     },
     "property": {
-      "property_id": "1903060",
+      "property_id": "6340501",
       "property_type": "all",
       "usage_types": [
-        "Kantoor"
+        "Example usage_types",
+        "Example usage_types"
       ],
       "floor_area": 575,
       "energy_label": "Example energy_label",
-      "construction_year": "3443",
+      "construction_year": "2713",
       "construction_type": "Example construction_type",
       "features": {
         "Overdracht": {
-          "Huurprijs": "Example huurprijs",
-          "Servicekosten": "Example servicekosten",
+          "Vraagprijs": "Example vraagprijs",
           "Aangeboden sinds": "",
           "Status": "Beschikbaar",
           "Aanvaarding": "Example aanvaarding"
         },
+        "Overname": {
+          "Personeel": "Example personeel"
+        },
         "Bouw": {
           "Hoofdfunctie": "Example hoofdfunctie",
+          "Soort horeca": "Example soort horeca",
           "Soort bouw": "Example soort bouw",
-          "Bouwjaar": "5435"
+          "Bouwjaar": "6757"
         },
         "Oppervlakten": {
-          "Oppervlakte": "Example oppervlakte"
+          "Oppervlakte": "Example oppervlakte",
+          "Verkoopvloeroppervlakte": "Example verkoopvloeroppervlakte"
         },
         "Indeling": {
-          "Aantal bouwlagen": "Example aantal bouwlagen"
+          "Aantal bouwlagen": "Example aantal bouwlagen",
+          "Gelegen op": "Example gelegen op"
         },
         "Energie": {
           "Energielabel": "Example energielabel"
         },
         "Omgeving": {
           "Ligging": "Example ligging",
-          "Bereikbaarheid": "Example bereikbaarheid: mock text standing in for the real value. Same field and type, made-up content.",
-          "Lokale voorzieningen": "Example lokale voorzieningen: mock text standing in for the real value. Same field and type, made-up content."
+          "Bereikbaarheid": "Example bereikbaarheid: mock text standing in for the real value. Same field and type, made-up content."
         }
       }
     },
@@ -111,7 +116,7 @@
         "name": "Example name",
         "url": "https://www.fundainbusiness.nl/example/73857",
         "phone": "+1 555 0100",
-        "broker_id": "08520"
+        "broker_id": "374"
       }
     },
     "availability": {
@@ -120,6 +125,7 @@
     },
     "attributes": {
       "kenmerken_summary": {
+        "verkoopvloeroppervlakte": "Example verkoopvloeroppervlakte",
         "Oppervlakte": "Example oppervlakte"
       },
       "source_specific": {

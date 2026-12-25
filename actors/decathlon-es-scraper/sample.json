@@ -1,24 +1,24 @@
 [
   {
-    "productId": "8338075",
-    "supermodelId": "829043",
+    "productId": "4043509",
+    "supermodelId": "144703",
     "sku": "id96287451",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "Example brand",
+    "brand": "KIPRUN",
     "url": "https://www.decathlon.es/example/26444",
     "image": "https://contents.mediadecathlon.com/example/58193.jpg",
     "images": [
       "https://contents.mediadecathlon.com/example/47894.jpg"
     ],
-    "price": 62.99,
+    "price": 36.53,
     "currency": "EUR",
-    "originalPrice": 67.89,
-    "discountPercent": 10,
-    "isOnSpecial": true,
-    "saleEndsAt": "2026-01-15T10:00:00Z",
+    "originalPrice": null,
+    "discountPercent": null,
+    "isOnSpecial": false,
+    "saleEndsAt": null,
     "availableSizes": [
-      "47",
-      "58"
+      "07",
+      "32"
     ],
     "onlineAvailable": true,
     "inStock": true,
@@ -27,28 +27,29 @@
       "type": "FIRST_PARTY"
     },
     "sports": [
+      "Running",
       "Example sports"
     ],
     "nature": "Example nature",
-    "rating": 4.29,
-    "reviewCount": 214,
+    "rating": 4.37,
+    "reviewCount": 1114,
     "reviews": {
-      "averageRating": 5.81,
-      "totalReviewCount": 759,
-      "recommendedCount": 818,
-      "percentageSatisfied": 82.77,
+      "averageRating": 5.92,
+      "totalReviewCount": 4359,
+      "recommendedCount": 9818,
+      "percentageSatisfied": 84.81,
       "ratingDistribution": {
-        "1": 5,
-        "2": 6,
-        "3": 3,
-        "4": 35,
-        "5": 403
+        "1": 536,
+        "2": 15,
+        "3": 147,
+        "4": 755,
+        "5": 8503
       },
       "items": [
         {
           "rating": 3,
           "title": "Example title",
-          "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+          "body": "Example body",
           "author": "Example author",
           "date": "2026-01-15T10:00:00Z",
           "recommended": true,

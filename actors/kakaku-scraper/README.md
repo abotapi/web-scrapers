@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kakaku-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["iphone"], "sortBy": "popular", "maxReviews": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["iphone"], "sortBy": "popular", "maxReviews": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all", "maxResults": 10}'
 ```
 
 ## Inputs
@@ -39,6 +39,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kakaku-scraper/run-sync-g
 | `maxPages` | integer | Max pages per search |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `changeScope` | string | Change scope (incremental mode only) |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Expire after missed scans (incremental |
@@ -48,6 +49,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~kakaku-scraper/run-sync-g
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `categories` | array | Categories |
+| `scrapeMode` | string | Scrape mode |
+| `sort` | string | Sort (alias) |
+| `maxResults` | integer | Max results (alias) |
 
 `*` required
 
@@ -61,7 +66,7 @@ Full details on the [scraper page](https://apify.com/abotapi/kakaku-scraper?utm_
 | --- | --- |
 | `recordType` | string |
 | `item_id` | string |
-| `model_id` | null |
+| `model_id` | string |
 | `url` | string |
 | `name` | string |
 | `description` | string |
@@ -86,7 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/kakaku-scraper?utm_
 | `spec_summary_tags` | list |
 | `price_history` | null |
 | `maker_site_url` | string |
-| `variants` | null |
+| `variants` | list |
 | `reviews` | list |
 | `shops` | list |
 | `is_ad` | boolean |

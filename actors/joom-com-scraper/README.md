@@ -30,12 +30,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~joom-com-scraper/run-sync
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
 | `onSaleOnly` | boolean | Discounted rows only |
+| `highestRatedOnly` | boolean | Highest rated only |
 | `fetchDetails` | boolean | Fetch product details |
 | `fetchReviews` | boolean | Fetch reviews with details |
 | `maxReviews` | integer | Max reviews per product |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -58,7 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `productId` | string |
 | `url` | string |
 | `title` | string |
-| `price` | float |
+| `price` | integer |
 | `currency` | string |
 | `originalPrice` | null |
 | `onSale` | boolean |
@@ -66,7 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `imageUrl` | string |
 | `imageUrls` | list |
 | `inStock` | boolean |
-| `averageRating` | float |
+| `averageRating` | integer |
 | `reviewCountText` | string |
 | `isAd` | boolean |
 | `storeId` | string |
@@ -75,8 +77,8 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `scopeKind` | string |
 | `categoryId` | string |
 | `description` | string |
-| `minPrice` | integer |
-| `maxPrice` | integer |
+| `minPrice` | float |
+| `maxPrice` | float |
 | `shippingMinPrice` | integer |
 | `shippingMaxPrice` | integer |
 | `shippingCurrency` | string |
@@ -88,11 +90,11 @@ Full details on the [scraper page](https://apify.com/abotapi/joom-com-scraper?ut
 | `variantsCount` | integer |
 | `variantSizes` | list |
 | `variantColors` | list |
-| `variantMinPrice` | integer |
-| `variantMaxPrice` | integer |
+| `variantMinPrice` | null |
+| `variantMaxPrice` | null |
 | `inventoryTotal` | integer |
-| `deliveryMinDays` | integer |
-| `deliveryMaxDays` | integer |
+| `deliveryMinDays` | null |
+| `deliveryMaxDays` | null |
 
 ---
 

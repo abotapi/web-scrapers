@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~canadian-tire-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["drill"], "sortBy": "relevance", "minRating": "any", "storeId": "452", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["drill"], "sortBy": "relevance", "minRating": "any", "language": "en", "storeId": "452", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -34,11 +34,16 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~canadian-tire-scraper/run
 | `minPrice` | integer | Minimum price (CAD) |
 | `maxPrice` | integer | Maximum price (CAD) |
 | `urls` | array | Links to read |
+| `startUrls` | array | Links (alias of Links to read) |
 | `fetchDetails` | boolean | Fetch product details |
+| `deepSearch` | boolean | Deep search (alias of Fetch product de |
+| `language` | string | Language |
 | `storeId` | string | Store number |
+| `store` | string | Store (alias of Store number) |
 | `maxPages` | integer | Max result pages per keyword or link |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |

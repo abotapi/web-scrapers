@@ -1,0 +1,50 @@
+[
+  {
+    "recordType": "listing",
+    "recordId": "Example record id",
+    "productId": "71641264523704",
+    "url": "https://www.ruten.com.tw/example/93063",
+    "query": "Example query",
+    "merchFlags": {
+      "FreeShipping": 0,
+      "ShippingDiscount": 9,
+      "StockStatus": 4,
+      "BrandStore": 0,
+      "SellerDiscount": 0,
+      "RChoice": 6,
+      "3cAlliance": 9,
+      "TimeDelivery24h": 3,
+      "TimeDelivery3days": 0,
+      "R18": 0,
+      "Discount": 0
+    },
+    "currency": "TWD",
+    "detailFetched": true,
+    "name": "Example name",
+    "price": 1798,
+    "priceMax": 6889,
+    "categoryId": "2631340870059722",
+    "sellerId": "32558935",
+    "imageUrl": "https://gcs.rimg.com.tw/example/64465.jpg",
+    "imageUrls": [
+      "https://gcs.rimg.com.tw/example/91264.jpg"
+    ],
+    "stockQty": 3,
+    "soldQty": 5,
+    "saleType": "buy",
+    "isBid": false,
+    "paymentCodes": "3,8,9,24",
+    "shippingCost": 157,
+    "postedAt": "2026-01-15T10:00:00Z",
+    "closesAt": null,
+    "preOrderShipDate": null,
+    "bidInfo": null,
+    "bidRecord": 2,
+    "hasSpecs": true,
+    "hasVideo": true,
+    "sellerNick": "Example seller nick",
+    "storeName": "Example store name",
+    "sellerCredit": 6515,
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  }
+]

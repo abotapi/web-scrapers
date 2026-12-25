@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~getyourguide-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "queries": ["paris"], "sortBy": "popularity", "minRating": "0", "maxPages": 1, "maxItems": 10, "maxReviewsPerActivity": 10, "minReviewRating": "0", "currency": "USD", "language": "en-US", "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "queries": ["paris"], "sortBy": "popularity", "minRating": "0", "maxPages": 1, "maxItems": 10, "maxReviewsPerActivity": 10, "minReviewRating": "0", "currency": "USD", "language": "en-US", "proxy": {"useApifyProxy": true}, "changeScope": "all", "maxResults": 10, "limit": 10, "maxReviewsPerItem": 10}'
 ```
 
 ## Inputs
@@ -30,6 +30,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~getyourguide-scraper/run-
 | `minRating` | string | Minimum rating |
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
+| `country` | string | Country |
+| `minReviews` | integer | Minimum review count |
 | `languages` | array | Tour languages |
 | `durations` | array | Duration |
 | `freeCancellationOnly` | boolean | Free cancellation only |
@@ -46,9 +48,28 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~getyourguide-scraper/run-
 | `currency` | string | Currency |
 | `language` | string | Site language |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip items delivered by earlier runs |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Slim UPDATED and EXPIRED rows (increme |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
+| `startUrls` | array | Start URLs (alias) |
+| `locationUrls` | array | Location URLs (alias) |
+| `activityUrls` | array | Activity URLs (alias) |
+| `startUrl` | string | Start URL (alias) |
+| `search` | array | Search (alias) |
+| `searchQueries` | array | Search queries (alias) |
+| `maxResults` | integer | Max results (alias) |
+| `limit` | integer | Limit (alias) |
+| `maxResultsPerSearch` | integer | Max results per search (alias) |
+| `maxReviewsPerItem` | integer | Max reviews per item (alias) |
+| `includeReviews` | boolean | Include reviews (compatibility) |
+| `platforms` | array | Platforms (compatibility) |
+| `compact` | boolean | Compact rows |
+| `excludeEmptyFields` | boolean | Exclude empty fields |
+| `descriptionMaxLength` | integer | Description max length |
+| `maxConcurrency` | integer | Max concurrency (compatibility) |
+| `saveDebugFiles` | boolean | Save debug files (compatibility) |
 
 `*` required
 

@@ -27,6 +27,8 @@
     "studios": [
       "Example studios"
     ],
+    "imdbId": "id51770008",
+    "tmdbId": "475434",
     "type": "film",
     "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
     "posterUrl": "https://a.ltrbxd.com/example/31351",

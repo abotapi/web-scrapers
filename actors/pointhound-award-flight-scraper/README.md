@@ -24,7 +24,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pointhound-award-flight-s
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `mode` * | string | mode |
+| `mode` * | string | Mode |
 | `origins` | array | Origins |
 | `destinations` | array | Destinations |
 | `departureDate` | string | Departure date |
@@ -42,6 +42,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pointhound-award-flight-s
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages (0  unlimited) |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip results delivered by earlier runs |
 
 `*` required
 
@@ -82,6 +83,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pointhound-award-fl
 | `bookUrl` | string |
 | `transferInstructions` | list |
 | `segments` | list |
+| `layovers` | list |
 | `offerUrl` | string |
 | `searchUrl` | string |
 | `changeType` | string |

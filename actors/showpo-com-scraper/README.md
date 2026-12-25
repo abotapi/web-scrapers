@@ -1,8 +1,8 @@
-# Showpo Scraper
+# Ally Scraper
 
-Scrape Showpo women's fashion by keyword, collection or URL. Extract product prices, colors, sizes, stock availability, descriptions, images and customer reviews. Supports search filters, sorting and scheduled monitoring to track product, price and availability changes.
+Scrape Australian fashion products from Showpo, UNIQLO, Glassons, Cotton On, Perfect Stranger, Ally Fashion and Country Road. Extract AUD prices, discounts, sizes, stock, images, variants and available reviews. Search all seven brands or paste URLs. Monitor catalogue changes on a schedule.
 
-**[Open Showpo Scraper on Apify](https://apify.com/abotapi/showpo-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
+**[Open Ally Scraper on Apify](https://apify.com/abotapi/showpo-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
 ## Run it from code
 
@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~showpo-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["dress"], "collections": ["dresses"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "search", "retailers": ["showpo", "uniqlo", "glassons", "cottonon", "perfectstranger", "allyfashion", "countryroad"], "market": "AU", "searchTerms": ["dress"], "collections": ["dresses"], "maxReviews": 10, "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
 ```
 
 ## Inputs
@@ -25,14 +25,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~showpo-com-scraper/run-sy
 | Input | Type | What it is |
 | --- | --- | --- |
 | `mode` | string | Mode |
+| `retailers` | array | Retailers (search mode) |
+| `market` | string | Market |
 | `searchTerms` | array | Keywords |
 | `collections` | array | Collections |
-| `urls` | array | Showpo links (any mix) |
+| `urls` | array | Retailer links (any mix) |
 | `fetchDetails` | boolean | Fetch product details |
 | `maxReviews` | integer | Max reviews per product |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -50,46 +53,32 @@ Full details on the [scraper page](https://apify.com/abotapi/showpo-com-scraper?
 
 | Field | Type |
 | --- | --- |
-| `recordId` | string |
 | `productId` | string |
-| `url` | string |
 | `title` | string |
+| `url` | string |
 | `brand` | string |
-| `color` | null |
-| `attributes` | list |
 | `price` | float |
-| `listPrice` | float |
-| `compareAtPrice` | null |
-| `onSale` | boolean |
-| `discountPercent` | integer |
 | `currency` | string |
-| `availableForSale` | boolean |
-| `inventoryLevel` | integer |
-| `gtin` | null |
-| `condition` | null |
-| `categories` | list |
-| `description` | string |
-| `imageUrl` | string |
-| `imageUrls` | list |
-| `ratingValue` | null |
-| `reviewCount` | null |
-| `sizesAvailable` | list |
-| `sizesUnavailable` | list |
-| `descriptionHtml` | string |
-| `subTitle` | string |
-| `styleName` | string |
-| `seoTitle` | null |
-| `seoDescription` | null |
-| `canonicalUrl` | null |
-| `collections` | list |
-| `options` | list |
+| `compareAtPrice` | null |
 | `variants` | list |
-| `swatches` | list |
-| `colorways` | list |
+| `images` | list |
+| `imageDetails` | list |
+| `handle` | string |
+| `options` | list |
+| `description` | string |
+| `productType` | string |
 | `tags` | list |
-| `sizingGuide` | null |
-| `restockLabel` | null |
-| `sizeInformation` | null |
+| `recordId` | string |
+| `retailer` | string |
+| `market` | string |
+| `scrapedAt` | string |
+| `reviewsCount` | null |
+| `imageUrls` | list |
+| `listPrice` | null |
+| `availableForSale` | boolean |
+| `sizesAvailable` | list |
+| `reviews` | list |
+| `reviewsCountLoaded` | integer |
 
 ---
 

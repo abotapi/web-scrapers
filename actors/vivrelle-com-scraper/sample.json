@@ -3,9 +3,9 @@
     "recordId": "Example record id",
     "url": "https://www.vivrelle.com/example/77724",
     "slug": "id7993618",
-    "sku": "phcc904672",
+    "sku": "phcc3606",
     "itemId": "id76380158",
-    "productId": "phcc047788",
+    "productId": "phcc7969",
     "title": "Example title",
     "brand": "Chanel",
     "category": "handbag",
@@ -30,8 +30,7 @@
     "borrowed": false,
     "availability": "available",
     "colors": [
-      "Black",
-      "White"
+      "Blue"
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "sizeAndMeasurements": "Example size and measurements",
@@ -68,8 +67,7 @@
       "borrowed": false,
       "availability": "available",
       "colors": [
-        "Black",
-        "White"
+        "Blue"
       ],
       "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
       "sizeAndMeasurements": "Example size and measurements",
@@ -81,6 +79,90 @@
         "https://d3q1j8zgwnwejy.cloudfront.net/example/21437.jpg"
       ],
       "imageCount": 2,
+      "isPrivee": false
+    },
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "recordId": "Example record id",
+    "url": "https://www.vivrelle.com/example/17704",
+    "slug": "id7283760",
+    "sku": "phcc29783",
+    "itemId": "id8985141",
+    "productId": "phcc14197",
+    "title": "Example title",
+    "brand": "Chanel",
+    "category": "handbag",
+    "collectionType": "Handbags",
+    "itemType": "Crossbody",
+    "categoryTrail": [
+      "Handbags",
+      "Crossbody"
+    ],
+    "tier": "Couture",
+    "retailValue": 9041,
+    "retailValueText": "Example retail value text",
+    "monthlyPrice": 539,
+    "monthlyPriceCurrency": "USD",
+    "tierPrices": {
+      "Premier": 90,
+      "Classique": 408,
+      "Couture": 161,
+      "Classique+": 946,
+      "Couture+": 255
+    },
+    "borrowed": false,
+    "availability": "available",
+    "colors": [
+      "Purple"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "sizeAndMeasurements": "Example size and measurements",
+    "conditionNotes": "user56@example.com",
+    "imageUrl": "https://d3q1j8zgwnwejy.cloudfront.net/example/67660.jpg",
+    "hoverImageUrl": "https://d3q1j8zgwnwejy.cloudfront.net/example/45882.jpg",
+    "imageUrls": [
+      "https://d3q1j8zgwnwejy.cloudfront.net/example/22733.jpg",
+      "https://d3q1j8zgwnwejy.cloudfront.net/example/57178.jpg"
+    ],
+    "imageCount": 9,
+    "isPrivee": false,
+    "raw": {
+      "brand": "Chanel",
+      "title": "Example title",
+      "tier": "Couture",
+      "category": "handbag",
+      "collectionType": "Handbags",
+      "itemType": "Crossbody",
+      "categoryTrail": [
+        "Handbags",
+        "Crossbody"
+      ],
+      "retailValue": 9041,
+      "retailValueText": "Example retail value text",
+      "monthlyPrice": 539,
+      "tierPrices": {
+        "Premier": 90,
+        "Classique": 408,
+        "Couture": 161,
+        "Classique+": 946,
+        "Couture+": 255
+      },
+      "borrowed": false,
+      "availability": "available",
+      "colors": [
+        "Purple"
+      ],
+      "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+      "sizeAndMeasurements": "Example size and measurements",
+      "conditionNotes": "user56@example.com",
+      "imageUrl": "https://d3q1j8zgwnwejy.cloudfront.net/example/67660.jpg",
+      "hoverImageUrl": "https://d3q1j8zgwnwejy.cloudfront.net/example/45882.jpg",
+      "imageUrls": [
+        "https://d3q1j8zgwnwejy.cloudfront.net/example/22733.jpg",
+        "https://d3q1j8zgwnwejy.cloudfront.net/example/57178.jpg"
+      ],
+      "imageCount": 9,
       "isPrivee": false
     },
     "scrapedAt": "2026-01-15T10:00:00Z"

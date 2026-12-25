@@ -1,6 +1,6 @@
 # Coupang Scraper
 
-Scrape Coupang.com products by keyword, category or URL. Extract 20+ fields including title, brand, price, discount, ratings, reviews, availability, delivery, images, full descriptions, product URLs and image galleries.
+Scrape Coupang Korea by keyword, category or product URL. Get prices, discounts, ratings and search rank. Enable product details for SKUs, seller names, selected options, reported inventory and shipping terms where available. Collect product reviews in reviews mode.
 
 **[Open Coupang Scraper on Apify](https://apify.com/abotapi/coupang-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -61,10 +61,10 @@ Full details on the [scraper page](https://apify.com/abotapi/coupang-scraper?utm
 | `image` | string |
 | `images` | null |
 | `price` | integer |
-| `originalPrice` | integer |
-| `discountPercent` | integer |
+| `originalPrice` | null |
+| `discountPercent` | null |
 | `isOnSpecial` | boolean |
-| `savingsAmount` | integer |
+| `savingsAmount` | null |
 | `unitPrice` | null |
 | `currency` | string |
 | `rating` | float |
@@ -84,7 +84,7 @@ Full details on the [scraper page](https://apify.com/abotapi/coupang-scraper?utm
 | `isOverseas` | boolean |
 | `isRocketMerchant` | boolean |
 | `usedMinPrice` | null |
-| `usedListingCount` | null |
+| `usedListingCount` | integer |
 | `categoryId` | null |
 | `categoryPath` | null |
 | `description` | null |

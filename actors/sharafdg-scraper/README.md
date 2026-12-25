@@ -39,10 +39,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~sharafdg-scraper/run-sync
 | `inStockOnly` | boolean | In stock only |
 | `onSaleOnly` | boolean | On sale only |
 | `urls` | array | Links to read |
+| `startUrls` | array | Start URLs (alias of Links to read) |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -88,12 +91,12 @@ Full details on the [scraper page](https://apify.com/abotapi/sharafdg-scraper?ut
 | `market` | string |
 | `country` | string |
 | `currency` | string |
-| `price` | integer |
-| `regular_price` | integer |
-| `sale_price` | integer |
+| `price` | float |
+| `regular_price` | float |
+| `sale_price` | float |
 | `discount_percent` | integer |
 | `discount_amount` | integer |
-| `savings` | null |
+| `savings` | string |
 | `store_price` | integer |
 | `store_was_price` | integer |
 | `in_stock` | boolean |

@@ -96,15 +96,15 @@ Full details on the [scraper page](https://apify.com/abotapi/hiring-cafe-scraper
 | `salary_min` | integer |
 | `salary_max` | integer |
 | `salary_frequency` | string |
+| `min_years_experience` | integer |
 | `education_required` | list |
 | `certifications` | list |
 | `languages` | list |
 | `security_clearance` | string |
 | `benefits` | list |
+| `schedule` | list |
 | `physical_requirements` | object |
 | `company_employees` | integer |
-| `company_founded` | integer |
-| `company_hq_country` | string |
 
 ---
 

@@ -1,33 +1,39 @@
 [
   {
     "kind": "product",
-    "objectId": "1439334",
+    "objectId": "9367513",
     "partNumber": "Example part number",
-    "manufacturerModel": "8724987",
-    "articleNumber": "60595014",
-    "parentId": "9665443",
-    "title": "Example title",
-    "brand": "OLAPLEX",
+    "manufacturerModel": "3032486",
+    "articleNumber": "86806577",
+    "parentId": "6524504",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
+    "brand": "Example brand",
     "url": "https://www.boots.com/example/21299",
     "currency": "GBP",
-    "price_current": 81,
-    "price_regular": 53,
-    "price_saving": null,
+    "price_current": 9,
+    "price_regular": 8,
+    "price_saving": 5,
     "price_per_unit": "Example price_per_unit",
     "size": "Example size",
-    "rating_average": 6,
-    "rating_count": 6,
+    "rating_average": 4.02,
+    "rating_count": 60,
     "in_stock": true,
     "can_add_to_basket": true,
     "stock_message": "Example stock_message",
     "stock_message_text": "Example stock_message_text",
     "express_delivery": false,
-    "promotions": [],
+    "promotions": [
+      "Example promotions"
+    ],
     "promotionsByChannel": {
-      "-1": [],
-      "-6": []
+      "-1": [
+        "Example -1"
+      ],
+      "-6": [
+        "Example -6"
+      ]
     },
-    "has_other_promotion": false,
+    "has_other_promotion": true,
     "advantage_card_points": 73,
     "opticians": false,
     "image": "https://boots.scene7.com/example/51196.jpg",
@@ -43,30 +49,24 @@
     ],
     "attributes": {
       "StockOverrideMessage": "Example stock override message",
-      "gender": [
-        "unisex",
-        "mens"
-      ],
+      "gender": "unisex",
       "format": "liquid",
-      "Reporting_Category": "hair",
       "hair_concern": "Example hair_concern",
+      "Reporting_Category": "hair",
       "hiddenExcludeFromRecs": "Example hidden exclude from recs",
-      "hair_type": "Example hair_type",
+      "hair_type": "damaged",
       "product_type": "shampoo",
       "pharmacy_medicine": "no",
       "heroChild": "Example hero child",
       "hasPriceAdvantageDeal": false,
-      "free_from": [
-        "Example free_from",
-        "Example free_from"
-      ],
       "ProductReviewFlag": "4"
     },
-    "position": 3,
+    "position": 21,
     "page": 2,
     "query": "shampoo",
     "sourceUrl": null,
     "totalResults": 5161,
-    "scrapedAt": "2026-01-15T10:00:00Z"
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "operation": "search"
   }
 ]

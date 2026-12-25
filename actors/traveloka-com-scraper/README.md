@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~traveloka-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "market": "en-sg", "locations": ["Singapore"], "sortBy": "popularity", "maxReviews": 10, "reviewSortBy": "DEFAULT", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
+  -d '{"mode": "search", "market": "en-sg", "locations": ["Singapore"], "sortBy": "popularity", "maxReviews": 10, "reviewSortBy": "DEFAULT", "review_type": "ALL", "rating": "RATING_VALUE_ALL", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
 ```
 
 ## Inputs
@@ -41,11 +41,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~traveloka-com-scraper/run
 | `fetchReviews` | boolean | Read guest reviews per hotel |
 | `maxReviews` | integer | Max reviews per hotel |
 | `reviewSortBy` | string | Review order |
+| `review_type` | string | Review content type |
+| `rating` | string | Review rating band |
 | `reviewCutoffDate` | string | Only reviews newer than |
 | `aggregateRatings` | boolean | Add aggregated rating |
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max pages per location |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip hotels already delivered by earli |
 
 `*` required
 

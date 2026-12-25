@@ -1,6 +1,6 @@
 # Vestiaire Collective Scraper
 
-Scrape Vestiaire Collective luxury resale listings across 7 markets. Extract prices, product details, seller statistics, sold-item comparables, sale campaigns and journal articles. Supports keyword search, URLs, filters, sorting and scheduled change tracking.
+Luxury resale prices from Vestiaire Collective: sold-item comparables and live listings across 16 local-currency markets, with condition, buyer fees and seller statistics on detail reads. Keyword, link and journal modes, sold-only filter, sorting and scheduled change tracking.
 
 **[Open Vestiaire Collective Scraper on Apify](https://apify.com/abotapi/vestiaire-collective-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -38,6 +38,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~vestiaire-collective-scra
 | `fetchDetails` | boolean | Fetch product details |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -59,15 +66,16 @@ Full details on the [scraper page](https://apify.com/abotapi/vestiaire-collectiv
 | `brandId` | integer |
 | `description` | string |
 | `currency` | string |
-| `price` | integer |
+| `price` | float |
 | `priceCents` | integer |
 | `wasPrice` | null |
 | `discountPercent` | null |
 | `colorName` | string |
 | `colorNames` | list |
 | `colors` | list |
-| `model` | string |
-| `modelId` | integer |
+| `colorIds` | list |
+| `model` | null |
+| `modelId` | string |
 | `size` | null |
 | `sizeStandard` | null |
 | `likes` | integer |
@@ -77,18 +85,17 @@ Full details on the [scraper page](https://apify.com/abotapi/vestiaire-collectiv
 | `localEligible` | boolean |
 | `directShippingEligible` | boolean |
 | `editorPicks` | list |
+| `editorPicksVintage` | boolean |
+| `editorPicksWeLove` | boolean |
+| `editorPicksHot` | boolean |
+| `editorPicksDealEligible` | boolean |
+| `editorPicksExceptionalPieces` | boolean |
 | `pictureUrls` | list |
 | `imageUrl` | string |
 | `imageCount` | integer |
 | `sellerId` | integer |
 | `sellerName` | string |
 | `sellerIsOfficialStore` | boolean |
-| `country` | string |
-| `universeId` | integer |
-| `createdAt` | string |
-| `personalizationType` | string |
-| `market` | string |
-| `condition` | string |
 
 ---
 

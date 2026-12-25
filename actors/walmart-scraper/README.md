@@ -44,9 +44,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~walmart-scraper/run-sync-
 | `fetchDetails` | boolean | Fetch product details |
 | `includeReviews` | boolean | Include customer reviews |
 | `maxReviews` | integer | Max reviews per product |
+| `onlyReviews` | boolean | Reviews only (one row per review) |
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max result pages per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products returned by earlier runs |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -60,44 +68,19 @@ Full details on the [scraper page](https://apify.com/abotapi/walmart-scraper?utm
 | --- | --- |
 | `kind` | string |
 | `itemId` | string |
-| `productId` | string |
-| `url` | string |
+| `productTitle` | string |
+| `productUrl` | string |
+| `reviewId` | string |
+| `rating` | integer |
 | `title` | string |
-| `brand` | null |
-| `shortDescription` | null |
-| `imageUrl` | string |
-| `price` | integer |
-| `wasPrice` | integer |
-| `priceRangeLow` | integer |
-| `priceRangeHigh` | integer |
-| `currency` | string |
-| `rating` | float |
-| `reviewCount` | integer |
+| `text` | string |
+| `submittedAt` | string |
+| `authorNickname` | string |
+| `verifiedPurchase` | boolean |
+| `helpfulVotes` | integer |
+| `unhelpfulVotes` | integer |
 | `sellerName` | string |
-| `sellerId` | string |
-| `sellerType` | null |
-| `availabilityStatus` | string |
-| `inStock` | boolean |
-| `fulfillmentText` | string |
-| `badges` | list |
-| `sponsored` | boolean |
-| `variantCount` | integer |
-| `offerId` | string |
-| `categoryPath` | string |
-| `categoryPathId` | string |
-| `itemType` | string |
-| `fulfillmentType` | string |
-| `variantList` | list |
-| `searchQuery` | string |
-| `sourceUrl` | string |
-| `resultPage` | integer |
-| `resultPosition` | integer |
-| `usItemId` | string |
-| `name` | string |
-| `availability` | string |
-| `averageRating` | float |
-| `numberOfReviews` | integer |
-| `priceInfo` | object |
+| `photoCount` | integer |
 
 ---
 

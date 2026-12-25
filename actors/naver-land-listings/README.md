@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~naver-land-listings/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"searchKeywords": ["잠실"], "startUrls": ["https://new.land.naver.com/complexes?ms=2AM2Zq,3zhF96,16&a=APT:ABYG:JGC&e=RETAIL", "https://new.land.naver.com/complexes/111380", "https://new.land.naver.com/article/2651481309", "https://new.land.naver.com/complexes?sk=%EC%9E%A0%EC%8B%A4"], "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "KR"}}'
+  -d '{"searchKeywords": ["잠실"], "startUrls": ["https://new.land.naver.com/complexes?ms=2AM2Zq,3zhF96,16&a=APT:ABYG:JGC&e=RETAIL", "https://new.land.naver.com/complexes?ms=37.5133,127.1028,16&a=APT:ABYG:JGC&e=RETAIL", "https://new.land.naver.com/complexes/111380", "https://new.land.naver.com/complexes/111380?ms=37.5133,127.1028,17&a=APT&e=RETAIL&articleNo=2651481309", "https://new.land.naver.com/article/2651481309", "https://new.land.naver.com/complexes?sk=%EC%9E%A0%EC%8B%A4", "https://fin.land.naver.com/articles/2651481309", "https://m.land.naver.com/article/info/2651481309"], "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "KR"}}'
 ```
 
 ## Inputs
@@ -34,9 +34,20 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~naver-land-listings/run-s
 | `minArea` | integer | Minimum area (m2) |
 | `maxArea` | integer | Maximum area (m2) |
 | `onlyOwners` | boolean | Owner-verified only |
+| `tradeTypes` | array | Deal types (multi-select) |
+| `monthlyRentMin` | integer | Minimum monthly rent (KRW) |
+| `monthlyRentMax` | integer | Maximum monthly rent (KRW) |
+| `exclusiveAreaMin` | integer | Minimum exclusive area (m2) |
+| `exclusiveAreaMax` | integer | Maximum exclusive area (m2) |
+| `minBuildAge` | integer | Minimum building age (years) |
+| `maxBuildAge` | integer | Maximum building age (years) |
+| `directions` | array | Directions |
+| `features` | array | Feature tags |
+| `complexIds` | array | Complex numbers |
 | `maxItems` | integer | Maximum listings |
 | `fetchDetails` | boolean | Fetch listing details |
 | `proxy` | object | Connection |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

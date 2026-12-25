@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~gowork-eu-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "locale": "fr", "queries": ["Carrefour"], "sitemapKind": "companies", "output": "company", "maxPages": 1, "maxListings": 10, "maxReviewsPerCompany": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "FR"}}'
+  -d '{"mode": "search", "locale": "fr", "queries": ["Carrefour"], "sitemapKind": "companies", "output": "company", "maxPages": 1, "maxListings": 10, "maxItems": 10, "maxReviewsPerCompany": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "FR"}}'
 ```
 
 ## Inputs
@@ -28,18 +28,22 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~gowork-eu-scraper/run-syn
 | `locale` | string | Site locale |
 | `queries` | array | Search queries |
 | `urls` | array | Start URLs |
+| `startUrls` | array | Start URLs (alias of URLs) |
 | `sitemapKind` | string | Sitemap kind |
 | `sitemapFilter` | string | Sitemap URL keyword filter (optional) |
 | `output` | string | Output shape |
 | `fetchDetails` | boolean | Fetch full company detail (recommended |
 | `maxPages` | integer | Max SERP pages per search |
 | `maxListings` | integer | Max companies (hard cap across all mod |
+| `maxItems` | integer | Max items (alias of Max companies) |
 | `maxReviewsPerCompany` | integer | Max review threads per company |
 | `minRating` | integer | Minimum company rating |
 | `minReviewCount` | integer | Minimum review count |
 | `ratedOnly` | boolean | Only companies with at least one rated |
+| `goworkOnlyRatedReviews` | boolean | Only rated reviews (alias) |
 | `verifiedOnly` | boolean | Only verified companies |
 | `proxy` | object | Proxy |
+| `excludeAlreadyDelivered` | boolean | Skip companies delivered in earlier ru |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -61,41 +65,42 @@ Full details on the [scraper page](https://apify.com/abotapi/gowork-eu-scraper?u
 | `listingId` | string |
 | `slug` | string |
 | `url` | string |
+| `statusCode` | integer |
 | `siteLocale` | string |
 | `scrapedAt` | string |
+| `pageTitle` | string |
+| `metaDescription` | string |
+| `ogTitle` | string |
+| `ogDescription` | string |
+| `ogImage` | string |
+| `ogUrl` | string |
+| `canonicalUrl` | string |
+| `h1` | string |
+| `htmlLang` | string |
+| `reviewCountFromTitle` | integer |
+| `jsonLd` | list |
+| `isUpstreamChallenge` | boolean |
+| `parseMeta` | object |
 | `org_name` | string |
-| `longName` | string |
 | `org_telephone` | string |
-| `companyEmail` | null |
-| `companyWebsite` | string |
-| `companyLinkedInUrl` | null |
-| `companyInstagramUrl` | null |
-| `companyFacebookUrl` | string |
-| `companyTwitterUrl` | null |
+| `org_tax_id` | string |
+| `org_description` | null |
+| `org_founding_date` | string |
 | `org_street_address` | string |
 | `org_address_locality` | string |
-| `org_address_region` | null |
+| `org_address_region` | string |
 | `org_address_country` | string |
-| `latitude` | float |
-| `longitude` | float |
+| `postalCode` | string |
 | `org_rating_value` | float |
-| `pageGlobalRating` | float |
+| `org_rating_count` | integer |
 | `org_review_count` | integer |
-| `pageGlobalReviewCount` | integer |
-| `siren` | string |
-| `nafCode` | string |
-| `companyBusinessArea` | string |
-| `companyActivityDescription` | string |
-| `businessTradeName` | string |
-| `companyTags` | list |
-| `companyCapital` | string |
-| `companyFoundedDate` | string |
-| `org_founding_date` | string |
-| `sidebarDescription` | string |
-| `lastReviewContent` | string |
-| `isUpstreamChallenge` | boolean |
-| `originalSearchUrl` | string |
-| `searchIndex` | integer |
+| `org_review_blocks` | integer |
+| `companyLogoUrl` | string |
+| `companyId` | string |
+| `longName` | string |
+| `altName` | string |
+| `status` | integer |
+| `dataStatus` | integer |
 
 ---
 

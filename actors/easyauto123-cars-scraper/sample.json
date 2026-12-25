@@ -3,30 +3,28 @@
     "listingId": "id72412637",
     "url": "https://easyauto123.com.au/example/16729",
     "title": "Example title",
-    "make": "HONDA",
-    "model": "CR-V",
-    "variant": "Example variant",
+    "make": "Example make",
+    "model": "D-MAX",
+    "variant": "SX",
     "year": 2342,
     "price": 42324,
     "priceType": "DAP",
     "state": "QLD",
     "location": "Example location",
     "region": "Brisbane",
-    "siteCode": "EH",
+    "siteCode": "QR",
     "odometer": 742735,
-    "vin": "mrhrm8754gp332638",
-    "fuelType": "Petrol",
-    "transmission": "Automatic",
+    "vin": "mpatfs66hbt640924",
+    "fuelType": "Diesel",
+    "transmission": "Manual",
     "driveType": "Example drive type",
-    "engineCapacity": "7.9",
-    "colour": "Grey",
+    "engineCapacity": "0",
+    "colour": "Red",
     "vehicleTypes": [
-      "Wagon",
-      "SUV"
+      "UTE"
     ],
-    "fuelConsumption": "3.6",
-    "carType": "Budget",
-    "banner": "Example banner",
+    "fuelConsumption": "1.3",
+    "carType": "Example car type",
     "status": "IN-STOCK",
     "updatedAt": "2026-01-15T10:00:00Z",
     "primaryImage": "https://steagprdinventoryaue01.blob.core.windows.net/example/79583.jpg",
@@ -42,8 +40,8 @@
         "taxIncluded": true,
         "calculationInfo": "Example calculation info",
         "displayText": "Example display text",
-        "dollarValue": 15564.65,
-        "taxValue": 1285.16
+        "dollarValue": 14392.9,
+        "taxValue": 1188.41
       },
       {
         "component": "SD",
@@ -52,19 +50,19 @@
         "calculationInfo": "Example calculation info",
         "displayText": "Example display text",
         "dollarValue": 372,
-        "taxValue": 6
+        "taxValue": null
       }
     ],
     "storeName": "Example store name",
     "storeEmail": "user72@example.com",
     "storePhone": "+1 555 0100",
     "storeAddress": "Example store address",
-    "storeRating": 3.3,
+    "storeRating": 9,
     "storeRaw": {
       "addressComponents": [
         {
-          "longName": "296",
-          "shortName": "922",
+          "longName": "224",
+          "shortName": "457",
           "types": [
             "street_number"
           ]
@@ -79,30 +77,30 @@
       ],
       "businessStatus": "OPERATIONAL",
       "currentOpeningHours": {
-        "openNow": false,
+        "openNow": true,
         "periods": [
           {
             "close": {
               "date": "2026-01-15",
               "day": 5,
-              "time": "7793"
+              "time": "0254"
             },
             "open": {
               "date": "2026-01-15",
               "day": 5,
-              "time": "9307"
+              "time": "7053"
             }
           },
           {
             "close": {
               "date": "2026-01-15",
               "day": 5,
-              "time": "3300"
+              "time": "9985"
             },
             "open": {
               "date": "2026-01-15",
               "day": 5,
-              "time": "1166"
+              "time": "2387"
             }
           }
         ],
@@ -118,58 +116,59 @@
       "friendlyName": "Example friendly name",
       "geometry": {
         "location": {
-          "lat": -32.9,
-          "lng": 177.57
+          "lat": -32.67,
+          "lng": 177.59
         }
       },
       "internationalPhoneNumber": "+1 555 0100",
       "isPickupLocation": false,
       "name": "Example name",
       "openingHours": {
-        "openNow": false,
+        "openNow": true,
         "weekdayText": [
           "Example weekday text",
           "Example weekday text"
         ]
       },
-      "placeId": "chijebmbhe9ykwsrgnenxus6nae",
+      "placeId": "chij9ebqubxlk6srur4y_jgi-ue",
       "purchaseFlow": "V1",
-      "rating": 4.36,
+      "rating": 9,
       "region": "Brisbane",
       "salesPersonEmail": "user51@example.com",
-      "siteCode": "EH",
-      "url": "https://maps.google.com/example/16729",
-      "userRatingsTotal": 3919,
-      "website": "https://easyauto123.com.au/example/80374",
-      "state": null,
+      "siteCode": "QR",
+      "state": "QLD",
       "transportRegion": null,
+      "url": "https://maps.google.com/example/16729",
+      "userRatingsTotal": 4,
+      "website": "https://easyauto123.com.au/example/80374",
       "distanceBySiteCode": {
-        "EB": 1388.99,
-        "EC": 2848.87,
-        "ED": 1286.71,
-        "EE": 6.82,
-        "EG": 440.1,
-        "EH": 0,
-        "EJ": 3294.85,
-        "EK": 891.56,
-        "EL": 3615.84,
-        "EM": 2077.67,
-        "EN": 449.4,
-        "EO": 2228.47,
-        "EQ": 3838.79,
-        "ER": 431.46,
-        "EV": 768.71,
-        "EY": 659.47,
-        "QI": 29.74,
-        "QR": 17.4,
-        "SS": 1848.39,
-        "VW": 1159.93,
-        "YS": 699.35
+        "EB": 1407.57,
+        "EC": 2855.14,
+        "ED": 1302.33,
+        "EE": 13.2,
+        "EG": 454.49,
+        "EH": 22.58,
+        "EJ": 3301.93,
+        "EK": 916.21,
+        "EL": 3623.68,
+        "EM": 2094.92,
+        "EN": 464.23,
+        "EO": 2253.75,
+        "EQ": 3847.37,
+        "ER": 446.0,
+        "EV": 789.52,
+        "EY": 681.62,
+        "QI": 27,
+        "QR": 0,
+        "SS": 1863.76,
+        "VW": 1175.7,
+        "YS": 718.19
       }
     },
     "detailFetched": true,
     "productCategory": "USED",
     "availableSince": "Example available since: mock text standing in for the real value. Same field and type, made-up content.",
-    "ancapRating": "0"
+    "ancapRating": "2",
+    "co2Emission": "344"
   }
 ]

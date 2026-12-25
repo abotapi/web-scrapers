@@ -1,7 +1,7 @@
 [
   {
     "kind": "product",
-    "id": "795323",
+    "id": "k29507",
     "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.next.co.uk/example/88942",
     "price": 44,
@@ -10,11 +10,11 @@
     "priceMin": 79,
     "priceMax": 67,
     "sizes": [
-      "2",
-      "3"
+      "6",
+      "89"
     ],
-    "outOfStockMarkers": 2,
-    "lowStock": true,
+    "outOfStockMarkers": 0,
+    "lowStock": false,
     "images": [
       "https://xcdn.next.co.uk/example/82438.jpg",
       "https://xcdn.next.co.uk/example/50693.jpg"
@@ -24,7 +24,7 @@
     "availableFits": [
       "Example available fits"
     ],
-    "brand": "Lipsy",
+    "brand": "Example brand",
     "colour": "Example colour",
     "department": "Example department",
     "productCategory": "Dresses",
@@ -41,7 +41,7 @@
     "colourwaysCount": 8,
     "language": "en",
     "realm": "next",
-    "itemNumber": "349720",
+    "itemNumber": "k61086",
     "minPrice": 30,
     "maxPrice": 58
   }

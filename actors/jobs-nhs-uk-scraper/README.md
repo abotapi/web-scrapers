@@ -28,12 +28,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobs-nhs-uk-scraper/run-s
 | `keywords` | array | Keywords (optional) |
 | `location` | string | Location (optional) |
 | `distance` | string | Distance (miles) |
+| `distanceMiles` | integer | Distance in miles (alias of Distance) |
 | `payBands` | array | Pay bands (Agenda for Change  Doctor g |
 | `staffGroups` | array | Staff group |
 | `contractTypes` | array | Contract type |
 | `workingPatterns` | array | Working pattern |
 | `payRanges` | array | Pay range (k GBP per year) |
 | `employerName` | string | Employer name (optional) |
+| `employer` | string | Employer (alias of Employer name) |
 | `covidJobsOnly` | boolean | COVID-related roles only |
 | `salaryFrom` | integer | Minimum salary (GBP per year) |
 | `salaryTo` | integer | Maximum salary (GBP per year) |
@@ -41,11 +43,14 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jobs-nhs-uk-scraper/run-s
 | `sortBy` | string | Sort by |
 | `urls` | array | Search URLs (URL mode) |
 | `startUrl` | string | Start URL (alias) |
+| `startUrls` | array | Start URLs (alias of Search URLs) |
 | `maxPages` | integer | Max pages per search |
 | `maxListings` | integer | Max listings (total, default 20, 0  un |
 | `maxItems` | integer | Max items (alias of Max listings) |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `fetchDetails` | boolean | Fetch detail pages (richer data) |
+| `enrichDetails` | boolean | Enrich details (alias of Fetch detail  |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -66,22 +71,22 @@ Full details on the [scraper page](https://apify.com/abotapi/jobs-nhs-uk-scraper
 | `id` | string |
 | `url` | string |
 | `title` | string |
-| `referenceNumber` | string |
+| `referenceNumber` | null |
 | `employer` | string |
 | `employerWebsite` | string |
-| `employerLogoDataUri` | string |
+| `employerLogoDataUri` | null |
 | `location` | string |
 | `postcode` | string |
 | `addressLine1` | string |
-| `addressLine2` | string |
+| `addressLine2` | null |
 | `addressTown` | string |
-| `addressCounty` | string |
+| `addressCounty` | null |
 | `addressLines` | list |
 | `salary` | string |
 | `salaryQualifier` | null |
-| `salaryMin` | integer |
-| `salaryMax` | integer |
-| `salaryPeriod` | string |
+| `salaryMin` | null |
+| `salaryMax` | null |
+| `salaryPeriod` | null |
 | `payScheme` | string |
 | `grade` | null |
 | `contractType` | string |
@@ -94,7 +99,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jobs-nhs-uk-scraper
 | `interviewDate` | null |
 | `applyUrl` | string |
 | `contactName` | string |
-| `contactJobTitle` | string |
+| `contactJobTitle` | null |
 | `contactEmail` | string |
 | `contactPhone` | null |
 | `contactDetails` | object |

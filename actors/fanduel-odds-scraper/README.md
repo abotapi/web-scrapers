@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fanduel-odds-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "popular", "sports": ["American Football", "Basketball"], "region": "NJ", "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"}}'
+  -d '{"mode": "popular", "sports": ["American Football", "Basketball"], "region": "NJ", "sortOrder": "asc", "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"}}'
 ```
 
 ## Inputs
@@ -26,12 +26,22 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fanduel-odds-scraper/run-
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `sports` | array | Sports (sports mode) |
-| `urls` | array | Links (links mode) |
+| `urls` | array | Links (urls mode) |
 | `region` | string | Sportsbook region |
 | `liveOnly` | boolean | Live games only |
+| `includeFutures` | boolean | Include futures markets |
+| `sortBy` | string | Sort by |
+| `sortOrder` | string | Sort order |
 | `fetchSgpMarkets` | boolean | Same Game Parlay markets per event |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip records already returned |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 

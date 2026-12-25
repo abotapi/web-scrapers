@@ -41,7 +41,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~drom-auto-listings-scrape
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per search |
 | `fetchDetails` | boolean | Fetch detail pages |
+| `maxItemsPerUrl` | integer | Max items per URL |
+| `ignoreUrlFailures` | boolean | Ignore URL failures |
+| `includeRawData` | boolean | Include raw data |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -73,26 +83,26 @@ Full details on the [scraper page](https://apify.com/abotapi/drom-auto-listings-
 | `images` | object |
 | `frameType` | integer |
 | `showPlaceholder` | boolean |
-| `dealType` | integer |
+| `dealType` | null |
 | `sold` | boolean |
 | `marks` | list |
 | `info` | null |
-| `dealerName` | null |
+| `dealerName` | string |
 | `hasDealerName` | boolean |
 | `subtitle` | string |
 | `attributes` | list |
+| `promotionStatus` | integer |
 | `date` | string |
 | `location` | string |
 | `carState` | list |
 | `region` | string |
 | `category` | string |
-| `engineVolume` | integer |
+| `engineVolume` | float |
 | `powerHp` | integer |
 | `photos` | list |
 | `photoCount` | integer |
 | `imageUrl` | string |
 | `recordType` | string |
-| `mode` | string |
 
 ---
 

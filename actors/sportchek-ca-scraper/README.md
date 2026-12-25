@@ -74,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/sportchek-ca-scrape
 | `wasPrice` | float |
 | `priceMax` | float |
 | `isOnSale` | boolean |
-| `discountPercent` | float |
+| `discountPercent` | integer |
 | `currency` | string |
 | `shortDescription` | string |
 | `longDescription` | string |

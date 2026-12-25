@@ -2,7 +2,7 @@
   {
     "kind": "event",
     "recordId": "Example record id",
-    "eventId": "18374525",
+    "eventId": "51041662",
     "name": "Example name",
     "slug": "Example slug",
     "sportId": "9",
@@ -15,11 +15,11 @@
     "status": "NOT_STARTED",
     "isLive": false,
     "homeTeam": "Example home team",
-    "homeTeamId": "92061",
-    "homeTeamAbbr": "CHA",
+    "homeTeamId": "89485",
+    "homeTeamAbbr": "WAS",
     "awayTeam": "Example away team",
-    "awayTeamId": "99693",
-    "awayTeamAbbr": "NY",
+    "awayTeamId": "57888",
+    "awayTeamAbbr": "TOR",
     "marketGroup": "game-lines",
     "marketGroupLabel": "Example market group label",
     "subcategoryId": "5044",
@@ -38,17 +38,17 @@
         "isPrimaryMarket": true,
         "selections": [
           {
-            "selectionId": "9ml36580615_5",
+            "selectionId": "6ml31865644_9",
             "label": "Example label",
             "points": null,
             "outcomeType": "Away",
-            "oddsAmerican": "-218",
-            "oddsDecimal": "2.34",
-            "oddsFractional": "9/7",
+            "oddsAmerican": "-975",
+            "oddsDecimal": "2.08",
+            "oddsFractional": "149/616",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 1.63,
+            "trueOdds": 2.09,
             "participantIds": [
-              "05188"
+              "69767"
             ],
             "participantNames": [
               "Example participant names"
@@ -59,17 +59,17 @@
             ]
           },
           {
-            "selectionId": "8ml66934121_3",
+            "selectionId": "6ml10856182_5",
             "label": "Example label",
             "points": null,
             "outcomeType": "Home",
-            "oddsAmerican": "+738",
-            "oddsDecimal": "7.26",
-            "oddsFractional": "166/191",
+            "oddsAmerican": "-359",
+            "oddsDecimal": "6.46",
+            "oddsFractional": "120/767",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 2.21,
+            "trueOdds": 1.63,
             "participantIds": [
-              "20964"
+              "76271"
             ],
             "participantNames": [
               "Example participant names"
@@ -94,17 +94,17 @@
         "isPrimaryMarket": true,
         "selections": [
           {
-            "selectionId": "8hc62475950n363_2",
+            "selectionId": "6hc13741492p319_7",
             "label": "Example label",
-            "points": -3.51,
+            "points": 1.17,
             "outcomeType": "Away",
-            "oddsAmerican": "-569",
-            "oddsDecimal": "7.89",
-            "oddsFractional": "49/01",
+            "oddsAmerican": "-731",
+            "oddsDecimal": "5.60",
+            "oddsFractional": "075/230",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 1.69,
+            "trueOdds": 1.66,
             "participantIds": [
-              "86919"
+              "44273"
             ],
             "participantNames": [
               "Example participant names"
@@ -115,17 +115,17 @@
             ]
           },
           {
-            "selectionId": "0hc75929433p088_7",
+            "selectionId": "1hc40376789n088_5",
             "label": "Example label",
-            "points": 5.67,
+            "points": -1.89,
             "outcomeType": "Home",
-            "oddsAmerican": "-738",
-            "oddsDecimal": "5.80",
-            "oddsFractional": "90/01",
+            "oddsAmerican": "-079",
+            "oddsDecimal": "6.50",
+            "oddsFractional": "655/235",
             "impliedProbability": "Example implied probability",
-            "trueOdds": 1.51,
+            "trueOdds": 1.55,
             "participantIds": [
-              "66528"
+              "39165"
             ],
             "participantNames": [
               "Example participant names"
@@ -139,13 +139,13 @@
       }
     ],
     "capturedAt": "2026-01-15T10:00:00Z",
-    "homeMoneylineAmerican": "+744",
-    "awayMoneylineAmerican": "-472",
-    "spreadLine": -5.22,
-    "spreadHomeAmerican": "-751",
-    "spreadAwayAmerican": "-457",
-    "totalLine": 170.15,
-    "overAmerican": "-602",
-    "underAmerican": "-110"
+    "homeMoneylineAmerican": "-137",
+    "awayMoneylineAmerican": "-616",
+    "spreadLine": 1.74,
+    "spreadHomeAmerican": "-947",
+    "spreadAwayAmerican": "-322",
+    "totalLine": 181.63,
+    "overAmerican": "-330",
+    "underAmerican": "-806"
   }
 ]

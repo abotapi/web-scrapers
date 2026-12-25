@@ -1,19 +1,19 @@
 [
   {
-    "id": "234648",
+    "id": "087856",
     "name": "Example name",
     "slug": "Example slug",
     "url": "https://www.crazygames.com/example/64174",
-    "rating": 9.74,
+    "rating": 2,
     "upvotes": 71010,
-    "downvotes": 58428,
+    "downvotes": 4428,
     "ratingCount": 87172,
     "totalLikes": 53995,
-    "totalPlays": 6069430,
-    "developer": "myke62",
-    "developerId": "fevhkuuhslqfciquefhewrtziuw5",
-    "category": "Simulation",
-    "categorySlug": "sim",
+    "totalPlays": 669430,
+    "developer": "Example developer",
+    "developerId": "rplbq3gwnls0yng36r9mp3ikqh41",
+    "category": "Adventure",
+    "categorySlug": "adventure",
     "tags": [
       {
         "name": "Example name",
@@ -29,35 +29,26 @@
     "hierarchy": [
       {
         "name": "Example name",
-        "slug": "sim",
+        "slug": "adventure",
         "isCategory": true
       },
       {
         "name": "Example name",
-        "slug": "airplane",
-        "isCategory": false
+        "slug": "driving",
+        "isCategory": true
       }
     ],
-    "collection": "airplane",
+    "collection": "car",
     "descriptionFirst": "Example description first: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionRest": "Example description rest: mock text standing in for the real value. Same field and type, made-up content.",
     "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
     "controls": "Example controls: mock text standing in for the real value. Same field and type, made-up content.",
-    "faq": [
-      {
-        "question": "Example question: mock text standing in for the real value. Same field and type, made-up content.",
-        "answer": "Example answer: mock text standing in for the real value. Same field and type, made-up content."
-      },
-      {
-        "question": "Example question: mock text standing in for the real value. Same field and type, made-up content.",
-        "answer": "Example answer: mock text standing in for the real value. Same field and type, made-up content."
-      }
-    ],
+    "faq": [],
     "addedOn": "2026-01-15",
     "basicLaunchOn": "2026-01-15",
     "releaseYear": 5364,
     "lastFileUpdatedOn": "2026-01-15",
-    "lastSignificantUpdatedOn": null,
+    "lastSignificantUpdatedOn": "2026-01-15",
     "loaderType": "id13278647",
     "loaderTypeLabel": "Example loader type label",
     "technology": "unity",
@@ -67,6 +58,7 @@
     "isOriginal": true,
     "hasIap": false,
     "gameThumbLabels": [
+      "updated",
       "originals"
     ],
     "mobileFriendly": true,

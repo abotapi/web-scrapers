@@ -1,15 +1,15 @@
 [
   {
-    "id": "0864998229",
+    "id": "4286786627",
     "slug": "id99746436",
     "url": "https://www.depop.com/example/42284",
-    "status": "S",
+    "status": "STATUS_ONSALE",
     "isOnSale": true,
-    "brandId": "947",
+    "brandId": "115",
     "brandName": "Example brand name",
     "countryCode": "US",
     "hasVideo": false,
-    "likeCount": 0,
+    "likeCount": 58,
     "isLiked": false,
     "pictures": [
       "https://media-photos.depop.com/example/86176.jpg",
@@ -22,90 +22,38 @@
         "id": 2,
         "name": "Example name",
         "quantity": 9,
-        "status": null
-      }
-    ],
-    "variantSetId": 43,
-    "variants": [],
-    "sku": null,
-    "isBoosted": null,
-    "boostedAt": null,
-    "isSold": null,
-    "price": 32.99,
-    "totalPrice": 36.59,
-    "buyerFee": 2.49,
-    "tax": 0,
-    "taxType": "Example tax type",
-    "shippingCost": 2.29,
-    "shippingBoundary": "NATIONAL",
-    "shippingId": "MANUAL",
-    "nationalShippingCost": 1.91,
-    "nationalShippingType": "DepopShipping",
-    "priceType": "Product",
-    "currency": "USD",
-    "isReduced": false,
-    "discountPercentage": null,
-    "originalPriceBeforeDiscount": null,
-    "hasBuyerFee": true,
-    "hasTax": false,
-    "hasShippingPrice": false,
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
-  },
-  {
-    "id": "0503931346",
-    "slug": "id50609007",
-    "url": "https://www.depop.com/example/96081",
-    "status": "STATUS_ONSALE",
-    "isOnSale": true,
-    "brandId": "017",
-    "brandName": "Example brand name",
-    "countryCode": "AU",
-    "hasVideo": false,
-    "likeCount": 0,
-    "isLiked": false,
-    "pictures": [
-      "https://media-photos.depop.com/example/47873.jpg",
-      "https://media-photos.depop.com/example/86352.jpg"
-    ],
-    "mainPicture": "https://media-photos.depop.com/example/44883.jpg",
-    "pictureCount": 9,
-    "sizes": [
-      {
-        "id": 31,
-        "name": "Example name",
-        "quantity": 2,
         "status": "STATUS_ONSALE"
       }
     ],
-    "variantSetId": 406,
+    "variantSetId": 43,
     "variants": [
       {
-        "variantId": 28,
-        "quantity": 2
+        "variantId": 4,
+        "quantity": 9
       }
     ],
     "sku": null,
     "isBoosted": false,
-    "boostedAt": null,
+    "boostedAt": "2026-01-15T10:00:00Z",
     "isSold": null,
-    "price": 40,
-    "totalPrice": 7.95,
-    "buyerFee": 1.25,
+    "price": 80,
+    "totalPrice": 62,
+    "buyerFee": 0,
     "tax": 0,
     "taxType": "Example tax type",
-    "shippingCost": 10.1,
-    "shippingBoundary": "INTERNATIONAL",
-    "shippingId": "AUS_POST",
+    "shippingCost": 4.59,
+    "shippingBoundary": "NATIONAL",
+    "shippingId": "USPS",
     "nationalShippingCost": null,
     "nationalShippingType": null,
     "priceType": null,
-    "currency": "AUD",
+    "currency": "USD",
     "isReduced": false,
     "discountPercentage": null,
     "originalPriceBeforeDiscount": null,
-    "hasBuyerFee": true,
+    "hasBuyerFee": false,
     "hasTax": false,
     "hasShippingPrice": false,
-    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content."
+    "description": "Example description"
   }
 ]

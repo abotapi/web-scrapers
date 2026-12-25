@@ -1,6 +1,9 @@
 [
   {
     "malId": 33908,
+    "mal_id": 56665,
+    "title_english": "Example title_english",
+    "title_japanese": "Example title_japanese",
     "rank": 68,
     "titleSynonyms": [
       "Example title synonyms"
@@ -52,9 +55,6 @@
     "studios": [
       "Example studios"
     ],
-    "authors": [],
-    "serialization": [],
-    "synopsis": "Example synopsis: mock text standing in for the real value. Same field and type, made-up content.",
-    "imageUrl": "https://cdn.myanimelist.net/example/42854.jpg"
+    "authors": []
   }
 ]

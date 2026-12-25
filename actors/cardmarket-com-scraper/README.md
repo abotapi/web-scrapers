@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cardmarket-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "game": "Pokemon", "searchStrings": ["Blastoise ex"], "minCondition": "any", "language": "any", "sellerCountry": "any", "maxResults": 10, "maxItems": 10, "proxyConfiguration": {"useApifyProxy": true}}'
+  -d '{"mode": "catalog", "game": "Pokemon", "searchStrings": ["Blastoise ex"], "minCondition": "any", "language": "any", "sellerCountry": "any", "maxResults": 10, "maxItems": 10}'
 ```
 
 ## Inputs
@@ -27,6 +27,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cardmarket-com-scraper/ru
 | `mode` | string | Mode |
 | `game` | string | Game |
 | `searchStrings` | array | Search strings |
+| `catalogFallback` | boolean | Use daily prices if Full keyword searc |
 | `urls` | array | Cardmarket links |
 | `productUrl` | string | Product URL (alias) |
 | `productUrls` | array | Product URLs (alias) |
@@ -42,6 +43,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~cardmarket-com-scraper/ru
 | `fetchSellerFeedback` | boolean | Fetch seller feedback |
 | `maxFeedback` | integer | Max feedback entries per seller |
 | `maxItems` | integer | Max items |
+| `advancedSearchBackupLimit` | integer | Magic Advanced Search  backup operatio |
 | `proxyConfiguration` | object | Proxy configuration |
 
 `*` required
@@ -55,30 +57,28 @@ Full details on the [scraper page](https://apify.com/abotapi/cardmarket-com-scra
 | Field | Type |
 | --- | --- |
 | `id` | string |
-| `kind` | string |
-| `title` | string |
+| `productId` | string |
 | `game` | string |
-| `expansion` | null |
-| `rarity` | null |
-| `fromPrice` | float |
-| `imageUrl` | string |
-| `url` | string |
+| `title` | string |
+| `kind` | string |
+| `category` | string |
+| `expansionId` | integer |
+| `catalogUpdatedAt` | string |
 | `sourceType` | string |
-| `sourceTitle` | string |
 | `sourceUrl` | string |
+| `detailFetched` | boolean |
+| `priceGuideUpdatedAt` | string |
 | `scrapedAt` | string |
 | `position` | integer |
-| `detailFetched` | boolean |
-| `offers` | list |
-| `productId` | string |
-| `availableCount` | integer |
+| `priceGuideAvailable` | boolean |
+| `fromPrice` | integer |
 | `priceTrend` | float |
+| `averagePrice` | null |
+| `avg1` | integer |
+| `avg7` | integer |
 | `avg30` | float |
-| `avg7` | float |
-| `avg1` | float |
-| `chart30d` | list |
-| `chart14d` | list |
-| `offersCount` | integer |
+| `holoPriceTrend` | float |
+| `holoFromPrice` | null |
 | `cardName` | string |
 | `setName` | null |
 | `currency` | string |

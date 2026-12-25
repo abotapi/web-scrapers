@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~elpalaciodehierro-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["camisa"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "MX"}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["camisa"], "sortBy": "relevance", "maxReviewsPerProduct": 10, "maxPages": 1, "maxItems": 10, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "MX"}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -36,7 +36,10 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~elpalaciodehierro-scraper
 | `inStockOnly` | boolean | Only products in stock |
 | `urls` | array | Links to read |
 | `fetchDetails` | boolean | Product details (model, order limits,  |
+| `fetchReviews` | boolean | Review texts |
+| `maxReviewsPerProduct` | integer | Max reviews per product |
 | `maxPages` | integer | Max pages (does not cap on its own) |
+| `startPage` | integer | Start page |
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword, department or l |
 | `proxy` | object | Proxy configuration |

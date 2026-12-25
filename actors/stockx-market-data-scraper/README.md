@@ -1,6 +1,6 @@
 # StockX Scraper
 
-Scrape StockX market data by keyword, category or URL. Every row carries lowest ask, highest bid, last sale, bid ask spread, ask counts, 72 hour and 90 day sales volume, 12 month average price, volatility and premium over retail. Pick a size and every row becomes that size's own order book.
+Track StockX sneakers and collectibles by keyword, category or product URL. Compare lowest asks, highest bids and last sales by size where available. Use sales history mode to export individual transactions with sale dates and prices.
 
 **[Open StockX Scraper on Apify](https://apify.com/abotapi/stockx-market-data-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

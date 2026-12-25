@@ -1,59 +1,50 @@
 [
   {
-    "id": "lgat8b6rbhtgf0u0pgl8",
+    "recordType": "listing",
+    "recordId": "Example record id",
+    "listingId": "93486146",
+    "url": "https://www.hemnet.se/example/66643",
     "title": "Example title",
-    "price": "Example price",
-    "price_numeric": 2372083,
-    "currency": "GBP",
-    "bedrooms": 2,
-    "bathrooms": 5,
-    "price_per_sqft": "Example price_per_sqft",
-    "tags": [
-      "Undo"
+    "streetAddress": "Example street address",
+    "packageType": "MAX",
+    "projectId": "Example project id",
+    "location": "Example location",
+    "housingForm": "Example housing form",
+    "price": 125360,
+    "priceFormatted": "Example price formatted",
+    "pricePerSqm": 17337,
+    "rooms": "Example rooms",
+    "livingArea": 79,
+    "livingAreaText": "Example living area text",
+    "fee": "Example fee",
+    "publishedAt": "2026-01-15T10:00:00Z",
+    "labels": [
+      "Example labels: mock text standing in for the real value. Same field and type, made-up content.",
+      "Example labels: mock text standing in for the real value. Same field and type, made-up content."
     ],
-    "images": [
-      "https://jitty-cdn.com/example/21091.jpg",
-      "https://jitty-cdn.com/example/33715.jpg"
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "isHemnetBusiness": true,
+    "brokerName": "Example broker name",
+    "brokerAgencyName": "Example broker agency name",
+    "brokerAvatarUrl": "https://bilder.hemnet.se/example/13366.jpg",
+    "brokerAgencyLogoUrl": "https://bilder.hemnet.se/example/11411.jpg",
+    "imageUrl": "https://bilder.hemnet.se/example/52816.jpg",
+    "imageUrls": [
+      "https://bilder.hemnet.se/example/4591.jpg",
+      "https://bilder.hemnet.se/example/85584.jpg"
     ],
-    "image_count": 89,
-    "url": "https://jitty.com/example/66643",
-    "address": "Example address",
-    "latitude": 45.37,
-    "longitude": -0.2,
-    "location_source": "detail_page",
-    "area_sqft": 6828,
-    "features": [
-      "Example features",
-      "Example features"
-    ]
-  },
-  {
-    "id": "4ftxavlslrbumjtwqdlc",
-    "title": "Example title",
-    "price": "Example price",
-    "price_numeric": 9584164,
-    "currency": "GBP",
-    "bedrooms": 6,
-    "bathrooms": 8,
-    "property_type": "Flat",
-    "price_per_sqft": "Example price_per_sqft",
-    "tags": [
-      "Undo"
-    ],
-    "images": [
-      "https://jitty-cdn.com/example/19213.jpg",
-      "https://jitty-cdn.com/example/29077.jpg"
-    ],
-    "image_count": 22,
-    "url": "https://jitty.com/example/61158",
-    "address": "Example address",
-    "latitude": 53.59,
-    "longitude": -0.19,
-    "location_source": "detail_page",
-    "area_sqft": 2683,
-    "features": [
-      "Example features",
-      "Example features"
-    ]
+    "detailFetched": true,
+    "latitude": 52.1,
+    "longitude": 17.63,
+    "postCode": "64885",
+    "roomsCount": 6,
+    "livingAreaFormatted": "Example living area formatted",
+    "tenure": "Example tenure",
+    "feeAmount": 5021,
+    "runningCosts": "Example running costs",
+    "constructionYear": "4255",
+    "energyClass": "Example energy class",
+    "brf": "Example brf",
+    "daysOnHemnet": 0
   }
 ]

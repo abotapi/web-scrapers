@@ -1,0 +1,49 @@
+[
+  {
+    "productId": "9778862",
+    "sku": "3824947",
+    "ean": "1828043530797",
+    "name": "Example name",
+    "brand": "MIDEA",
+    "url": "https://www.sears.com.mx/example/54243",
+    "price": 18667,
+    "listPrice": 75133,
+    "discountPercent": 63,
+    "currency": "MXN",
+    "inStock": true,
+    "stockQuantity": 875,
+    "isActive": true,
+    "freeShipping": true,
+    "storePickup": false,
+    "storeOnly": false,
+    "fulfilledBySears": false,
+    "sellerId": "9636",
+    "sellerName": "Example seller name",
+    "sellerRating": 4,
+    "rating": null,
+    "reviewCount": 0,
+    "category": "Example category",
+    "categories": [
+      "Example categories",
+      "Example categories"
+    ],
+    "categoryPath": "Example category path: mock text standing in for the real value. Same field and type, made-up content.",
+    "categoryIds": [
+      "4292",
+      "89484"
+    ],
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "attributes": {},
+    "imageUrl": "https://resources.sears.com.mx/example/8247.jpg",
+    "images": [
+      "https://resources.sears.com.mx/example/25370.jpg"
+    ],
+    "listedAt": "2026-01-15",
+    "position": 4,
+    "page": 1,
+    "query": "refrigerador",
+    "sourceUrl": "https://www.sears.com.mx/example/39007",
+    "scrapedAt": "2026-01-15T10:00:00Z",
+    "detail": null
+  }
+]

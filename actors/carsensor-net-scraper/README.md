@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~carsensor-net-scraper/run
 | `maxPages` | integer | Max pages per source |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip cars delivered by earlier runs |
 | `changeScope` | string | What counts as a change (recurring upd |
 | `compactUpdates` | boolean | Short rows for updated cars (recurring |
 | `expireAfterMissedScans` | integer | Missed scans before a car is marked go |
@@ -70,7 +71,7 @@ Full details on the [scraper page](https://apify.com/abotapi/carsensor-net-scrap
 | `catchCopy` | string |
 | `bodyType` | string |
 | `color` | string |
-| `totalPriceManYen` | float |
+| `totalPriceManYen` | integer |
 | `basePriceManYen` | float |
 | `totalPriceJpy` | integer |
 | `basePriceJpy` | integer |

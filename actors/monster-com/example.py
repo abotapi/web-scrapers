@@ -21,6 +21,7 @@ run = client.actor("abotapi/monster-com").call(
         "country": "US",
         "employmentType": "all",
         "sortBy": "relevance",
+        "descriptionFormat": "all",
         "maxItems": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]},

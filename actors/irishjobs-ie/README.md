@@ -38,12 +38,17 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~irishjobs-ie/run-sync-get
 | `daysOld` | integer | Days old (alias) |
 | `urls` | array | Start URLs |
 | `startUrls` | array | Start URLs (alias) |
+| `excludeSponsored` | boolean | Skip sponsored jobs |
+| `remoteOnly` | boolean | Remote jobs only |
+| `includeKeywords` | array | Must mention any of |
+| `excludeKeywords` | array | Must mention none of |
 | `maxPages` | integer | Max pages |
 | `maxListings` | integer | Max jobs |
 | `maxResults` | integer | Max results (alias) |
 | `compact` | boolean | Compact output |
 | `fetchDetails` | boolean | Fetch detail pages |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered by earlier runs |
 | `skipReposts` | boolean | Skip reposts (new jobs only) |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |

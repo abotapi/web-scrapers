@@ -18,6 +18,7 @@ run = client.actor("abotapi/cdon-scraper").call(
         "sortBy": "relevance",
         "maxPages": 1,
         "maxItems": 10,
+        "maxResults": 10,
         "maxReviews": 10,
         "proxy": {"useApifyProxy": True},
         "changeScope": "all",

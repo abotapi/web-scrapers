@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~poshmark-scraper/run-sync
 | `fetchDetails` | boolean | Detail enrichment |
 | `maxComments` | integer | Max comments per listing |
 | `maxItems` | integer | Max items |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `proxyConfiguration` | object | Proxy configuration |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
@@ -68,8 +69,8 @@ Full details on the [scraper page](https://apify.com/abotapi/poshmark-scraper?ut
 | `brandPath` | string |
 | `size` | string |
 | `sizeDisplay` | string |
-| `condition` | null |
-| `conditionLabel` | null |
+| `condition` | string |
+| `conditionLabel` | string |
 | `price` | integer |
 | `originalPrice` | integer |
 | `currency` | string |
@@ -96,9 +97,9 @@ Full details on the [scraper page](https://apify.com/abotapi/poshmark-scraper?ut
 | `coverImageUrl` | string |
 | `pictureUrls` | list |
 | `poshPassEligible` | boolean |
-| `soldPrice` | null |
-| `status` | string |
-| `nwt` | null |
+| `hasOffer` | boolean |
+| `hasSellerOffer` | boolean |
+| `priceDropPercent` | null |
 
 ---
 

@@ -78,9 +78,7 @@ Full details on the [scraper page](https://apify.com/abotapi/lazada-scraper?utm_
 | `discountPct` | integer |
 | `isOnSpecial` | boolean |
 | `discountAmount` | float |
-| `promoLabel` | string |
-| `specialsCategory` | string |
-| `ratingScore` | integer |
+| `ratingScore` | float |
 | `reviewCount` | integer |
 | `itemSold` | string |
 | `inStock` | boolean |

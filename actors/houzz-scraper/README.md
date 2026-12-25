@@ -38,6 +38,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~houzz-scraper/run-sync-ge
 | `maxPages` | integer | Max pages per search |
 | `maxListings` | integer | Max pros total |
 | `maxItems` | integer | Max items (alias of Max pros total) |
+| `splitLargeSearches` | boolean | Deep collection (beyond one search's 1 |
 | `fetchDetails` | boolean | Fetch full profile per pro |
 | `proxy` | object | Proxy configuration |
 | `notifyOnlyChanges` | boolean | Alert on changes only |

@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~lowes-com-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "urls", "searchTerms": ["drill"], "urls": [{"url": "https://www.lowes.com/search?searchTerm=drill"}, {"url": "https://www.lowes.com/pd/CRAFTSMAN-20-volt-Max-1-2-in-Keyless-Brushless-Cordless-Drill-1-Batteries-Included-Soft-Bag-Included/5016412045"}], "maxReviews": 10, "maxItems": 10, "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"}, "changeScope": "all"}'
+  -d '{"mode": "urls", "searchTerms": ["drill"], "urls": [{"url": "https://www.lowes.com/search?searchTerm=drill"}, {"url": "https://www.lowes.com/pd/CRAFTSMAN-20-volt-Max-1-2-in-Keyless-Brushless-Cordless-Drill-1-Batteries-Included-Soft-Bag-Included/5016412045"}, {"url": "https://www.lowes.com/pl/christmas-decorations/christmas-trees/4294417432"}], "maxReviews": 10, "maxItems": 10, "proxyConfiguration": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -27,12 +27,15 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~lowes-com-scraper/run-syn
 | `mode` | string | Mode |
 | `searchTerms` | array | Search terms |
 | `urls` | array | Storefront links |
+| `startUrls` | array | Start URLs (alias of Storefront links) |
 | `fetchDetails` | boolean | Fetch product details |
+| `fastMode` | boolean | Fast mode |
 | `fetchReviews` | boolean | Fetch reviews |
 | `maxReviews` | integer | Max reviews per product |
 | `zipCode` | string | ZIP code for pricing |
 | `maxItems` | integer | Max items |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | Changes to watch (incremental mode onl |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `watchStockQuantity` | boolean | Count stock unit changes (incremental  |

@@ -1,17 +1,17 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "16237695",
+    "productId": "47488069",
     "kind": "product",
     "url": "https://www.vestiairecollective.com/example/95149",
-    "slug": "id72019635",
+    "slug": "Example slug",
     "title": "Example title",
     "brand": "Chanel",
     "brandId": 58,
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
-    "currency": "AUD",
-    "price": 9450,
-    "priceCents": 668922,
+    "currency": "JPY",
+    "price": 78761.94,
+    "priceCents": 6068922,
     "wasPrice": null,
     "discountPercent": null,
     "colorName": "Example color name",
@@ -19,33 +19,88 @@
       "Example color names"
     ],
     "colors": [
-      2
+      92
     ],
-    "model": "Example model",
-    "modelId": 5656,
+    "colorIds": [
+      57
+    ],
+    "model": null,
+    "modelId": "8",
     "size": null,
     "sizeStandard": null,
     "likes": 17,
-    "sold": false,
+    "sold": true,
     "stock": false,
     "shouldBeGone": false,
-    "localEligible": true,
+    "localEligible": false,
     "directShippingEligible": false,
     "editorPicks": [],
+    "editorPicksVintage": false,
+    "editorPicksWeLove": false,
+    "editorPicksHot": false,
+    "editorPicksDealEligible": false,
+    "editorPicksExceptionalPieces": false,
     "pictureUrls": [
       "https://images.vestiairecollective.com/example/16877.jpg",
       "https://images.vestiairecollective.com/example/30939.jpg"
     ],
     "imageUrl": "https://images.vestiairecollective.com/example/85092.jpg",
     "imageCount": 55,
-    "sellerId": 2005888,
+    "sellerId": 47005888,
     "sellerName": "Example seller name",
-    "sellerIsOfficialStore": false,
-    "country": "AU",
-    "universeId": 5,
-    "createdAt": "2026-01-15T10:00:00Z",
-    "personalizationType": "Example personalization type",
-    "market": "AU",
-    "condition": "3"
+    "sellerIsOfficialStore": false
+  },
+  {
+    "recordId": "Example record id",
+    "productId": "23528598",
+    "kind": "product",
+    "url": "https://www.vestiairecollective.com/example/13027",
+    "slug": "Example slug",
+    "title": "Example title",
+    "brand": "Chanel",
+    "brandId": 77,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "currency": "JPY",
+    "price": 215048.95,
+    "priceCents": 12179197,
+    "wasPrice": null,
+    "discountPercent": null,
+    "colorName": "Example color name",
+    "colorNames": [
+      "Example color names"
+    ],
+    "colors": [
+      5
+    ],
+    "colorIds": [
+      9
+    ],
+    "model": "Example model",
+    "modelId": 2896,
+    "size": null,
+    "sizeStandard": null,
+    "likes": 22,
+    "sold": true,
+    "stock": false,
+    "shouldBeGone": false,
+    "localEligible": false,
+    "directShippingEligible": false,
+    "editorPicks": [
+      "vintage"
+    ],
+    "editorPicksVintage": true,
+    "editorPicksWeLove": false,
+    "editorPicksHot": false,
+    "editorPicksDealEligible": false,
+    "editorPicksExceptionalPieces": false,
+    "pictureUrls": [
+      "https://images.vestiairecollective.com/example/67472.jpg",
+      "https://images.vestiairecollective.com/example/92796.jpg"
+    ],
+    "imageUrl": "https://images.vestiairecollective.com/example/57328.jpg",
+    "imageCount": 53,
+    "sellerId": 2100038,
+    "sellerName": "Example seller name",
+    "sellerIsOfficialStore": false
   }
 ]

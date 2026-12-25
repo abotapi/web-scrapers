@@ -24,7 +24,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~reddit-scraper/run-sync-g
 
 | Input | Type | What it is |
 | --- | --- | --- |
-| `target` * | string | Subreddit or Username |
+| `target` | string | Subreddit or Username |
 | `isUser` | boolean | Is Username |
 | `limit` | integer | Post Limit |
 | `sort` | string | Sort By |

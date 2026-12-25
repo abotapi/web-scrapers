@@ -1,6 +1,6 @@
 # Zara Scraper
 
-Scrape Zara (zara.com) products: current price plus strike-through Rebajas (sale) discount, full colour variant matrix with per-colour availability, and (with full detail) fabric composition and a per-size availability/price matrix. Browse by category or Rebajas, or paste links.
+Track Zara prices, sale discounts (Rebajas) and colour variants by category or product URL. Filter by size and check stock by colour. Enable product details for fabric composition and size availability where listed.
 
 **[Open Zara Scraper on Apify](https://apify.com/abotapi/zara-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

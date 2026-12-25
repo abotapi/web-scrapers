@@ -43,20 +43,16 @@
     "response_time_sec": 2114,
     "offer_lesson_first_is_free": true,
     "offer_lesson_first_lesson_duration": "Example offer_lesson_first_lesson_duration",
-    "stat_count_recommendations": 78,
+    "stat_count_recommendations": null,
     "status": "Ambassador",
-    "price_5H": 665,
-    "price_10H": 5,
-    "price_webcam": 361,
+    "price_5H": null,
+    "price_10H": null,
+    "price_webcam": null,
     "price_with_travel": null,
     "offers": [
       {
         "type": "hourly",
         "price": 307
-      },
-      {
-        "type": "id26404181",
-        "price": 707
       }
     ]
   }

@@ -20,7 +20,7 @@
       }
     ],
     "url": "https://shop.mango.com/example/60151",
-    "defaultColorId": "91",
+    "defaultColorId": "36",
     "colors": [
       {
         "id": "48",
@@ -110,12 +110,12 @@
     "image": "https://media.mango.com/example/2553.jpg",
     "site": "mango",
     "isSale": false,
-    "color": "Granate",
+    "color": "Chocolate",
     "rating": null,
     "ratingCount": 0,
     "sizes": [
-      "XS",
-      "S"
+      "XXS",
+      "XS"
     ],
     "galleryImages": [
       "https://media.mango.com/example/52937.jpg",
@@ -123,7 +123,7 @@
     ],
     "details": {
       "productId": "85937958",
-      "colorId": "34",
+      "colorId": "54",
       "discountPercent": null,
       "gender": "Women",
       "subcategory": "Example subcategory"

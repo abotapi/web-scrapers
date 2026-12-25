@@ -14,7 +14,7 @@ run = client.actor("abotapi/lowes-com-scraper").call(
     run_input={
         "mode": "urls",
         "searchTerms": ["drill"],
-        "urls": [{"url": "https://www.lowes.com/search?searchTerm=drill"}, {"url": "https://www.lowes.com/pd/CRAFTSMAN-20-volt-Max-1-2-in-Keyless-Brushless-Cordless-Drill-1-Batteries-Included-Soft-Bag-Included/5016412045"}],
+        "urls": [{"url": "https://www.lowes.com/search?searchTerm=drill"}, {"url": "https://www.lowes.com/pd/CRAFTSMAN-20-volt-Max-1-2-in-Keyless-Brushless-Cordless-Drill-1-Batteries-Included-Soft-Bag-Included/5016412045"}, {"url": "https://www.lowes.com/pl/christmas-decorations/christmas-trees/4294417432"}],
         "maxReviews": 10,
         "maxItems": 10,
         "proxyConfiguration": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"},

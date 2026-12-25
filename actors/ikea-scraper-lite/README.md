@@ -58,6 +58,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~ikea-scraper-lite/run-syn
 | `discordWebhookUrl` | string | Discord channel webhook |
 | `telegramBotToken` | string | Telegram bot token |
 | `telegramChatId` | string | Telegram chat ID |
+| `keyword` | string | Keyword (alias of Search terms) |
+| `local_code` | string | Locale code (alias of Market) |
+| `sortOrder` | string | Sort order (alias of Sort by) |
 
 `*` required
 

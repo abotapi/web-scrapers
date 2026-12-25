@@ -15,6 +15,7 @@ run = client.actor("abotapi/jbhifi-com-au-product-scraper").call(
         "mode": "search",
         "query": "iphone",
         "sortBy": "relevance",
+        "limit": 10,
         "maxReviews": 10,
         "maxItems": 10,
         "maxPages": 1,

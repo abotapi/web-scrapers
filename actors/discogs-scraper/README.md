@@ -1,6 +1,6 @@
 # Discogs Scraper
 
-Scrape the Discogs catalogue by keyword, filter or link: releases, masters, artists and labels with tracklists, credits, matrix numbers, images and videos. Cross-pressing price statistics: lowest, median, highest and average asking price across an album's pressings, plus want/have demand.
+Discogs scraper for vinyl, CD and cassette releases, masters, artists and labels by keyword, filter or link. Tracklists, credits, catalog numbers, barcodes, copies for sale, want/have counts, plus lowest, median and highest price across every pressing. No account or token.
 
 **[Open Discogs Scraper on Apify](https://apify.com/abotapi/discogs-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 
@@ -48,6 +48,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~discogs-scraper/run-sync-
 | `currency` | string | Price currency |
 | `proxyConfiguration` | object | Proxy configuration |
 | `discogsToken` | string | Discogs personal access token (unused) |
+| `excludeAlreadyDelivered` | boolean | Skip records delivered by earlier runs |
 | `query` | array | Alias of searchQueries |
 | `type` | string | Alias of searchType (release, master,  |
 | `maxResults` | integer | Alias of maxItems (no minimum of 20) |

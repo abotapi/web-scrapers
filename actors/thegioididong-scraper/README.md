@@ -39,6 +39,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~thegioididong-scraper/run
 | `maxItems` | integer | Max products |
 | `maxPages` | integer | Max listing pages |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -75,6 +76,10 @@ Full details on the [scraper page](https://apify.com/abotapi/thegioididong-scrap
 | `discountPercent` | null |
 | `savings` | null |
 | `isOnSpecial` | boolean |
+| `soldText` | string |
+| `soldCount` | integer |
+| `keySellingPoints` | list |
+| `promoEndsAt` | string |
 | `searchQuery` | string |
 | `searchMode` | string |
 | `source` | string |
@@ -85,6 +90,7 @@ Full details on the [scraper page](https://apify.com/abotapi/thegioididong-scrap
 | `ratingBreakdown` | object |
 | `specifications` | object |
 | `variants` | list |
+| `warranty` | string |
 | `sku` | string |
 | `categoryPath` | list |
 | `productId` | string |

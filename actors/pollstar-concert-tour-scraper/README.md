@@ -38,6 +38,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~pollstar-concert-tour-scr
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per scope |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip events delivered by earlier runs |
 
 `*` required
 
@@ -64,7 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pollstar-concert-to
 | `venueName` | string |
 | `venueUrl` | string |
 | `venueTypes` | list |
-| `venueMarket` | string |
+| `venueMarket` | null |
 | `venueStreet` | string |
 | `venueCity` | string |
 | `venueState` | string |
@@ -73,7 +74,7 @@ Full details on the [scraper page](https://apify.com/abotapi/pollstar-concert-to
 | `venueCountry` | string |
 | `venueLatitude` | float |
 | `venueLongitude` | float |
-| `venuePhone` | string |
+| `venuePhone` | null |
 | `venueEmail` | null |
 | `venueWebsite` | string |
 | `headlineArtist` | string |

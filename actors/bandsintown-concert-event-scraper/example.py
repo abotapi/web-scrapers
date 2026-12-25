@@ -13,7 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/bandsintown-concert-event-scraper").call(
     run_input={
         "mode": "search",
-        "artistNames": ["Ed Sheeran"],
+        "artistNames": ["Billy Strings"],
         "dateRange": "upcoming",
         "maxItems": 10,
         "maxPages": 1,

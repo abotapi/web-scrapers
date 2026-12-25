@@ -77,8 +77,8 @@ Full details on the [scraper page](https://apify.com/abotapi/rent-com-scraper?ut
 | `bathsMin` | integer |
 | `bathsMax` | integer |
 | `bathsLabel` | string |
-| `sqftMin` | null |
-| `sqftMax` | null |
+| `sqftMin` | integer |
+| `sqftMax` | integer |
 | `priceMin` | integer |
 | `priceMax` | integer |
 | `priceLabel` | string |

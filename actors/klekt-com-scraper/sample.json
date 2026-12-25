@@ -1,15 +1,15 @@
 [
   {
     "recordId": "Example record id",
-    "productId": "gqla57479951904",
+    "productId": "grwy84819709777",
     "url": "https://www.ssfshop.com/example/99354",
     "title": "Example title",
-    "brand": "ALVINCLO",
+    "brand": "NUVERE",
     "brandName": "Example brand name",
-    "brandId": "AV3",
-    "designGroupNo": "qlapan5746",
-    "price": 88959,
-    "wasPrice": 46082,
+    "brandId": "N3V",
+    "designGroupNo": "rwynvb97pd43h",
+    "price": 538959,
+    "wasPrice": 586082,
     "discountPercent": 66,
     "currency": "KRW",
     "rating": null,
@@ -25,30 +25,27 @@
     "color": null,
     "colors": [],
     "sizes": [
-      "Example sizes",
-      "Example sizes"
+      "FREE"
     ],
     "sizesUnavailable": [],
     "options": [
       {
-        "size": "Example size",
+        "size": "FREE",
         "status": "SALE_PROGRS",
-        "itemNo": "it823320362369652",
-        "lowStockCount": null
-      },
-      {
-        "size": "Example size",
-        "status": "SALE_PROGRS",
-        "itemNo": "it012968278322121",
+        "itemNo": "it084684023691684",
         "lowStockCount": null
       }
     ],
     "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
     "descriptionImages": [
-      "https://alvinclo.speedgabia.com/example/92551.jpg",
-      "https://bakken.speedgabia.com/example/46857.jpg"
+      "https://nuvere.cafe24.com/example/92551.jpg",
+      "https://nuvere.cafe24.com/example/46857.jpg"
     ],
     "membersOnly": false,
+    "material": "Example material",
+    "categoryPath": "Example category path",
+    "styleCode": "rwynvb73pd48h",
+    "releaseDate": "2026-01-15",
     "soldOut": false,
     "reviewsAverage": null,
     "reviewsCount": null,
@@ -57,7 +54,6 @@
     "sourceLabel": "https://www.ssfshop.com/example/64616",
     "position": 7,
     "listName": "https://www.ssfshop.com/example/59",
-    "detailFetched": true,
-    "scrapedAt": "2026-01-15T10:00:00Z"
+    "detailFetched": true
   }
 ]

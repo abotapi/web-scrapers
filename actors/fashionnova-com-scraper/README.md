@@ -27,17 +27,26 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fashionnova-com-scraper/r
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search terms |
 | `collections` | array | Collections to browse (handles) |
-| `urls` | array | Fashion Nova URLs |
+| `keyword` | string | Keyword (alias of search terms) |
+| `color` | string | Color family |
+| `price_range` | string | Price range (free text) |
 | `sortBy` | string | Sort results by |
+| `sort_by` | string | Sort (label form) |
 | `minPrice` | number | Minimum price |
 | `maxPrice` | number | Maximum price |
 | `onSaleOnly` | boolean | Only sale items |
 | `availableOnly` | boolean | Only in-stock items |
+| `urls` | array | Fashion Nova URLs |
+| `page` | integer | Start page |
+| `ignore_url_failures` | boolean | Ignore URL failures |
 | `fetchDetails` | boolean | Fetch customer reviews |
 | `maxReviews` | integer | Max reviews per product |
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per source |
+| `max_items_per_url` | integer | Max items per link or search |
+| `include_raw_data` | boolean | Include raw product data |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |
@@ -56,6 +65,7 @@ Full details on the [scraper page](https://apify.com/abotapi/fashionnova-com-scr
 | Field | Type |
 | --- | --- |
 | `productId` | string |
+| `gid` | string |
 | `handle` | string |
 | `baseHandle` | string |
 | `url` | string |
@@ -91,10 +101,9 @@ Full details on the [scraper page](https://apify.com/abotapi/fashionnova-com-scr
 | `publishedAt` | string |
 | `updatedAt` | string |
 | `source` | string |
-| `searchQuery` | string |
-| `reviewCount` | integer |
-| `reviewsRating` | float |
-| `reviewsFit` | string |
+| `vendor` | string |
+| `product_type` | string |
+| `description_html` | string |
 
 ---
 

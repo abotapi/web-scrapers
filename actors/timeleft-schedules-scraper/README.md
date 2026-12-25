@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~timeleft-schedules-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"cities": ["Paris", "New York", "London"], "eventTypes": ["dinner", "drinks"], "maxItems": 10, "accountKey": "default", "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"]}}'
+  -d '{"cities": ["Paris", "New York", "London"], "eventTypes": ["dinner", "drinks"], "maxItems": 10, "accountKey": "default", "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -30,6 +30,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~timeleft-schedules-scrape
 | `fetchHeadcounts` | boolean | Fetch booking headcounts |
 | `accountKey` | string | Account key |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip sessions delivered by earlier run |
 
 `*` required
 

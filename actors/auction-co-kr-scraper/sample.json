@@ -1,0 +1,48 @@
+[
+  {
+    "item_no": "c981904425",
+    "listing_url": "https://itempage3.auction.co.kr/example/39118",
+    "name": "Example name",
+    "image_url": "https://image.auction.co.kr/example/14659.jpg",
+    "brand": "Example brand",
+    "search_keyword": "Example search_keyword",
+    "listing_tier": "Ad",
+    "listing_tier_label": "Example listing_tier_label",
+    "is_ad": true,
+    "is_official_store": false,
+    "currency": "KRW",
+    "price": 973769,
+    "price_label": null,
+    "original_price": 534941,
+    "coupon_discounted_price": 718760,
+    "discount_rate": 8,
+    "is_free_delivery": true,
+    "delivery_info": "Example delivery_info",
+    "arrival_guarantee": null,
+    "reward_program": "Example reward_program",
+    "reward_text": "Example reward_text",
+    "benefit_tags": [
+      "Example benefit_tags"
+    ],
+    "item_tags": [],
+    "event_tags": [
+      "Example event_tags"
+    ],
+    "tags": [],
+    "satisfaction_rate": 62,
+    "item_score": 5.4,
+    "review_count": 883,
+    "purchase_count": 301,
+    "reviews_url": "http://member.auction.co.kr/example/83742",
+    "category_l_code": "41",
+    "category_m_code": "05846465",
+    "category_s_code": "14465891",
+    "category_d_code": null,
+    "seller_id": "Example seller_id",
+    "seller_name": "Example seller_name",
+    "seller_store_url": "http://stores.auction.co.kr/example/50792",
+    "seller_grade_badge_url": null,
+    "seller_grade_tags": [],
+    "seller_badge": null
+  }
+]

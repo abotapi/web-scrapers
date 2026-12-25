@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~dunelm-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "searchTerms": ["curtains"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxReviews": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
+  -d '{"mode": "search", "searchTerms": ["curtains"], "sortBy": "relevance", "maxPages": 1, "maxItems": 10, "maxResults": 10, "maxReviews": 10, "proxy": {"useApifyProxy": true}, "changeScope": "all"}'
 ```
 
 ## Inputs
@@ -26,6 +26,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~dunelm-scraper/run-sync-g
 | --- | --- | --- |
 | `mode` * | string | Mode |
 | `searchTerms` | array | Search keywords |
+| `searchQuery` | string | Search query (alias of Search keywords |
 | `sortBy` | string | Sort by |
 | `minPrice` | integer | Minimum price |
 | `maxPrice` | integer | Maximum price |
@@ -34,12 +35,16 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~dunelm-scraper/run-sync-g
 | `colourGroup` | string | Colour group |
 | `facetFilters` | array | Other filters |
 | `urls` | array | Links to read |
+| `startUrls` | array | Start URLs (alias of Links to read) |
 | `fetchDetails` | boolean | Fetch product details |
 | `maxPages` | integer | Max pages (does not cap on its own) |
 | `maxItems` | integer | Max items |
+| `maxResults` | integer | Max results (alias of Max items) |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `maxReviews` | integer | Max reviews per product |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |

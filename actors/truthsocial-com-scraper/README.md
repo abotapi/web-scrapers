@@ -1,6 +1,6 @@
 # Truth Social Scraper
 
-Scrape public Truth Social profiles, posts, media, metrics, author data, and complete source objects using profile URLs, post URLs, or search queries.
+Scrape public Truth Social profiles, posts and groups by URL. Extract post text, images, videos, engagement metrics, author details, profile information and complete source objects. Ideal for social media monitoring, OSINT, sentiment analysis and research.
 
 **[Open Truth Social Scraper on Apify](https://apify.com/abotapi/truthsocial-com-scraper?utm_source=github&utm_medium=web-scrapers&utm_campaign=monorepo)** to run it without code and export JSON, CSV or Excel.
 

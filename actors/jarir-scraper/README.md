@@ -40,6 +40,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~jarir-scraper/run-sync-ge
 | `maxItemsPerSearch` | integer | Max items per keyword, category or lin |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -95,7 +96,7 @@ Full details on the [scraper page](https://apify.com/abotapi/jarir-scraper?utm_s
 | `internationalShipping` | boolean |
 | `image` | string |
 | `images` | list |
-| `videoUrl` | null |
+| `videoUrl` | string |
 | `description` | null |
 | `shortDescription` | string |
 | `promoTagline` | string |

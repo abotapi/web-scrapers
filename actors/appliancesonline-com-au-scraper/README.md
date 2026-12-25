@@ -77,7 +77,7 @@ Full details on the [scraper page](https://apify.com/abotapi/appliancesonline-co
 | `featuredLabel` | null |
 | `ribbonType` | null |
 | `popularity` | integer |
-| `badges` | null |
+| `badges` | list |
 | `isGreenProduct` | boolean |
 | `carePlans` | list |
 | `associatedFreeProducts` | null |
@@ -89,10 +89,10 @@ Full details on the [scraper page](https://apify.com/abotapi/appliancesonline-co
 | `specs` | object |
 | `keySpecs` | null |
 | `attr` | object |
-| `warrantyNote` | null |
+| `warrantyNote` | string |
 | `modelNumber` | null |
 | `manufacturerNumber` | null |
-| `origin` | null |
+| `origin` | string |
 | `energyCalculatorEnabled` | boolean |
 | `features` | list |
 | `manuals` | list |

@@ -7,17 +7,17 @@
     "apiUrl": "https://app.shopper.flashfood.com/example/57706",
     "title": "Example title",
     "name": "Example name",
-    "gtin": "46737077527965",
-    "price": 1.81,
-    "originalPrice": 7.44,
+    "gtin": "27426378872153",
+    "price": 72,
+    "originalPrice": 62.99,
     "discountPercent": 38,
-    "savings": 4.1,
-    "daysToExpiry": 5,
+    "savings": 34.64,
+    "daysToExpiry": 41,
     "currency": "CAD",
     "quantityAvailable": 9,
     "bestBefore": "2026-01-15T10:00:00Z",
     "department": "Example department",
-    "departmentFr": "Example department fr",
+    "departmentFr": null,
     "legacyDepartment": "Example legacy department",
     "imageUrl": "https://img.flashfood.com/example/58808.jpg",
     "imageGallery": [
@@ -35,7 +35,7 @@
         },
         {
           "locale": "fr-CA",
-          "name": "Example name"
+          "name": ""
         }
       ],
       "id": "id1207803",
@@ -45,8 +45,8 @@
       "inTime": "2026-01-15T10:00:00Z",
       "legacyDepartment": "Example legacy department",
       "name": "Example name",
-      "originalPrice": "7.32",
-      "price": "4.20",
+      "originalPrice": "07.68",
+      "price": "33",
       "quantityAvailable": 9,
       "storeId": "id13380533",
       "imageUrl": "https://img.flashfood.com/example/58808.jpg",
@@ -62,9 +62,9 @@
     "stateCode": "ON",
     "country": "Canada",
     "countryCode": "CA",
-    "latitude": 37.67,
-    "longitude": -104.57,
-    "distanceKm": 9,
+    "latitude": 37.65,
+    "longitude": -104.65,
+    "distanceKm": 2.11,
     "scrapedAt": "2026-01-15T10:00:00Z",
     "queryLocation": "Example query location"
   }

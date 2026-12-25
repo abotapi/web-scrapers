@@ -1,0 +1,51 @@
+[
+  {
+    "recordType": "product",
+    "id": "Example id",
+    "site": "sydneytools",
+    "sku": "03909212",
+    "model": "97369972",
+    "secondModel": null,
+    "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
+    "urlSlug": "id24600026",
+    "fullUrl": "https://sydneytools.com.au/example/59",
+    "brand": {
+      "name": "Example name",
+      "urlSlug": "milwaukee",
+      "imageUrl": "https://sydneytools.com.au/example/75713.jpg"
+    },
+    "currency": "AUD",
+    "price": 104,
+    "regularPrice": 907,
+    "priceDropPercent": null,
+    "discount": null,
+    "priceRange": {
+      "min": 685,
+      "max": 965
+    },
+    "tierPrices": null,
+    "clearance": false,
+    "callForPrice": false,
+    "priceMatch": true,
+    "inStoreOnly": false,
+    "specialOrder": null,
+    "nonStock": false,
+    "limitedStock": false,
+    "freeShippingEligible": true,
+    "bulkyGood": null,
+    "status": "enabled",
+    "type": "simple",
+    "quantity": null,
+    "stockAvailable": null,
+    "deliveryTimeLabel": "Example delivery time label",
+    "shipOn": null,
+    "metaDescription": "Example meta description: mock text standing in for the real value. Same field and type, made-up content.",
+    "attributes": null,
+    "voltage": null,
+    "product_type": null,
+    "mainImage": "https://sydneytools.com.au/example/53433.jpg",
+    "labels": null,
+    "description": "Example description: mock text standing in for the real value. Same field and type, made-up content.",
+    "specification": null
+  }
+]

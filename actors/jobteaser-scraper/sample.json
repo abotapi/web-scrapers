@@ -1,20 +1,20 @@
 [
   {
     "id": "id60539830",
-    "title": "Example title",
+    "title": "Example title: mock text standing in for the real value. Same field and type, made-up content.",
     "url": "https://www.jobteaser.com/example/83164",
     "company": {
       "id": "id60539830",
       "name": "Example name",
       "legal_name": "Example legal_name",
-      "legal_id": "626095358",
+      "legal_id": "Example legal_id",
       "profile_url": "https://www.jobteaser.com/example/6908",
       "logo_url": "https://d1guu6n8gz71j.cloudfront.net/example/75717.jpg",
       "cover_image_url": "https://d1guu6n8gz71j.cloudfront.net/example/85561.jpg",
-      "short_description": null
+      "short_description": "Example short_description"
     },
     "company_profile": {
-      "summary": null,
+      "summary": "Example summary",
       "type_label": "Example type_label",
       "size_label": "Example size_label",
       "industry_label": "Example industry_label"
@@ -22,9 +22,9 @@
     "company_taxonomy": {
       "business_type_code": "large",
       "business_type_label": "Example business_type_label",
-      "main_sector_code": "banking_finance",
+      "main_sector_code": "luxury",
       "sector_codes": [
-        "banking_finance"
+        "luxury"
       ],
       "industry_ids": [
         "id72177607"
@@ -33,55 +33,55 @@
     },
     "primary_location": {
       "address": "Example address",
-      "city": "Bucharest",
-      "region": "Bucharest",
-      "sub_region": "Bucharest",
-      "country": "Romania",
-      "place_id": "chijt356vzr5suarkkacfomybqw",
-      "latitude": 39.54,
-      "longitude": 33.41,
+      "city": "Paris",
+      "region": "Example region",
+      "sub_region": "Paris",
+      "country": "France",
+      "place_id": "chijd4fibh2u0kcryjsmamoccwq",
+      "latitude": 43.48,
+      "longitude": 3.01,
       "label": "Example label"
     },
     "locations": [
       {
         "address": "Example address",
-        "city": "Bucharest",
-        "region": "Bucharest",
-        "sub_region": "Bucharest",
-        "country": "Romania",
-        "place_id": "chijt356vzr5suarkkacfomybqw",
-        "latitude": 39.54,
-        "longitude": 33.41
+        "city": "Paris",
+        "region": "Example region",
+        "sub_region": "Paris",
+        "country": "France",
+        "place_id": "chijd4fibh2u0kcryjsmamoccwq",
+        "latitude": 43.48,
+        "longitude": 3.01
       }
     ],
     "google_locations": [
       {
         "address": "Example address",
-        "city": "Bucharest",
-        "region": "Bucharest",
-        "sub_region": "Bucharest",
-        "country": "Romania",
-        "place_id": "chijt356vzr5suarkkacfomybqw",
-        "latitude": 39.54,
-        "longitude": 33.41
+        "city": "Paris",
+        "region": "Example region",
+        "sub_region": "Paris",
+        "country": "France",
+        "place_id": "chijd4fibh2u0kcryjsmamoccwq",
+        "latitude": 43.48,
+        "longitude": 3.01
       }
     ],
     "location_count": 5,
     "has_multiple_locations": false,
     "contract": {
       "label": "Example label",
-      "code": "vie",
-      "duration_min_months": 88,
-      "duration_max_months": 22
+      "code": "internship",
+      "duration_min_months": 7,
+      "duration_max_months": 4
     },
     "classification": {
       "category_name": "Example category_name",
       "category_id": "id53542241",
-      "department": "Example department",
-      "language_code": "en",
+      "department": null,
+      "language_code": "fr",
       "work_experience_code": "young_graduate",
       "employment_types": [
-        "FULL_TIME"
+        "INTERN"
       ]
     },
     "requirements": {
@@ -115,8 +115,8 @@
       "channel_code": "Example channel_code",
       "message_type": null,
       "internal_type": "Example internal_type",
-      "external_url": "https://careers.societegenerale.com/example/88869",
-      "external_id": "35875m9t",
+      "external_url": "https://cc.wd3.myworkdayjobs.com/example/88869",
+      "external_id": "jobreq65387376",
       "easy_apply": null
     },
     "application_flags": {
@@ -134,9 +134,9 @@
       "expected_archive_at": "2026-01-15T10:00:00Z",
       "application_deadline": "Example application_deadline",
       "valid_through": "2026-01-15T10:00:00Z",
-      "start_date": "Example start_date",
-      "start_period": "7",
-      "immediate_start": true
+      "start_date": null,
+      "start_period": "id78429168",
+      "immediate_start": null
     },
     "status": {
       "is_active": true,
@@ -170,7 +170,7 @@
           "tagName": "Example tag name",
           "children": [
             {
-              "content": "Example content",
+              "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
               "type": "text"
             }
           ],
@@ -181,15 +181,15 @@
           "type": "tag"
         }
       ],
-      "employer_overview": null
+      "employer_overview": "Example employer_overview"
     },
     "media": [
       {
-        "type": "video",
-        "url": "https://img.youtube.com/example/83164.jpg",
+        "type": "image",
+        "url": "https://d1guu6n8gz71j.cloudfront.net/example/83164",
         "name": "Example name",
         "description": null,
-        "thumbnail_url": "https://img.youtube.com/example/73425.jpg"
+        "thumbnail_url": null
       },
       {
         "type": "image",

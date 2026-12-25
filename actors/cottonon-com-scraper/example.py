@@ -13,7 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/cottonon-com-scraper").call(
     run_input={
         "mode": "urls",
-        "urls": ["https://cottonon.com/AU/co/women/womens-clothing/womens-tops/", "https://cottonon.com/AU/kids/kids-boys-1-8/boys-1-8-clothing/", "https://cottonon.com/AU/typo/typo-shop-all/", "https://cottonon.com/AU/factorie/f-shop-all/", "https://cottonon.com/AU/co/co-sale/", "https://cottonon.com/AU/co/co-gifts/", "https://cottonon.com/AU/hold-me-cami/2060406-02.html"],
+        "urls": ["https://cottonon.com/AU/co/women/womens-clothing/womens-tops/", "https://cottonon.com/AU/kids/kids-boys-1-8/boys-1-8-clothing/", "https://cottonon.com/AU/typo/typo-shop-all/", "https://cottonon.com/AU/factorie/f-shop-all/", "https://cottonon.com/AU/co/co-sale/", "https://cottonon.com/AU/co/co-gifts/", "https://cottonon.com/AU/hold-me-cami/2060406-02.html", "https://cottonon.com/AU/show-variation/?pid=6338872-01&originalPid=6338872-01", "https://cottonon.com/AU/search/?q=denim+shorts", "https://cottonon.com/AU/co/women/womens-clothing/womens-tops/?start=60&sz=60&srule=price_low_to_high", "https://cottonon.com/AU/typo/typo-shop-all/?start=24", "https://cottonon.com/NZ/co/women/womens-clothing/womens-tops/", "https://cottonon.com/SG/co/women/womens-clothing/womens-tops/", "https://cottonon.com/AU/search/?q=denim+shorts&start=60&srule=price_low_to_high", "https://cottonon.com/AU/co/women/", "https://cottonon.com/AU/supre/"],
         "searchTerms": ["denim shorts"],
         "market": "AU",
         "sort": "relevance",

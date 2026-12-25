@@ -20,6 +20,7 @@ run = client.actor("abotapi/s1jobs-com-scraper").call(
         "salaryType": "annual",
         "sortBy": "relevance",
         "maxListings": 10,
+        "maxItems": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True},
     },

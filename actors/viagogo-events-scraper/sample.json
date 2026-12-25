@@ -2,7 +2,7 @@
   {
     "kind": "event",
     "recordId": "id18077924",
-    "eventId": "427223099",
+    "eventId": "125914214",
     "url": "https://www.viagogo.com/example/42331",
     "title": "Example title",
     "dayOfWeek": "Example day of week",
@@ -17,12 +17,12 @@
     "isParkingEvent": false,
     "venueTimeZoneOffsetHours": -5,
     "eventState": 2,
-    "hasListings": true,
-    "allowPublicPurchase": true,
+    "hasListings": false,
+    "allowPublicPurchase": false,
     "isUnderHundred": false,
-    "venueId": 48944,
+    "venueId": 835158944,
     "venueName": "Example venue name",
-    "venueCity": "Dallas",
+    "venueCity": "Example venue city",
     "venueLocation": "Example venue location",
     "countryCode": "US",
     "countryName": "Example country name",
@@ -35,25 +35,26 @@
       "dayOfWeek": "Example day of week",
       "formattedDate": "Example formatted date",
       "formattedTime": "Example formatted time",
+      "formattedDateYear": "5423",
       "formattedDateWithoutYear": "Example formatted date without year",
       "formattedDateWithDayOfWeek": "Example formatted date with day of week",
       "isTbd": false,
       "isDateConfirmed": true,
       "isTimeConfirmed": true,
       "eventState": 2,
-      "venueId": 48944,
+      "venueId": 835158944,
       "venueName": "Example venue name",
-      "allowPublicPurchase": true,
+      "allowPublicPurchase": false,
       "formattedVenueLocation": "Example formatted venue location",
       "countryCode": "US",
-      "hasActiveListings": true,
-      "venueCity": "Dallas",
-      "venueStateProvince": "TX",
+      "hasActiveListings": false,
+      "venueCity": "Example venue city",
+      "venueStateProvince": "CA",
       "isParkingEvent": false,
       "countryName": "Example country name",
       "eventMetadata": {
         "common": {
-          "venueTimeZoneOffset": "-24336525",
+          "venueTimeZoneOffset": "-22208811",
           "eventStartDateTime": 8839682435643
         }
       },
@@ -71,13 +72,20 @@
       "hasValue": true,
       "featureTrackingKey": "id91884695"
     },
+    "notificationModalContent": {
+      "hasValue": true,
+      "eventGridItemMessage": "Example event grid item message",
+      "notificationModalFormContent": "Example notification modal form content: mock text standing in for the real value. Same field and type, made-up content.",
+      "notificationModalConfirmationContent": "Example notification modal confirmation content",
+      "featureTrackingKey": "id91884695"
+    },
     "isFavorite": false,
     "aggregateFavorites": 0,
-    "userDistanceFromVenue": "6721679.5642",
+    "userDistanceFromVenue": "03347.5831",
     "isRefetchedGlobalEvent": false,
     "eventMetadata": {
       "common": {
-        "venueTimeZoneOffset": "-24336525",
+        "venueTimeZoneOffset": "-22208811",
         "eventStartDateTime": 8839682435643
       }
     }

@@ -1,6 +1,6 @@
 [
   {
-    "advertId": "974390707463041",
+    "advertId": "838290190165135",
     "url": "https://www.autotrader.co.uk/example/14184",
     "channel": "cars",
     "title": "Example title",
@@ -18,7 +18,7 @@
     "priceIndicatorLabel": null,
     "rrp": null,
     "discount": null,
-    "hasFinance": true,
+    "hasFinance": false,
     "monthlyPrice": null,
     "financeProvider": null,
     "financeInitialPayment": null,

@@ -35,6 +35,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~onbuy-marketplace-scraper
 | `maxPages` | integer | Max pages per source |
 | `maxItems` | integer | Max items |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -49,8 +56,8 @@ Full details on the [scraper page](https://apify.com/abotapi/onbuy-marketplace-s
 | `product_id` | string |
 | `title` | string |
 | `detail_url` | string |
-| `brand` | null |
-| `brand_name` | null |
+| `brand` | string |
+| `brand_name` | string |
 | `brand_slug` | null |
 | `brand_url` | null |
 | `category_breadcrumbs` | list |
@@ -64,28 +71,28 @@ Full details on the [scraper page](https://apify.com/abotapi/onbuy-marketplace-s
 | `site_currency` | string |
 | `images` | list |
 | `price_current` | float |
-| `price_was` | null |
-| `saving_percent` | null |
-| `cashback_percent` | null |
+| `price_was` | float |
+| `saving_percent` | float |
+| `cashback_percent` | integer |
 | `variation_id` | string |
-| `condition` | null |
-| `listing_condition` | null |
+| `condition` | string |
+| `listing_condition` | string |
 | `description_summary_bullets` | null |
-| `description_long_text` | null |
+| `description_long_text` | string |
 | `features` | null |
 | `tags` | null |
-| `delivery_method` | null |
-| `delivery_cost` | null |
-| `delivery_estimate_date_range` | null |
-| `free_delivery_flag` | null |
-| `returns_days` | null |
+| `delivery_method` | string |
+| `delivery_cost` | integer |
+| `delivery_estimate_date_range` | string |
+| `free_delivery_flag` | boolean |
+| `returns_days` | integer |
 | `free_returns_flag` | null |
-| `payment_protection_days` | null |
+| `payment_protection_days` | integer |
 | `rating_avg` | null |
 | `review_count` | null |
-| `related_product_ids` | null |
+| `related_product_ids` | list |
 | `stock_quantity` | null |
-| `listing_id` | null |
+| `listing_id` | string |
 
 ---
 

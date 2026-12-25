@@ -56,6 +56,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~zillow-scraper/run-sync-g
 | `maxItems` | integer | Max results |
 | `maxPages` | integer | Max reads per location |
 | `proxy` | object | Connection |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 | `notifyOnlyChanges` | boolean | Alert on changes only |
 | `notificationLimit` | integer | Rows listed per alert |
 | `slackWebhookUrl` | string | Slack incoming webhook |

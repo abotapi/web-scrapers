@@ -4,9 +4,9 @@
     "listingUrl": "https://www.view.com.au/example/23088",
     "address": {
       "full": "Example full",
-      "streetNumber": "285",
+      "streetNumber": "274",
       "streetName": "Example street name",
-      "unitNumber": "8399",
+      "unitNumber": "7849",
       "suburb": "MELBOURNE",
       "state": "VIC",
       "postcode": "0759",
@@ -17,13 +17,16 @@
     "price": {
       "display": "Example display",
       "currency": "AUD",
-      "priceType": "contact_agent",
-      "isHidden": true
+      "priceType": "range",
+      "isRange": true,
+      "min": 708705,
+      "max": 143180,
+      "value": 566296
     },
     "features": {
       "bedrooms": 9,
       "bathrooms": 6,
-      "carSpaces": 4
+      "carSpaces": 0
     },
     "propertyType": "apartment",
     "sourcePropertyType": "Example source property type",
@@ -51,11 +54,11 @@
         "profileLink": "https://www.view.com.au/example/23218",
         "photoUrl": "https://www.view.com.au/example/49630.jpg",
         "numberOfSoldListings": 2,
-        "averageSoldPrice": 611732.22
+        "averageSoldPrice": 554359
       }
     ],
     "agency": {
-      "id": 2427,
+      "id": 92427,
       "name": "Example name",
       "slug": "Example slug",
       "address": "Example address",
@@ -67,19 +70,13 @@
       "lat": -27.98,
       "lon": 184.1
     },
-    "inspections": [
-      {
-        "id": 50582427,
-        "startAt": "2026-01-15T10:00:00Z",
-        "endAt": "2026-01-15T10:00:00Z"
-      }
-    ],
+    "inspections": [],
     "createdAt": "2026-01-15T10:00:00Z",
     "updatedAt": "2026-01-15T10:00:00Z",
     "onMarketAt": "2026-01-15T10:00:00Z",
     "lgaName": "Example lga name",
     "region": "Melbourne",
-    "gnafId": "gavic198886785",
+    "gnafId": "gavic794588648",
     "listingSource": "VIEW",
     "isNewConstruction": false,
     "isHomeAndLand": false,
@@ -98,10 +95,10 @@
     "state": "VIC",
     "postcode": "0759",
     "priceDisplay": "Example price display",
-    "priceValue": null,
+    "priceValue": 343360,
     "bedrooms": 9,
     "bathrooms": 6,
-    "carSpaces": 4,
+    "carSpaces": 0,
     "landSizeInSqm": null
   }
 ]

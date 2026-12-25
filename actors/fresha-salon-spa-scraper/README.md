@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fresha-salon-spa-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "SEARCH", "searchQuery": "hair", "searchLocation": "Sydney", "maxPages": 1, "sort": "RECOMMENDED", "maxReviewsPerListing": 10, "reviewSorting": "LATEST", "maxItems": 10, "proxy": {"useApifyProxy": true}}'
+  -d '{"mode": "SEARCH", "searchQuery": "hair", "searchLocation": "Sydney", "maxPages": 1, "sort": "RECOMMENDED", "maxReviewsPerListing": 10, "reviewSorting": "LATEST", "outputFormat": "full", "maxItems": 10, "proxy": {"useApifyProxy": true}}'
 ```
 
 ## Inputs
@@ -37,13 +37,25 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fresha-salon-spa-scraper/
 | `hasGroupAppointments` | boolean | Only group appointments |
 | `freshaVerifiedOnly` | boolean | Only Fresha-verified venues |
 | `availabilityDate` | string | Available on date |
+| `serviceCategory` | string | Service category |
 | `listingUrls` | array | Venue & professional URLs |
 | `fetchDetails` | boolean | Full profile enrichment |
 | `fetchReviews` | boolean | Collect client reviews |
 | `maxReviewsPerListing` | integer | Max reviews per listing |
 | `reviewSorting` | string | Review order |
+| `includeTeam` | boolean | Include team members |
+| `outputFormat` | string | Output format |
+| `reviewsSince` | string | Reviews since (date) |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy connection |
+| `excludeAlreadyDelivered` | boolean | Skip already-delivered listings |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
+| `webhookUrl` | string | Generic webhook URL |
 
 `*` required
 
@@ -81,16 +93,16 @@ Full details on the [scraper page](https://apify.com/abotapi/fresha-salon-spa-sc
 | `apartmentSuite` | null |
 | `city` | string |
 | `area` | string |
-| `state` | string |
+| `state` | null |
 | `country` | string |
-| `postalCode` | string |
+| `postalCode` | null |
 | `fullAddress` | string |
 | `shortAddress` | string |
-| `servicingAreas` | list |
-| `nearbyServicingAreas` | list |
+| `servicingAreas` | null |
+| `nearbyServicingAreas` | null |
 | `latitude` | float |
 | `longitude` | float |
-| `mapsUrl` | string |
+| `mapsUrl` | null |
 | `directionsUrl` | string |
 | `searchQuery` | string |
 | `searchLocation` | string |

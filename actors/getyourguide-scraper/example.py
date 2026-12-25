@@ -24,6 +24,9 @@ run = client.actor("abotapi/getyourguide-scraper").call(
         "language": "en-US",
         "proxy": {"useApifyProxy": True},
         "changeScope": "all",
+        "maxResults": 10,
+        "limit": 10,
+        "maxReviewsPerItem": 10,
     },
     logger=None,  # don't stream the run log to your console
 )

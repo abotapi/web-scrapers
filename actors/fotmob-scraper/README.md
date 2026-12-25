@@ -43,6 +43,8 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fotmob-scraper/run-sync-g
 | `includeNewsBody` | boolean | News article full body |
 | `maxItems` | integer | Max records |
 | `proxy` | object | Proxy configuration |
+| `proxyConfiguration` | object | Proxy configuration (alias) |
+| `excludeAlreadyDelivered` | boolean | Skip records already returned by earli |
 
 `*` required
 
@@ -58,7 +60,7 @@ Full details on the [scraper page](https://apify.com/abotapi/fotmob-scraper?utm_
 | `id` | string |
 | `name` | string |
 | `title` | string |
-| `lead` | null |
+| `lead` | string |
 | `source` | string |
 | `sourceIconUrl` | string |
 | `imageUrl` | string |
@@ -67,6 +69,8 @@ Full details on the [scraper page](https://apify.com/abotapi/fotmob-scraper?utm_
 | `url` | string |
 | `matchUrl` | string |
 | `scrapedAt` | string |
+| `bodyHtml` | string |
+| `bodyText` | string |
 
 ---
 

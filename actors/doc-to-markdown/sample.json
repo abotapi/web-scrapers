@@ -1,19 +1,80 @@
 [
   {
-    "filename": "Example filename",
-    "success": true,
-    "error": null,
-    "format": "pdf",
-    "size_bytes": 91258,
-    "conversion_time_ms": 35,
-    "markdown": "Example markdown: mock text standing in for the real value. Same field and type, made-up content.",
-    "metadata": {
-      "converted_at": "2026-01-15T10:00:00Z",
-      "file_size_bytes": 18485,
-      "content_type": "Example content_type",
-      "last_modified": "Example last_modified",
-      "format": "PDF",
-      "format_description": "Example format_description"
-    }
+    "recordId": "Example record id",
+    "threadId": 843117,
+    "postUrl": "https://www.mumsnet.com/example/98558",
+    "boardSlug": "sleep",
+    "boardName": "Example board name",
+    "title": "Example title",
+    "author": "Example author",
+    "date": "2026-01-15T10:00:00Z",
+    "updatedAt": "2026-01-15T10:00:00Z",
+    "replyCount": 2,
+    "tags": [
+      {
+        "id": 252,
+        "provider": "id71771403",
+        "name": "Example name"
+      },
+      {
+        "id": 4505,
+        "provider": "topic",
+        "name": "Example name"
+      }
+    ],
+    "text": "Example text",
+    "linkCount": 0,
+    "source": "keyword",
+    "repliesFetched": 2,
+    "detailFetched": true,
+    "searchKeyword": "Example search keyword",
+    "replies": [
+      {
+        "replyId": 8476549,
+        "author": "Example author",
+        "date": "2026-01-15T10:00:00Z",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "url": "https://www.mumsnet.com/example/91845"
+      },
+      {
+        "replyId": 5647252,
+        "author": "Example author",
+        "date": "2026-01-15T10:00:00Z",
+        "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+        "url": "https://www.mumsnet.com/example/35017"
+      }
+    ],
+    "scrapedAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "recordId": "Example record id",
+    "threadId": 7676470,
+    "postUrl": "https://www.mumsnet.com/example/21031",
+    "boardSlug": "childrens_health",
+    "boardName": "Example board name",
+    "title": "Example title",
+    "author": "Example author",
+    "date": "2026-01-15T10:00:00Z",
+    "updatedAt": "2026-01-15T10:00:00Z",
+    "replyCount": 0,
+    "tags": [
+      {
+        "id": 514,
+        "provider": "id33110158",
+        "name": "Example name"
+      },
+      {
+        "id": 885,
+        "provider": "id14365986",
+        "name": "Example name"
+      }
+    ],
+    "text": "Example text: mock text standing in for the real value. Same field and type, made-up content.",
+    "linkCount": 0,
+    "source": "keyword",
+    "repliesFetched": 0,
+    "detailFetched": true,
+    "searchKeyword": "Example search keyword",
+    "scrapedAt": "2026-01-15T10:00:00Z"
   }
 ]

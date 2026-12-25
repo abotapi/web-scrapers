@@ -20,6 +20,7 @@ run = client.actor("abotapi/kakaku-scraper").call(
         "maxItems": 10,
         "proxy": {"useApifyProxy": True},
         "changeScope": "all",
+        "maxResults": 10,
     },
     logger=None,  # don't stream the run log to your console
 )

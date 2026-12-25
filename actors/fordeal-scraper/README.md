@@ -42,6 +42,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~fordeal-scraper/run-sync-
 | `maxItemsPerSearch` | integer | Max items per keyword, category or lin |
 | `maxItems` | integer | Max items |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |

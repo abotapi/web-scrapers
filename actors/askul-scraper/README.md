@@ -73,7 +73,7 @@ Full details on the [scraper page](https://apify.com/abotapi/askul-scraper?utm_s
 | `unitPriceLabel` | string |
 | `currency` | string |
 | `salesUnit` | string |
-| `ratingValue` | float |
+| `ratingValue` | integer |
 | `ratingCount` | integer |
 | `purchaseCountText` | string |
 | `stockStatus` | string |
@@ -91,7 +91,7 @@ Full details on the [scraper page](https://apify.com/abotapi/askul-scraper?utm_s
 | `variationAxes` | list |
 | `variationCount` | integer |
 | `badges` | list |
-| `isSponsored` | null |
+| `isSponsored` | boolean |
 | `position` | integer |
 | `query` | string |
 | `sourceUrl` | null |

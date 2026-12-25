@@ -59,10 +59,10 @@ Full details on the [scraper page](https://apify.com/abotapi/currys-co-uk?utm_so
 | `url` | string |
 | `title` | string |
 | `brand` | string |
-| `price` | float |
-| `wasPrice` | null |
-| `discount` | null |
-| `discountPercent` | null |
+| `price` | integer |
+| `wasPrice` | integer |
+| `discount` | integer |
+| `discountPercent` | integer |
 | `currency` | string |
 | `availabilityStatus` | string |
 | `searchUrl` | string |

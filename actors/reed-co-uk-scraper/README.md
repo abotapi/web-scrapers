@@ -44,6 +44,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~reed-co-uk-scraper/run-sy
 | `easyApply` | boolean | Easy apply |
 | `visaSponsorship` | boolean | Visa sponsorship |
 | `earlyBird` | boolean | Early bird |
+| `hideTrainingJobs` | boolean | Hide training jobs |
+| `hideSurveyJobs` | boolean | Hide survey jobs |
+| `hideNoSalaryJobs` | boolean | Hide jobs without a salary |
 | `workFromHome` | boolean | Remote / work from home only |
 | `fetchDetails` | boolean | Fetch full job details |
 | `companies` | array | Companies |
@@ -56,6 +59,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~reed-co-uk-scraper/run-sy
 | `maxPages` | integer | Max pages per search |
 | `maxResidentialRequests` | integer | Residential request budget |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip jobs delivered by earlier runs |
 
 `*` required
 

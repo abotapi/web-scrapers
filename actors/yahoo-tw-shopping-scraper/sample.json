@@ -1,0 +1,59 @@
+[
+  {
+    "recordType": "product",
+    "recordId": "Example record id",
+    "productId": "12720002",
+    "name": "Example name",
+    "url": "https://tw.buy.yahoo.com/example/52577",
+    "market": "mall",
+    "query": "Example query",
+    "price": 46126,
+    "currency": "TWD",
+    "listPrice": 42421,
+    "minPrice": null,
+    "maxPrice": null,
+    "description": "Example description",
+    "shortDescription": null,
+    "imageUrl": "https://img.yec.tw/example/75906.jpg",
+    "imageUrls": [
+      "https://img.yec.tw/example/94115.jpg",
+      "https://img.yec.tw/example/93218.jpg"
+    ],
+    "brand": "Example brand",
+    "brandId": "47799758",
+    "seller": null,
+    "storeName": null,
+    "storeId": null,
+    "sellerUrl": null,
+    "sellerRatingUrl": null,
+    "sellerRatingPeople": 2,
+    "sellerRatingAvg": 4,
+    "categoryIds": [
+      "9",
+      "118"
+    ],
+    "categoryNames": [
+      "Example category names",
+      "Example category names"
+    ],
+    "taxonomyId": "26198",
+    "location": null,
+    "stockStatus": "2",
+    "stockCount": 3,
+    "shelfStatus": "7",
+    "inStock": true,
+    "buyCount": 1,
+    "likeCount": null,
+    "numBids": null,
+    "eventTags": null,
+    "options": [
+      "show_cart",
+      "has_ship_fee"
+    ],
+    "payTypes": [
+      "6",
+      "4"
+    ],
+    "featureTitle": "Example feature title"
+  }
+]

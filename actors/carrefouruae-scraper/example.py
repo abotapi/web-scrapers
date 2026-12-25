@@ -20,6 +20,7 @@ run = client.actor("abotapi/carrefouruae-scraper").call(
         "sellerType": "all",
         "maxPages": 1,
         "maxItems": 10,
+        "descriptionFormat": "all",
         "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]},
         "changeScope": "all",
     },

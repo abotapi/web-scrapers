@@ -113,10 +113,10 @@ Full details on the [scraper page](https://apify.com/abotapi/mobile-de-scraper?u
 | `relativeUrl` | string |
 | `subTitle` | null |
 | `listingType` | string |
-| `priceRating` | string |
-| `priceRatingLabel` | string |
+| `priceRating` | null |
+| `priceRatingLabel` | null |
 | `vatDeductible` | boolean |
-| `accidentFree` | boolean |
+| `accidentFree` | null |
 | `damageCondition` | null |
 | `highlights` | list |
 

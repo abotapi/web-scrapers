@@ -1,30 +1,28 @@
 [
   {
     "recordType": "product",
-    "id": "br114mp4zcxninafamz",
-    "sku": "br782mp6zcxninafamz",
+    "id": "ou464ea7789zanafamz",
+    "sku": "ou141ea3570zanafamz",
     "name": "Example name: mock text standing in for the real value. Same field and type, made-up content.",
     "displayName": "Example display name: mock text standing in for the real value. Same field and type, made-up content.",
-    "brand": "HENIN",
+    "brand": "Example brand",
     "categories": [
-      "Example categories",
-      "Example categories"
+      "Electronics",
+      "Accessories"
     ],
     "url": "https://www.jumia.com.ng/example/38893",
     "imageUrl": "https://ng.jumia.is/example/43873.jpg",
     "currency": "NGN",
-    "price": 4763,
+    "price": 121763,
     "priceDisplay": "Example price display",
-    "oldPrice": 27615,
+    "oldPrice": 8757615,
     "discountPercent": 79,
-    "ratingAverage": 3.56,
-    "ratingCount": 428,
+    "ratingAverage": 0,
+    "ratingCount": 0,
     "officialStore": false,
-    "badges": [
-      "Example badges"
-    ],
+    "badges": [],
     "sellerId": 410376,
-    "shopExpress": true,
+    "shopExpress": false,
     "sponsored": false,
     "buyable": true,
     "market": "NG",
@@ -35,14 +33,14 @@
     "countryCode": "NG",
     "priceText": "Example price text",
     "oldPriceText": "Example old price text",
-    "rating": 4.14,
-    "reviewsCount": 160,
+    "rating": 0,
+    "reviewsCount": 0,
     "inStock": true,
     "isOfficialStore": false,
-    "isExpress": true,
+    "isExpress": false,
     "categoryPath": [
-      "Example category path",
-      "Example category path"
+      "Electronics",
+      "Accessories"
     ],
     "enriched": false,
     "sourceType": "search",

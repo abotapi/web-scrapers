@@ -44,6 +44,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~mercari-jp-scraper/run-sy
 | `maxListings` | integer | Max Listings (Total) |
 | `fetchDetails` | boolean | Fetch Item Details |
 | `proxy` | object | Proxy Configuration |
+| `excludeAlreadyDelivered` | boolean | Skip listings delivered by earlier run |
 
 `*` required
 

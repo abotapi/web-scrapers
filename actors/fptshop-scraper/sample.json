@@ -1,0 +1,203 @@
+[
+  {
+    "id": "104274719100",
+    "code": "795231914153",
+    "skuCode": "88661560",
+    "name": "Example name",
+    "displayName": "Example display name",
+    "slug": "Example slug",
+    "url": "https://fptshop.com.vn/example/99339",
+    "brand": {
+      "code": "03",
+      "name": "Example name"
+    },
+    "industry": {
+      "code": "54",
+      "name": "Example name"
+    },
+    "productType": {
+      "code": "95917",
+      "name": "Example name"
+    },
+    "group": null,
+    "categories": null,
+    "currency": "VND",
+    "price": 2842278,
+    "originalPrice": 6568017,
+    "currentPrice": 5729304,
+    "finalPrice": null,
+    "discount": 0,
+    "discountPercentage": 0,
+    "endTimeDiscount": null,
+    "installment": {
+      "isZeroPercent": true,
+      "amountPerMonth": 278930,
+      "term": 6,
+      "termName": "Example term name",
+      "interestRate": 0,
+      "companyName": "Example company name"
+    },
+    "loyaltyPoint": null,
+    "promotions": [
+      {
+        "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
+        "promotionType": "UsePaymentMethod",
+        "programType": "BankPINCode",
+        "channel": "All",
+        "beginTime": "2026-01-15T10:00:00Z",
+        "endTime": "2026-01-15T10:00:00Z",
+        "discountAmount": 0,
+        "pageUrl": "https://fptshop.com.vn/example/61821",
+        "image": "https://cdn2.fptshop.com.vn/example/16537.jpg"
+      },
+      {
+        "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
+        "promotionType": "UsePaymentMethod",
+        "programType": "BankPINCode",
+        "channel": "All",
+        "beginTime": "2026-01-15T10:00:00Z",
+        "endTime": "2026-01-15T10:00:00Z",
+        "discountAmount": 0,
+        "pageUrl": "https://fptshop.com.vn/example/26478",
+        "image": "https://cdn2.fptshop.com.vn/example/6493.jpg"
+      }
+    ],
+    "specialPromotion": null,
+    "promotionDetails": null,
+    "keySellingPoints": [
+      {
+        "title": "Example title",
+        "description": "Example description",
+        "icon": "https://cdn2.fptshop.com.vn/example/50134"
+      },
+      {
+        "title": "Example title",
+        "description": null,
+        "icon": "https://cdn2.fptshop.com.vn/example/70985"
+      }
+    ],
+    "units": [
+      {
+        "code": 4,
+        "name": "Example name",
+        "isDefault": true
+      }
+    ],
+    "totalInventory": 0,
+    "inventory": null,
+    "inStock": null,
+    "sold": 98986,
+    "averageScore": 2,
+    "maxScore": 5,
+    "ratingCount": null,
+    "commentCount": null,
+    "ratingDistribution": null,
+    "image": "https://cdn2.fptshop.com.vn/example/16537.jpg",
+    "primaryImage": null,
+    "images": null,
+    "unboxImages": null
+  },
+  {
+    "id": "714423699761",
+    "code": "370537587688",
+    "skuCode": "27248296",
+    "name": "Example name",
+    "displayName": "Example display name",
+    "slug": "Example slug",
+    "url": "https://fptshop.com.vn/example/93699",
+    "brand": {
+      "code": "60",
+      "name": "Example name"
+    },
+    "industry": {
+      "code": "18",
+      "name": "Example name"
+    },
+    "productType": {
+      "code": "38892",
+      "name": "Example name"
+    },
+    "group": null,
+    "categories": null,
+    "currency": "VND",
+    "price": 9550895,
+    "originalPrice": 3604215,
+    "currentPrice": 8628003,
+    "finalPrice": null,
+    "discount": 4923541,
+    "discountPercentage": 43,
+    "endTimeDiscount": "2026-01-15T10:00:00Z",
+    "installment": {
+      "isZeroPercent": true,
+      "amountPerMonth": 767821,
+      "term": 4,
+      "termName": "Example term name",
+      "interestRate": 0,
+      "companyName": "Example company name"
+    },
+    "loyaltyPoint": null,
+    "promotions": [
+      {
+        "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
+        "promotionType": "UsePaymentMethod",
+        "programType": "BankPINCode",
+        "channel": "All",
+        "beginTime": "2026-01-15T10:00:00Z",
+        "endTime": "2026-01-15T10:00:00Z",
+        "discountAmount": 0,
+        "pageUrl": "https://fptshop.com.vn/example/35758",
+        "image": "https://cdn2.fptshop.com.vn/example/34849.jpg"
+      },
+      {
+        "content": "Example content: mock text standing in for the real value. Same field and type, made-up content.",
+        "promotionType": "UsePaymentMethod",
+        "programType": "BankPINCode",
+        "channel": "All",
+        "beginTime": "2026-01-15T10:00:00Z",
+        "endTime": "2026-01-15T10:00:00Z",
+        "discountAmount": 0,
+        "pageUrl": "https://fptshop.com.vn/example/55163",
+        "image": "https://cdn2.fptshop.com.vn/example/47790.jpg"
+      }
+    ],
+    "specialPromotion": {
+      "discountPercent": 50,
+      "discount": 4923541,
+      "finalPrice": 8544630,
+      "endTime": "2026-01-15T10:00:00Z"
+    },
+    "promotionDetails": null,
+    "keySellingPoints": [
+      {
+        "title": "Example title",
+        "description": null,
+        "icon": "https://cdn2.fptshop.com.vn/example/93505"
+      },
+      {
+        "title": "Example title",
+        "description": "Example description",
+        "icon": "https://cdn2.fptshop.com.vn/example/57769"
+      }
+    ],
+    "units": [
+      {
+        "code": 5,
+        "name": "Example name",
+        "isDefault": true
+      }
+    ],
+    "totalInventory": 0,
+    "inventory": null,
+    "inStock": null,
+    "sold": 55176,
+    "averageScore": 1,
+    "maxScore": 4,
+    "ratingCount": null,
+    "commentCount": null,
+    "ratingDistribution": null,
+    "image": "https://cdn2.fptshop.com.vn/example/34849.jpg",
+    "primaryImage": null,
+    "images": null,
+    "unboxImages": null
+  }
+]

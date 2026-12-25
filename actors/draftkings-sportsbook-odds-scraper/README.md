@@ -17,7 +17,7 @@ python example.py
 ```bash
 curl -s -X POST "https://api.apify.com/v2/acts/abotapi~draftkings-sportsbook-odds-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"mode": "search", "sportSlugs": ["basketball"], "marketGroups": ["game-lines"], "state": "auto", "maxItems": 10, "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"}}'
+  -d '{"mode": "search", "sportSlugs": ["basketball"], "marketGroups": ["game-lines"], "state": "auto", "maxItems": 10, "oddsFormat": "american", "maxPages": 1, "proxy": {"useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US"}}'
 ```
 
 ## Inputs
@@ -36,6 +36,9 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~draftkings-sportsbook-odd
 | `includeResults` | boolean | Final scores of past games |
 | `resultsDaysBack` | integer | Results days back |
 | `maxItems` | integer | Max items |
+| `oddsFormat` | string | Odds format |
+| `includeStartedEvents` | boolean | Include started events |
+| `lookAheadHours` | integer | Look-ahead hours |
 | `maxPages` | integer | Max pages |
 | `proxy` | object | Proxy configuration |
 

@@ -18,6 +18,7 @@ run = client.actor("abotapi/tabelog-scraper").call(
         "sortBy": "ranking",
         "smoking": "any",
         "maxReviews": 10,
+        "reviewMealType": "any",
         "maxPages": 1,
         "maxItems": 10,
         "proxy": {"useApifyProxy": True},

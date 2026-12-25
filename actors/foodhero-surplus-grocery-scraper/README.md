@@ -38,6 +38,13 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~foodhero-surplus-grocery-
 | `maxItems` | integer | Max items |
 | `maxPages` | integer | Max pages per area |
 | `proxyConfiguration` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip deals already returned by earlier |
+| `notifyOnlyChanges` | boolean | Alert on changes only |
+| `notificationLimit` | integer | Rows listed per alert |
+| `slackWebhookUrl` | string | Slack incoming webhook |
+| `discordWebhookUrl` | string | Discord channel webhook |
+| `telegramBotToken` | string | Telegram bot token |
+| `telegramChatId` | string | Telegram chat ID |
 
 `*` required
 
@@ -74,10 +81,14 @@ Full details on the [scraper page](https://apify.com/abotapi/foodhero-surplus-gr
 | `pickUpInstructions` | null |
 | `productCount` | integer |
 | `storeOfferCount` | integer |
+| `storeLastCallOfferCount` | integer |
+| `storeDelivery` | boolean |
+| `storeEatIn` | boolean |
+| `storePickUp` | boolean |
 | `offerId` | string |
 | `url` | string |
 | `productName` | string |
-| `productBrand` | string |
+| `productBrand` | null |
 | `productDescription` | string |
 | `productSize` | string |
 | `productImageUrl` | string |
@@ -85,10 +96,6 @@ Full details on the [scraper page](https://apify.com/abotapi/foodhero-surplus-gr
 | `uniqueProductId` | string |
 | `price` | float |
 | `discountPrice` | float |
-| `discountPercent` | integer |
-| `currency` | string |
-| `itemLeft` | integer |
-| `isSoldOut` | boolean |
 
 ---
 

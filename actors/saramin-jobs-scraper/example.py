@@ -20,6 +20,7 @@ run = client.actor("abotapi/saramin-jobs-scraper").call(
         "education": "any",
         "maxPages": 1,
         "maxItems": 10,
+        "maxResults": 10,
         "proxy": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console

@@ -4,32 +4,26 @@
     "recordId": "Example record id",
     "messageId": 425385035,
     "url": "https://stocktwits.com/example/43725",
-    "body": "Example body: mock text standing in for the real value. Same field and type, made-up content.",
+    "body": "Example body",
     "createdAt": "2026-01-15T10:00:00Z",
     "sentiment": "Example sentiment",
-    "likes": 3,
+    "likes": 0,
     "repliesCount": 0,
     "reshares": 0,
     "cashtags": [
-      "AAPL",
-      "DIA"
+      "AAPL"
     ],
     "symbols": [
       {
-        "symbol": "SPY",
-        "title": "Example title",
-        "exchange": "Example exchange"
-      },
-      {
-        "symbol": "QQQ",
+        "symbol": "AAPL",
         "title": "Example title",
         "exchange": "NASDAQ"
       }
     ],
     "mentionedUsers": [],
-    "authorUsername": "Example author username",
+    "authorUsername": "mrroosevelt08",
     "authorName": "Example author name",
-    "authorFollowers": 377,
+    "authorFollowers": 17,
     "authorIdentity": "Example author identity",
     "authorOfficial": false,
     "sourceLabel": {
@@ -37,7 +31,7 @@
       "title": "Example title",
       "url": "http://www.stocktwits.com/example/43725"
     },
-    "likeCount": 5,
+    "likeCount": 0,
     "replyCount": 0,
     "reshareCount": 0,
     "isReshare": false,
@@ -45,8 +39,8 @@
     "isDiscussion": false,
     "userName": "Example user name",
     "userAvatarUrl": "https://avatars.stocktwits.com/example/28914.jpg",
-    "userFollowers": 143,
-    "userFollowing": 131,
+    "userFollowers": 53,
+    "userFollowing": 41,
     "userIdeas": 254,
     "userOfficial": false,
     "userJoinDate": "2026-01-15",

@@ -13,6 +13,7 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/costco-au-scraper").call(
     run_input={
         "mode": "search",
+        "market": "au",
         "queries": ["laptop"],
         "sortBy": "relevance",
         "minRating": "0",
@@ -20,6 +21,7 @@ run = client.actor("abotapi/costco-au-scraper").call(
         "maxItems": 10,
         "maxPages": 1,
         "proxy": {"useApifyProxy": True},
+        "limit": 10,
     },
     logger=None,  # don't stream the run log to your console
 )

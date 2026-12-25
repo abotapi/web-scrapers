@@ -18,7 +18,7 @@ run = client.actor("abotapi/hh-ru-jobs-scraper").call(
         "areas": ["1"],
         "experience": "any",
         "orderBy": "relevance",
-        "vacancyInput": ["https://hh.ru/vacancy/123456789", "123456790"],
+        "vacancyInput": ["https://hh.ru/vacancy/138970406", "140706908"],
         "maxPages": 1,
         "maxListings": 10,
         "proxy": {"useApifyProxy": True},

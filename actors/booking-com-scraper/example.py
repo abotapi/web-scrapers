@@ -16,6 +16,8 @@ run = client.actor("abotapi/booking-com-scraper").call(
         "destinations": ["Sydney"],
         "currency": "USD",
         "language": "en-us",
+        "propertyType": "none",
+        "starsCountFilter": "any",
         "minReviewScore": "any",
         "sortBy": "relevance",
         "maxReviewsPerProperty": 10,

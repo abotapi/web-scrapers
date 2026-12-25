@@ -1,4 +1,4 @@
-"""Care for Kids Scraper: minimal example. Docs: https://apify.com/abotapi/careforkids-com-au-scraper
+"""DCInside Scraper: minimal example. Docs: https://apify.com/abotapi/careforkids-com-au-scraper
 
 pip install "apify-client>=3"
 APIFY_TOKEN=<your token> python example.py
@@ -13,11 +13,12 @@ client = ApifyClient(os.environ["APIFY_TOKEN"])
 run = client.actor("abotapi/careforkids-com-au-scraper").call(
     run_input={
         "mode": "search",
-        "locations": [{"suburb": "Sydney", "postcode": "2000"}],
-        "careTypes": ["all"],
-        "maxListings": 10,
-        "maxReviewsPerCentre": 10,
-        "proxy": {"useApifyProxy": True},
+        "keywords": ["아이폰"],
+        "sortBy": "latest",
+        "searchIn": "search_subject_memo",
+        "maxPosts": 10,
+        "maxPages": 1,
+        "proxyConfiguration": {"useApifyProxy": True},
     },
     logger=None,  # don't stream the run log to your console
 )

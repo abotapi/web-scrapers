@@ -41,6 +41,7 @@ curl -s -X POST "https://api.apify.com/v2/acts/abotapi~diy-com-scraper/run-sync-
 | `maxItems` | integer | Max items |
 | `maxItemsPerSearch` | integer | Max items per keyword or link |
 | `proxy` | object | Proxy configuration |
+| `excludeAlreadyDelivered` | boolean | Skip products delivered by earlier run |
 | `changeScope` | string | What counts as a change (incremental m |
 | `compactUpdates` | boolean | Compact UPDATED rows (incremental mode |
 | `expireAfterMissedScans` | integer | Missed scans before EXPIRED (increment |
@@ -67,7 +68,7 @@ Full details on the [scraper page](https://apify.com/abotapi/diy-com-scraper?utm
 | `seoId` | string |
 | `name` | string |
 | `shortName` | string |
-| `brand` | null |
+| `brand` | string |
 | `description` | string |
 | `features` | list |
 | `infoBullets` | list |
@@ -81,7 +82,7 @@ Full details on the [scraper page](https://apify.com/abotapi/diy-com-scraper?utm
 | `currency` | string |
 | `vatRate` | integer |
 | `unitOfMeasure` | string |
-| `rating` | float |
+| `rating` | integer |
 | `reviewCount` | integer |
 | `image` | string |
 | `images` | list |
